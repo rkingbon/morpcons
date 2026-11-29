@@ -4,8 +4,8 @@ import { site } from '../lib/site';
 import { icons } from 'morpcons/icons';
 ---
 <footer class="site-footer">
-  <div class="wrap grid">
-    <div class="brand">
+  <div class="wrap site-foot">
+    <div class="foot-brand">
       <Logo />
       <p>{site.tagline}</p>
       <p class="mono ver">v{site.version} · {icons.length} icons (preview)</p>
@@ -29,14 +29,21 @@ import { icons } from 'morpcons/icons';
     </nav>
   </div>
 </footer>
+<script>
+  // Lets floating UI (like the library hint pill) step aside while the footer is on screen.
+  const foot = document.querySelector('.site-footer');
+  if (foot && 'IntersectionObserver' in window) {
+    new IntersectionObserver(([e]) => document.body.classList.toggle('footer-in', e.isIntersecting)).observe(foot);
+  }
+</script>
 <style>
   .site-footer { border-top: 1px solid var(--line); margin-top: 96px; padding: 48px 0 64px; font-size: 14px; }
-  .grid { display: grid; grid-template-columns: 1.6fr repeat(3, 1fr); gap: 32px; }
-  .brand p { color: var(--muted); margin-top: 12px; max-width: 30ch; }
+  .site-foot { display: grid; grid-template-columns: 1.6fr repeat(3, 1fr); gap: 32px; }
+  .foot-brand p { color: var(--muted); margin-top: 12px; max-width: 30ch; }
   .ver { font-size: 12px; }
   nav { display: grid; gap: 8px; align-content: start; }
   nav h2 { font: 500 11px var(--font-mono); text-transform: uppercase; letter-spacing: .08em; color: var(--faint); margin-bottom: 4px; }
   nav a { color: var(--ink-2); text-decoration: none; width: fit-content; }
   nav a:hover { color: var(--ink); text-decoration: underline; }
-  @media (max-width: 760px) { .grid { grid-template-columns: 1fr 1fr; } .brand { grid-column: 1 / -1; } }
+  @media (max-width: 760px) { .site-foot { grid-template-columns: 1fr 1fr; } .foot-brand { grid-column: 1 / -1; } }
 </style>

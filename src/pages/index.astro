@@ -564,7 +564,9 @@ const faqs = [
   .cmp-picker button[aria-pressed='true'] { background: var(--ink); color: var(--paper); border-color: var(--ink); }
 
   /* wall */
-  .wall { display: grid; grid-template-columns: repeat(auto-fill, minmax(88px, 1fr)); gap: 8px; }
+  /* 40 icons: 10 columns (4 full rows), 8 on mid widths (5 rows), free-flow on phones. */
+  .wall { display: grid; grid-template-columns: repeat(10, minmax(0, 1fr)); gap: 8px; }
+  @media (max-width: 1100px) { .wall { grid-template-columns: repeat(8, minmax(0, 1fr)); } }
   .w { position: relative; aspect-ratio: 1; display: grid; place-items: center; border-radius: 16px; background: var(--paper-2); color: var(--ink); border: 1px solid transparent; transition: background-color .15s, border-color .15s; }
   .w:hover { background: var(--panel); border-color: var(--line); }
   .w-ic { display: inline-flex; line-height: 0; }
@@ -592,7 +594,7 @@ const faqs = [
   .link { display: inline-flex; align-items: center; gap: 6px; font-weight: 500; text-decoration: none; }
   .link :global(svg) { width: 15px; height: 15px; }
   .link:hover { color: var(--signal); }
-  .code-tabs { display: grid; gap: 10px; min-width: 0; }
+  .code-tabs { display: grid; grid-template-columns: minmax(0, 1fr); gap: 10px; min-width: 0; }
   .code-tabs [hidden] { display: none; }
   .tabs { display: flex; gap: 2px; background: var(--paper-2); border-radius: 999px; padding: 3px; justify-self: start; }
   .tabs button { height: 30px; padding: 0 14px; border: 0; border-radius: 999px; background: transparent; color: var(--muted); font: 500 13.5px var(--font-sans); cursor: pointer; }

@@ -34,7 +34,7 @@
   --r-sm: 6px;
   --r: 10px;
   --r-lg: 16px;
-  --wrap: 1240px;
+  --wrap: 1240px; /* one width for header, footer and every page */
   --gutter: clamp(16px, 4vw, 40px);
   --header-h: 60px;
   color-scheme: light;
