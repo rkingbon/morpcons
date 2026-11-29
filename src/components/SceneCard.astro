@@ -1,0 +1,46 @@
+---
+import { code, industryName, type SceneDef } from '../lib/catalog';
+import { icon } from '../lib/icons';
+interface Props { scene: SceneDef; theme?: string; headingLevel?: 'h2' | 'h3'; showSummary?: boolean }
+const { scene, theme = 'auto', headingLevel = 'h3', showSummary = true } = Astro.props;
+const H = headingLevel;
+---
+<article class="scene-card" data-id={scene.id} data-industry={scene.industry} data-tier={scene.tier}
+  data-search={[scene.title, scene.summary, scene.industry, industryName(scene.industry), ...scene.tags].join(' ').toLowerCase()}>
+  <div class="frame">
+    <span class="frame-label">{code(scene.id)} · {industryName(scene.industry)}</span>
+    <div class="scene-slot" data-mg-scene={scene.id} data-mg-theme={theme}>
+      <span class="slot-fallback">{scene.title}</span>
+    </div>
+    <button class="replay btn btn-icon btn-sm" type="button" data-replay aria-label={`Replay ${scene.title}`}><Fragment set:html={icon('replay')} /></button>
+  </div>
+  <div class="meta">
+    <div class="title-row">
+      <H class="title"><a href={`/library/${scene.id}`}>{scene.title}</a></H>
+      {scene.tier === 'free'
+        ? <span class="badge badge-free">Free</span>
+        : <span class="badge badge-paid tier-paid"><Fragment set:html={icon('lock')} /><span class="lbl">Paid</span></span>}
+    </div>
+    {showSummary && <p class="summary">{scene.summary}</p>}
+  </div>
+</article>
+<style>
+  .scene-card { display: grid; gap: 14px; align-content: start; }
+  .frame { padding: 8px; transition: border-color .2s; }
+  .scene-card:hover .frame { border-color: var(--line-strong); }
+  .replay { position: absolute; right: 16px; bottom: 16px; opacity: 0; background: var(--panel); transition: opacity .2s; }
+  .scene-card:hover .replay, .replay:focus-visible { opacity: 1; }
+  @media (hover: none) { .replay { opacity: .9; } }
+  .title-row { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+  .title { font-size: 17px; letter-spacing: -0.015em; }
+  .title a { text-decoration: none; }
+  .title a::after { content: ''; position: absolute; inset: 0; }
+  .scene-card { position: relative; }
+  .replay { z-index: 2; }
+  .title a:hover { text-decoration: underline; }
+  .summary { color: var(--muted); font-size: 14px; margin-top: 4px; }
+  :global(html[data-license='unlocked']) .tier-paid { background: transparent; color: var(--ok); border-color: color-mix(in srgb, var(--ok) 45%, transparent); }
+  :global(html[data-license='unlocked']) .tier-paid .lbl::before { content: 'Unlocked'; }
+  :global(html[data-license='unlocked']) .tier-paid .lbl { font-size: 0; }
+  :global(html[data-license='unlocked']) .tier-paid .lbl::before { font-size: 11px; }
+</style>

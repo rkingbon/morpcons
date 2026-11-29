@@ -1,0 +1,33 @@
+{
+  "name": "motivegrids",
+  "version": "0.1.0",
+  "description": "Animated, code-ready workflow scenes for real-world software.",
+  "type": "module",
+  "license": "SEE LICENSE IN LICENSE.md",
+  "sideEffects": [
+    "./src/index.js",
+    "./src/element.js"
+  ],
+  "main": "./src/index.js",
+  "types": "./types/index.d.ts",
+  "exports": {
+    ".": { "types": "./types/index.d.ts", "default": "./src/index.js" },
+    "./core": { "types": "./types/index.d.ts", "default": "./src/core.js" },
+    "./anim": { "types": "./types/anim.d.ts", "default": "./src/anim.js" },
+    "./react": { "types": "./types/react.d.ts", "default": "./src/react.js" },
+    "./vue": { "types": "./types/vue.d.ts", "default": "./src/vue.js" },
+    "./scenes": { "types": "./types/scenes.d.ts", "default": "./src/scenes/index.js" },
+    "./scenes/*": { "types": "./types/scene.d.ts", "default": "./src/scenes/*.js" },
+    "./package.json": "./package.json"
+  },
+  "files": ["src", "types", "README.md", "LICENSE.md", "CHANGELOG.md"],
+  "peerDependencies": {
+    "react": ">=18",
+    "vue": ">=3.3"
+  },
+  "peerDependenciesMeta": {
+    "react": { "optional": true },
+    "vue": { "optional": true }
+  },
+  "keywords": ["animation", "svg", "web-components", "react", "vue", "illustration", "workflow"]
+}

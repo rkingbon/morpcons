@@ -1,0 +1,11 @@
+export function clamp(v: number, min?: number, max?: number): number;
+export function lerp(a: number, b: number, p: number): number;
+export function seg(t: number, start: number, end: number): number;
+export function window4(t: number, a: number, b: number, c: number, d: number): number;
+export const ease: Record<'linear' | 'in' | 'out' | 'inOut' | 'outQuart' | 'outBack' | 'outElastic', (p: number) => number>;
+export function tween(t: number, start: number, end: number, fn?: (p: number) => number): number;
+export function wave(t: number, period: number, phase?: number): number;
+export function rand(i: number, seed?: number): number;
+export function along(points: Array<[number, number]>, p: number): { x: number; y: number; angle: number };
+export function quad(p0: [number, number], c: [number, number], p1: [number, number], p: number): { x: number; y: number };
+export function fmt(n: number, decimals?: number): string;

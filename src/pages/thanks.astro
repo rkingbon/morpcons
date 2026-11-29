@@ -1,0 +1,33 @@
+---
+import Layout from '../layouts/Layout.astro';
+import { site } from '../lib/site';
+import { icon } from '../lib/icons';
+// Polar redirects here after checkout (?checkout_id=…). A redirect alone does not prove
+// payment, so this page only explains next steps; entitlement is checked when the key is used.
+---
+<Layout title="Next steps" description="What happens after checkout.">
+  <section class="wrap thanks">
+    <p class="eyebrow">After checkout</p>
+    <h1>Here's how to get <span class="serif">your scenes</span>.</h1>
+    <p class="lead">Once Polar confirms your payment, it emails a receipt with a link to your customer portal. That's where your license key and the full package download live.</p>
+    <ol class="steps">
+      <li><span class="mono">01</span><div><h2>Open your Polar customer portal</h2><p>Use the link in your receipt email, then sign in with your checkout email.</p>
+        {site.portalUrl && <a class="btn btn-sm" href={site.portalUrl} rel="noopener">Open customer portal <Fragment set:html={icon('external')} /></a>}</div></li>
+      <li><span class="mono">02</span><div><h2>Copy your license key</h2><p>It's listed under your MotiveGrids purchase. The full ZIP is downloadable there too.</p></div></li>
+      <li><span class="mono">03</span><div><h2>Unlock the Library</h2><p>Paste the key in the Library to get install code and downloads for every scene.</p>
+        <a class="btn btn-primary btn-sm" href="/library?unlock=1"><Fragment set:html={icon('key')} />I have a license key</a></div></li>
+    </ol>
+    <p class="notice"><Fragment set:html={icon('info')} />No email after a few minutes? Check spam, and make sure the payment completed in the Polar checkout window. Reaching this page doesn't by itself confirm a payment.</p>
+  </section>
+</Layout>
+<style>
+  .thanks { max-width: 760px; padding-top: 64px; }
+  h1 { font-size: clamp(34px, 5vw, 56px); letter-spacing: -0.045em; margin-top: 12px; }
+  h1 .serif { font-size: 1.06em; }
+  .lead { margin-top: 16px; color: var(--muted); font-size: 17px; }
+  .steps { list-style: none; padding: 0; margin: 36px 0; display: grid; gap: 12px; }
+  .steps li { display: grid; grid-template-columns: 40px 1fr; gap: 12px; padding: 20px; border: 1px solid var(--line); border-radius: var(--r-lg); background: var(--panel); }
+  .steps .mono { color: var(--signal); font-size: 13px; padding-top: 3px; }
+  .steps h2 { font-size: 17px; }
+  .steps p { color: var(--muted); font-size: 14.5px; margin: 4px 0 12px; }
+</style>

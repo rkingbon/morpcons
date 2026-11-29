@@ -22,3 +22,7 @@ pnpm-debug.log*
 
 # jetbrains setting folder
 .idea/
+
+# release artifacts (built by `npm run release`)
+release/
+public/downloads/

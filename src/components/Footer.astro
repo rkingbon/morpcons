@@ -1,0 +1,45 @@
+---
+import Logo from './Logo.astro';
+import { site } from '../lib/site';
+import { catalog } from '../lib/catalog';
+---
+<footer class="site-footer">
+  <div class="wrap grid">
+    <div class="brand">
+      <Logo />
+      <p>{site.tagline}</p>
+      <p class="mono ver">v{site.version} · {catalog.length} scenes</p>
+    </div>
+    <nav aria-label="Product">
+      <h2>Product</h2>
+      <a href="/library">Library</a>
+      <a href="/#pricing">Pricing</a>
+      <a href={site.freeZip}>Free download</a>
+      <a href="/library?unlock=1">I have a license key</a>
+    </nav>
+    <nav aria-label="Documentation">
+      <h2>Docs</h2>
+      <a href="/docs">Quick start</a>
+      <a href="/docs/api">Scene API</a>
+      <a href="/docs/scenes">Scene reference</a>
+      <a href="/docs/troubleshooting">Troubleshooting</a>
+    </nav>
+    <nav aria-label="Legal">
+      <h2>Legal</h2>
+      <a href="/license">License terms</a>
+      <a href="/docs/license">Commercial use</a>
+      {site.portalUrl && <a href={site.portalUrl} rel="noopener">Customer portal</a>}
+    </nav>
+  </div>
+</footer>
+<style>
+  .site-footer { border-top: 1px solid var(--line); margin-top: 96px; padding: 48px 0 64px; font-size: 14px; }
+  .grid { display: grid; grid-template-columns: 1.6fr repeat(3, 1fr); gap: 32px; }
+  .brand p { color: var(--muted); margin-top: 12px; max-width: 30ch; }
+  .ver { font-size: 12px; }
+  nav { display: grid; gap: 8px; align-content: start; }
+  nav h2 { font: 500 11px var(--font-mono); text-transform: uppercase; letter-spacing: .08em; color: var(--faint); margin-bottom: 4px; }
+  nav a { color: var(--ink-2); text-decoration: none; width: fit-content; }
+  nav a:hover { color: var(--ink); text-decoration: underline; }
+  @media (max-width: 760px) { .grid { grid-template-columns: 1fr 1fr; } .brand { grid-column: 1 / -1; } }
+</style>

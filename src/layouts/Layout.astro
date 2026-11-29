@@ -1,23 +1,81 @@
-<!doctype html>
-<html lang="en">
-	<head>
-		<meta charset="utf-8" />
-		<meta name="viewport" content="width=device-width" />
-		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-		<link rel="icon" href="/favicon.ico" />
-		<meta name="generator" content={Astro.generator} />
-		<title>Astro Basics</title>
-	</head>
-	<body>
-		<slot />
-	</body>
-</html>
+---
+import '../styles/global.css';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import LicenseDialog from '../components/LicenseDialog.astro';
+import { checkoutReady, site } from '../lib/site';
 
+interface Props {
+  title?: string;
+  description?: string;
+  /** Load license status and include the license dialog. */
+  license?: boolean;
+  active?: 'home' | 'library' | 'docs' | 'pricing';
+  bodyClass?: string;
+}
+const { title, description = 'Animated, code-ready workflow scenes for developers — aquaculture, real estate, healthcare, education, ecommerce and logistics.', license = false, active, bodyClass } = Astro.props;
+const fullTitle = title ? `${title} — ${site.name}` : `${site.name} — ${site.tagline}`;
+const canonical = new URL(Astro.url.pathname, Astro.site);
+---
+<!doctype html>
+<html lang="en" data-license={license ? 'pending' : undefined}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{fullTitle}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonical} />
+    <meta property="og:title" content={fullTitle} />
+    <meta property="og:description" content={description} />
+    <meta property="og:type" content="website" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="theme-color" content="#f3f1ec" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0e0f11" media="(prefers-color-scheme: dark)" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet" />
+    <script is:inline>
+      try {
+        const t = localStorage.getItem('mg-theme');
+        if (t === 'light' || t === 'dark') document.documentElement.dataset.theme = t;
+      } catch {}
+      // Remember "I have a license key" clicks that happen before the dialog script has loaded.
+      document.addEventListener('click', (e) => {
+        if (!window.mgOpenLicense && e.target.closest && e.target.closest('[data-open-license]')) window.__mgPendingLicense = true;
+      });
+    </script>
+  </head>
+  <body class={bodyClass}>
+    <a class="skip" href="#main">Skip to content</a>
+    <Header active={active} license={license} />
+    {!checkoutReady && (
+      <div class="demo-bar" role="note">
+        <div class="wrap"><span class="mono">Demo mode</span> Checkout isn't configured on this deployment yet, so Buy buttons are disabled. Free scenes work fully.</div>
+      </div>
+    )}
+    <span id="checkout-off-note" class="sr-only">Checkout is not configured on this deployment yet.</span>
+    <main id="main">
+      <slot />
+    </main>
+    <Footer />
+    {license && <LicenseDialog />}
+    <script>
+      import { initCopyButtons } from '../scripts/ui';
+      initCopyButtons();
+      document.querySelectorAll('[data-theme-toggle]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const root = document.documentElement;
+          const isDark = root.dataset.theme ? root.dataset.theme === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches;
+          const next = isDark ? 'light' : 'dark';
+          root.dataset.theme = next;
+          try { localStorage.setItem('mg-theme', next); } catch {}
+          document.dispatchEvent(new CustomEvent('mg-site-theme', { detail: next }));
+        });
+      });
+    </script>
+  </body>
+</html>
 <style>
-	html,
-	body {
-		margin: 0;
-		width: 100%;
-		height: 100%;
-	}
+  .demo-bar { border-bottom: 1px solid var(--line); background: var(--paper-2); font-size: 13px; color: var(--muted); padding: 8px 0; }
+  .demo-bar .mono { font-size: 11px; text-transform: uppercase; letter-spacing: .06em; color: var(--ink); border: 1px solid var(--line-strong); border-radius: 4px; padding: 1px 6px; margin-right: 8px; }
 </style>

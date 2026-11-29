@@ -1,0 +1,455 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import SceneCard from '../../components/SceneCard.astro';
+import CodeBlock from '../../components/CodeBlock.astro';
+import BuyButton from '../../components/BuyButton.astro';
+import { catalog, code, industryName, related, type SceneDef } from '../../lib/catalog';
+import { snippets, snippetTabs } from '../../lib/snippets';
+import { site } from '../../lib/site';
+import { icon } from '../../lib/icons';
+
+export function getStaticPaths() {
+  return catalog.map((scene) => ({ params: { id: scene.id }, props: { scene } }));
+}
+const { scene } = Astro.props as { scene: SceneDef };
+const free = scene.tier === 'free';
+const snips = free ? snippets(scene) : null;
+const rel = related(scene.id, 3);
+const optValue = (o: any) => (typeof o === 'object' ? o.value : o);
+const optLabel = (o: any) => (typeof o === 'object' ? o.label : o);
+---
+<Layout title={`${scene.title} · ${industryName(scene.industry)}`} active="library" license description={scene.summary}>
+  <div class="wrap">
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href="/library">Library</a><span aria-hidden="true">/</span>
+      <a href={`/library?industry=${scene.industry}`}>{industryName(scene.industry)}</a><span aria-hidden="true">/</span>
+      <span aria-current="page">{scene.title}</span>
+    </nav>
+
+    <div class="detail">
+      <div class="stage">
+        <div class="frame">
+          <span class="frame-label">{code(scene.id)} · {industryName(scene.industry)}</span>
+          <div class="scene-slot" id="stage" data-mg-scene={scene.id} data-mg-theme="light"><span class="slot-fallback">{scene.title}</span></div>
+        </div>
+        <div class="player" role="group" aria-label="Playback controls">
+          <button class="btn btn-icon btn-sm" type="button" id="p-play" aria-label="Pause"><span class="i-pause"><Fragment set:html={icon('pause')} /></span><span class="i-play" hidden><Fragment set:html={icon('play')} /></span></button>
+          <button class="btn btn-icon btn-sm" type="button" id="p-replay" aria-label="Replay"><Fragment set:html={icon('replay')} /></button>
+          <label class="sr-only" for="p-seek">Timeline</label>
+          <input id="p-seek" class="seek" type="range" min="0" max={scene.duration} step="10" value="0" />
+          <output id="p-time" class="mono time">0.0s</output>
+          <label class="sr-only" for="p-speed">Speed</label>
+          <select id="p-speed" class="select speed">
+            <option value="0.5">0.5×</option><option value="1" selected>1×</option><option value="1.5">1.5×</option><option value="2">2×</option>
+          </select>
+          <div class="seg" role="group" aria-label="Preview theme">
+            <button type="button" data-ptheme="light" aria-pressed="true" aria-label="Light"><Fragment set:html={icon('sun')} /></button>
+            <button type="button" data-ptheme="dark" aria-pressed="false" aria-label="Dark"><Fragment set:html={icon('moon')} /></button>
+          </div>
+          <label class="loop"><input type="checkbox" id="p-loop" checked /> Loop</label>
+        </div>
+        <p class="hint events" id="p-events" aria-live="polite">Events: —</p>
+      </div>
+
+      <aside class="side">
+        <div class="title-row">
+          <h1>{scene.title}</h1>
+          {free ? <span class="badge badge-free">Free</span> : <span class="badge badge-paid tier-paid"><Fragment set:html={icon('lock')} /><span class="lbl">Paid</span></span>}
+        </div>
+        <p class="summary">{scene.summary}</p>
+        <p class="desc">{scene.description}</p>
+        <dl class="meta">
+          <div><dt>Industry</dt><dd>{industryName(scene.industry)}</dd></div>
+          <div><dt>Duration</dt><dd class="mono">{(scene.duration / 1000).toFixed(1)}s</dd></div>
+          <div><dt>Scene id</dt><dd class="mono">{scene.id}</dd></div>
+        </dl>
+        <ul class="tags">{scene.tags.map((t) => <li><a href={`/library?q=${encodeURIComponent(t)}`}>{t}</a></li>)}</ul>
+
+        <form class="controls" id="controls" aria-labelledby="controls-title">
+          <div class="controls-head">
+            <h2 id="controls-title">Live data</h2>
+            <button class="btn btn-sm btn-ghost" type="reset" id="reset">Reset</button>
+          </div>
+          {scene.fields.map((f) => (
+            <div class="field" data-key={f.key}>
+              {f.type === 'number' && (
+                <>
+                  <label for={`f-${f.key}`}>{f.label}{f.unit && <span class="unit"> ({f.unit})</span>} <output class="mono" data-out>{String(f.default)}</output></label>
+                  <input id={`f-${f.key}`} name={f.key} type="range" min={f.min ?? 0} max={f.max ?? 100} step={f.step ?? 1} value={String(f.default)} data-type="number" />
+                </>
+              )}
+              {f.type === 'text' && (
+                <>
+                  <label for={`f-${f.key}`}>{f.label}</label>
+                  <input id={`f-${f.key}`} name={f.key} class="input" type="text" value={String(f.default)} maxlength="60" data-type="text" />
+                </>
+              )}
+              {f.type === 'select' && (
+                <>
+                  <label for={`f-${f.key}`}>{f.label}</label>
+                  <select id={`f-${f.key}`} name={f.key} class="select" data-type="select">
+                    {(f.options ?? []).map((o) => <option value={optValue(o)} selected={optValue(o) === f.default}>{optLabel(o)}</option>)}
+                  </select>
+                </>
+              )}
+              {f.type === 'boolean' && (
+                <label class="check"><input id={`f-${f.key}`} name={f.key} type="checkbox" checked={Boolean(f.default)} data-type="boolean" /> {f.label}</label>
+              )}
+            </div>
+          ))}
+          <div class="code current">
+            <div class="code-head"><span>data</span><button class="copy-btn" type="button" data-copy="block"><Fragment set:html={icon('copy')} /><span>Copy</span></button></div>
+            <pre id="current-data"></pre>
+          </div>
+        </form>
+      </aside>
+    </div>
+
+    <!-- INSTALL -->
+    <section class="install" aria-labelledby="install-title">
+      <div class="install-head">
+        <div>
+          <p class="eyebrow">Install</p>
+          <h2 id="install-title">Add {scene.title} to your project</h2>
+        </div>
+        <a class="btn btn-sm" href={`/docs/scenes#${scene.id}`}><Fragment set:html={icon('book')} />Scene reference</a>
+      </div>
+
+      {free ? (
+        <>
+          <p class="hint install-lead">Included in the free edition. Install the package (<a href="/docs/install">guide</a>), then use any of these:</p>
+          <div class="tabs" role="tablist" aria-label="Framework">
+            {snippetTabs.map((t, i) => <button type="button" role="tab" id={`tab-${t.id}`} aria-controls={`panel-${t.id}`} aria-selected={i === 0 ? 'true' : 'false'} tabindex={i === 0 ? 0 : -1}>{t.label}</button>)}
+          </div>
+          {snippetTabs.map((t, i) => (
+            <div role="tabpanel" id={`panel-${t.id}`} aria-labelledby={`tab-${t.id}`} hidden={i !== 0}>
+              <CodeBlock code={snips![t.id]} lang={t.lang} file={t.file} />
+            </div>
+          ))}
+          <div class="dl-row">
+            <a class="btn btn-primary" href={site.freeZip}><Fragment set:html={icon('download')} />Download free edition (.zip)</a>
+            <a class="btn" href={`/api/scenes/${scene.id}/source?download=1`}><Fragment set:html={icon('download')} />{scene.id}.js</a>
+          </div>
+        </>
+      ) : (
+        <>
+          <div class="locked" id="locked">
+            <div class="locked-art" aria-hidden="true"><Fragment set:html={icon('lock')} /></div>
+            <div>
+              <h3>Install code is part of the full collection</h3>
+              <p class="hint">Preview this scene freely above. Unlock with the license key from your purchase to see the install code and download the source.</p>
+            </div>
+            <div class="lb-actions">
+              <button class="btn btn-primary" type="button" data-open-license><Fragment set:html={icon('key')} />I have a license key</button>
+              <BuyButton variant="" />
+            </div>
+          </div>
+          <div class="unlocked" id="unlocked" hidden>
+            <p class="hint install-lead">Included in the full package. Install it (<a href="/docs/unlock">guide</a>), then use any of these. Or drop the single scene file into a project that has the free package installed.</p>
+            <div class="tabs" role="tablist" aria-label="Framework" id="paid-tabs"></div>
+            <div id="paid-panels"></div>
+            <div class="dl-row">
+              <a class="btn btn-primary" href="/api/download/full"><Fragment set:html={icon('download')} />Download full package (.zip)</a>
+              <a class="btn" href={`/api/scenes/${scene.id}/source?download=1`}><Fragment set:html={icon('download')} />{scene.id}.js</a>
+              <button class="btn" type="button" id="view-source">View source</button>
+            </div>
+            <div class="code source" id="source" hidden>
+              <div class="code-head"><span>{scene.id}.js</span><button class="copy-btn" type="button" data-copy="block"><Fragment set:html={icon('copy')} /><span>Copy</span></button></div>
+              <pre></pre>
+            </div>
+          </div>
+          <p class="notice err" id="gate-error" role="alert" hidden></p>
+        </>
+      )}
+    </section>
+
+    <section class="related" aria-labelledby="related-title">
+      <h2 id="related-title">Related scenes</h2>
+      <div class="related-grid">{rel.map((s) => <SceneCard scene={s} theme="light" showSummary={false} />)}</div>
+    </section>
+  </div>
+</Layout>
+
+<script define:vars={{ sceneId: scene.id, tier: scene.tier }}>
+  window.__mgScene = { id: sceneId, tier: tier };
+</script>
+
+<script>
+  import { mountAll, ctrlOf, defs } from '../../scripts/scenes';
+  import { onChange } from '../../scripts/license';
+  import { initCopyButtons } from '../../scripts/ui';
+  import { snippets, snippetTabs } from '../../lib/snippets';
+
+  const { id, tier } = (window as any).__mgScene as { id: string; tier: string };
+  const def = defs.get(id);
+  const siteDark = (() => {
+    const t = document.documentElement.dataset.theme;
+    return t ? t === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches;
+  })();
+  document.querySelectorAll<HTMLElement>('[data-mg-scene]').forEach((el) => (el.dataset.mgTheme = siteDark ? 'dark' : 'light'));
+  mountAll();
+  const stageEl = document.getElementById('stage')!;
+  const ctrl = ctrlOf(stageEl)!;
+
+  // ---------- playback controls
+  const playBtn = document.getElementById('p-play')!;
+  const seek = document.getElementById('p-seek') as HTMLInputElement;
+  const time = document.getElementById('p-time')!;
+  const events = document.getElementById('p-events')!;
+  let scrubbing = false;
+  function syncPlay() {
+    const playing = ctrl.state.playing;
+    playBtn.setAttribute('aria-label', playing ? 'Pause' : 'Play');
+    playBtn.querySelector('.i-pause')!.toggleAttribute('hidden', !playing);
+    playBtn.querySelector('.i-play')!.toggleAttribute('hidden', playing);
+  }
+  (function frame() {
+    if (!scrubbing) {
+      seek.value = String(ctrl.state.time);
+      time.textContent = (ctrl.state.time / 1000).toFixed(1) + 's';
+    }
+    requestAnimationFrame(frame);
+  })();
+  const log: string[] = [];
+  (['play', 'pause', 'complete', 'loop'] as const).forEach((n) => ctrl.on(n, () => {
+    log.unshift(n);
+    events.textContent = 'Events: ' + log.slice(0, 5).join(' · ');
+    syncPlay();
+  }));
+  syncPlay();
+  playBtn.addEventListener('click', () => (ctrl.state.playing ? ctrl.pause() : ctrl.play()));
+  document.getElementById('p-replay')!.addEventListener('click', () => ctrl.replay());
+  seek.addEventListener('input', () => {
+    scrubbing = true;
+    ctrl.pause();
+    ctrl.seek(Number(seek.value));
+    time.textContent = (Number(seek.value) / 1000).toFixed(1) + 's';
+  });
+  seek.addEventListener('change', () => (scrubbing = false));
+  (document.getElementById('p-speed') as HTMLSelectElement).addEventListener('change', (e) => ctrl.update({ speed: Number((e.target as HTMLSelectElement).value) }));
+  (document.getElementById('p-loop') as HTMLInputElement).addEventListener('change', (e) => ctrl.update({ loop: (e.target as HTMLInputElement).checked }));
+  const themeBtns = document.querySelectorAll<HTMLElement>('[data-ptheme]');
+  function setTheme(theme: string) {
+    ctrl.update({ theme: theme as 'light' | 'dark' });
+    themeBtns.forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.ptheme === theme)));
+  }
+  themeBtns.forEach((b) => b.addEventListener('click', () => setTheme(b.dataset.ptheme!)));
+  setTheme(siteDark ? 'dark' : 'light');
+
+  // related card replay
+  document.querySelectorAll('.related .scene-card').forEach((card) => {
+    const c = ctrlOf(card.querySelector('[data-mg-scene]'));
+    card.querySelector('[data-replay]')?.addEventListener('click', () => c?.replay());
+  });
+
+  // ---------- live data controls
+  const form = document.getElementById('controls') as HTMLFormElement;
+  const current = document.getElementById('current-data')!;
+  function readData() {
+    const data: Record<string, unknown> = {};
+    form.querySelectorAll<HTMLInputElement | HTMLSelectElement>('[data-type]').forEach((el) => {
+      const type = el.dataset.type;
+      if (type === 'number') data[el.name] = Number(el.value);
+      else if (type === 'boolean') data[el.name] = (el as HTMLInputElement).checked;
+      else data[el.name] = el.value;
+      const out = el.closest('.field')?.querySelector('output');
+      if (out) out.textContent = el.value;
+    });
+    return data;
+  }
+  let t = 0;
+  function onInput() {
+    const data = readData();
+    current.textContent = JSON.stringify(data, null, 2);
+    clearTimeout(t);
+    t = window.setTimeout(() => ctrl.update({ data }).replay(), 140);
+  }
+  form.addEventListener('input', onInput);
+  form.addEventListener('reset', () => setTimeout(onInput, 0));
+  form.addEventListener('submit', (e) => e.preventDefault());
+  current.textContent = JSON.stringify(readData(), null, 2);
+
+  // ---------- tabs (works for static & injected tablists)
+  function wireTabs(list: HTMLElement) {
+    const tabs = [...list.querySelectorAll<HTMLButtonElement>('[role=tab]')];
+    const select = (tab: HTMLButtonElement) => {
+      tabs.forEach((t) => {
+        const on = t === tab;
+        t.setAttribute('aria-selected', String(on));
+        t.tabIndex = on ? 0 : -1;
+        document.getElementById(t.getAttribute('aria-controls')!)!.hidden = !on;
+      });
+    };
+    tabs.forEach((tab, i) => {
+      tab.addEventListener('click', () => select(tab));
+      tab.addEventListener('keydown', (e) => {
+        const d = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0;
+        if (!d) return;
+        const next = tabs[(i + d + tabs.length) % tabs.length];
+        select(next);
+        next.focus();
+      });
+    });
+  }
+  document.querySelectorAll<HTMLElement>('.tabs[role=tablist]').forEach((l) => l.children.length && wireTabs(l));
+
+  // ---------- paid gating: install code is rendered only after the server confirms entitlement
+  if (tier !== 'free') {
+    const locked = document.getElementById('locked')!;
+    const unlocked = document.getElementById('unlocked')!;
+    const gateError = document.getElementById('gate-error')!;
+    let built = false;
+    let source: string | null = null;
+
+    async function fetchSource() {
+      const r = await fetch(`/api/scenes/${id}/source`, { credentials: 'same-origin' });
+      const body = await r.json().catch(() => ({}));
+      if (!r.ok || !body.ok) throw new Error(body.message || 'Could not load the scene source.');
+      return body.source as string;
+    }
+
+    async function buildUnlocked() {
+      if (built) return;
+      try {
+        source = await fetchSource();
+      } catch (err) {
+        gateError.textContent = (err as Error).message;
+        gateError.hidden = false;
+        return;
+      }
+      built = true;
+      gateError.hidden = true;
+      const s = snippets(def) as Record<string, string>;
+      const tabs = document.getElementById('paid-tabs')!;
+      const panels = document.getElementById('paid-panels')!;
+      snippetTabs.forEach((tab, i) => {
+        const b = document.createElement('button');
+        b.type = 'button';
+        b.setAttribute('role', 'tab');
+        b.id = `ptab-${tab.id}`;
+        b.setAttribute('aria-controls', `ppanel-${tab.id}`);
+        b.setAttribute('aria-selected', String(i === 0));
+        b.tabIndex = i === 0 ? 0 : -1;
+        b.textContent = tab.label;
+        tabs.appendChild(b);
+        const panel = document.createElement('div');
+        panel.setAttribute('role', 'tabpanel');
+        panel.id = `ppanel-${tab.id}`;
+        panel.setAttribute('aria-labelledby', b.id);
+        panel.hidden = i !== 0;
+        panel.innerHTML = `<div class="code"><div class="code-head"><span></span><button class="copy-btn" type="button" data-copy="block"><span>Copy</span></button></div><pre></pre></div>`;
+        panel.querySelector('.code-head span')!.textContent = tab.file;
+        panel.querySelector('pre')!.textContent = s[tab.id];
+        panels.appendChild(panel);
+      });
+      wireTabs(tabs);
+      const src = document.getElementById('source')!;
+      src.querySelector('pre')!.textContent = source;
+      initCopyButtons(unlocked);
+    }
+
+    function teardown() {
+      built = false;
+      source = null;
+      document.getElementById('paid-tabs')!.textContent = '';
+      document.getElementById('paid-panels')!.textContent = '';
+      const src = document.getElementById('source')!;
+      src.hidden = true;
+      src.querySelector('pre')!.textContent = '';
+    }
+
+    onChange(async (s) => {
+      if (s.unlocked) {
+        await buildUnlocked();
+        locked.hidden = built;
+        unlocked.hidden = !built;
+      } else {
+        teardown();
+        locked.hidden = false;
+        unlocked.hidden = true;
+      }
+    });
+
+    document.getElementById('view-source')!.addEventListener('click', (e) => {
+      const src = document.getElementById('source')!;
+      src.hidden = !src.hidden;
+      (e.currentTarget as HTMLElement).textContent = src.hidden ? 'View source' : 'Hide source';
+    });
+  }
+</script>
+
+<style>
+  .crumbs { display: flex; gap: 8px; font-size: 13px; color: var(--muted); padding: 24px 0 20px; flex-wrap: wrap; }
+  .crumbs a { color: var(--muted); text-decoration: none; }
+  .crumbs a:hover { color: var(--ink); }
+  .crumbs [aria-current] { color: var(--ink); }
+  .detail { display: grid; grid-template-columns: minmax(0, 1.55fr) minmax(0, 1fr); gap: clamp(24px, 4vw, 48px); align-items: start; }
+  .stage { position: sticky; top: calc(var(--header-h) + 16px); }
+  .frame { padding: 10px; }
+  .player { display: flex; align-items: center; gap: 8px; margin-top: 12px; flex-wrap: wrap; }
+  .seek { flex: 1 1 140px; min-width: 100px; }
+  .time { font-size: 12px; color: var(--muted); width: 42px; }
+  .speed { width: auto; height: 32px; border-radius: 999px; font-size: 13px; padding: 0 10px; }
+  .loop { display: inline-flex; align-items: center; gap: 6px; font-size: 13px; color: var(--ink-2); }
+  .events { margin-top: 8px; font-family: var(--font-mono); font-size: 11.5px; }
+
+  .title-row { display: flex; align-items: center; gap: 12px; justify-content: space-between; }
+  h1 { font-size: clamp(30px, 3.5vw, 42px); letter-spacing: -0.04em; }
+  .summary { margin-top: 12px; font-size: 17px; color: var(--ink-2); }
+  .desc { margin-top: 12px; color: var(--muted); font-size: 14.5px; }
+  .meta { margin: 20px 0 0; display: grid; grid-template-columns: repeat(3, 1fr); border: 1px solid var(--line); border-radius: var(--r); }
+  .meta > div { padding: 10px 12px; min-width: 0; }
+  .meta > div + div { border-left: 1px solid var(--line); }
+  .meta dt { font: 11px var(--font-mono); text-transform: uppercase; letter-spacing: .06em; color: var(--faint); }
+  .meta dd { margin: 4px 0 0; font-size: 13.5px; overflow-wrap: anywhere; }
+  .tags { list-style: none; padding: 0; margin: 14px 0 0; display: flex; flex-wrap: wrap; gap: 6px; }
+  .tags a { display: inline-block; font: 12px var(--font-mono); padding: 3px 8px; border-radius: 6px; background: var(--paper-2); color: var(--muted); text-decoration: none; }
+  .tags a:hover { color: var(--ink); }
+
+  .controls { margin-top: 24px; padding: 18px; border: 1px solid var(--line); border-radius: var(--r-lg); background: var(--panel); display: grid; gap: 14px; }
+  .controls-head { display: flex; justify-content: space-between; align-items: center; }
+  .controls-head h2 { font-size: 15px; letter-spacing: -0.01em; }
+  .field label { display: flex; justify-content: space-between; gap: 8px; }
+  .field output { color: var(--ink); font-size: 12px; }
+  .unit { color: var(--faint); font-weight: 400; }
+  .check { display: flex !important; justify-content: flex-start !important; gap: 8px; align-items: center; }
+  .current pre { max-height: 180px; font-size: 12px; margin: 0; padding: 12px 14px; overflow: auto; }
+
+  .install { margin-top: clamp(56px, 7vw, 88px); }
+  .install-head { display: flex; justify-content: space-between; align-items: end; gap: 16px; flex-wrap: wrap; }
+  .install h2 { font-size: clamp(24px, 3vw, 34px); letter-spacing: -0.035em; margin-top: 10px; }
+  .install-lead { margin: 14px 0 16px; font-size: 14.5px; }
+  .tabs { display: flex; gap: 4px; border-bottom: 1px solid var(--line); margin-bottom: 12px; overflow-x: auto; overflow-y: hidden; scrollbar-width: none; }
+  .tabs :global([role=tab]) { height: 38px; padding: 0 14px; border: 0; background: none; color: var(--muted); font: 500 14px var(--font-sans); cursor: pointer; border-bottom: 2px solid transparent; white-space: nowrap; }
+  .tabs :global([role=tab][aria-selected=true]) { color: var(--ink); border-bottom-color: var(--signal); }
+  .dl-row { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 16px; }
+  .source { margin-top: 16px; }
+  .source pre { max-height: 420px; overflow: auto; font-size: 12px; margin: 0; padding: 14px 16px; }
+  :global(#paid-panels) pre { margin: 0; padding: 14px 16px; overflow-x: auto; font-size: 13px; line-height: 1.6; }
+  .locked { margin-top: 20px; display: grid; grid-template-columns: auto 1fr auto; gap: 20px; align-items: center; padding: 24px; border: 1px dashed var(--line-strong); border-radius: var(--r-lg); background: var(--panel); }
+  .locked h3 { font-size: 17px; }
+  .locked .hint { margin-top: 4px; max-width: 60ch; }
+  .locked-art { width: 44px; height: 44px; border-radius: 12px; display: grid; place-items: center; background: var(--paper-2); }
+  .locked-art :global(svg) { width: 20px; height: 20px; }
+  .lb-actions { display: flex; gap: 8px; flex-wrap: wrap; }
+  #gate-error { margin-top: 12px; }
+
+  .related { margin-top: clamp(56px, 7vw, 88px); }
+  .related h2 { font-size: 22px; letter-spacing: -0.03em; margin-bottom: 20px; }
+  .related-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
+  :global(html[data-license='unlocked']) .tier-paid { background: transparent; color: var(--ok); border-color: color-mix(in srgb, var(--ok) 45%, transparent); }
+  :global(html[data-license='unlocked']) .tier-paid .lbl { font-size: 0; }
+  :global(html[data-license='unlocked']) .tier-paid .lbl::before { content: 'Unlocked'; font-size: 11px; }
+
+  @media (max-width: 980px) {
+    .detail { grid-template-columns: 1fr; }
+    .stage { position: static; }
+    .related-grid { grid-template-columns: 1fr 1fr; }
+    .locked { grid-template-columns: 1fr; }
+  }
+  @media (max-width: 600px) {
+    .related-grid { grid-template-columns: 1fr; }
+    .meta { grid-template-columns: 1fr 1fr; }
+    .meta > div:nth-child(3) { grid-column: 1 / -1; border-left: 0; border-top: 1px solid var(--line); }
+  }
+</style>

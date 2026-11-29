@@ -1,0 +1,13 @@
+---
+import { Code } from 'astro:components';
+import { icon } from '../lib/icons';
+interface Props { code: string; lang?: string; file?: string }
+const { code, lang = 'js', file } = Astro.props;
+---
+<div class="code">
+  <div class="code-head">
+    <span>{file ?? lang}</span>
+    <button class="copy-btn" type="button" data-copy="block" aria-label={`Copy ${file ?? 'code'}`}><Fragment set:html={icon('copy')} /><span>Copy</span></button>
+  </div>
+  <Code code={code} lang={lang as any} theme="github-dark-default" />
+</div>

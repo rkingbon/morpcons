@@ -1,11 +1,351 @@
 ---
-import Welcome from '../components/Welcome.astro';
 import Layout from '../layouts/Layout.astro';
+import SceneCard from '../components/SceneCard.astro';
+import CodeBlock from '../components/CodeBlock.astro';
+import BuyButton from '../components/BuyButton.astro';
+import { catalog, freeScenes, getSceneDef, industries, paidScenes } from '../lib/catalog';
+import { site, checkoutReady } from '../lib/site';
+import { icon } from '../lib/icons';
 
-// Welcome to Astro! Wondering what to do next? Check out the Astro documentation at https://docs.astro.build
-// Don't want to use any of this? Delete everything in this file, the `assets`, `components`, and `layouts` directories, and start fresh.
+const curatedIds = ['property-discovery', 'appointment-booking', 'certificate-earned', 'order-journey', 'package-route', 'feeding-cycle'];
+const curated = curatedIds.map(getSceneDef).filter(Boolean) as NonNullable<ReturnType<typeof getSceneDef>>[];
+const hero = getSceneDef('pond-health')!;
+
+const install = `# Free edition (core + ${freeScenes.length} free scenes)
+npm install ./motivegrids-${site.version}.tgz`;
+const dropIn = `<script type="module">
+  import { registerScene } from 'motivegrids';
+  import pondHealth from 'motivegrids/scenes/pond-health';
+  registerScene(pondHealth);
+</script>
+
+<motive-scene scene="pond-health" theme="auto"></motive-scene>`;
+const customize = `const pond = document.querySelector('motive-scene');
+
+pond.data = { pond: 'North 2', oxygen: 7.1, threshold: 5 };
+pond.colors = { accent: '#0E7C86' };
+pond.addEventListener('mg-complete', () => console.log('done'));`;
+
+const faqs = [
+  { q: 'What exactly is a scene?', a: 'A small animated workflow (about 3–7 seconds) built from layered SVG and driven by JavaScript. Each object moves independently, and the scene reads typed data, so the numbers, names and states on screen are yours.' },
+  { q: 'Is this a subscription?', a: 'No. Personal and Team are one-time purchases through Polar. Your license key gives access to the paid downloads and updates for this collection.' },
+  { q: 'Which frameworks are supported?', a: 'Any web page via the <motive-scene> custom element or the createScene() JavaScript API. React (18+) and Vue (3.3+) wrappers ship in the package and reuse the same core.' },
+  { q: 'What do I get for free?', a: `${freeScenes.length} complete scenes (${freeScenes.map((s) => s.title).join(', ')}) plus the full runtime, React and Vue wrappers, and docs. They aren't watermarked or limited.` },
+  { q: 'Where is my license key after buying?', a: 'In your Polar customer portal. The receipt email links to it; sign in with your checkout email and copy the key from your MotiveGrids purchase. Paste it into “I have a license key” in the Library.' },
+  { q: 'Does the key do anything inside my app?', a: 'No. The key unlocks downloads on this site. The distributed code contains no license checks — what you may do with it is set by the license terms.' },
+  { q: 'Can I use scenes in client projects?', a: 'Yes, in end products you build for clients. You can’t resell or redistribute the scenes as a standalone asset pack. See the license terms for details.' },
+  { q: 'What about reduced motion and accessibility?', a: 'Scenes render a meaningful static frame when the visitor prefers reduced motion, expose an accessible name and a text description generated from your data, and pause when off-screen.' },
+];
 ---
+<Layout active="home">
+  <!-- HERO -->
+  <section class="hero gridbg">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow">v{site.version} · {catalog.length} scenes · {industries.length} industries</p>
+        <h1>Animated scenes for <span class="serif">real&#8209;world</span> software.</h1>
+        <p class="sub">
+          Small, living workflows: a pond's oxygen recovering, a lead moving to closed, a parcel reaching the door.
+          Each scene is layered SVG that you drive with your own data, colors and labels.
+        </p>
+        <div class="ctas">
+          <a class="btn btn-primary btn-lg" href="/library">Explore Library <Fragment set:html={icon('arrow')} /></a>
+          <a class="btn btn-lg" href="/docs">View Docs</a>
+          <BuyButton size="lg" variant="" label="Buy" />
+        </div>
+        <p class="fine">{freeScenes.length} scenes are free, with no sign-up. <a href={site.freeZip}>Download the free edition</a>.</p>
+      </div>
 
-<Layout>
-	<Welcome />
+      <div class="hero-stage">
+        <div class="frame stage-frame">
+          <span class="frame-label">MG-01 · Aquaculture · {hero.title}</span>
+          <div class="scene-slot hero-slot" id="hero-scene" data-mg-scene="pond-health" data-mg-theme="auto"><span class="slot-fallback">Pond Health</span></div>
+          <div class="live" aria-label="Live data controls">
+            <div class="live-field">
+              <label for="h-oxygen">Target oxygen <output id="h-oxygen-out" class="mono">6.4</output></label>
+              <input id="h-oxygen" type="range" min="2" max="9.5" step="0.1" value="6.4" />
+            </div>
+            <div class="live-field">
+              <label for="h-threshold">Threshold <output id="h-threshold-out" class="mono">5.0</output></label>
+              <input id="h-threshold" type="range" min="3" max="8" step="0.1" value="5" />
+            </div>
+            <div class="live-actions">
+              <button class="btn btn-icon btn-sm" type="button" id="h-replay" aria-label="Replay"><Fragment set:html={icon('replay')} /></button>
+            </div>
+          </div>
+          <pre class="live-code mono" aria-label="Equivalent code"><code id="h-code">pond.data = &#123; oxygen: 6.4, threshold: 5 &#125;</code></pre>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CURATED -->
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">The collection</p>
+          <h2>Six industries. <span class="serif">Twelve</span> stories.</h2>
+        </div>
+        <p class="section-lead">Every scene is its own composition with motion that explains the workflow, not just decoration. Hover a card to replay it.</p>
+      </div>
+      <div class="curated">
+        {curated.map((s) => <SceneCard scene={s} />)}
+      </div>
+      <div class="center"><a class="btn" href="/library">See all {catalog.length} scenes in the Library <Fragment set:html={icon('arrow')} /></a></div>
+    </div>
+  </section>
+
+  <!-- HOW -->
+  <section class="section how-section">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">How it works</p>
+          <h2>Install once. <span class="serif">Drop in</span> a scene. Make it yours.</h2>
+        </div>
+        <p class="section-lead">The core has no dependencies. Use the custom element on any page, or the React and Vue wrappers built on the same API.</p>
+      </div>
+      <ol class="how">
+        <li>
+          <span class="step mono">01</span>
+          <h3>Install the package</h3>
+          <p>Download the free edition, or the full package after purchase, and install the tarball.</p>
+          <CodeBlock code={install} lang="bash" file="terminal" />
+        </li>
+        <li>
+          <span class="step mono">02</span>
+          <h3>Register &amp; place</h3>
+          <p>Import a scene module, register it, and place the element. Bundlers tree-shake unused scenes.</p>
+          <CodeBlock code={dropIn} lang="html" file="index.html" />
+        </li>
+        <li>
+          <span class="step mono">03</span>
+          <h3>Customize with data</h3>
+          <p>Set typed data, labels, color tokens, speed and looping. Listen for playback events.</p>
+          <CodeBlock code={customize} lang="js" file="app.js" />
+        </li>
+      </ol>
+      <ul class="facts">
+        <li><Fragment set:html={icon('check')} />Layered, editable SVG with no video files</li>
+        <li><Fragment set:html={icon('check')} />Typed data and labels for every scene</li>
+        <li><Fragment set:html={icon('check')} />Light, dark and auto themes with color tokens</li>
+        <li><Fragment set:html={icon('check')} />play · pause · replay · seek, plus events</li>
+        <li><Fragment set:html={icon('check')} />Static frame for reduced motion</li>
+        <li><Fragment set:html={icon('check')} />Pauses automatically when off-screen</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- COMPARE -->
+  <section class="section" id="compare">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Free vs full</p>
+          <h2>Start free. <span class="serif">Unlock</span> the rest.</h2>
+        </div>
+      </div>
+      <div class="table-wrap">
+        <table class="compare">
+          <thead><tr><th scope="col"><span class="sr-only">Feature</span></th><th scope="col">Free</th><th scope="col">Full collection</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Scenes</th><td>{freeScenes.length} complete scenes</td><td>All {catalog.length} scenes ({paidScenes.length} more)</td></tr>
+            <tr><th scope="row">Runtime, custom element, React &amp; Vue wrappers</th><td>{'✓'}</td><td>{'✓'}</td></tr>
+            <tr><th scope="row">Data, labels, themes, playback API</th><td>{'✓'}</td><td>{'✓'}</td></tr>
+            <tr><th scope="row">Live previews of every scene in the Library</th><td>{'✓'}</td><td>{'✓'}</td></tr>
+            <tr><th scope="row">Paid scene source &amp; install code</th><td class="no">—</td><td>{'✓'}</td></tr>
+            <tr><th scope="row">Full package ZIP with examples &amp; docs</th><td class="no">—</td><td>{'✓'}</td></tr>
+            <tr><th scope="row">Updates to this collection</th><td>Free scenes</td><td>{'✓'} All scenes</td></tr>
+            <tr><th scope="row">Commercial use</th><td>{'✓'} Per license terms</td><td>{'✓'} Per license terms</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRICING -->
+  <section class="section" id="pricing">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Pricing</p>
+          <h2>Pay once. <span class="serif">Keep</span> building.</h2>
+        </div>
+        <p class="section-lead">One-time payment through Polar's hosted checkout. Your license key appears in your Polar customer portal right after purchase.</p>
+      </div>
+      <div class="plans">
+        {(['personal', 'team'] as const).map((id) => {
+          const p = site.plans[id];
+          return (
+            <div class={`plan ${id === 'team' ? 'plan-team' : ''}`}>
+              <div class="plan-head">
+                <h3>{p.name}</h3>
+                <p class="price">{p.price ? <>{p.price}<span class="per">one-time</span></> : <span class="tba">Price coming soon</span>}</p>
+                <p class="plan-blurb">{p.blurb}</p>
+              </div>
+              <ul>
+                <li><Fragment set:html={icon('check')} />All {catalog.length} scenes across {industries.length} industries</li>
+                <li><Fragment set:html={icon('check')} />Full package ZIP: source, types, examples, docs</li>
+                <li><Fragment set:html={icon('check')} />React &amp; Vue wrappers and the custom element</li>
+                <li><Fragment set:html={icon('check')} />Updates to this collection</li>
+                {id === 'team'
+                  ? <li><Fragment set:html={icon('check')} />One key shared by up to {site.plans.team.seats} people</li>
+                  : <li><Fragment set:html={icon('check')} />Personal and client projects</li>}
+              </ul>
+              <BuyButton plan={id} block variant={id === 'team' ? 'primary' : 'signal'} />
+            </div>
+          );
+        })}
+      </div>
+      {!checkoutReady && <p class="notice plans-note"><Fragment set:html={icon('info')} />Checkout isn't connected on this deployment yet, so purchases are disabled. Everything free works as normal.</p>}
+      <p class="fine center-text">Prices in USD unless shown otherwise at checkout. Read the <a href="/license">license terms</a>.</p>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq">
+    <div class="wrap faq-grid">
+      <div>
+        <p class="eyebrow">FAQ</p>
+        <h2>Questions, <span class="serif">answered</span>.</h2>
+        <p class="section-lead" style="margin-top:16px">More in the <a href="/docs">documentation</a> and <a href="/docs/troubleshooting">troubleshooting</a>.</p>
+      </div>
+      <div class="faq">
+        {faqs.map((f) => (
+          <details>
+            <summary>{f.q}</summary>
+            <p>{f.a}</p>
+          </details>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="closer gridbg">
+        <h2>Put a workflow <span class="serif">in motion</span>.</h2>
+        <div class="ctas">
+          <a class="btn btn-primary btn-lg" href="/library">Explore Library</a>
+          <a class="btn btn-lg" href="/docs">View Docs</a>
+          <a class="btn btn-lg btn-ghost" href="/license">License terms</a>
+        </div>
+      </div>
+    </div>
+  </section>
 </Layout>
+
+<script>
+  import { mountAll, ctrlOf } from '../scripts/scenes';
+  mountAll();
+
+  const heroEl = document.getElementById('hero-scene');
+  const hero = ctrlOf(heroEl);
+  const ox = document.getElementById('h-oxygen') as HTMLInputElement;
+  const th = document.getElementById('h-threshold') as HTMLInputElement;
+  const codeEl = document.getElementById('h-code')!;
+  let timer = 0;
+  function sync() {
+    const oxygen = Number(ox.value);
+    const threshold = Number(th.value);
+    document.getElementById('h-oxygen-out')!.textContent = oxygen.toFixed(1);
+    document.getElementById('h-threshold-out')!.textContent = threshold.toFixed(1);
+    codeEl.textContent = `pond.data = { oxygen: ${oxygen}, threshold: ${threshold} }`;
+    clearTimeout(timer);
+    timer = window.setTimeout(() => hero?.update({ data: { oxygen, threshold } }).replay(), 120);
+  }
+  ox.addEventListener('input', sync);
+  th.addEventListener('input', sync);
+  document.getElementById('h-replay')!.addEventListener('click', () => hero?.replay());
+
+  document.querySelectorAll('.scene-card').forEach((card) => {
+    const c = ctrlOf(card.querySelector('[data-mg-scene]'));
+    card.querySelector('[data-replay]')?.addEventListener('click', () => c?.replay());
+    card.addEventListener('mouseenter', () => c?.replay());
+  });
+</script>
+
+<style>
+  .hero { border-bottom: 1px solid var(--line); padding: clamp(40px, 7vw, 96px) 0 clamp(48px, 7vw, 96px); }
+  .hero-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.08fr); gap: clamp(32px, 5vw, 72px); align-items: center; }
+  h1 { font-size: clamp(40px, 6vw, 76px); letter-spacing: -0.045em; line-height: 0.98; margin-top: 18px; max-width: 12ch; }
+  h1 .serif { font-size: 1.06em; letter-spacing: -0.02em; }
+  .sub { margin-top: 22px; font-size: clamp(16px, 1.4vw, 18px); color: var(--ink-2); max-width: 46ch; }
+  .ctas { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 28px; }
+  .fine { margin-top: 16px; font-size: 13.5px; color: var(--muted); }
+  .stage-frame { padding: 12px; box-shadow: var(--shadow-lg); }
+  .live { display: grid; grid-template-columns: 1fr 1fr auto; gap: 16px; align-items: end; padding: 14px 4px 4px; }
+  .live-field label { display: flex; justify-content: space-between; font-size: 12.5px; color: var(--muted); }
+  .live-field output { color: var(--ink); }
+  .live-code { margin: 10px 0 0; padding: 10px 12px; border-radius: 8px; background: var(--paper-2); font-size: 12px; color: var(--ink-2); overflow-x: auto; white-space: pre; }
+
+  .section { padding: clamp(64px, 9vw, 120px) 0 0; }
+  .section-head { display: flex; justify-content: space-between; align-items: end; gap: 32px; margin-bottom: 40px; flex-wrap: wrap; }
+  .section-head h2, .faq-grid h2 { font-size: clamp(30px, 4vw, 48px); letter-spacing: -0.04em; margin-top: 12px; }
+  .section-head h2 .serif, .faq-grid h2 .serif, .closer h2 .serif { font-size: 1.08em; }
+  .section-lead { color: var(--muted); max-width: 44ch; font-size: 15.5px; }
+  .curated { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 40px 28px; }
+  .center { display: flex; justify-content: center; margin-top: 40px; }
+  .center-text { text-align: center; }
+
+  .how { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
+  .how li { display: grid; gap: 10px; align-content: start; padding: 22px; border: 1px solid var(--line); border-radius: var(--r-lg); background: var(--panel); min-width: 0; }
+  .how h3 { font-size: 18px; }
+  .how p { color: var(--muted); font-size: 14.5px; margin-bottom: 6px; }
+  .step { font-size: 12px; color: var(--signal); }
+  .facts { list-style: none; padding: 0; margin: 28px 0 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px 24px; }
+  .facts li { display: flex; gap: 8px; align-items: center; font-size: 14px; color: var(--ink-2); }
+  .facts :global(svg), .plan li :global(svg) { color: var(--ok); }
+
+  .table-wrap { overflow-x: auto; border: 1px solid var(--line); border-radius: var(--r-lg); background: var(--panel); }
+  .compare { width: 100%; border-collapse: collapse; font-size: 14.5px; min-width: 560px; }
+  .compare th, .compare td { padding: 14px 20px; text-align: left; border-bottom: 1px solid var(--line); }
+  .compare tbody tr:last-child > * { border-bottom: 0; }
+  .compare thead th { font: 500 12px var(--font-mono); text-transform: uppercase; letter-spacing: .06em; color: var(--muted); }
+  .compare tbody th { font-weight: 500; }
+  .compare td { color: var(--ink-2); width: 28%; }
+  .compare td.no { color: var(--faint); }
+
+  .plans { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; max-width: 900px; margin: 0 auto; }
+  .plan { display: grid; gap: 22px; align-content: start; padding: 28px; border: 1px solid var(--line); border-radius: var(--r-lg); background: var(--panel); }
+  .plan-team { border-color: var(--ink); }
+  .plan h3 { font-size: 15px; font-family: var(--font-mono); font-weight: 500; text-transform: uppercase; letter-spacing: .06em; }
+  .price { font-size: 44px; font-weight: 600; letter-spacing: -0.04em; margin-top: 10px; display: flex; align-items: baseline; gap: 10px; }
+  .per { font-size: 14px; font-weight: 400; color: var(--muted); letter-spacing: 0; }
+  .tba { font-family: var(--font-serif); font-style: italic; font-weight: 400; font-size: 34px; letter-spacing: -0.01em; }
+  .plan-blurb { color: var(--muted); font-size: 14.5px; margin-top: 6px; }
+  .plan ul { list-style: none; padding: 0; margin: 0; display: grid; gap: 10px; font-size: 14.5px; }
+  .plan li { display: flex; gap: 10px; align-items: flex-start; }
+  .plan li :global(svg) { margin-top: 3px; }
+  .plans-note { max-width: 900px; margin: 20px auto 0; }
+  .fine.center-text { margin-top: 16px; }
+
+  .faq-grid { display: grid; grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr); gap: 48px; }
+  .faq details { border-bottom: 1px solid var(--line); padding: 18px 0; }
+  .faq details:first-child { border-top: 1px solid var(--line); }
+  .faq summary { cursor: pointer; font-weight: 500; font-size: 16px; list-style: none; display: flex; justify-content: space-between; gap: 16px; }
+  .faq summary::-webkit-details-marker { display: none; }
+  .faq summary::after { content: '+'; font-family: var(--font-mono); color: var(--muted); }
+  .faq details[open] summary::after { content: '–'; }
+  .faq p { color: var(--muted); margin-top: 10px; font-size: 15px; max-width: 62ch; }
+
+  .closer { border: 1px solid var(--line); border-radius: var(--r-lg); padding: clamp(40px, 7vw, 80px) 24px; text-align: center; background-color: var(--panel); }
+  .closer h2 { font-size: clamp(30px, 4.5vw, 54px); letter-spacing: -0.04em; }
+  .closer .ctas { justify-content: center; }
+
+  @media (max-width: 1000px) {
+    .hero-grid { grid-template-columns: 1fr; }
+    .curated { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .how { grid-template-columns: 1fr; }
+    .facts { grid-template-columns: 1fr 1fr; }
+    .faq-grid { grid-template-columns: 1fr; gap: 24px; }
+  }
+  @media (max-width: 640px) {
+    .curated, .plans { grid-template-columns: 1fr; }
+    .facts { grid-template-columns: 1fr; }
+    .live { grid-template-columns: 1fr 1fr; }
+    .live-actions { display: none; }
+    .ctas .btn { flex: 1 1 auto; }
+  }
+</style>
