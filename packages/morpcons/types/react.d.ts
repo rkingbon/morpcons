@@ -1,6 +1,7 @@
 import type { CSSProperties, ForwardRefExoticComponent, HTMLAttributes, RefAttributes } from 'react';
 import type { MorpConChange, MorpConDefinition } from './index';
 import type { LoaderDefinition } from './loader';
+import type { NumberFormat, TextValue } from './text';
 
 export interface MorpConProps extends Omit<HTMLAttributes<HTMLSpanElement>, 'onChange' | 'title'> {
   name?: string;
@@ -42,4 +43,22 @@ export interface MorpLoaderHandle {
   pause(): void;
 }
 export const MorpLoader: ForwardRefExoticComponent<MorpLoaderProps & RefAttributes<MorpLoaderHandle>>;
+export interface MorpTextProps extends Omit<HTMLAttributes<HTMLSpanElement>, 'children'> {
+  effect: string;
+  value?: TextValue;
+  duration?: number;
+  stagger?: number;
+  delay?: number;
+  format?: NumberFormat;
+  locale?: string;
+  reducedMotion?: 'instant' | 'ignore';
+  appear?: boolean;
+  className?: string;
+  style?: CSSProperties;
+}
+export interface MorpTextHandle {
+  set(value: TextValue, options?: { animate?: boolean }): void;
+  readonly value: TextValue | undefined;
+}
+export const MorpText: ForwardRefExoticComponent<MorpTextProps & RefAttributes<MorpTextHandle>>;
 export default MorpCon;

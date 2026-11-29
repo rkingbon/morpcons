@@ -87,6 +87,9 @@ export function toSVG(icon: MorpConDefinition | string, options?: Omit<MorpConOp
 export function defineElement(tag?: string): void;
 export function defineLoaderElement(tag?: string): void;
 export * from './loader';
+export function defineTextElement(tag?: string): void;
+export { defineTextEffect, registerTextEffect, getTextEffect, listTextEffects, createTextEffect, textEffectHTML, formatValue } from './text';
+export type * from './text';
 
 declare global {
   interface HTMLElementEventMap {

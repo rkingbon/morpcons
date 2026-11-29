@@ -35,7 +35,7 @@ Create these once and attach them to **both** products:
    - Activation limit: off (this site doesn't use activations).
    - Copy the **benefit id** into `POLAR_BENEFIT_ID`.
 2. **File downloads benefit**, for example *MorpCons full package*.
-   - Upload `release/private/morpcons-full-0.2.0.zip` (built by `npm run release`).
+   - Upload `release/private/morpcons-full-0.3.0.zip` (built by `npm run release`).
    - Re-upload it when you publish an update.
 
 Because both products share the same license-key benefit, one `POLAR_BENEFIT_ID` covers Personal and Team. A key from any **other** benefit (another product you sell) gets the "valid, but for a different product" message.

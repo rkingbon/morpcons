@@ -16,8 +16,8 @@ const httpsUrl = (v?: string) => (v && /^https:\/\/[^\s]+$/.test(v.trim()) ? v.t
 export const site = {
   name: 'MorpCons',
   tagline: 'Icons that morph between states.',
-  version: '0.2.0',
-  freeZip: '/downloads/morpcons-free-0.2.0.zip',
+  version: '0.3.0',
+  freeZip: '/downloads/morpcons-free-0.3.0.zip',
   portalUrl: httpsUrl(PUBLIC_POLAR_PORTAL_URL),
   plans: {
     personal: {

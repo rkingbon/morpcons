@@ -13,7 +13,7 @@ You set the state, the icon does the motion:
 <MorpCon name="copy" state={copied ? 'done' : 'idle'} />
 ```
 
-> **Preview release (0.2).** The engine and all 200 icons are done. The loaders and text effects packs come next, followed by the release downloads. Everything in these docs works today.
+> **Preview release (0.3).** All 200 icons, 60 [loaders](/docs/loaders) and 15 [text effects](/docs/effects) are done. Release downloads come next. Everything in these docs works today.
 
 ## Packages
 
@@ -26,6 +26,8 @@ One package, `morpcons`, with an entry point for each way of using it. They all 
 | `morpcons` | The `<morp-con>` web component, for plain HTML, Astro, Svelte or any framework. [Web component](/docs/web-component) |
 | `morpcons/core` | `createMorpCon()` and `toSVG()` without the web component. [JavaScript](/docs/javascript) |
 | `morpcons/icons/<name>` | One icon. Import only the icons you use. [Icon list](/docs/icons) |
+| `morpcons/loaders/<name>` | One loader. [Loaders](/docs/loaders) |
+| `morpcons/effects/<name>` | One text effect. [Text effects](/docs/effects) |
 
 No other runtime dependencies. React and Vue are optional peer dependencies.
 

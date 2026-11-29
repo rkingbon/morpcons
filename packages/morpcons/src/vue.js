@@ -6,6 +6,7 @@
 import { defineComponent, h, onBeforeUnmount, onMounted, ref, toRaw, watch } from 'vue';
 import { createMorpCon, toSVG } from './core.js';
 import { createLoader, loaderSVG } from './loader.js';
+import { createTextEffect, formatValue } from './text.js';
 
 export const MorpCon = defineComponent({
   name: 'MorpCon',
@@ -78,6 +79,45 @@ export const MorpLoader = defineComponent({
     watch(() => [props.size, props.strokeWidth, props.color, props.speed, props.paused, props.title, props.reducedMotion], () => ctrl?.update(opts()));
     expose({ play: () => ctrl?.play(), pause: () => ctrl?.pause() });
     return () => h('span', { ref: host, style: 'display:inline-flex;line-height:0', innerHTML: initial });
+  },
+});
+
+/**
+ * Text & number effect.
+ *
+ *   <MorpText effect="roll" :value="total" />
+ */
+export const MorpText = defineComponent({
+  name: 'MorpText',
+  props: {
+    effect: { type: String, required: true },
+    value: { type: [String, Number], default: '' },
+    duration: { type: Number, default: undefined },
+    stagger: { type: Number, default: undefined },
+    delay: { type: Number, default: undefined },
+    format: { type: [Object, Function], default: undefined },
+    locale: { type: String, default: undefined },
+    reducedMotion: { type: String, default: 'instant' },
+    appear: { type: Boolean, default: false },
+  },
+  setup(props, { expose }) {
+    const host = ref(null);
+    let ctrl = null;
+    const initial = formatValue(props.value, { format: props.format, locale: props.locale });
+    const mount = () => {
+      ctrl = createTextEffect(host.value, {
+        effect: props.effect, value: props.value, duration: props.duration, stagger: props.stagger, delay: props.delay,
+        format: props.format, locale: props.locale, reducedMotion: props.reducedMotion, appear: props.appear,
+      });
+    };
+    onMounted(mount);
+    onBeforeUnmount(() => ctrl?.destroy());
+    watch(() => props.effect, () => { ctrl?.destroy(); mount(); });
+    watch(() => props.value, (val) => ctrl?.set(val));
+    watch(() => [props.duration, props.stagger, props.delay, props.reducedMotion], () =>
+      ctrl?.update({ duration: props.duration, stagger: props.stagger, delay: props.delay, reducedMotion: props.reducedMotion }));
+    expose({ set: (val, o) => ctrl?.set(val, o) });
+    return () => h('span', { ref: host, textContent: initial });
   },
 });
 

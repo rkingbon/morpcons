@@ -47,3 +47,4 @@ export default ${listName};
 
 generate('icons', 'icons', 'MorpCon', 'icon');
 generate('loaders', 'loaders', 'loader', 'loader');
+generate('effects', 'effects', 'text effect', 'effect');

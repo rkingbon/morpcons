@@ -10,6 +10,7 @@
 import { createElement, forwardRef, useEffect, useImperativeHandle, useRef, useState } from 'react';
 import { createMorpCon, toSVG } from './core.js';
 import { createLoader, loaderSVG } from './loader.js';
+import { createTextEffect, formatValue } from './text.js';
 
 export const MorpCon = forwardRef(function MorpCon(props, ref) {
   const {
@@ -96,6 +97,40 @@ export const MorpLoader = forwardRef(function MorpLoader(props, ref) {
     style: { display: 'inline-flex', lineHeight: 0, ...style },
     dangerouslySetInnerHTML: initial,
   });
+});
+
+/**
+ * Text & number effect.
+ *
+ *   import { MorpText } from 'morpcons/react';
+ *   import 'morpcons/effects/roll';
+ *   <MorpText effect="roll" value={total} format={{ style: 'currency', currency: 'USD' }} />
+ */
+export const MorpText = forwardRef(function MorpText(props, ref) {
+  const { effect, value = '', duration, stagger, delay, format, locale, reducedMotion = 'instant', appear = false, className, style, ...rest } = props;
+  const host = useRef(null);
+  const ctrl = useRef(null);
+  const [initial] = useState(() => ({ __html: formatValue(value, { format, locale }).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]) }));
+
+  useEffect(() => {
+    const c = createTextEffect(host.current, { effect, value, duration, stagger, delay, format, locale, reducedMotion, appear });
+    ctrl.current = c;
+    return () => c.destroy();
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [effect]);
+
+  useEffect(() => {
+    if (ctrl.current && ctrl.current.value !== value) ctrl.current.set(value);
+  }, [value]);
+
+  useEffect(() => {
+    ctrl.current?.update({ duration, stagger, delay, reducedMotion });
+  }, [duration, stagger, delay, reducedMotion]);
+
+  useImperativeHandle(ref, () => ({ set: (v, o) => ctrl.current?.set(v, o), get value() { return ctrl.current?.value; } }));
+
+  // The effect replaces the children on mount; until then the formatted value is plain text (SSR-safe).
+  return createElement('span', { ...rest, ref: host, className, style, dangerouslySetInnerHTML: initial });
 });
 
 export default MorpCon;
