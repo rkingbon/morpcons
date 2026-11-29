@@ -3,7 +3,9 @@
     "allow": [
       "ClaudeInChromeDomain(localhost:5181)",
       "ClaudeInChromeDomain(localhost:5183)",
-      "ClaudeInChromeDomain(localhost:4802)"
+      "ClaudeInChromeDomain(localhost:4802)",
+      "ClaudeInChromeDomain(localhost:4322)",
+      "ClaudeInChromeDomain(localhost:4321)"
     ]
   }
 }

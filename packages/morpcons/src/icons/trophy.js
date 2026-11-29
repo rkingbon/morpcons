@@ -32,7 +32,7 @@ export default registerMorpCon(defineMorpCon({
     'idle>won': {
       ...Object.fromEntries(['cup', 'handleL', 'handleR', 'stem'].map((k) => [k, { hop: 2.5, pop: 0.12, ease: 'out' }])),
       base: { pop: 0.12 },
-      ...Object.fromEntries(Object.keys(shine).map((k, i) => [k, { delay: 0.25 + i * 0.03, span: 0.7, flash: 1, ease: 'out' }])),
+      ...Object.fromEntries(Object.keys(shine).map((k, i) => [k, { delay: 0.25 + i * 0.03, span: 0.65, flash: 1, ease: 'out' }])),
     },
     'won>idle': { cup: { span: 0.6 } },
   },

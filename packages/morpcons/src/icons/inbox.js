@@ -19,12 +19,12 @@ export default registerMorpCon(defineMorpCon({
       mask: 'halo',
     },
     well: { d: poly([2, 12], [8, 12], [10, 15], [14, 15], [16, 12], [22, 12]), origin: [12, 13] },
-    letter: { d: 'M 8.5 11 L 8.5 7.5 L 15.5 7.5 L 15.5 11', y: -9, opacity: 0, new: { y: 0, opacity: 1 } },
+    letter: { d: 'M 8.5 11 L 8.5 7.5 L 15.5 7.5 L 15.5 11', y: -5, opacity: 0, new: { y: 0, opacity: 1 } },
     badge: { d: circle(B[0], B[1], 1.8), fill: 1, origin: B, scale: 0, new: { scale: 1 } },
   },
   transitions: {
     'empty>new': {
-      letter: { span: 0.55, ease: 'in' },
+      letter: { span: 0.55, ease: 'out' },
       well: { delay: 0.45, span: 0.4, hop: -1 },
       tray: { delay: 0.45, span: 0.4, hop: -0.6 },
       badge: { delay: 0.55, span: 0.45, ease: 'outBack' },

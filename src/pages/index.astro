@@ -7,7 +7,8 @@ import Layout from '../layouts/Layout.astro';
 import BuyButton from '../components/BuyButton.astro';
 import CodeBlock from '../components/CodeBlock.astro';
 import { icons } from 'morpcons/icons';
-import { toSVG } from 'morpcons';
+import { toSVG, loaderSVG } from 'morpcons';
+import { loaders } from 'morpcons/loaders';
 import { icon as ui } from '../lib/icons';
 import { site } from '../lib/site';
 
@@ -16,6 +17,10 @@ const free = icons.filter((i) => i.tier === 'free').length;
 const target = 200;
 const compare = ['menu', 'play-pause', 'theme', 'copy'].map(get);
 const complete = icons.length >= target;
+// One loader per category first, then the rest, for the loaders strip.
+const loaderPick = ['ring', 'dots-bounce', 'bars-wave', 'ripple', 'square-morph', 'orbit', 'ticks', 'dots-typing', 'infinity', 'radar', 'moon-phase', 'blocks']
+  .map((n) => loaders.find((l) => l.name === n))
+  .filter((l): l is (typeof loaders)[number] => !!l);
 // Up to 40 icons for the wall, taken round-robin across categories so every kind shows up.
 const byCat = new Map<string, typeof icons>();
 for (const i of [...icons].sort((a, b) => a.title.localeCompare(b.title))) byCat.set(i.category, [...(byCat.get(i.category) ?? []), i]);
@@ -78,7 +83,7 @@ const faqs = [
   <section class="hero">
     <div class="wrap hero-grid">
       <div class="hero-copy">
-        <p class="eyebrow">Preview 0.1 · {icons.length} icons · {free} free</p>
+        <p class="eyebrow">Preview 0.2 · {icons.length} icons · {free} free</p>
         <h1>Icons that <span class="serif">morph</span>.</h1>
         <p class="sub">MorpCons animate between their states instead of swapping. Menu becomes close, play becomes pause, copy draws a check. Set a state and the icon handles the motion.</p>
         <div class="cta">
@@ -161,6 +166,27 @@ const faqs = [
           <a class="w" href={`/library?icon=${i.name}`} data-name={i.name} aria-label={i.title} title={i.title}>
             <span class="w-ic" set:html={toSVG(i, { size: 28 })} />
             {i.tier === 'free' && <span class="w-free">Free</span>}
+          </a>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- LOADERS -->
+  <section class="section">
+    <div class="wrap">
+      <div class="head row-head">
+        <div>
+          <h2>Plus {loaders.length} loaders.</h2>
+          <p>Spinners, dots, bars, pulses, shapes and orbits on the same grid and stroke as the icons. They pause when they scroll out of view.</p>
+        </div>
+        <a class="btn" href="/library/loaders">Browse loaders <Fragment set:html={ui('arrow')} /></a>
+      </div>
+      <div class="loaders">
+        {loaderPick.map((l) => (
+          <a class="w" href={`/library/loaders?loader=${l.name}`} aria-label={l.title} title={l.title} data-loader-name={l.name}>
+            <span class="w-ic" set:html={loaderSVG(l, { size: 28 })} />
+            {l.tier === 'free' && <span class="w-free">Free</span>}
           </a>
         ))}
       </div>
@@ -285,8 +311,9 @@ const faqs = [
 </Layout>
 
 <script>
-  import { createMorpCon, getMorpCon, toSVG } from 'morpcons';
+  import { createLoader, createMorpCon, getMorpCon, toSVG } from 'morpcons';
   import 'morpcons/icons';
+  import 'morpcons/loaders';
   import { copyText, toast } from '../scripts/ui';
   import { initMorps } from '../scripts/morp-decor';
 
@@ -426,6 +453,9 @@ const faqs = [
     setTimeout(() => { if (!pick.a.matches(':hover')) pick.ctrl.setState(pick.def.states[0]); }, 1400);
   }, 600);
 
+  /* ---------- loaders ---------- */
+  document.querySelectorAll<HTMLElement>('.loaders [data-loader-name]').forEach((a) => createLoader(a.querySelector<HTMLElement>('.w-ic')!, { name: a.dataset.loaderName!, size: 28 }));
+
   /* ---------- code tabs ---------- */
   document.querySelectorAll<HTMLButtonElement>('[data-tab]').forEach((t) => {
     t.addEventListener('click', () => {
@@ -496,6 +526,10 @@ const faqs = [
   .w:hover { background: var(--panel); border-color: var(--line); }
   .w-ic { display: inline-flex; line-height: 0; }
   .w-free { position: absolute; top: 7px; right: 8px; font: 500 9.5px var(--font-mono); text-transform: uppercase; letter-spacing: .05em; color: var(--free); }
+
+  .loaders { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 8px; }
+  @media (max-width: 1100px) { .loaders { grid-template-columns: repeat(6, minmax(0, 1fr)); } }
+  @media (max-width: 560px) { .loaders { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
 
   /* code */
   .code-grid { display: grid; grid-template-columns: minmax(0, .85fr) minmax(0, 1.15fr); gap: clamp(32px, 5vw, 72px); align-items: center; }

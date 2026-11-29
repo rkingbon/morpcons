@@ -85,6 +85,8 @@ export function listMorpCons(): MorpConDefinition[];
 export function createMorpCon(target: Element | string, options: MorpConOptions): MorpConController;
 export function toSVG(icon: MorpConDefinition | string, options?: Omit<MorpConOptions, 'icon' | 'trigger' | 'onChange'>): string;
 export function defineElement(tag?: string): void;
+export function defineLoaderElement(tag?: string): void;
+export * from './loader';
 
 declare global {
   interface HTMLElementEventMap {

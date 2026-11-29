@@ -1,0 +1,12 @@
+---
+/** Pack switcher at the top of the library sidebar. */
+import { icons } from 'morpcons/icons';
+import { loaders } from 'morpcons/loaders';
+interface Props { current: 'icons' | 'loaders' }
+const { current } = Astro.props;
+---
+<nav class="f-group" aria-labelledby="f-pack">
+  <h2 id="f-pack">Pack</h2>
+  <a class="f" href="/library" aria-current={current === 'icons' ? 'page' : undefined}>Icons<span class="n">{icons.length}</span></a>
+  <a class="f" href="/library/loaders" aria-current={current === 'loaders' ? 'page' : undefined}>Loaders<span class="n">{loaders.length}</span></a>
+</nav>

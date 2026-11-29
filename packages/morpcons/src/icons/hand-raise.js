@@ -1,9 +1,10 @@
 /** @mc-source  Hand down ↔ raised — the relaxed hand straightens up and gives a little wave. */
 import { defineMorpCon, registerMorpCon } from '../core.js';
-import { line } from '../shapes.js';
 
-const O = [12, 22];
-const DOWN = { rotate: -24, y: 1.5, x: -0.5 };
+
+// down = the same open hand, laid over to the right (fingers pointing right), pivoting on the palm centre
+const O = [12, 13];
+const DOWN = { rotate: 80, y: 0.5, x: 0 };
 
 export default registerMorpCon(defineMorpCon({
   name: 'hand-raise',
@@ -23,21 +24,16 @@ export default registerMorpCon(defineMorpCon({
       ...DOWN,
       raised: { rotate: 0, y: 0, x: 0 },
     },
-    // two motion ticks beside the fingers while raised
-    w1: { d: line(3.2, 7.5, 2.2, 6), draw: 0, raised: { draw: 1 } },
-    w2: { d: line(3.6, 3.6, 2.6, 2.4), draw: 0, opacity: 0, raised: { draw: 0 } },
   },
   timing: {
     f1: { ease: 'outBack', wiggle: 9 },
     f2: { ease: 'outBack', wiggle: 9 },
     f3: { ease: 'outBack', wiggle: 9 },
     palm: { ease: 'outBack', wiggle: 9 },
-    w1: { delay: 0.55, span: 0.45, ease: 'out' },
   },
   transitions: {
     'raised>down': {
       f1: { ease: 'inOut' }, f2: { ease: 'inOut' }, f3: { ease: 'inOut' }, palm: { ease: 'inOut' },
-      w1: { delay: 0, span: 0.3 },
     },
   },
 }));

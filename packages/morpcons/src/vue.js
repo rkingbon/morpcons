@@ -5,6 +5,7 @@
  */
 import { defineComponent, h, onBeforeUnmount, onMounted, ref, toRaw, watch } from 'vue';
 import { createMorpCon, toSVG } from './core.js';
+import { createLoader, loaderSVG } from './loader.js';
 
 export const MorpCon = defineComponent({
   name: 'MorpCon',
@@ -39,6 +40,43 @@ export const MorpCon = defineComponent({
     watch(() => props.state, (s) => s != null && ctrl?.setState(s));
     watch(() => [props.trigger, props.size, props.strokeWidth, props.color, props.duration, props.title, props.reducedMotion], () => ctrl?.update(opts()));
     expose({ setState: (s, o) => ctrl?.setState(s, o), next: () => ctrl?.next(), state: () => ctrl?.state ?? null });
+    return () => h('span', { ref: host, style: 'display:inline-flex;line-height:0', innerHTML: initial });
+  },
+});
+
+/**
+ * Looping loader.
+ *
+ *   <MorpLoader name="ring" :size="20" />
+ */
+export const MorpLoader = defineComponent({
+  name: 'MorpLoader',
+  props: {
+    name: { type: String, default: undefined },
+    loader: { type: Object, default: undefined },
+    size: { type: [Number, String], default: 24 },
+    strokeWidth: { type: [Number, String], default: 2 },
+    color: { type: String, default: undefined },
+    speed: { type: [Number, String], default: 1 },
+    paused: { type: Boolean, default: false },
+    title: { type: String, default: undefined },
+    reducedMotion: { type: String, default: 'slow' },
+  },
+  setup(props, { expose }) {
+    const host = ref(null);
+    let ctrl = null;
+    const target = () => toRaw(props.loader) ?? props.name;
+    const opts = () => ({
+      size: Number(props.size), strokeWidth: Number(props.strokeWidth), color: props.color, speed: Number(props.speed),
+      paused: props.paused, title: props.title, reducedMotion: props.reducedMotion,
+    });
+    const initial = loaderSVG(target(), opts());
+    const mount = () => { ctrl = createLoader(host.value, { loader: target(), ...opts() }); };
+    onMounted(mount);
+    onBeforeUnmount(() => ctrl?.destroy());
+    watch(() => [props.loader, props.name], () => { ctrl?.destroy(); mount(); });
+    watch(() => [props.size, props.strokeWidth, props.color, props.speed, props.paused, props.title, props.reducedMotion], () => ctrl?.update(opts()));
+    expose({ play: () => ctrl?.play(), pause: () => ctrl?.pause() });
     return () => h('span', { ref: host, style: 'display:inline-flex;line-height:0', innerHTML: initial });
   },
 });

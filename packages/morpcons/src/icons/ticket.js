@@ -19,7 +19,7 @@ export default registerMorpCon(defineMorpCon({
     perf1: { d: line(15, 8, 15, 8.5) },
     perf2: { d: line(15, 11.75, 15, 12.25) },
     perf3: { d: line(15, 15.5, 15, 16) },
-    check: { d: poly([6.3, 12.2], [8.4, 14.3], [11.8, 10]), draw: 0, used: { draw: 1 } },
+    check: { d: poly([7, 12.3], [9, 14.3], [12.3, 10.3]), draw: 0, used: { draw: 1 } },
   },
   transitions: {
     'idle>used': {

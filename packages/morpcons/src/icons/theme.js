@@ -37,7 +37,7 @@ export default registerMorpCon(defineMorpCon({
     'dark>light': {
       bite: { span: 0.6 },
       inner: { span: 0.3 },
-      ...Object.fromEntries(Object.keys(rays).map((k, i) => [k, { delay: 0.35 + i * 0.03, span: 0.45, ease: 'outBack' }])),
+      ...Object.fromEntries(Object.keys(rays).map((k, i) => [k, { delay: 0.35 + i * 0.03, span: 0.44, ease: 'outBack' }])),
     },
   },
 }));

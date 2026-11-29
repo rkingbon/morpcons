@@ -1,0 +1,317 @@
+---
+/**
+ * Loaders pack: filter sidebar, live grid, and a side drawer per loader with
+ * speed control and install code.
+ */
+import Layout from '../../layouts/Layout.astro';
+import BuyButton from '../../components/BuyButton.astro';
+import LibraryPacks from '../../components/LibraryPacks.astro';
+import Customizer from '../../components/Customizer.astro';
+import { loaders } from 'morpcons/loaders';
+import { loaderSVG } from 'morpcons';
+import { icon as ui } from '../../lib/icons';
+import '../../styles/library.css';
+
+const catLabels: Record<string, string> = {
+  spinners: 'Spinners',
+  dots: 'Dots',
+  bars: 'Bars & progress',
+  pulse: 'Pulse',
+  shapes: 'Shapes',
+  orbit: 'Orbit',
+};
+const order = Object.keys(catLabels);
+const rank = (c: string) => (order.includes(c) ? order.indexOf(c) : order.length);
+const sorted = [...loaders].sort((a, b) => rank(a.category) - rank(b.category) || a.title.localeCompare(b.title));
+const cats = [...new Set(sorted.map((l) => l.category))].map((c) => ({ id: c, label: catLabels[c] ?? c, count: loaders.filter((l) => l.category === c).length }));
+const free = loaders.filter((l) => l.tier === 'free').length;
+const pro = loaders.length - free;
+---
+<Layout title="Loaders" description={`${loaders.length} looping loaders in the MorpCons style: spinners, dots, bars, pulses, shapes and orbits. ${free} are free.`} active="library" license bodyClass="lib-page">
+  <h1 class="sr-only">Loaders</h1>
+  <div class="lib" id="lib">
+    <aside class="side" aria-label="Filters">
+      <LibraryPacks current="loaders" />
+      <div class="f-group" role="group" aria-labelledby="f-tier">
+        <h2 id="f-tier">Tier</h2>
+        <button type="button" class="f" data-filter="tier" data-value="all" aria-pressed="true">All<span class="n">{loaders.length}</span></button>
+        <button type="button" class="f" data-filter="tier" data-value="free" aria-pressed="false">Free<span class="n">{free}</span></button>
+        <button type="button" class="f" data-filter="tier" data-value="paid" aria-pressed="false">Pro<span class="n">{pro}</span></button>
+      </div>
+      <div class="f-group" role="group" aria-labelledby="f-cat">
+        <h2 id="f-cat">Category</h2>
+        <button type="button" class="f" data-filter="cat" data-value="all" aria-pressed="true">All<span class="n">{loaders.length}</span></button>
+        {cats.map((c) => <button type="button" class="f" data-filter="cat" data-value={c.id} aria-pressed="false">{c.label}<span class="n">{c.count}</span></button>)}
+      </div>
+    </aside>
+
+    <div class="main">
+      <div class="bar">
+        <div class="search">
+          <Fragment set:html={ui('search')} />
+          <label for="q" class="sr-only">Search loaders</label>
+          <input id="q" type="search" placeholder={`Search ${loaders.length} loaders`} autocomplete="off" spellcheck="false" />
+        </div>
+        <Customizer speed />
+        <button class="key-btn" type="button" data-open-license>
+          <span class="when-locked">I have a key</span><span class="when-unlocked"><Fragment set:html={ui('unlock')} />Unlocked</span>
+        </button>
+      </div>
+
+      <ul class="grid" id="grid" role="list">
+        {sorted.map((l) => (
+          <li data-name={l.name} data-tier={l.tier} data-cat={l.category} data-q={[l.name, l.title, l.category, ...l.tags].join(' ').toLowerCase()}>
+            <button class="cell" type="button" aria-label={`${l.title}${l.tier === 'paid' ? ' (Pro)' : ''}: open details`}>
+              <span class="ic" set:html={loaderSVG(l, { size: 32 })} />
+              {l.tier === 'paid' && <span class="pro-dot" aria-hidden="true" title="Pro" />}
+              <span class="cell-name">{l.title}</span>
+            </button>
+          </li>
+        ))}
+      </ul>
+
+      <div class="empty" id="empty" hidden>
+        <p>No loaders match <strong id="empty-q"></strong>.</p>
+        <button class="btn btn-sm" type="button" id="clear">Clear search and filters</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="hint" id="hint" aria-hidden="true">
+    <span>Click a loader to open it</span><span class="hint-n" id="hint-n">{loaders.length} loaders</span>
+  </div>
+  <p class="sr-only" id="live" aria-live="polite"></p>
+
+  <aside class="drawer" id="drawer" role="dialog" aria-modal="false" aria-labelledby="d-title" hidden>
+    <div class="d-head">
+      <div>
+        <h2 id="d-title" tabindex="-1"></h2>
+        <p class="d-meta"><span id="d-cat"></span><span class="badge" id="d-tier"></span></p>
+      </div>
+      <button class="btn btn-icon btn-ghost" type="button" id="d-close" aria-label="Close details"><Fragment set:html={ui('x')} /></button>
+    </div>
+
+    <div class="d-stage"><span class="d-icon" id="d-icon"></span></div>
+    <div class="d-states" role="group" aria-label="Preview speed" id="d-speed">
+      {[[0.5, '0.5×'], [1, '1×'], [1.5, '1.5×'], [2, '2×']].map(([v, l]) => <button type="button" class="chip" data-speed={v} aria-pressed={v === 1 ? 'true' : 'false'}>{l}</button>)}
+    </div>
+    <div class="d-row">
+      <button class="btn btn-sm" type="button" id="d-play" aria-pressed="true">
+        <Fragment set:html={ui('pause', 'i-pause')} /><Fragment set:html={ui('play', 'i-play')} /><span>Pause</span>
+      </button>
+    </div>
+
+    <div class="d-code">
+      <div class="tabs" role="tablist" aria-label="Framework">
+        <button type="button" role="tab" data-lang="react" aria-selected="true">React</button>
+        <button type="button" role="tab" data-lang="vue" aria-selected="false">Vue</button>
+        <button type="button" role="tab" data-lang="html" aria-selected="false">HTML</button>
+      </div>
+      <div class="unlocked-only">
+        <div class="code">
+          <div class="code-head"><span id="d-file">React</span><button class="copy-btn" type="button" data-copy="block" aria-label="Copy code"><Fragment set:html={ui('copy')} /><span>Copy</span></button></div>
+          <pre><code id="d-code"></code></pre>
+        </div>
+      </div>
+      <div class="locked">
+        <span class="lock-ic"><Fragment set:html={ui('lock')} /></span>
+        <div>
+          <strong>Pro loader</strong>
+          <p>Install code and source for Pro loaders unlock with a license key from your purchase.</p>
+          <div class="locked-actions">
+            <BuyButton size="sm" variant="primary" />
+            <button class="btn btn-sm" type="button" data-open-license>I have a key</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="d-tags" id="d-tags"></div>
+    <a class="d-docs" href="/docs/loaders">Using loaders <Fragment set:html={ui('arrow')} /></a>
+  </aside>
+</Layout>
+
+<script>
+  import { createLoader, getLoader } from 'morpcons';
+  import 'morpcons/loaders';
+  import { initCopyButtons } from '../../scripts/ui';
+  import { effectiveStroke, initCustomizer, snippetProps, type Custom } from '../../scripts/customizer';
+
+  type Ctrl = ReturnType<typeof createLoader>;
+  type Def = NonNullable<ReturnType<typeof getLoader>>;
+  const $ = <T extends HTMLElement = HTMLElement>(id: string) => document.getElementById(id) as T;
+
+  const lib = $('lib');
+  const grid = $('grid');
+  const items = [...grid.querySelectorAll<HTMLLIElement>('li')];
+  const input = $<HTMLInputElement>('q');
+  let custom: Custom;
+  let size = 32;
+  let speed = 1;
+  let stroke = 2;
+
+  /* ---------- grid: every loader runs (offscreen ones pause automatically) ---------- */
+  const ctrls = new Map<string, Ctrl>();
+  for (const li of items) {
+    const name = li.dataset.name!;
+    ctrls.set(name, createLoader(li.querySelector<HTMLElement>('.ic')!, { name, size, speed, strokeWidth: stroke }));
+    li.querySelector('.cell')!.addEventListener('click', () => openDrawer(name));
+  }
+  function applyCustom(c: Custom) {
+    custom = c;
+    size = c.size;
+    speed = c.speed;
+    stroke = effectiveStroke(c);
+    lib.style.setProperty('--icon', `${size}px`);
+    if (c.color) lib.style.setProperty('--icon-color', c.color);
+    else lib.style.removeProperty('--icon-color');
+    dIcon.style.color = c.color ?? '';
+    ctrls.forEach((ctrl) => ctrl.update({ size, speed, strokeWidth: stroke }));
+    dctrl?.update({ strokeWidth: stroke, speed: speed * dspeed });
+    renderCode();
+  }
+
+  /* ---------- filters + search ---------- */
+  const filters: Record<string, string> = { tier: 'all', cat: 'all' };
+  document.querySelectorAll<HTMLButtonElement>('.f[data-filter]').forEach((b) => {
+    b.addEventListener('click', () => {
+      filters[b.dataset.filter!] = b.dataset.value!;
+      document.querySelectorAll<HTMLButtonElement>(`.f[data-filter="${b.dataset.filter}"]`).forEach((o) => o.setAttribute('aria-pressed', String(o === b)));
+      apply();
+    });
+  });
+  input.addEventListener('input', apply);
+  $('clear').addEventListener('click', () => {
+    input.value = '';
+    document.querySelectorAll<HTMLButtonElement>('.f[data-value="all"]').forEach((b) => b.click());
+    input.focus();
+  });
+  document.addEventListener('keydown', (e) => {
+    if (e.key === '/' && !['INPUT', 'TEXTAREA', 'SELECT'].includes(document.activeElement?.tagName || '')) {
+      e.preventDefault();
+      input.focus();
+    }
+  });
+  function apply() {
+    const terms = input.value.trim().toLowerCase().split(/\s+/).filter(Boolean);
+    let shown = 0;
+    for (const li of items) {
+      const d = li.dataset;
+      const ok = (filters.tier === 'all' || d.tier === filters.tier) && (filters.cat === 'all' || d.cat === filters.cat) && terms.every((t) => d.q!.includes(t));
+      li.hidden = !ok;
+      if (ok) shown++;
+    }
+    const label = `${shown} ${shown === 1 ? 'loader' : 'loaders'}`;
+    $('hint-n').textContent = label;
+    $('live').textContent = label;
+    $('empty').hidden = shown > 0;
+    $('empty-q').textContent = input.value.trim() ? `“${input.value.trim()}”` : 'these filters';
+  }
+
+  /* ---------- drawer ---------- */
+  const drawer = $('drawer');
+  const dIcon = $('d-icon');
+  const dPlay = $<HTMLButtonElement>('d-play');
+  let dctrl: Ctrl | null = null;
+  let cur: Def | null = null;
+  let lang = 'react';
+  let dspeed = 1;
+  let returnTo: HTMLElement | null = null;
+  const catName = (c: string) => document.querySelector(`.f[data-value="${c}"]`)?.firstChild?.textContent ?? c;
+
+  function openDrawer(name: string, { updateUrl = true } = {}) {
+    const def = getLoader(name);
+    if (!def) return;
+    cur = def;
+    returnTo = grid.querySelector<HTMLElement>(`li[data-name="${name}"] .cell`);
+    drawer.dataset.tier = def.tier;
+    $('d-title').textContent = def.title;
+    $('d-cat').textContent = catName(def.category);
+    const tier = $('d-tier');
+    tier.textContent = def.tier === 'free' ? 'Free' : 'Pro';
+    tier.className = def.tier === 'free' ? 'badge badge-free' : 'badge';
+    dctrl?.destroy();
+    dctrl = createLoader(dIcon, { loader: def, size: 96, speed: speed * dspeed, strokeWidth: stroke });
+    setPlaying(true);
+    $('d-tags').innerHTML = def.tags.map((t) => `<span>${t.replace(/[<>&"]/g, '')}</span>`).join('');
+    renderCode();
+    grid.querySelectorAll('.cell[aria-current]').forEach((c) => c.removeAttribute('aria-current'));
+    returnTo?.setAttribute('aria-current', 'true');
+    const wasOpen = !drawer.hidden;
+    drawer.hidden = false;
+    document.body.classList.add('drawer-open');
+    requestAnimationFrame(() => drawer.classList.add('open'));
+    if (!wasOpen) $('d-title').focus({ preventScroll: true });
+    if (updateUrl) history.replaceState(null, '', `?loader=${encodeURIComponent(name)}`);
+  }
+  function closeDrawer() {
+    dctrl?.destroy();
+    dctrl = null;
+    drawer.classList.remove('open');
+    document.body.classList.remove('drawer-open');
+    grid.querySelectorAll('.cell[aria-current]').forEach((c) => c.removeAttribute('aria-current'));
+    setTimeout(() => { if (!drawer.classList.contains('open')) drawer.hidden = true; }, 220);
+    history.replaceState(null, '', location.pathname);
+    returnTo?.focus({ preventScroll: true });
+  }
+  function setPlaying(on: boolean) {
+    if (on) dctrl?.play();
+    else dctrl?.pause();
+    dPlay.setAttribute('aria-pressed', String(on));
+    dPlay.querySelector('span')!.textContent = on ? 'Pause' : 'Play';
+  }
+  dPlay.addEventListener('click', () => setPlaying(dPlay.getAttribute('aria-pressed') !== 'true'));
+  document.querySelectorAll<HTMLButtonElement>('[data-speed]').forEach((b) => {
+    b.addEventListener('click', () => {
+      dspeed = Number(b.dataset.speed);
+      document.querySelectorAll('[data-speed]').forEach((o) => o.setAttribute('aria-pressed', String(o === b)));
+      dctrl?.update({ speed: speed * dspeed });
+      renderCode();
+    });
+  });
+
+  function snippet(def: Def): string {
+    const n = def.name;
+    // The drawer's speed chips multiply the customizer speed.
+    const c = { ...custom, speed: Math.round(custom.speed * dspeed * 100) / 100 };
+    if (lang === 'vue')
+      return `<script setup>\nimport { MorpLoader } from 'morpcons/vue';\nimport 'morpcons/loaders/${n}';\n</` + `script>\n\n<template>\n  <MorpLoader name="${n}"${snippetProps(c, 'vue', true)} title="Loading" />\n</template>`;
+    if (lang === 'html')
+      return `<script type="module">\n  import 'morpcons';\n  import 'morpcons/loaders/${n}';\n</` + `script>\n\n<morp-loader name="${n}"${snippetProps(c, 'html', true)} label="Loading"></morp-loader>`;
+    return `import { MorpLoader } from 'morpcons/react';\nimport 'morpcons/loaders/${n}';\n\n<MorpLoader name="${n}"${snippetProps(c, 'react', true)} title="Loading" />`;
+  }
+  function renderCode() {
+    if (!cur) return;
+    $('d-code').textContent = snippet(cur);
+    $('d-file').textContent = lang === 'react' ? 'React' : lang === 'vue' ? 'Vue' : 'HTML';
+  }
+  document.querySelectorAll<HTMLButtonElement>('.tabs [role=tab]').forEach((t) => {
+    t.addEventListener('click', () => {
+      lang = t.dataset.lang!;
+      document.querySelectorAll('.tabs [role=tab]').forEach((o) => o.setAttribute('aria-selected', String(o === t)));
+      renderCode();
+    });
+  });
+
+  $('d-close').addEventListener('click', closeDrawer);
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && !drawer.hidden && !document.querySelector('dialog[open]')) closeDrawer();
+  });
+  initCopyButtons(drawer);
+  const cz = initCustomizer(document.querySelector<HTMLElement>('[data-cz]')!, { storageKey: 'mc-custom-loaders', onChange: applyCustom });
+  applyCustom(cz.get());
+  const params = new URLSearchParams(location.search);
+  const tierParam = params.get('tier');
+  if (tierParam) document.querySelector<HTMLButtonElement>(`.f[data-filter="tier"][data-value="${tierParam === 'free' ? 'free' : tierParam === 'pro' ? 'paid' : 'all'}"]`)?.click();
+  const initial = params.get('loader');
+  if (initial && getLoader(initial)) openDrawer(initial, { updateUrl: false });
+</script>
+
+<style>
+  .d-icon { cursor: default; }
+  .d-icon:hover { background: transparent; }
+  #d-play[aria-pressed='true'] :global(.i-pause) { display: block; }
+  #d-play[aria-pressed='true'] :global(.i-play) { display: none; }
+  #d-play[aria-pressed='false'] :global(.i-pause) { display: none; }
+  #d-play[aria-pressed='false'] :global(.i-play) { display: block; }
+</style>

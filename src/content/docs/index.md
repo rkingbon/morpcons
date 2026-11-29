@@ -13,7 +13,7 @@ You set the state, the icon does the motion:
 <MorpCon name="copy" state={copied ? 'done' : 'idle'} />
 ```
 
-> **Preview release (0.1).** The engine and the first 20 icons are done. The collection grows to 200 icons for v1.0, followed by the loaders and text effects packs. Everything in these docs works today.
+> **Preview release (0.2).** The engine and all 200 icons are done. The loaders and text effects packs come next, followed by the release downloads. Everything in these docs works today.
 
 ## Packages
 

@@ -86,6 +86,12 @@ test('defineMorpCon rejects paths that cannot morph and unknown keys', () => {
   );
   assert.throws(() => defineMorpCon({ name: 'x', states: ['a', 'b'], parts: { p: { d: line(0, 0, 1, 1), c: {} } } }), /unknown key or state "c"/);
   assert.throws(() => defineMorpCon({ name: 'x', states: ['a'], parts: {} }), /at least two states/);
+  assert.throws(
+    () => defineMorpCon({ name: 'x', states: ['a', 'b'], parts: { p: { d: line(0, 0, 1, 1) } }, transitions: { 'a>b': { p: { delay: 0.5, span: 0.6 } } } }),
+    /delay \+ span = 1\.1/,
+  );
+  assert.throws(() => defineMorpCon({ name: 'x', states: ['a', 'b'], parts: { p: { d: line(0, 0, 1, 1) } }, timing: { q: {} } }), /unknown part "q"/);
+  assert.throws(() => defineMorpCon({ name: 'x', states: ['a', 'b'], parts: { p: { d: line(0, 0, 1, 1) } }, transitions: { 'a>c': {} } }), /must be/);
 });
 
 /* ---------- every icon, every state, every transition ---------- */

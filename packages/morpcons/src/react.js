@@ -9,6 +9,7 @@
  */
 import { createElement, forwardRef, useEffect, useImperativeHandle, useRef, useState } from 'react';
 import { createMorpCon, toSVG } from './core.js';
+import { createLoader, loaderSVG } from './loader.js';
 
 export const MorpCon = forwardRef(function MorpCon(props, ref) {
   const {
@@ -47,6 +48,45 @@ export const MorpCon = forwardRef(function MorpCon(props, ref) {
     get state() {
       return ctrl.current?.state ?? null;
     },
+  }));
+
+  return createElement('span', {
+    ...rest,
+    ref: host,
+    className,
+    style: { display: 'inline-flex', lineHeight: 0, ...style },
+    dangerouslySetInnerHTML: initial,
+  });
+});
+
+/**
+ * Looping loader.
+ *
+ *   import { MorpLoader } from 'morpcons/react';
+ *   import 'morpcons/loaders/ring';
+ *   <MorpLoader name="ring" />
+ */
+export const MorpLoader = forwardRef(function MorpLoader(props, ref) {
+  const { name, loader, size = 24, strokeWidth = 2, color, speed = 1, paused = false, title, reducedMotion = 'slow', className, style, ...rest } = props;
+  const host = useRef(null);
+  const ctrl = useRef(null);
+  const target = loader ?? name;
+  const [initial] = useState(() => ({ __html: loaderSVG(target, { size, strokeWidth, color, title }) }));
+
+  useEffect(() => {
+    const c = createLoader(host.current, { loader: target, size, strokeWidth, color, speed, paused, title, reducedMotion });
+    ctrl.current = c;
+    return () => c.destroy();
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [target]);
+
+  useEffect(() => {
+    ctrl.current?.update({ size, strokeWidth, color, speed, paused, title, reducedMotion });
+  }, [size, strokeWidth, color, speed, paused, title, reducedMotion]);
+
+  useImperativeHandle(ref, () => ({
+    play: () => ctrl.current?.play(),
+    pause: () => ctrl.current?.pause(),
   }));
 
   return createElement('span', {

@@ -14,13 +14,13 @@ export default registerMorpCon(defineMorpCon({
   states: ['idle', 'launched'],
   duration: 700,
   parts: {
-    body: { d: 'M 12 4 C 14.8 6.2 15.5 9.5 15.5 12.5 L 15.5 15.5 L 8.5 15.5 L 8.5 12.5 C 8.5 9.5 9.2 6.2 12 4 Z', ...ship() },
-    finL: { d: poly([8.5, 11.5], [5.5, 14.5], [5.5, 17], [8.5, 15.5]), ...ship() },
-    finR: { d: poly([15.5, 11.5], [18.5, 14.5], [18.5, 17], [15.5, 15.5]), ...ship() },
-    window: { d: circle(12, 10, 1.6), ...ship() },
-    e1: { d: line(12, 18.5, 12, 22), draw: 0, launched: { ...LIFT, draw: 1 } },
-    e2: { d: line(9.5, 18.5, 9.5, 20.5), draw: 0, launched: { ...LIFT, draw: 1 } },
-    e3: { d: line(14.5, 18.5, 14.5, 20.5), draw: 0, launched: { ...LIFT, draw: 1 } },
+    body: { d: 'M 12 2.5 C 15.5 5 16.5 9 16.5 13 L 16.5 17 L 7.5 17 L 7.5 13 C 7.5 9 8.5 5 12 2.5 Z', ...ship() },
+    finL: { d: poly([7.5, 12], [4.5, 15], [4.5, 19], [7.5, 17]), ...ship() },
+    finR: { d: poly([16.5, 12], [19.5, 15], [19.5, 19], [16.5, 17]), ...ship() },
+    window: { d: circle(12, 9.5, 2), ...ship() },
+    e1: { d: line(12, 20, 12, 23.5), draw: 0, launched: { ...LIFT, draw: 1 } },
+    e2: { d: line(9.5, 20, 9.5, 22), draw: 0, launched: { ...LIFT, draw: 1 } },
+    e3: { d: line(14.5, 20, 14.5, 22), draw: 0, launched: { ...LIFT, draw: 1 } },
   },
   loops: {
     launched: (t) => {

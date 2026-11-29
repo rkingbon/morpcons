@@ -7,7 +7,7 @@
  * state interpolates numbers instead of swapping shapes.
  */
 
-export const VERSION = '0.1.0';
+export const VERSION = '0.2.0';
 
 const NS = 'http://www.w3.org/2000/svg';
 const NUM = /-?(?:\d+\.?\d*|\.\d+)(?:e[-+]?\d+)?/gi;
@@ -112,6 +112,30 @@ export function defineMorpCon(def) {
       maskWidth: part.maskWidth ?? 1,
       states,
     });
+  }
+  // Timing: every part's delay + span must fit in the transition, or it never lands on its target.
+  const checkTiming = (where, map) => {
+    for (const [partName, tm] of Object.entries(map || {})) {
+      if (partName === 'duration') continue;
+      if (!compiled.some((p) => p.name === partName)) {
+        throw new Error(`[morpcons] "${def.name}" ${where}: timing for unknown part "${partName}".`);
+      }
+      const end = (tm.delay ?? 0) + (tm.span ?? 1);
+      if (end > 1.0001) {
+        throw new Error(
+          `[morpcons] "${def.name}" ${where}: part "${partName}" has delay + span = ${Math.round(end * 1000) / 1000}. ` +
+            'It must be 1 or less, or the part never reaches its target.',
+        );
+      }
+    }
+  };
+  checkTiming('timing', def.timing);
+  for (const [key, map] of Object.entries(def.transitions || {})) {
+    const [a, b] = key.split('>');
+    if (!def.states.includes(a) || !def.states.includes(b)) {
+      throw new Error(`[morpcons] "${def.name}" transitions: "${key}" must be "<state>><state>" using states ${def.states.join(', ')}.`);
+    }
+    checkTiming(`transition "${key}"`, map);
   }
   for (const p of compiled) {
     if (p.mask && !compiled.some((m) => m.name === p.mask && m.role === 'mask')) {

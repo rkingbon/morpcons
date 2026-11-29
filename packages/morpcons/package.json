@@ -1,13 +1,15 @@
 {
   "name": "morpcons",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Icons that morph between states.",
   "type": "module",
   "license": "SEE LICENSE IN LICENSE.md",
   "sideEffects": [
     "./src/index.js",
     "./src/element.js",
-    "./src/icons/*.js"
+    "./src/loader-element.js",
+    "./src/icons/*.js",
+    "./src/loaders/*.js"
   ],
   "main": "./src/index.js",
   "types": "./types/index.d.ts",
@@ -40,6 +42,18 @@
       "types": "./types/icon.d.ts",
       "default": "./src/icons/*.js"
     },
+    "./loader": {
+      "types": "./types/loader.d.ts",
+      "default": "./src/loader.js"
+    },
+    "./loaders": {
+      "types": "./types/loaders.d.ts",
+      "default": "./src/loaders/index.js"
+    },
+    "./loaders/*": {
+      "types": "./types/loader-module.d.ts",
+      "default": "./src/loaders/*.js"
+    },
     "./package.json": "./package.json"
   },
   "files": [
@@ -67,6 +81,8 @@
     "morph",
     "react",
     "vue",
-    "web components"
+    "web components",
+    "loaders",
+    "spinners"
   ]
 }

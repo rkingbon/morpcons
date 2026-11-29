@@ -1,7 +1,7 @@
 import { getCollection } from 'astro:content';
 
 export type NavItem = { slug: string; href: string; title: string; group: string; order: number; description: string };
-export const groups = ['Begin', 'Build with', 'Look', 'Motion', 'Reference', 'About'] as const;
+export const groups = ['Begin', 'Build with', 'Look', 'Motion', 'Packs', 'Reference', 'About'] as const;
 
 /** A free MorpCon shown next to each docs group (it morphs when the group is hovered). */
 export const groupIcons: Record<(typeof groups)[number], string> = {
@@ -9,6 +9,7 @@ export const groupIcons: Record<(typeof groups)[number], string> = {
   'Build with': 'add',
   Look: 'eye',
   Motion: 'theme',
+  Packs: 'star',
   Reference: 'menu',
   About: 'heart',
 };

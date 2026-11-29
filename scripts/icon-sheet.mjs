@@ -25,9 +25,18 @@ const { createMorpCon, toSVG } = core;
 /* ---------- args ---------- */
 const args = process.argv.slice(2);
 let out = null;
+let gridMode = false;
 const names = [];
 for (let i = 0; i < args.length; i++) {
   if (args[i] === '--out') out = args[++i];
+  else if (args[i] === '--grid') gridMode = true;
+  else if (args[i] === '--category') {
+    const cat = args[++i];
+    for (const f of readdirSync(iconDir).filter((f) => f.endsWith('.js') && f !== 'index.js')) {
+      const d = (await import(pathToFileURL(join(iconDir, f)).href)).default;
+      if (d?.category === cat) names.push(f.slice(0, -3));
+    }
+  }
   else if (args[i] === '--all') names.push(...readdirSync(iconDir).filter((f) => f.endsWith('.js') && f !== 'index.js').map((f) => f.slice(0, -3)));
   else names.push(args[i]);
 }
@@ -198,6 +207,39 @@ function prepare(svg) {
 }
 
 /* ---------- compose ---------- */
+if (gridMode) {
+  // Compact overview: every icon's static states only, 4 icons per row.
+  const kept = rows.filter((r) => !r.sub).map((r) => ({ title: r.title.split(' · ')[0], cells: r.cells.filter((c) => !c.small) }));
+  const PER = 4;
+  const blockW = 4 * (CELL + 6) + 16;
+  rows.length = 0;
+  const lines = [];
+  for (let i = 0; i < kept.length; i += PER) lines.push(kept.slice(i, i + PER));
+  const W2 = 12 + PER * blockW;
+  let y2 = 12;
+  let b2 = '';
+  for (const line of lines) {
+    line.forEach((r, bi) => {
+      const bx = 12 + bi * blockW;
+      b2 += `<text x="${bx}" y="${y2 + 12}" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#000">${esc(r.title)}</text>`;
+      r.cells.forEach((c, ci) => {
+        const x = bx + ci * (CELL + 6);
+        const oy = y2 + 18 + (CELL - ICON) / 2;
+        const ox = x + (CELL - ICON) / 2;
+        b2 += `<rect x="${x}" y="${y2 + 18}" width="${CELL}" height="${CELL}" rx="8" fill="#f4f3ef"/>`;
+        b2 += prepare(c.svg).replace('<svg', `<svg x="${ox}" y="${oy}" color="#111"`);
+        b2 += `<text x="${x + CELL / 2}" y="${y2 + 18 + CELL + 11}" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" fill="#888">${esc(c.label)}</text>`;
+      });
+    });
+    y2 += 18 + CELL + 22;
+  }
+  const sheet = `<svg xmlns="http://www.w3.org/2000/svg" width="${W2}" height="${y2}" viewBox="0 0 ${W2} ${y2}"><rect width="100%" height="100%" fill="#fff"/>${b2}</svg>`;
+  mkdirSync(dirname(out), { recursive: true });
+  await sharp(Buffer.from(sheet), { density: 96 }).png().toFile(out);
+  if (problems.length) console.log(`Problems (${problems.length}):\n- ${problems.join('\n- ')}`);
+  console.log(`Sheet: ${out}`);
+  process.exit(problems.length ? 1 : 0);
+}
 const maxCells = Math.max(1, ...rows.map((r) => r.cells.length));
 const W = 24 + maxCells * (CELL + 8);
 let y = 12;

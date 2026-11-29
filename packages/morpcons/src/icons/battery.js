@@ -10,11 +10,11 @@ const states = Object.keys(lit);
 const bars = {};
 xs.forEach((x, i) => {
   const part = { d: line(x, 13.5, x, 10.5), origin: [x, 12] };
-  for (const s of states) part[s] = { draw: i < lit[s] ? 1 : 0 };
+  for (const s of states) part[s] = i < lit[s] ? { scale: 1, opacity: 1 } : { scale: 0, opacity: 0 };
   bars[`l${i}`] = part;
 });
 const barKeys = Object.keys(bars);
-const stagger = (rev) => Object.fromEntries(barKeys.map((k, i) => [k, { delay: (rev ? 2 - i : i) * 0.13, span: 0.45, ease: 'out' }]));
+const stagger = (rev) => Object.fromEntries(barKeys.map((k, i) => [k, { delay: (rev ? 2 - i : i) * 0.13, span: 0.45, ease: rev ? 'in' : 'outBack' }]));
 
 export default registerMorpCon(defineMorpCon({
   name: 'battery',
