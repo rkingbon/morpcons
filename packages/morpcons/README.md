@@ -9,4 +9,4 @@ import 'morpcons/icons/copy';
 <MorpCon name="copy" state={copied ? 'done' : 'idle'} />
 ```
 
-Preview release (phase 1): engine + 20 icons. See the docs site for the full API.
+Preview release 0.3: 200 icons, 60 loaders (`MorpLoader`, `<morp-loader>`) and 15 text effects (`MorpText`, `<morp-text>`). See the docs site for the full API.
