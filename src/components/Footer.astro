@@ -1,28 +1,25 @@
 ---
 import Logo from './Logo.astro';
 import { site } from '../lib/site';
-import { catalog } from '../lib/catalog';
+import { icons } from 'morpcons/icons';
 ---
 <footer class="site-footer">
   <div class="wrap grid">
     <div class="brand">
       <Logo />
       <p>{site.tagline}</p>
-      <p class="mono ver">v{site.version} · {catalog.length} scenes</p>
+      <p class="mono ver">v{site.version} · {icons.length} icons (preview)</p>
     </div>
     <nav aria-label="Product">
       <h2>Product</h2>
       <a href="/library">Library</a>
       <a href="/#pricing">Pricing</a>
-      <a href={site.freeZip}>Free download</a>
-      <a href="/library?unlock=1">I have a license key</a>
+      <a href="/docs">Docs</a>
     </nav>
-    <nav aria-label="Documentation">
-      <h2>Docs</h2>
-      <a href="/docs">Quick start</a>
-      <a href="/docs/api">Scene API</a>
-      <a href="/docs/scenes">Scene reference</a>
-      <a href="/docs/troubleshooting">Troubleshooting</a>
+    <nav aria-label="Owner">
+      <h2>Setup</h2>
+      <a href="/docs/polar-setup">Polar setup</a>
+      <a href="/docs/unlock">License keys</a>
     </nav>
     <nav aria-label="Legal">
       <h2>Legal</h2>

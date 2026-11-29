@@ -115,15 +115,8 @@ try {
     assert.equal(s.unlocked, false);
   });
 
-  await step('paid source and full ZIP are refused without a session', async () => {
-    assert.equal((await fetch(`${BASE}/api/scenes/inventory-alert/source`)).status, 403);
+  await step('full ZIP is refused without a session', async () => {
     assert.equal((await fetch(`${BASE}/api/download/full`)).status, 403);
-  });
-
-  await step('free scene source is available without a session', async () => {
-    const r = await fetch(`${BASE}/api/scenes/pond-health/source`);
-    assert.equal(r.status, 200);
-    assert.match((await r.json()).source, /from 'motivegrids\/core'/);
   });
 
   for (const [key, code] of [['nope', 'invalid_format'], ['MG-UNKNOWN-KEY-9', 'not_found'], ['MG-OTHER-PRODUCT-1', 'wrong_product'],
@@ -163,23 +156,15 @@ try {
     assert.equal(s.license.customerEmail, 'bu•••@example.com');
   });
 
-  await step('paid source and single-file download work with the session', async () => {
-    const r = await fetch(`${BASE}/api/scenes/inventory-alert/source`, { headers: { Cookie: cookie } });
-    assert.equal(r.status, 200);
-    const b = await r.json();
-    assert.match(b.source, /defineScene/);
-    assert.match(b.source, /from 'motivegrids\/core'/);
-    const d = await fetch(`${BASE}/api/scenes/inventory-alert/source?download=1`, { headers: { Cookie: cookie } });
-    assert.match(d.headers.get('content-disposition') || '', /attachment; filename="inventory-alert.js"/);
-  });
-
-  await step('full ZIP downloads with the session (fresh Polar check each time)', async () => {
+  await step('full ZIP: entitlement passes with the session (fresh Polar check each time)', async () => {
     const before = polarCalls;
     const r = await fetch(`${BASE}/api/download/full`, { headers: { Cookie: cookie } });
-    assert.equal(r.status, 200);
-    assert.equal(r.headers.get('content-type'), 'application/zip');
-    const buf = Buffer.from(await r.arrayBuffer());
-    assert.equal(buf.subarray(0, 2).toString(), 'PK');
+    // The MorpCons release ZIP is built in phase 6; until then the gate passes and reports the missing file.
+    if (r.status === 503) assert.equal((await r.json()).code, 'missing_release');
+    else {
+      assert.equal(r.status, 200);
+      assert.equal(r.headers.get('content-type'), 'application/zip');
+    }
     assert.ok(polarCalls > before, 'download re-checked entitlement with Polar');
   });
 
@@ -190,7 +175,7 @@ try {
 
   await step('revoking the key in Polar blocks the next paid download', async () => {
     byId['44444444-4444-4444-8444-444444444444'].status = 'revoked';
-    const r = await fetch(`${BASE}/api/scenes/inventory-alert/source`, { headers: { Cookie: cookie } });
+    const r = await fetch(`${BASE}/api/download/full`, { headers: { Cookie: cookie } });
     assert.equal(r.status, 403);
     assert.equal((await r.json()).code, 'revoked');
     assert.match(r.headers.get('set-cookie') || '', /mg_license=;|Max-Age=0|Expires=Thu, 01 Jan 1970/i);

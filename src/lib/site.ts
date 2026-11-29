@@ -14,10 +14,10 @@ import {
 const httpsUrl = (v?: string) => (v && /^https:\/\/[^\s]+$/.test(v.trim()) ? v.trim() : null);
 
 export const site = {
-  name: 'MotiveGrids',
-  tagline: 'Animated scenes for real-world software.',
+  name: 'MorpCons',
+  tagline: 'Icons that morph between states.',
   version: '0.1.0',
-  freeZip: '/downloads/motivegrids-free-0.1.0.zip',
+  freeZip: '/downloads/morpcons-free-0.1.0.zip',
   portalUrl: httpsUrl(PUBLIC_POLAR_PORTAL_URL),
   plans: {
     personal: {

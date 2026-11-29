@@ -3,7 +3,7 @@ import { createReadStream, statSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { Readable } from 'node:stream';
 import { MG_PRIVATE_DIR } from 'astro:env/server';
-import { VERSION } from 'motivegrids/core';
+import { VERSION } from 'morpcons/core';
 import { entitlement, json, licensingEnabled, message, takeDownload } from '../../../lib/server/license';
 
 export const prerender = false;
@@ -19,7 +19,7 @@ export const GET: APIRoute = async (ctx) => {
     return json({ ok: false, code: ent.state ?? 'locked', message: ent.state ? message(ent.state) : 'Unlock the Library with your license key first.' }, { status: 403 });
   }
 
-  const filename = `motivegrids-full-${VERSION}.zip`;
+  const filename = `morpcons-full-${VERSION}.zip`;
   const file = resolve(process.cwd(), MG_PRIVATE_DIR, filename);
   let size: number;
   try {

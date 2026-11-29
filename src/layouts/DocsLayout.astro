@@ -1,7 +1,9 @@
 ---
 import Layout from './Layout.astro';
-import { docsNav, groups } from '../lib/docs-nav';
+import { docsNav, groups, groupIcons } from '../lib/docs-nav';
 import { icon } from '../lib/icons';
+import { toSVG } from 'morpcons';
+import 'morpcons/icons';
 
 interface Props {
   title: string;
@@ -10,64 +12,66 @@ interface Props {
   headings?: Array<{ depth: number; slug: string; text: string }>;
   license?: boolean;
 }
-const { title, description, slug, headings = [], license = false } = Astro.props;
+const { title, description, slug, license = false } = Astro.props;
 const nav = await docsNav();
 const idx = nav.findIndex((n) => n.slug === slug);
 const prev = idx > 0 ? nav[idx - 1] : null;
 const next = idx >= 0 && idx < nav.length - 1 ? nav[idx + 1] : null;
-const toc = headings.filter((h) => h.depth === 2 || h.depth === 3);
 const current = nav[idx];
+const shown = groups.filter((g) => nav.some((n) => n.group === g));
 ---
 <Layout title={title} description={description} active="docs" license={license}>
-  <div class="wrap docs">
+  <div class="docs">
     <aside class="sidebar" aria-label="Documentation">
       <div class="search">
         <label for="doc-search" class="sr-only">Search docs</label>
         <Fragment set:html={icon('search')} />
         <input id="doc-search" class="input" type="search" placeholder="Search docs" autocomplete="off" aria-controls="doc-results" aria-expanded="false" />
+        <kbd class="kbd" aria-hidden="true">/</kbd>
         <div id="doc-results" class="results" role="listbox" hidden></div>
       </div>
       <details class="nav-toggle" open>
         <summary>{current?.title ?? 'Contents'}</summary>
         <nav>
-          {groups.map((g) => (
-            <div class="group">
-              <h2>{g}</h2>
-              <ul>
-                {nav.filter((n) => n.group === g).map((n) => (
-                  <li><a href={n.href} aria-current={n.slug === slug ? 'page' : undefined}>{n.title}</a></li>
-                ))}
-              </ul>
-            </div>
-          ))}
+          {shown.map((g) => {
+            const items = nav.filter((n) => n.group === g);
+            const here = items.some((n) => n.slug === slug);
+            return (
+              <div class:list={['group', { here }]}>
+                <a class="g-head" href={items[0].href}>
+                  <span class="g-icon" data-morp={groupIcons[g]} data-size="16" data-morp-hover=".group" set:html={toSVG(groupIcons[g], { size: 16 })} />
+                  {g}
+                </a>
+                <ul>
+                  {items.map((n) => (
+                    <li><a href={n.href} aria-current={n.slug === slug ? 'page' : undefined}>{n.title}</a></li>
+                  ))}
+                </ul>
+              </div>
+            );
+          })}
         </nav>
       </details>
     </aside>
 
     <article class="content">
-      <p class="eyebrow">{current?.group ?? 'Docs'}</p>
       <h1>{title}</h1>
       <p class="desc">{description}</p>
+      <slot name="hero" />
       <div class="prose" id="prose"><slot /></div>
       <nav class="pager" aria-label="Pagination">
         {prev ? <a href={prev.href} class="prev"><span>Previous</span>{prev.title}</a> : <span />}
         {next && <a href={next.href} class="next"><span>Next</span>{next.title}</a>}
       </nav>
     </article>
-
-    <aside class="toc" aria-label="On this page">
-      {toc.length > 0 && (
-        <>
-          <h2>On this page</h2>
-          <ul>{toc.map((h) => <li class={`d${h.depth}`}><a href={`#${h.slug}`}>{h.text}</a></li>)}</ul>
-        </>
-      )}
-    </aside>
   </div>
 </Layout>
 
 <script>
   import { initCopyButtons } from '../scripts/ui';
+  import { initMorps } from '../scripts/morp-decor';
+
+  initMorps();
 
   // Wrap Markdown code blocks with a header + copy button.
   document.querySelectorAll<HTMLPreElement>('#prose pre').forEach((pre) => {
@@ -139,60 +143,64 @@ const current = nav[idx];
 </script>
 
 <style>
-  .docs { display: grid; grid-template-columns: 236px minmax(0, 1fr) 200px; gap: 48px; padding-top: 32px; align-items: start; }
-  .sidebar { position: sticky; top: calc(var(--header-h) + 24px); max-height: calc(100vh - var(--header-h) - 48px); overflow-y: auto; padding-bottom: 24px; }
-  .search { position: relative; margin-bottom: 20px; }
-  .search > :global(svg) { position: absolute; left: 11px; top: 12px; color: var(--muted); }
-  .search .input { padding-left: 34px; height: 38px; font-size: 13.5px; }
+  .docs { width: 100%; max-width: 1120px; margin: 0 auto; padding: 48px var(--gutter) 0; display: grid; grid-template-columns: 228px minmax(0, 680px); gap: 72px; justify-content: center; align-items: start; }
+  .sidebar { position: sticky; top: calc(var(--header-h) + 32px); max-height: calc(100vh - var(--header-h) - 56px); overflow-y: auto; padding: 2px 2px 24px; }
+  .search { position: relative; margin-bottom: 28px; }
+  .search > :global(svg) { position: absolute; left: 12px; top: 11px; color: var(--muted); width: 16px; height: 16px; }
+  .search .input { padding-left: 36px; padding-right: 34px; height: 38px; font-size: 13.5px; border-radius: 999px; background: var(--paper-2); border-color: transparent; }
+  .search .input:focus { background: var(--panel); }
+  .kbd { position: absolute; right: 10px; top: 9px; font: 11px/18px var(--font-mono); padding: 0 6px; border: 1px solid var(--line-strong); border-radius: 5px; color: var(--faint); pointer-events: none; }
   .results { position: absolute; z-index: 10; top: 44px; left: 0; right: 0; background: var(--panel); border: 1px solid var(--line); border-radius: var(--r); box-shadow: var(--shadow-lg); padding: 6px; display: grid; }
   .results :global(a) { display: grid; gap: 2px; padding: 8px 10px; border-radius: 6px; text-decoration: none; font-size: 13.5px; }
   .results :global(a span) { font-size: 12px; color: var(--muted); }
   .results :global(a:hover), .results :global(a.on) { background: var(--paper-2); }
   .results :global(.none) { padding: 10px; font-size: 13px; color: var(--muted); }
   .nav-toggle summary { display: none; }
-  .group + .group { margin-top: 20px; }
-  .group h2 { font: 500 11px var(--font-mono); text-transform: uppercase; letter-spacing: .08em; color: var(--faint); margin-bottom: 6px; }
-  .group ul { list-style: none; padding: 0; margin: 0; display: grid; gap: 1px; }
-  .group a { display: block; padding: 5px 10px; border-radius: 6px; font-size: 14px; color: var(--muted); text-decoration: none; }
-  .group a:hover { color: var(--ink); background: var(--paper-2); }
-  .group a[aria-current='page'] { color: var(--ink); background: var(--paper-2); font-weight: 500; box-shadow: inset 2px 0 0 var(--signal); }
+  .group + .group { margin-top: 18px; }
+  .g-head { display: flex; align-items: center; gap: 10px; font-size: 14.5px; font-weight: 500; color: var(--ink-2); text-decoration: none; padding: 3px 0; }
+  .g-head:hover { color: var(--ink); }
+  .g-icon { display: inline-flex; color: var(--muted); }
+  .group:hover .g-icon, .group.here .g-icon { color: var(--ink); }
+  .group ul { list-style: none; padding: 0 0 0 26px; margin: 6px 0 0; display: grid; gap: 2px; }
+  .group:not(.here) ul { display: none; }
+  .group ul a { display: block; padding: 4px 0; font-size: 14px; color: var(--faint); text-decoration: none; }
+  .group ul a:hover { color: var(--ink); }
+  .group ul a[aria-current='page'] { color: var(--ink); font-weight: 500; }
 
-  .content { min-width: 0; max-width: 760px; }
-  .content h1 { font-size: clamp(30px, 4vw, 44px); letter-spacing: -0.04em; margin-top: 10px; }
-  .desc { margin-top: 12px; color: var(--muted); font-size: 17px; }
-  .prose { margin-top: 32px; font-size: 15.5px; line-height: 1.7; color: var(--ink-2); }
-  .prose :global(h2) { font-size: 24px; letter-spacing: -0.03em; margin: 44px 0 14px; color: var(--ink); scroll-margin-top: calc(var(--header-h) + 20px); }
-  .prose :global(h3) { font-size: 18px; letter-spacing: -0.02em; margin: 32px 0 10px; color: var(--ink); }
+  .content { min-width: 0; }
+  .content h1 { font-size: 22px; letter-spacing: -0.02em; }
+  .desc { margin-top: 6px; color: var(--muted); font-size: 15.5px; }
+  .prose { margin-top: 32px; font-size: 15px; line-height: 1.72; color: var(--ink-2); }
+  .prose :global(h2) { font-size: 17px; letter-spacing: -0.015em; margin: 52px 0 14px; color: var(--ink); scroll-margin-top: calc(var(--header-h) + 20px); }
+  .prose :global(h3) { font-size: 15px; margin: 32px 0 10px; color: var(--ink); }
   .prose :global(p), .prose :global(ul), .prose :global(ol) { margin: 0 0 16px; }
   .prose :global(li + li) { margin-top: 6px; }
-  .prose :global(a) { color: var(--ink); text-decoration-color: var(--signal); }
-  .prose :global(:not(pre) > code) { background: var(--paper-2); border: 1px solid var(--line); padding: 1px 5px; border-radius: 5px; font-size: 0.86em; color: var(--ink); overflow-wrap: anywhere; }
-  .prose :global(.code) { margin: 0 0 20px; }
+  .prose :global(a) { color: var(--ink); text-decoration-color: var(--line-strong); }
+  .prose :global(a:hover) { text-decoration-color: var(--ink); }
+  .prose :global(:not(pre) > code) { background: var(--paper-2); padding: 1px 6px; border-radius: 6px; font-size: 0.86em; color: var(--ink); overflow-wrap: anywhere; }
+  .prose :global(blockquote) { margin: 0 0 20px; padding: 14px 18px; border-radius: 14px; background: var(--paper-2); color: var(--ink-2); }
+  .prose :global(blockquote p) { margin: 0; }
+  .prose :global(.code) { margin: 0 0 20px; border-radius: 14px; }
   .prose :global(pre) { margin: 0; }
-  .prose :global(table) { width: 100%; border-collapse: collapse; margin: 0 0 20px; font-size: 14px; display: block; overflow-x: auto; }
-  .prose :global(th), .prose :global(td) { text-align: left; padding: 9px 12px; border-bottom: 1px solid var(--line); vertical-align: top; }
-  .prose :global(th) { font: 500 12px var(--font-mono); text-transform: uppercase; letter-spacing: .05em; color: var(--muted); white-space: nowrap; }
+  .prose :global(table) { width: 100%; border-collapse: separate; border-spacing: 0; margin: 0 0 24px; font-size: 14px; display: block; overflow-x: auto; background: var(--paper-2); border-radius: 16px; padding: 10px 8px; }
+  .prose :global(th), .prose :global(td) { text-align: left; padding: 9px 12px; vertical-align: top; }
+  .prose :global(th) { font-weight: 400; color: var(--faint); white-space: nowrap; }
+  .prose :global(td code) { background: transparent; padding: 0; font-size: 13px; }
   .prose :global(strong) { color: var(--ink); font-weight: 600; }
 
-  .pager { display: flex; justify-content: space-between; gap: 16px; margin-top: 56px; padding-top: 24px; border-top: 1px solid var(--line); }
-  .pager a { display: grid; gap: 2px; padding: 12px 16px; border: 1px solid var(--line); border-radius: var(--r); text-decoration: none; font-weight: 500; min-width: 0; }
-  .pager a:hover { border-color: var(--ink); }
-  .pager span { font: 11px var(--font-mono); text-transform: uppercase; color: var(--faint); letter-spacing: .06em; }
+  .pager { display: flex; justify-content: space-between; gap: 16px; margin-top: 64px; padding-top: 24px; border-top: 1px solid var(--line); }
+  .pager a { display: grid; gap: 2px; padding: 4px 0; text-decoration: none; font-weight: 500; font-size: 14.5px; min-width: 0; }
+  .pager a:hover { color: var(--signal); }
+  .pager span { font-size: 12.5px; font-weight: 400; color: var(--faint); }
   .pager .next { text-align: right; margin-left: auto; }
 
-  .toc { position: sticky; top: calc(var(--header-h) + 24px); font-size: 13px; }
-  .toc h2 { font: 500 11px var(--font-mono); text-transform: uppercase; letter-spacing: .08em; color: var(--faint); margin-bottom: 10px; }
-  .toc ul { list-style: none; padding: 0; margin: 0; display: grid; gap: 6px; border-left: 1px solid var(--line); }
-  .toc a { color: var(--muted); text-decoration: none; display: block; padding-left: 12px; }
-  .toc .d3 a { padding-left: 24px; }
-  .toc a:hover { color: var(--ink); }
-
-  @media (max-width: 1180px) { .docs { grid-template-columns: 220px minmax(0, 1fr); } .toc { display: none; } }
   @media (max-width: 900px) {
-    .docs { grid-template-columns: 1fr; gap: 24px; padding-top: 20px; }
+    .docs { grid-template-columns: minmax(0, 1fr); gap: 24px; padding-top: 20px; }
     .sidebar { position: static; max-height: none; overflow: visible; padding-bottom: 0; }
+    .search { margin-bottom: 12px; }
     .nav-toggle { border: 1px solid var(--line); border-radius: var(--r); padding: 10px 14px; background: var(--panel); }
     .nav-toggle summary { display: block; cursor: pointer; font-weight: 500; font-size: 14px; }
     .nav-toggle[open] nav { margin-top: 14px; }
+    .group:not(.here) ul { display: grid; }
   }
 </style>

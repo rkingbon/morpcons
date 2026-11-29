@@ -9,7 +9,7 @@ interface Props { plan?: 'personal' | 'team'; size?: 'sm' | 'lg' | ''; label?: s
 const { plan, size = '', label, variant = 'signal', block = false } = Astro.props;
 const url = plan ? site.plans[plan].checkout : primaryCheckout;
 const price = plan ? site.plans[plan].price : site.plans.personal.price;
-const text = label ?? (price ? `Buy ${plan ? site.plans[plan].name : 'MotiveGrids'} · ${price}` : `Buy ${plan ? site.plans[plan].name : 'MotiveGrids'}`);
+const text = label ?? (price ? `Buy ${plan ? site.plans[plan].name : 'MorpCons'} · ${price}` : `Buy ${plan ? site.plans[plan].name : 'MorpCons'}`);
 const cls = ['btn', variant && `btn-${variant}`, size && `btn-${size}`].filter(Boolean).join(' ');
 ---
 {url ? (

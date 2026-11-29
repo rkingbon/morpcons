@@ -229,7 +229,7 @@ dialog.modal[open] { animation: modal-in .22s cubic-bezier(.2,.8,.2,1); }
 }
 [hidden] { display: none !important; }
 svg.i { width: 16px; height: 16px; flex: none; vertical-align: -3px; }
-.fw-demo { border: 1px solid var(--line); border-radius: var(--r-lg); padding: 10px; background: var(--panel); }
+.fw-demo { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; border: 1px solid var(--line); border-radius: var(--r-lg); padding: 14px; background: var(--panel); }
 .fw-row { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; padding: 10px 4px 2px; }
 
 .toasts[popover] { margin: 0; padding: 0; border: 0; background: transparent; inset: auto auto 20px 50%; overflow: visible; color: inherit; }

@@ -1,28 +1,21 @@
-import { useRef, useState } from 'react';
-import { MotiveScene } from 'motivegrids/react';
-import orderJourney from 'motivegrids/scenes/order-journey';
+import { useState } from 'react';
+import { MorpCon } from 'morpcons/react';
+import 'morpcons/icons/copy';
+import 'morpcons/icons/heart';
 
-/** Live check: rendered by the motivegrids/react wrapper. */
+/** Live check: rendered by the morpcons/react wrapper (controlled state). */
 export default function ReactDemo() {
-  const ref = useRef(null);
-  const [qty, setQty] = useState(2);
-  const [done, setDone] = useState(0);
+  const [copied, setCopied] = useState(false);
+  const [liked, setLiked] = useState(false);
   return (
     <div className="fw-demo">
-      <MotiveScene
-        ref={ref}
-        scene={orderJourney}
-        theme="auto"
-        data={{ product: 'Trail Runner', quantity: qty, price: 64 }}
-        loop={false}
-        onComplete={() => setDone((n) => n + 1)}
-      />
-      <div className="fw-row">
-        <span className="badge">React wrapper</span>
-        <button className="btn btn-sm" type="button" onClick={() => setQty((q) => (q % 5) + 1)}>Quantity: {qty}</button>
-        <button className="btn btn-sm" type="button" onClick={() => ref.current?.replay()}>Replay</button>
-        <span className="hint" aria-live="polite">onComplete fired {done}×</span>
-      </div>
+      <button className="btn" type="button" aria-label={copied ? 'Copied' : 'Copy'} onClick={() => { setCopied(true); setTimeout(() => setCopied(false), 1600); }}>
+        <MorpCon name="copy" state={copied ? 'done' : 'idle'} size={20} /> {copied ? 'Copied' : 'Copy'}
+      </button>
+      <button className="btn" type="button" aria-pressed={liked} onClick={() => setLiked((v) => !v)}>
+        <MorpCon name="heart" state={liked ? 'liked' : 'idle'} size={20} color={liked ? '#e0464c' : undefined} /> {liked ? 'Liked' : 'Like'}
+      </button>
+      <span className="badge">React wrapper</span>
     </div>
   );
 }

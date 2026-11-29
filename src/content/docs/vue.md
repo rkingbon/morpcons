@@ -1,65 +1,40 @@
 ---
 title: Vue
-description: The <MotiveScene> component for Vue 3.3+.
-group: Use
-order: 12
+description: The MorpCon component for Vue 3.3+ and Nuxt.
+group: Build with
+order: 11
 ---
 
-`motivegrids/vue` exports a `MotiveScene` component built on `createScene()`. It renders a `<div>` and mounts the scene in `onMounted`, so it works with SSR (Nuxt, Astro islands).
+## Basic use
 
 ```vue
 <script setup>
 import { ref } from 'vue';
-import { MotiveScene } from 'motivegrids/vue';
-import appointmentBooking from 'motivegrids/scenes/appointment-booking';
+import { MorpCon } from 'morpcons/vue';
+import 'morpcons/icons/play-pause';
 
-const scene = ref(null);
-const data = ref({ clinician: 'Dr. Amara Okafor', specialty: 'Dermatology', slots: 6 });
+const playing = ref(false);
 </script>
 
 <template>
-  <MotiveScene
-    ref="scene"
-    :scene="appointmentBooking"
-    theme="auto"
-    :data="data"
-    :loop="false"
-    @complete="(e) => console.log('booked', e)"
-  />
-  <button @click="scene.replay()">Replay</button>
+  <button @click="playing = !playing" :aria-label="playing ? 'Pause' : 'Play'">
+    <MorpCon name="play-pause" :state="playing ? 'pause' : 'play'" />
+  </button>
 </template>
 ```
 
-## Props
+## Events and template refs
 
-| Prop | Type | Default |
-| --- | --- | --- |
-| `scene` | scene definition \| registered id | required |
-| `data` | object | field defaults |
-| `labels` | object | scene defaults |
-| `theme` | `'light' \| 'dark' \| 'auto'` | `'light'` |
-| `colors` | object | — |
-| `size` | number \| string | `'100%'` |
-| `autoplay` | boolean | `true` |
-| `loop` | boolean | `true` |
-| `speed` | number | `1` |
-| `reducedMotion` | `'static' \| 'ignore'` | `'static'` |
-| `title` | string | scene title |
+```vue
+<MorpCon ref="sync" name="refresh" @change="(e) => console.log(e.from, e.to)" />
+```
 
-## Events
-
-`ready`, `play`, `pause`, `complete`, `loop`. Each passes `{ scene, time, iteration }`.
-
-## Exposed methods
-
-Through a template ref: `play()`, `pause()`, `replay()`, `seek(ms)`, `showStatic()` and `state()`.
-
-Deep changes to `data`, `labels` and `colors` are watched and applied in place.
+The component exposes `setState(state)`, `next()` and `state()` through a template ref.
 
 ## Nuxt
 
-Use the component inside `<ClientOnly>` if you want to skip the empty server-rendered `div`. Otherwise it works as is.
+The first render is static SVG, so the component is safe in server-rendered pages. The animation starts after hydration.
 
-## Live check
+## Props
 
-The preview below is rendered on this page by the `motivegrids/vue` wrapper, as a Vue island.
+Same as React: `name`, `icon`, `state`, `trigger`, `size`, `strokeWidth` (`stroke-width` in templates), `color`, `duration`, `title` and `reducedMotion`. State changes emit `change` with `{ icon, from, to }`.

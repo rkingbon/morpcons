@@ -13,7 +13,7 @@ interface Props {
   active?: 'home' | 'library' | 'docs' | 'pricing';
   bodyClass?: string;
 }
-const { title, description = 'Animated, code-ready workflow scenes for developers — aquaculture, real estate, healthcare, education, ecommerce and logistics.', license = false, active, bodyClass } = Astro.props;
+const { title, description = 'MorpCons — icons that morph between states. React, Vue and web components.', license = false, active, bodyClass } = Astro.props;
 const fullTitle = title ? `${title} — ${site.name}` : `${site.name} — ${site.tagline}`;
 const canonical = new URL(Astro.url.pathname, Astro.site);
 ---
@@ -50,7 +50,7 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
     <Header active={active} license={license} />
     {!checkoutReady && (
       <div class="demo-bar" role="note">
-        <div class="wrap"><span class="mono">Demo mode</span> Checkout isn't configured on this deployment yet, so Buy buttons are disabled. Free scenes work fully.</div>
+        <div class="wrap"><span class="mono">Demo mode</span> Checkout isn't configured on this deployment yet, so Buy buttons are disabled. Free icons work fully.</div>
       </div>
     )}
     <span id="checkout-off-note" class="sr-only">Checkout is not configured on this deployment yet.</span>

@@ -1,0 +1,72 @@
+{
+  "name": "morpcons",
+  "version": "0.1.0",
+  "description": "Icons that morph between states.",
+  "type": "module",
+  "license": "SEE LICENSE IN LICENSE.md",
+  "sideEffects": [
+    "./src/index.js",
+    "./src/element.js",
+    "./src/icons/*.js"
+  ],
+  "main": "./src/index.js",
+  "types": "./types/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./types/index.d.ts",
+      "default": "./src/index.js"
+    },
+    "./core": {
+      "types": "./types/index.d.ts",
+      "default": "./src/core.js"
+    },
+    "./shapes": {
+      "types": "./types/shapes.d.ts",
+      "default": "./src/shapes.js"
+    },
+    "./react": {
+      "types": "./types/react.d.ts",
+      "default": "./src/react.js"
+    },
+    "./vue": {
+      "types": "./types/vue.d.ts",
+      "default": "./src/vue.js"
+    },
+    "./icons": {
+      "types": "./types/icons.d.ts",
+      "default": "./src/icons/index.js"
+    },
+    "./icons/*": {
+      "types": "./types/icon.d.ts",
+      "default": "./src/icons/*.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "src",
+    "types",
+    "README.md",
+    "LICENSE.md"
+  ],
+  "peerDependencies": {
+    "react": ">=18",
+    "vue": ">=3.3"
+  },
+  "peerDependenciesMeta": {
+    "react": {
+      "optional": true
+    },
+    "vue": {
+      "optional": true
+    }
+  },
+  "keywords": [
+    "icons",
+    "animated icons",
+    "svg",
+    "morph",
+    "react",
+    "vue",
+    "web components"
+  ]
+}

@@ -3,6 +3,8 @@ import { getCollection, render } from 'astro:content';
 import DocsLayout from '../../layouts/DocsLayout.astro';
 import ReactDemo from '../../components/demos/ReactDemo.jsx';
 import VueDemo from '../../components/demos/VueDemo.vue';
+import { toSVG } from 'morpcons';
+import { icons } from 'morpcons/icons';
 
 export async function getStaticPaths() {
   const entries = await getCollection('docs');
@@ -10,15 +12,68 @@ export async function getStaticPaths() {
 }
 const { entry } = Astro.props;
 const { Content, headings } = await render(entry);
+
+const strip = ['menu', 'play-pause', 'copy', 'heart', 'theme', 'eye', 'bell', 'download', 'send', 'status']
+  .map((n) => icons.find((i) => i.name === n)!)
+  .filter(Boolean);
+const list = [...icons].sort((a, b) => a.name.localeCompare(b.name));
 ---
 <DocsLayout title={entry.data.title} description={entry.data.description} slug={entry.id} headings={headings} license={entry.id === 'unlock'}>
+  {entry.id === 'index' && (
+    <div class="hero" slot="hero">
+      <div class="strip">
+        {strip.map((i) => (
+          <button class="strip-i" type="button" aria-label={`${i.title}: show next state`} data-morp={i.name} data-trigger="click" data-size="26" set:html={toSVG(i, { size: 26 })} />
+        ))}
+      </div>
+      <p>Press an icon to see it morph. Press again to go back.</p>
+    </div>
+  )}
+
   <Content />
-  {entry.id === 'react' && <div class="demo"><ReactDemo client:only="react" /></div>}
-  {entry.id === 'vue' && <div class="demo"><VueDemo client:only="vue" /></div>}
+
+  {entry.id === 'icons' && (
+    <table class="icon-table">
+      <thead><tr><th><span class="sr-only">Preview</span></th><th>Name</th><th>States</th><th>Tier</th></tr></thead>
+      <tbody>
+        {list.map((i) => (
+          <tr>
+            <td><span class="row-i" data-morp={i.name} data-size="22" data-morp-hover="tr" set:html={toSVG(i, { size: 22 })} /></td>
+            <td><a href={`/library?icon=${i.name}`}><code>{i.name}</code></a></td>
+            <td>{i.states.join(' → ')}</td>
+            <td>{i.tier === 'free' ? 'Free' : 'Pro'}</td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  )}
+
+  {entry.id === 'react' && (
+    <>
+      <h2 id="try-it">Try it</h2>
+      <p>These buttons are rendered on this page by the React component.</p>
+      <div class="demo"><ReactDemo client:load /></div>
+    </>
+  )}
+  {entry.id === 'vue' && (
+    <>
+      <h2 id="try-it">Try it</h2>
+      <p>These buttons are rendered on this page by the Vue component.</p>
+      <div class="demo"><VueDemo client:load /></div>
+    </>
+  )}
   {entry.id === 'unlock' && (
     <p><button class="btn btn-primary" type="button" data-open-license>I have a license key</button></p>
   )}
 </DocsLayout>
 <style>
-  .demo { margin-top: 8px; min-height: 200px; }
+  .hero { margin-top: 28px; background: var(--paper-2); border-radius: 18px; padding: 22px 22px 18px; }
+  .strip { display: flex; flex-wrap: wrap; gap: 6px; }
+  .strip-i { display: grid; place-items: center; width: 48px; height: 48px; border: 0; border-radius: 12px; background: transparent; color: var(--ink); cursor: pointer; transition: background-color .15s; }
+  .strip-i:hover { background: var(--panel); }
+  .hero p { margin-top: 14px; font-size: 14px; color: var(--faint); }
+  .demo { margin-top: 12px; }
+  .icon-table td { vertical-align: middle; }
+  .row-i { display: inline-flex; color: var(--ink); }
+  .icon-table a { text-decoration: none; }
 </style>

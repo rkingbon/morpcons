@@ -2,10 +2,10 @@
 title: Polar setup & hosting
 description: For the site owner. Configure the Polar product, license-key and file benefits, checkout links, sandbox testing, and the server this site needs.
 group: About
-order: 42
+order: 52
 ---
 
-This page is for whoever runs this site. Until these values are set, the site runs in **demo mode**: free scenes work, Buy buttons are disabled with a note, and license unlock reports that it's unavailable. No fake checkout or fake unlock is ever shown.
+This page is for whoever runs this site. Until these values are set, the site runs in **demo mode**: free icons work, Buy buttons are disabled with a note, and license unlock reports that it's unavailable. No fake checkout or fake unlock is ever shown.
 
 ## How the pieces fit
 
@@ -21,21 +21,21 @@ A redirect back from checkout proves nothing about payment: the `/thanks` page o
 
 Use the sandbox first: <https://sandbox.polar.sh> (API `https://sandbox-api.polar.sh`). Sandbox and production need **separate** accounts, tokens and ids.
 
-1. **Products → New product**, named for example *MotiveGrids — Personal*.
+1. **Products → New product**, named for example *MorpCons — Personal*.
    - Pricing: **One-time**, **Fixed price** (your Personal price).
-2. Create a second product, *MotiveGrids — Team*, also one-time and fixed price (your Team price). Mention the seat count in its description (the site shows `PUBLIC_TEAM_SEATS`, default 10).
+2. Create a second product, *MorpCons — Team*, also one-time and fixed price (your Team price). Mention the seat count in its description (the site shows `PUBLIC_TEAM_SEATS`, default 10).
 
 ## 2. Add the benefits
 
 Create these once and attach them to **both** products:
 
-1. **License key benefit**, for example *MotiveGrids license key*.
-   - Prefix: `MOTIVEGRIDS` (optional).
+1. **License key benefit**, for example *MorpCons license key*.
+   - Prefix: `MORPCONS` (optional).
    - Expiration: none (lifetime).
    - Activation limit: off (this site doesn't use activations).
    - Copy the **benefit id** into `POLAR_BENEFIT_ID`.
-2. **File downloads benefit**, for example *MotiveGrids full package*.
-   - Upload `release/private/motivegrids-full-0.1.0.zip` (built by `npm run release`).
+2. **File downloads benefit**, for example *MorpCons full package*.
+   - Upload `release/private/morpcons-full-0.1.0.zip` (built by `npm run release`).
    - Re-upload it when you publish an update.
 
 Because both products share the same license-key benefit, one `POLAR_BENEFIT_ID` covers Personal and Team. A key from any **other** benefit (another product you sell) gets the "valid, but for a different product" message.
@@ -99,12 +99,12 @@ npm start          # node ./dist/server/entry.mjs (PORT / HOST env vars supporte
 ```
 
 - Any Node 22+ host works: a VPS, Render, Railway, Fly.io, or a container. Pure static hosting (GitHub Pages, S3) **cannot** run the license routes. If you deploy there, the site falls back to demo mode and paid files stay unavailable.
-- `release/private/motivegrids-full-*.zip` must exist on the server at `MG_PRIVATE_DIR`. It is never copied into `dist/client` or `public/`.
+- `release/private/morpcons-full-*.zip` must exist on the server at `MG_PRIVATE_DIR`. It is never copied into `dist/client` or `public/`.
 - Serve over **HTTPS** (session cookies are `Secure` on HTTPS). Behind a reverse proxy, set `TRUST_PROXY=true` so rate limiting sees real client IPs.
 - Rate limiting and the status cache are **in memory**, which suits a single instance. If you run several instances, move them to a shared store such as Redis.
 - On Vercel or Netlify, swap `@astrojs/node` for that platform's adapter. The API routes are standard Astro endpoints, but the full ZIP then needs object storage (read it from a private bucket in `src/pages/api/download/full.ts`).
 
 ## What is and isn't protected
 
-- **Protected:** the readable paid source (`/api/scenes/<id>/source`), the full package ZIP, and the paid install snippets. All require a fresh, positive Polar check.
-- **Not protected, by design:** the Library's live previews run the real scenes in the browser, so minified rendering code for every scene ships in the site's JavaScript. That is unavoidable for live previews. The key gates the readable source, types, examples, framework wrappers in the package, and updates. Usage rights come from the license terms.
+- **Protected:** the readable paid source (`/api/icons/<id>/source`), the full package ZIP, and the paid install snippets. All require a fresh, positive Polar check.
+- **Not protected, by design:** the Library's live previews run the real icons in the browser, so minified rendering code for every icon ships in the site's JavaScript. That is unavoidable for live previews. The key gates the readable source, types, examples, framework wrappers in the package, and updates. Usage rights come from the license terms.

@@ -22,7 +22,7 @@ const portal = site.portalUrl;
       <div class="notice warn"><Fragment set:html={icon('alert')} />
         <div>
           <strong>License unlock isn't available here yet.</strong>
-          <p style="margin-top:4px">This deployment isn't connected to Polar, so paid scenes can be previewed but not downloaded. Free scenes are fully available.</p>
+          <p style="margin-top:4px">This deployment isn't connected to Polar, so paid icons can be previewed but not downloaded. Free icons are fully available.</p>
         </div>
       </div>
       <p class="hint">Site owner? Follow <a href="/docs/polar-setup">Polar setup</a> to enable server-side key validation.</p>
@@ -45,7 +45,7 @@ const portal = site.portalUrl;
         <ol>
           <li>After checkout, Polar emails your receipt with a link to your <strong>customer portal</strong>.</li>
           <li>Sign in to the portal with the email you used at checkout (Polar sends a one-time code).</li>
-          <li>Open your MotiveGrids purchase and copy the <strong>license key</strong> under its benefits.</li>
+          <li>Open your MorpCons purchase and copy the <strong>license key</strong> under its benefits.</li>
         </ol>
         {portal ? <a class="btn btn-sm" href={portal} target="_blank" rel="noopener">Open customer portal <Fragment set:html={icon('external')} /></a>
                 : <p class="hint">The portal address is <span class="mono">polar.sh/&lt;store&gt;/portal</span>; you'll find it in your receipt email.</p>}

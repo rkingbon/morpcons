@@ -26,3 +26,4 @@ pnpm-debug.log*
 # release artifacts (built by `npm run release`)
 release/
 public/downloads/
+tmp/

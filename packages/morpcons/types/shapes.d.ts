@@ -1,0 +1,10 @@
+type Pt = [number, number];
+export function line(x1: number, y1: number, x2: number, y2: number): string;
+export function poly(...pts: Pt[]): string;
+export function polygon(...pts: Pt[]): string;
+export function circle(cx: number, cy: number, r: number): string;
+export function arc(cx: number, cy: number, r: number, a0: number, a1: number): string;
+export function rect(x: number, y: number, w: number, h: number, r?: number): string;
+export function arcHead(cx: number, cy: number, r: number, deg: number, size?: number): string;
+export function sparkle(cx: number, cy: number, R: number, r: number): string;
+export function polar(cx: number, cy: number, r: number, deg: number): Pt;

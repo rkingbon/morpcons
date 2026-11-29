@@ -1,66 +1,72 @@
 ---
 title: React
-description: The <MotiveScene> component for React 18 and 19.
-group: Use
-order: 11
+description: The MorpCon component for React 18+ and Next.js.
+group: Build with
+order: 10
 ---
 
-`motivegrids/react` exports a `MotiveScene` component built on `createScene()`. It renders a `<div>` and mounts the scene on the client, so it works with server rendering (Next.js, Remix, Astro islands).
+## Basic use
 
 ```jsx
-import { useRef, useState } from 'react';
-import { MotiveScene } from 'motivegrids/react';
-import orderJourney from 'motivegrids/scenes/order-journey';
+import { useState } from 'react';
+import { MorpCon } from 'morpcons/react';
+import 'morpcons/icons/copy';
 
-export function CheckoutStory() {
-  const ref = useRef(null);
-  const [qty, setQty] = useState(2);
-
+export function CopyButton({ text }) {
+  const [copied, setCopied] = useState(false);
   return (
-    <>
-      <MotiveScene
-        ref={ref}
-        scene={orderJourney}
-        theme="auto"
-        data={{ product: 'Trail Runner', quantity: qty, price: 64 }}
-        loop={false}
-        onComplete={(e) => console.log('done', e.iteration)}
-      />
-      <button onClick={() => setQty((q) => q + 1)}>Add one</button>
-      <button onClick={() => ref.current.replay()}>Replay</button>
-    </>
+    <button
+      aria-label={copied ? 'Copied' : 'Copy'}
+      onClick={() => {
+        navigator.clipboard.writeText(text);
+        setCopied(true);
+        setTimeout(() => setCopied(false), 1600);
+      }}
+    >
+      <MorpCon name="copy" state={copied ? 'done' : 'idle'} />
+    </button>
   );
 }
 ```
 
+Pass `state` from your app and the icon morphs whenever it changes.
+
+## Let the icon toggle itself
+
+For icons whose state doesn't live in your app, use `trigger`:
+
+```jsx
+<MorpCon name="heart" trigger="click" onStateChange={(e) => console.log(e.to)} />
+```
+
+## Next.js and SSR
+
+The component renders static SVG on the server and on first render, then the live icon takes over in an effect. In the App Router, use it from a Client Component (`'use client'`).
+
+## Ref
+
+```jsx
+const icon = useRef(null);
+<MorpCon ref={icon} name="refresh" />;
+icon.current.setState('syncing');
+icon.current.next();
+```
+
 ## Props
 
-| Prop | Type | Default |
+| Prop | Default | Description |
 | --- | --- | --- |
-| `scene` | scene definition \| registered id | required |
-| `data` | object | field defaults |
-| `labels` | object | scene defaults |
-| `theme` | `'light' \| 'dark' \| 'auto'` | `'light'` |
-| `colors` | object | — |
-| `size` | number \| string | `'100%'` |
-| `autoplay` | boolean | `true` |
-| `loop` | boolean | `true` |
-| `speed` | number | `1` |
-| `reducedMotion` | `'static' \| 'ignore'` | `'static'` |
-| `title` | string | scene title (accessible name) |
-| `onReady`, `onPlay`, `onPause`, `onComplete`, `onLoop` | `(event) => void` | — |
-| `className`, `style`, `id` | | applied to the wrapper `div` |
+| `name` | — | Registered icon name |
+| `icon` | — | Icon object, instead of `name` |
+| `state` | first state | Current state |
+| `trigger` | `'none'` | `'click'` or `'hover'` |
+| `size` | `24` | Width and height in px |
+| `strokeWidth` | `2` | Stroke width on the 24px grid |
+| `color` | `currentColor` | Any CSS color |
+| `duration` | icon default | Transition length in ms |
+| `title` | — | Accessible name |
+| `reducedMotion` | `'instant'` | `'ignore'` to animate even with reduced motion |
+| `revert` | icon default | e.g. `{ done: 2000 }`: return to the first state after a trigger |
+| `onStateChange` | — | Called with `{ icon, from, to }` |
 
-Changing `scene` remounts the scene. Changing `data`, `labels` or `title` rebuilds the SVG in place. Props are compared by value, so inline objects are fine. Changing `theme`, `colors`, `size`, `loop`, `speed` or `reducedMotion` updates it without a rebuild.
-
-## Ref methods
-
-The `ref` exposes `play()`, `pause()`, `replay()`, `seek(ms)`, `showStatic()` and `state`.
-
-## Next.js
-
-The component only touches the DOM inside effects, so it can render in Server Components trees. Because it uses hooks, put it in a client component (`'use client'`).
-
-## Live check
-
-The preview below is rendered on this page by the `motivegrids/react` wrapper, as a React island.
+Other props (`className`, `style`, `data-*`) go to the wrapping `<span>`.

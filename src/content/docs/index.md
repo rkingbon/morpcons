@@ -1,64 +1,48 @@
 ---
-title: Overview & quick start
-description: What MotiveGrids is, what's in the package, and a scene on your page in two minutes.
-group: Start
+title: Overview
+description: Icons that morph between their states, and how to get them into your project.
+group: Begin
 order: 1
 ---
 
-MotiveGrids is a collection of **animated workflow scenes**: small, self-contained SVG stories (3–7 seconds) such as a pond's oxygen recovering, a lead reaching *Closed*, or a parcel arriving at its door. Each scene renders live in the browser from typed data, so the names, numbers and states on screen come from your app.
+MorpCons are icons that **animate between states** instead of swapping instantly. Menu turns into close, play into pause, copy into a check, and a sun into a moon. Each icon is one small SVG whose strokes move into their new positions, so state changes feel connected instead of abrupt.
 
-## What's in the package
+You set the state, the icon does the motion:
 
-| Entry point | What it gives you |
+```jsx
+<MorpCon name="copy" state={copied ? 'done' : 'idle'} />
+```
+
+> **Preview release (0.1).** The engine and the first 20 icons are done. The collection grows to 200 icons for v1.0, followed by the loaders and text effects packs. Everything in these docs works today.
+
+## Packages
+
+One package, `morpcons`, with an entry point for each way of using it. They all share the same engine and icons.
+
+| Import | Use it for |
 | --- | --- |
-| `motivegrids` | `createScene()`, `registerScene()`, and the `<motive-scene>` custom element (auto-registered in browsers) |
-| `motivegrids/scenes/<id>` | One scene definition, e.g. `motivegrids/scenes/pond-health` |
-| `motivegrids/scenes` | Every scene in your edition, as an array (`scenes`) and named exports |
-| `motivegrids/react` | `<MotiveScene>` React component (React 18+) |
-| `motivegrids/vue` | `<MotiveScene>` Vue component (Vue 3.3+) |
-| `motivegrids/anim` | The easing and timing helpers scenes are written with |
+| `morpcons/react` | React 18+ and Next.js. [React](/docs/react) |
+| `morpcons/vue` | Vue 3.3+ and Nuxt. [Vue](/docs/vue) |
+| `morpcons` | The `<morp-con>` web component, for plain HTML, Astro, Svelte or any framework. [Web component](/docs/web-component) |
+| `morpcons/core` | `createMorpCon()` and `toSVG()` without the web component. [JavaScript](/docs/javascript) |
+| `morpcons/icons/<name>` | One icon. Import only the icons you use. [Icon list](/docs/icons) |
 
-The core has **no runtime dependencies**. React and Vue are optional peer dependencies, needed only if you import their wrappers.
+No other runtime dependencies. React and Vue are optional peer dependencies.
 
-## Editions
+## Free and Pro icons
 
-- **Free edition**: the full runtime, both framework wrappers, docs and 3 complete scenes: *Pond Health*, *Appointment Booking* and *Order Journey*. They aren't watermarked or limited.
-- **Full collection**: all 12 scenes, plus examples and docs, as one ZIP. You get it after purchase via the Library's **I have a license key** dialog or your Polar customer portal.
+Some icons are free to use in any project, including commercial ones. The rest of the collection is a one-time purchase. Your license key then unlocks the Pro icons' install code and source downloads in the [Library](/library). See [License](/docs/license) for what each tier allows.
 
-## Quick start
+## What makes an icon a MorpCon
 
-1. Download the free edition from the [Library](/library) (or `/downloads/motivegrids-free-0.1.0.zip`) and unzip it.
-2. Install the tarball inside it:
-
-```bash
-npm install ./motivegrids-free-0.1.0/motivegrids-0.1.0.tgz
-```
-
-3. Register a scene and place it:
-
-```html
-<script type="module">
-  import { registerScene } from 'motivegrids';
-  import pondHealth from 'motivegrids/scenes/pond-health';
-
-  registerScene(pondHealth);
-</script>
-
-<motive-scene scene="pond-health" theme="auto"></motive-scene>
-```
-
-The scene fills its container's width and keeps its 3:2 aspect ratio. It plays when it scrolls into view, loops, and pauses while off-screen.
-
-4. Drive it with your data:
-
-```js
-const el = document.querySelector('motive-scene');
-el.data = { pond: 'North 2', oxygen: 7.1, threshold: 5 };
-```
+- **States, not frames.** Every icon has named states (`idle`, `done`, `loading`), and any state can animate to any other.
+- **Interruptible.** Change the state mid-animation and the icon turns around smoothly from where it is.
+- **Looping states.** Loading and syncing states keep moving until you leave them.
+- **Respectful.** With reduced motion turned on, icons change instantly and loops stand still.
+- **Renders on the server.** The first paint is a static SVG, so there is no blank space before JavaScript loads.
 
 ## Next steps
 
-- [Install the free package](/docs/install): with or without a bundler.
-- [Scene API](/docs/api): every option, method and event.
-- [Scene reference](/docs/scenes): the data fields of each scene.
-- [React](/docs/react) and [Vue](/docs/vue) wrappers.
+1. [Install](/docs/install) the package.
+2. Pick your framework: [React](/docs/react), [Vue](/docs/vue) or the [web component](/docs/web-component).
+3. Browse the [Library](/library) for icon names and their states.
