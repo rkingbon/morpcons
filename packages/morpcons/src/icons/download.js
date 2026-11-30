@@ -5,7 +5,7 @@ import { circle, line, poly } from '../shapes.js';
 export default registerMorpCon(defineMorpCon({
   name: 'download',
   title: 'Download',
-  category: 'actions',
+  category: 'pointers',
   tier: 'paid',
   tags: ['download', 'save', 'export', 'progress', 'loading', 'done'],
   states: ['idle', 'loading', 'done'],

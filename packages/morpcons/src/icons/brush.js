@@ -33,7 +33,7 @@ const TIP = [10.5, 17.75];
 export default registerMorpCon(defineMorpCon({
   name: 'brush',
   title: 'Brush',
-  category: 'editor',
+  category: 'creative',
   tier: 'paid',
   tags: ['brush', 'paint', 'paintbrush', 'draw', 'art', 'color', 'painting', 'stroke'],
   states: ['idle', 'painting'],

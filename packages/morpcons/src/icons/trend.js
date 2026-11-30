@@ -5,7 +5,7 @@ import { poly } from '../shapes.js';
 export default registerMorpCon(defineMorpCon({
   name: 'trend',
   title: 'Trend',
-  category: 'data',
+  category: 'data-visuals',
   tier: 'paid',
   tags: ['trend', 'trending', 'up', 'down', 'growth', 'decline', 'stocks', 'market'],
   states: ['up', 'down'],

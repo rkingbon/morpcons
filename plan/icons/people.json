@@ -1,0 +1,834 @@
+{
+  "category": "people",
+  "icons": [
+    {
+      "name": "user",
+      "title": "User",
+      "states": [
+        "idle",
+        "active"
+      ],
+      "motion": "the head nods down and up while the shoulder arc widens slightly",
+      "tags": [
+        "user",
+        "person",
+        "account",
+        "profile",
+        "member",
+        "avatar"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "user-remove",
+      "title": "Remove User",
+      "states": [
+        "idle",
+        "removed"
+      ],
+      "motion": "a minus slides in beside the person and the figure fades to an outline",
+      "tags": [
+        "remove user",
+        "delete member",
+        "kick",
+        "unfriend",
+        "user minus",
+        "leave"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "user-check",
+      "title": "Approve User",
+      "states": [
+        "idle",
+        "approved"
+      ],
+      "motion": "a check draws in beside the person as the shoulders lift",
+      "tags": [
+        "approve user",
+        "user check",
+        "accepted",
+        "confirmed",
+        "member",
+        "verified member"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "user-block",
+      "title": "Block User",
+      "states": [
+        "idle",
+        "blocked"
+      ],
+      "motion": "a slashed circle swings in over the person's shoulder",
+      "tags": [
+        "block",
+        "ban",
+        "blocked user",
+        "restrict",
+        "mute user",
+        "report"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "team",
+      "title": "Team",
+      "states": [
+        "idle",
+        "joined"
+      ],
+      "motion": "two side heads slide outward and a third head pops in at the center",
+      "tags": [
+        "team",
+        "group",
+        "users",
+        "members",
+        "people",
+        "staff"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "contact-book",
+      "title": "Contacts",
+      "states": [
+        "closed",
+        "open"
+      ],
+      "motion": "an address book with a person on the cover opens to reveal tabbed pages",
+      "tags": [
+        "contacts",
+        "address book",
+        "phonebook",
+        "directory",
+        "people",
+        "crm"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "user-role",
+      "title": "User Role",
+      "states": [
+        "member",
+        "admin",
+        "owner"
+      ],
+      "motion": "a small badge on the shoulder changes from a dot to a shield to a crown",
+      "tags": [
+        "role",
+        "admin",
+        "owner",
+        "permissions",
+        "member",
+        "access level"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "org-chart",
+      "title": "Org Chart",
+      "states": [
+        "collapsed",
+        "expanded"
+      ],
+      "motion": "a single box drops connector lines that sprout three child boxes",
+      "tags": [
+        "org chart",
+        "hierarchy",
+        "organization",
+        "structure",
+        "team tree",
+        "reporting"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "user-find",
+      "title": "Find User",
+      "states": [
+        "idle",
+        "searching"
+      ],
+      "motion": "a magnifier circles over a person and stops with a pulse",
+      "tags": [
+        "find user",
+        "search people",
+        "lookup",
+        "directory",
+        "member search",
+        "people search"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "meeting",
+      "title": "Meeting",
+      "states": [
+        "idle",
+        "in-meeting"
+      ],
+      "motion": "three heads around a table lean in and a small speech dot appears",
+      "tags": [
+        "meeting",
+        "team meeting",
+        "discussion",
+        "conference",
+        "huddle",
+        "collaboration"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "handshake",
+      "title": "Handshake",
+      "states": [
+        "apart",
+        "shaking"
+      ],
+      "motion": "two hands reach in from the sides, clasp and shake once up and down",
+      "tags": [
+        "handshake",
+        "deal",
+        "agreement",
+        "partnership",
+        "welcome",
+        "trust"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "high-five",
+      "title": "High Five",
+      "states": [
+        "apart",
+        "clap"
+      ],
+      "motion": "two raised palms swing together and a burst of lines flashes at the contact",
+      "tags": [
+        "high five",
+        "celebrate",
+        "teamwork",
+        "congrats",
+        "cheers",
+        "success"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "hug",
+      "title": "Hug",
+      "states": [
+        "apart",
+        "hugging"
+      ],
+      "motion": "two figures step together and their arms wrap around each other",
+      "tags": [
+        "hug",
+        "embrace",
+        "care",
+        "support",
+        "friendship",
+        "comfort"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "baby",
+      "title": "Baby",
+      "states": [
+        "calm",
+        "crying"
+      ],
+      "motion": "the baby face scrunches, mouth opens and tear drops fall",
+      "tags": [
+        "baby",
+        "infant",
+        "child",
+        "newborn",
+        "parenting",
+        "nursery"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "invite",
+      "title": "Invite",
+      "states": [
+        "idle",
+        "sent"
+      ],
+      "motion": "an envelope with a person on the flap slides out to the right",
+      "tags": [
+        "invite",
+        "invitation",
+        "join",
+        "add member",
+        "send invite",
+        "onboard"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "assign",
+      "title": "Assign",
+      "states": [
+        "unassigned",
+        "assigned"
+      ],
+      "motion": "an arrow travels from a task card into a person's outline, which fills",
+      "tags": [
+        "assign",
+        "assignee",
+        "delegate",
+        "owner",
+        "task",
+        "responsible"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "waiting-line",
+      "title": "Waiting Line",
+      "states": [
+        "waiting",
+        "next"
+      ],
+      "motion": "a line of three people shuffles forward and the first one steps out",
+      "tags": [
+        "queue",
+        "line",
+        "waiting",
+        "next",
+        "turn",
+        "order"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "crowd",
+      "title": "Crowd",
+      "states": [
+        "sparse",
+        "full"
+      ],
+      "motion": "two heads multiply into a dense row of overlapping heads",
+      "tags": [
+        "crowd",
+        "audience",
+        "people",
+        "attendance",
+        "many",
+        "event"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "presenter",
+      "title": "Presenter",
+      "states": [
+        "idle",
+        "presenting"
+      ],
+      "motion": "a person beside a board lifts an arm and a chart line draws on the board",
+      "tags": [
+        "presenter",
+        "presentation",
+        "speaker",
+        "teacher",
+        "webinar",
+        "talk"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "user-speaking",
+      "title": "Active Speaker",
+      "states": [
+        "idle",
+        "speaking"
+      ],
+      "motion": "sound arcs ripple out from the person's mouth side",
+      "tags": [
+        "speaking",
+        "active speaker",
+        "talking",
+        "voice",
+        "call",
+        "meeting"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "shift",
+      "title": "Shift",
+      "states": [
+        "off-duty",
+        "on-duty"
+      ],
+      "motion": "a small clock beside the person rotates and a badge flips from moon to sun",
+      "tags": [
+        "shift",
+        "on duty",
+        "roster",
+        "schedule",
+        "clock in",
+        "worker"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "vip",
+      "title": "VIP",
+      "states": [
+        "regular",
+        "vip"
+      ],
+      "motion": "a star rises above the person's head and sparkles once",
+      "tags": [
+        "vip",
+        "premium member",
+        "special",
+        "priority",
+        "guest",
+        "star user"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "support-agent",
+      "title": "Support Agent",
+      "states": [
+        "idle",
+        "talking"
+      ],
+      "motion": "a headset band arcs over the head and the mic boom swings to the mouth",
+      "tags": [
+        "support",
+        "agent",
+        "customer service",
+        "help desk",
+        "headset",
+        "call center"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "reassign",
+      "title": "Reassign",
+      "states": [
+        "a",
+        "b"
+      ],
+      "motion": "an arrow arcs between two avatars as a small card passes across",
+      "tags": [
+        "reassign",
+        "transfer",
+        "hand over",
+        "owner change",
+        "escalate",
+        "delegate"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "user-merge",
+      "title": "Merge Contacts",
+      "states": [
+        "two",
+        "merged"
+      ],
+      "motion": "two overlapping people slide into one figure with a merge arrow below",
+      "tags": [
+        "merge",
+        "duplicate",
+        "contacts",
+        "deduplicate",
+        "combine",
+        "crm"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "roster",
+      "title": "Roster",
+      "states": [
+        "idle",
+        "checked"
+      ],
+      "motion": "a list of small heads with lines gets checks ticked down the left",
+      "tags": [
+        "roster",
+        "team list",
+        "members",
+        "attendance list",
+        "squad",
+        "directory"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "user-note",
+      "title": "Contact Note",
+      "states": [
+        "idle",
+        "noted"
+      ],
+      "motion": "a small note card slides onto the person's shoulder and a line writes on it",
+      "tags": [
+        "contact note",
+        "crm",
+        "notes",
+        "customer",
+        "person",
+        "log"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "facepile",
+      "title": "Avatar Stack",
+      "states": [
+        "stacked",
+        "expanded"
+      ],
+      "motion": "three overlapping circle avatars fan out into a spaced row with a plus",
+      "tags": [
+        "avatar stack",
+        "facepile",
+        "members",
+        "participants",
+        "collaborators",
+        "viewers"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "visitor",
+      "title": "Visitor",
+      "states": [
+        "expected",
+        "arrived"
+      ],
+      "motion": "a person with a lanyard steps through a doorway outline",
+      "tags": [
+        "visitor",
+        "guest",
+        "reception",
+        "check in",
+        "front desk",
+        "arrival"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "social-graph",
+      "title": "Social Graph",
+      "states": [
+        "idle",
+        "linked"
+      ],
+      "motion": "three person nodes draw lines between each other into a triangle",
+      "tags": [
+        "connections",
+        "network",
+        "contacts",
+        "relationships",
+        "linked",
+        "graph"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "referral",
+      "title": "Referral",
+      "states": [
+        "idle",
+        "referred"
+      ],
+      "motion": "an arrow loops from one person to a new person who pops in with a plus",
+      "tags": [
+        "referral",
+        "refer a friend",
+        "invite",
+        "affiliate",
+        "recommend",
+        "growth"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "vacancy",
+      "title": "Vacancy",
+      "states": [
+        "open",
+        "filled"
+      ],
+      "motion": "a dashed person outline with a plus solidifies into a full figure",
+      "tags": [
+        "vacancy",
+        "hiring",
+        "open role",
+        "job",
+        "recruit",
+        "position"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "user-tag",
+      "title": "Tag Person",
+      "states": [
+        "untagged",
+        "tagged"
+      ],
+      "motion": "a small tag label pops out from the person's shoulder with a pointer",
+      "tags": [
+        "tag person",
+        "mention",
+        "photo tag",
+        "label",
+        "identify",
+        "people tag"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "family",
+      "title": "Family",
+      "states": [
+        "couple",
+        "family"
+      ],
+      "motion": "two adult figures step apart and a small child figure pops up between them",
+      "tags": [
+        "family",
+        "parents",
+        "household",
+        "kids",
+        "relatives",
+        "home"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "contacts-import",
+      "title": "Import Contacts",
+      "states": [
+        "idle",
+        "imported"
+      ],
+      "motion": "an arrow drops into a contact card and person rows stack up",
+      "tags": [
+        "import contacts",
+        "sync contacts",
+        "upload",
+        "csv",
+        "address book",
+        "crm"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "breakout-rooms",
+      "title": "Breakout Rooms",
+      "states": [
+        "together",
+        "split"
+      ],
+      "motion": "a cluster of four heads separates into two pairs inside their own boxes",
+      "tags": [
+        "breakout rooms",
+        "split groups",
+        "workshop",
+        "meeting",
+        "rooms",
+        "teams"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "volunteer",
+      "title": "Volunteer",
+      "states": [
+        "idle",
+        "helping"
+      ],
+      "motion": "a raised hand rises above a person with a small heart in the palm",
+      "tags": [
+        "volunteer",
+        "help",
+        "charity",
+        "give back",
+        "nonprofit",
+        "community"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "person",
+      "title": "Person",
+      "states": [
+        "standing",
+        "walking"
+      ],
+      "motion": "a full-body stick figure swings its legs and arms into a stride",
+      "tags": [
+        "person",
+        "human",
+        "figure",
+        "pedestrian",
+        "body",
+        "walk"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "user-suspend",
+      "title": "Suspend User",
+      "states": [
+        "active",
+        "suspended"
+      ],
+      "motion": "a pause badge drops onto the person as the figure greys to dashed",
+      "tags": [
+        "suspend",
+        "deactivate",
+        "pause account",
+        "disable user",
+        "ban temporary",
+        "inactive"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "segment",
+      "title": "Segment",
+      "states": [
+        "all",
+        "segmented"
+      ],
+      "motion": "a crowd of dots is split by a funnel into a small highlighted group",
+      "tags": [
+        "segment",
+        "audience",
+        "cohort",
+        "targeting",
+        "filter users",
+        "marketing"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "contact-share",
+      "title": "Share Contact",
+      "states": [
+        "idle",
+        "shared"
+      ],
+      "motion": "a contact card slides out with a share arrow curving off its corner",
+      "tags": [
+        "share contact",
+        "vcard",
+        "business card",
+        "send contact",
+        "card",
+        "details"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "on-call",
+      "title": "On Call",
+      "states": [
+        "off",
+        "on-call"
+      ],
+      "motion": "a pager clipped to the person buzzes with small lines",
+      "tags": [
+        "on call",
+        "pager duty",
+        "standby",
+        "rotation",
+        "incident",
+        "duty"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "pair",
+      "title": "Pair",
+      "states": [
+        "solo",
+        "paired"
+      ],
+      "motion": "a second person slides in beside the first and a link line joins them",
+      "tags": [
+        "pair",
+        "buddy",
+        "partner",
+        "pairing",
+        "mentor",
+        "duo"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "user-access",
+      "title": "User Access",
+      "states": [
+        "none",
+        "granted"
+      ],
+      "motion": "a key slides into the person's shoulder badge and turns",
+      "tags": [
+        "user access",
+        "grant access",
+        "permissions",
+        "key",
+        "authorize",
+        "rights"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "user-mute",
+      "title": "Mute Participant",
+      "states": [
+        "idle",
+        "muted"
+      ],
+      "motion": "a mic beside the person gets a slash drawn through it",
+      "tags": [
+        "mute participant",
+        "mute user",
+        "silence",
+        "moderator",
+        "call",
+        "meeting"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "spotlight",
+      "title": "Spotlight",
+      "states": [
+        "off",
+        "on"
+      ],
+      "motion": "a cone of light beams down from above onto the person",
+      "tags": [
+        "spotlight",
+        "feature",
+        "pin speaker",
+        "highlight",
+        "focus",
+        "stage"
+      ],
+      "tier": "paid"
+    }
+  ]
+}

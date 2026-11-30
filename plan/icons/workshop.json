@@ -1,0 +1,749 @@
+{
+  "category": "workshop",
+  "icons": [
+    {
+      "name": "wrench",
+      "title": "Wrench",
+      "states": [
+        "idle",
+        "turning"
+      ],
+      "motion": "the wrench rotates around the nut with motion arcs",
+      "tags": [
+        "wrench",
+        "spanner",
+        "fix",
+        "repair",
+        "tool"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "hammer",
+      "title": "Hammer",
+      "states": [
+        "idle",
+        "striking"
+      ],
+      "motion": "the hammer swings down and impact lines burst",
+      "tags": [
+        "hammer",
+        "nail",
+        "build",
+        "tool"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "screwdriver",
+      "title": "Screwdriver",
+      "states": [
+        "idle",
+        "turning"
+      ],
+      "motion": "the shaft twists and the screw sinks",
+      "tags": [
+        "screwdriver",
+        "screw",
+        "fix",
+        "tool"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "toolbox",
+      "title": "Toolbox",
+      "states": [
+        "closed",
+        "open"
+      ],
+      "motion": "the lid lifts and tools peek out",
+      "tags": [
+        "toolbox",
+        "tools",
+        "kit",
+        "repair"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "ruler",
+      "title": "Ruler",
+      "states": [
+        "idle",
+        "measuring"
+      ],
+      "motion": "the tick marks run along its edge",
+      "tags": [
+        "ruler",
+        "measure",
+        "length",
+        "scale"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "tape-measure",
+      "title": "Tape Measure",
+      "states": [
+        "retracted",
+        "extended"
+      ],
+      "motion": "the tape pulls out from the case",
+      "tags": [
+        "tape",
+        "measure",
+        "length",
+        "measure"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "magnet",
+      "title": "Magnet",
+      "states": [
+        "off",
+        "attracting"
+      ],
+      "motion": "field arcs draw and particles snap to the poles",
+      "tags": [
+        "magnet",
+        "attract",
+        "magnetic",
+        "pull"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "drill",
+      "title": "Drill",
+      "states": [
+        "idle",
+        "drilling"
+      ],
+      "motion": "the bit spins with motion lines",
+      "tags": [
+        "drill",
+        "power",
+        "tool",
+        "bore"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "saw",
+      "title": "Saw",
+      "states": [
+        "idle",
+        "sawing"
+      ],
+      "motion": "the blade moves back and forth with dust",
+      "tags": [
+        "saw",
+        "cut",
+        "wood",
+        "blade"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "pliers",
+      "title": "Pliers",
+      "states": [
+        "open",
+        "closed"
+      ],
+      "motion": "the jaws close",
+      "tags": [
+        "pliers",
+        "grip",
+        "pinch",
+        "tool"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "spirit-level",
+      "title": "Spirit Level",
+      "states": [
+        "tilted",
+        "level"
+      ],
+      "motion": "the bubble slides to the center",
+      "tags": [
+        "level",
+        "bubble",
+        "straight",
+        "align"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "nut-bolt",
+      "title": "Nut and Bolt",
+      "states": [
+        "loose",
+        "tight"
+      ],
+      "motion": "the nut spins down the thread",
+      "tags": [
+        "nut",
+        "bolt",
+        "fasten",
+        "hardware"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "axe",
+      "title": "Axe",
+      "states": [
+        "idle",
+        "chop"
+      ],
+      "motion": "the axe swings and a wedge cuts",
+      "tags": [
+        "axe",
+        "chop",
+        "wood",
+        "split"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "shovel",
+      "title": "Shovel",
+      "states": [
+        "idle",
+        "digging"
+      ],
+      "motion": "the shovel pushes and lifts soil",
+      "tags": [
+        "shovel",
+        "dig",
+        "spade",
+        "garden"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "ladder",
+      "title": "Ladder",
+      "states": [
+        "folded",
+        "open"
+      ],
+      "motion": "the legs spread into an A shape",
+      "tags": [
+        "ladder",
+        "climb",
+        "step",
+        "reach"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "hard-hat",
+      "title": "Hard Hat",
+      "states": [
+        "idle",
+        "safety"
+      ],
+      "motion": "a lamp on the helmet glows",
+      "tags": [
+        "hard",
+        "hat",
+        "helmet",
+        "safety",
+        "construction"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "clamp",
+      "title": "Clamp",
+      "states": [
+        "open",
+        "clamped"
+      ],
+      "motion": "the screw tightens and the jaws close",
+      "tags": [
+        "clamp",
+        "vise",
+        "grip",
+        "hold"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "chisel",
+      "title": "Chisel",
+      "states": [
+        "idle",
+        "carving"
+      ],
+      "motion": "the chisel taps and chips fly",
+      "tags": [
+        "chisel",
+        "carve",
+        "wood",
+        "craft"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "soldering-iron",
+      "title": "Soldering Iron",
+      "states": [
+        "cold",
+        "hot"
+      ],
+      "motion": "the tip glows and smoke rises",
+      "tags": [
+        "solder",
+        "soldering",
+        "electronics",
+        "iron"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "multimeter",
+      "title": "Multimeter",
+      "states": [
+        "off",
+        "reading"
+      ],
+      "motion": "the needle swings and digits flicker",
+      "tags": [
+        "multimeter",
+        "voltage",
+        "test",
+        "electric"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "gears",
+      "title": "Gears",
+      "states": [
+        "idle",
+        "meshing"
+      ],
+      "motion": "two cogs turn in opposite directions",
+      "tags": [
+        "gears",
+        "cogs",
+        "mechanism",
+        "engineering"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "repair",
+      "title": "Repair",
+      "states": [
+        "broken",
+        "fixed"
+      ],
+      "motion": "a wrench and screwdriver cross and the crack closes",
+      "tags": [
+        "repair",
+        "fix",
+        "maintenance",
+        "service"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "duct-tape",
+      "title": "Duct Tape",
+      "states": [
+        "rolled",
+        "torn"
+      ],
+      "motion": "a strip pulls off and tears",
+      "tags": [
+        "duct",
+        "tape",
+        "roll",
+        "fix",
+        "patch"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "sandpaper",
+      "title": "Sandpaper",
+      "states": [
+        "idle",
+        "sanding"
+      ],
+      "motion": "the sanding block slides back and forth and dust dots fall",
+      "tags": [
+        "sandpaper",
+        "sand",
+        "smooth",
+        "finish",
+        "wood"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "caliper",
+      "title": "Caliper",
+      "states": [
+        "closed",
+        "measuring"
+      ],
+      "motion": "the jaw slides open",
+      "tags": [
+        "caliper",
+        "measure",
+        "precision",
+        "engineering"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "staple-gun",
+      "title": "Staple Gun",
+      "states": [
+        "idle",
+        "fired"
+      ],
+      "motion": "the handle squeezes and a staple shoots out with a click line",
+      "tags": [
+        "staple",
+        "gun",
+        "fasten",
+        "upholstery",
+        "tool"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "plumb-bob",
+      "title": "Plumb Bob",
+      "states": [
+        "swinging",
+        "still"
+      ],
+      "motion": "the weight swings and settles",
+      "tags": [
+        "plumb",
+        "bob",
+        "vertical",
+        "line"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "pipe",
+      "title": "Pipe",
+      "states": [
+        "dry",
+        "flowing"
+      ],
+      "motion": "water drops run through the elbow",
+      "tags": [
+        "pipe",
+        "plumbing",
+        "water",
+        "flow"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "valve",
+      "title": "Valve",
+      "states": [
+        "closed",
+        "open"
+      ],
+      "motion": "the wheel turns and flow lines pass",
+      "tags": [
+        "valve",
+        "tap",
+        "flow",
+        "wheel"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "pressure-gauge",
+      "title": "Pressure Gauge",
+      "states": [
+        "low",
+        "high"
+      ],
+      "motion": "the needle swings to the red",
+      "tags": [
+        "pressure",
+        "gauge",
+        "psi",
+        "meter"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "fuse",
+      "title": "Fuse",
+      "states": [
+        "ok",
+        "blown"
+      ],
+      "motion": "the wire breaks with a spark",
+      "tags": [
+        "fuse",
+        "electric",
+        "circuit",
+        "blown"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "circuit-breaker",
+      "title": "Circuit Breaker",
+      "states": [
+        "off",
+        "on"
+      ],
+      "motion": "the lever flips up",
+      "tags": [
+        "breaker",
+        "switch",
+        "electric",
+        "panel"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "stud-finder",
+      "title": "Stud Finder",
+      "states": [
+        "idle",
+        "found"
+      ],
+      "motion": "the device slides along the wall and beep arcs pop over the stud",
+      "tags": [
+        "stud",
+        "finder",
+        "wall",
+        "detect",
+        "beam"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "traffic-cone",
+      "title": "Traffic Cone",
+      "states": [
+        "idle",
+        "blinking"
+      ],
+      "motion": "the lamp on top blinks",
+      "tags": [
+        "cone",
+        "traffic",
+        "roadworks",
+        "construction"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "box-cutter",
+      "title": "Box Cutter",
+      "states": [
+        "retracted",
+        "extended"
+      ],
+      "motion": "the blade slides out",
+      "tags": [
+        "box",
+        "cutter",
+        "knife",
+        "utility",
+        "blade"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "multitool",
+      "title": "Multitool",
+      "states": [
+        "closed",
+        "open"
+      ],
+      "motion": "the blades fan out",
+      "tags": [
+        "multitool",
+        "swiss",
+        "army",
+        "knife"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "blowtorch",
+      "title": "Blowtorch",
+      "states": [
+        "off",
+        "on"
+      ],
+      "motion": "the flame jets out",
+      "tags": [
+        "blowtorch",
+        "torch",
+        "flame",
+        "weld"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "oil-can",
+      "title": "Oil Can",
+      "states": [
+        "idle",
+        "oiling"
+      ],
+      "motion": "a drop falls from the spout",
+      "tags": [
+        "oil",
+        "can",
+        "lubricate",
+        "grease"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "welding-mask",
+      "title": "Welding Mask",
+      "states": [
+        "up",
+        "down"
+      ],
+      "motion": "the visor flips down over the face and sparks fly below",
+      "tags": [
+        "welding",
+        "mask",
+        "helmet",
+        "safety",
+        "weld"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "robot-arm",
+      "title": "Robot Arm",
+      "states": [
+        "idle",
+        "gripping"
+      ],
+      "motion": "the arm bends and the gripper closes",
+      "tags": [
+        "robot",
+        "arm",
+        "industrial",
+        "automation"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "3d-printer",
+      "title": "3D Printer",
+      "states": [
+        "idle",
+        "printing"
+      ],
+      "motion": "the nozzle moves and layers stack",
+      "tags": [
+        "3d",
+        "printer",
+        "print",
+        "maker"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "trowel",
+      "title": "Trowel",
+      "states": [
+        "idle",
+        "spreading"
+      ],
+      "motion": "the trowel sweeps and leaves a layer",
+      "tags": [
+        "trowel",
+        "plaster",
+        "masonry",
+        "mortar"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "chainsaw",
+      "title": "Chainsaw",
+      "states": [
+        "idle",
+        "running"
+      ],
+      "motion": "the chain teeth run around the bar",
+      "tags": [
+        "chainsaw",
+        "cut",
+        "tree",
+        "saw"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "crowbar",
+      "title": "Crowbar",
+      "states": [
+        "idle",
+        "prying"
+      ],
+      "motion": "the bar levers up on its pivot",
+      "tags": [
+        "crowbar",
+        "pry",
+        "lever",
+        "bar"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "jack",
+      "title": "Jack",
+      "states": [
+        "lowered",
+        "raised"
+      ],
+      "motion": "the scissor arms extend upward",
+      "tags": [
+        "jack",
+        "lift",
+        "car",
+        "raise"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "pickaxe",
+      "title": "Pickaxe",
+      "states": [
+        "idle",
+        "swinging"
+      ],
+      "motion": "the pick swings down with sparks",
+      "tags": [
+        "pickaxe",
+        "mine",
+        "dig",
+        "rock"
+      ],
+      "tier": "paid"
+    }
+  ]
+}

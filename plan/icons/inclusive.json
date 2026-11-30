@@ -1,0 +1,834 @@
+{
+  "category": "inclusive",
+  "icons": [
+    {
+      "name": "accessibility",
+      "title": "Accessibility",
+      "states": [
+        "off",
+        "on"
+      ],
+      "motion": "the universal-access figure in a circle spreads its arms wide and the ring draws closed around it",
+      "tags": [
+        "accessibility",
+        "a11y",
+        "universal access",
+        "disability",
+        "inclusive",
+        "settings"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "wheelchair",
+      "title": "Wheelchair",
+      "states": [
+        "idle",
+        "moving"
+      ],
+      "motion": "the large wheel rotates a quarter turn and the seated figure leans forward as it rolls",
+      "tags": [
+        "wheelchair",
+        "mobility",
+        "accessible",
+        "disability",
+        "access",
+        "ramp"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "sign-language",
+      "title": "Sign Language",
+      "states": [
+        "idle",
+        "signing"
+      ],
+      "motion": "two hands rise and swap shapes, fingers flexing between an open palm and a pinch",
+      "tags": [
+        "sign language",
+        "asl",
+        "deaf",
+        "hands",
+        "interpreter",
+        "gesture"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "hearing-aid",
+      "title": "Hearing Aid",
+      "states": [
+        "off",
+        "on"
+      ],
+      "motion": "the curved aid behind the ear lights up and two small sound arcs pulse out from it",
+      "tags": [
+        "hearing aid",
+        "hearing",
+        "deaf",
+        "ear",
+        "audio",
+        "assistive"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "ear",
+      "title": "Hearing",
+      "states": [
+        "hearing",
+        "muted"
+      ],
+      "motion": "a slash draws across the ear outline while the sound arcs beside it fade out",
+      "tags": [
+        "ear",
+        "hearing",
+        "deaf",
+        "listen",
+        "audio",
+        "sound off"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "braille",
+      "title": "Braille",
+      "states": [
+        "idle",
+        "reading"
+      ],
+      "motion": "the six-dot cell raises its dots one by one as a fingertip slides across",
+      "tags": [
+        "braille",
+        "blind",
+        "tactile",
+        "reading",
+        "dots",
+        "low vision"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "screen-reader",
+      "title": "Screen Reader",
+      "states": [
+        "off",
+        "reading"
+      ],
+      "motion": "a monitor's text lines get underlined in turn while sound waves ripple from the corner",
+      "tags": [
+        "screen reader",
+        "voiceover",
+        "narrator",
+        "blind",
+        "assistive",
+        "talkback"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "audio-description",
+      "title": "Audio Description",
+      "states": [
+        "off",
+        "on"
+      ],
+      "motion": "the AD box outline draws in and three sound arcs fan out from its right edge",
+      "tags": [
+        "audio description",
+        "ad",
+        "blind",
+        "narration",
+        "video",
+        "described"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "cane",
+      "title": "White Cane",
+      "states": [
+        "idle",
+        "tapping"
+      ],
+      "motion": "the long cane sweeps from side to side and its tip taps with a small ripple",
+      "tags": [
+        "cane",
+        "white cane",
+        "blind",
+        "low vision",
+        "mobility",
+        "walking"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "guide-dog",
+      "title": "Guide Dog",
+      "states": [
+        "idle",
+        "walking"
+      ],
+      "motion": "the dog's legs step forward and the rigid harness handle tilts as it leads",
+      "tags": [
+        "guide dog",
+        "service animal",
+        "blind",
+        "assistance dog",
+        "harness",
+        "mobility"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "font-readable",
+      "title": "Readable Font",
+      "states": [
+        "default",
+        "readable"
+      ],
+      "motion": "the serif letter loses its serifs and its counters widen into a heavier, open shape",
+      "tags": [
+        "dyslexia",
+        "readable font",
+        "font",
+        "legibility",
+        "reading",
+        "typeface"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "motion-reduce",
+      "title": "Reduce Motion",
+      "states": [
+        "full",
+        "reduced"
+      ],
+      "motion": "three speed lines behind a circle shorten to dots and the circle settles still",
+      "tags": [
+        "reduce motion",
+        "animation",
+        "vestibular",
+        "motion sensitivity",
+        "settings",
+        "calm"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "colorblind-mode",
+      "title": "Colorblind Mode",
+      "states": [
+        "off",
+        "on"
+      ],
+      "motion": "a split circle's two halves swap to distinct hatching patterns as an eye blinks above",
+      "tags": [
+        "colorblind",
+        "color vision",
+        "deuteranopia",
+        "filters",
+        "palette",
+        "vision"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "focus-ring",
+      "title": "Focus Ring",
+      "states": [
+        "hidden",
+        "visible"
+      ],
+      "motion": "a dashed outline draws around the button shape and pulses once",
+      "tags": [
+        "focus",
+        "keyboard",
+        "focus ring",
+        "outline",
+        "navigation",
+        "tab"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "tab-order",
+      "title": "Tab Order",
+      "states": [
+        "idle",
+        "stepping"
+      ],
+      "motion": "a highlight box hops across three fields in order with a small arrow trail",
+      "tags": [
+        "tab order",
+        "keyboard navigation",
+        "tab key",
+        "sequence",
+        "forms",
+        "focus"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "switch-access",
+      "title": "Switch Access",
+      "states": [
+        "idle",
+        "pressed"
+      ],
+      "motion": "the big round switch button presses down and a ring scans outward",
+      "tags": [
+        "switch access",
+        "switch control",
+        "motor",
+        "button",
+        "assistive",
+        "input"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "eye-tracking",
+      "title": "Eye Tracking",
+      "states": [
+        "idle",
+        "tracking"
+      ],
+      "motion": "the pupil slides to the corner and a crosshair dot follows its gaze",
+      "tags": [
+        "eye tracking",
+        "gaze",
+        "eye control",
+        "assistive",
+        "input",
+        "vision"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "audio-mono",
+      "title": "Mono Audio",
+      "states": [
+        "stereo",
+        "mono"
+      ],
+      "motion": "two speaker cones slide together and merge into one centered cone",
+      "tags": [
+        "mono audio",
+        "stereo",
+        "hearing",
+        "sound",
+        "channels",
+        "audio settings"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "quiet-space",
+      "title": "Quiet Space",
+      "states": [
+        "busy",
+        "quiet"
+      ],
+      "motion": "the jagged noise lines around a head soften into flat lines and a small moon appears",
+      "tags": [
+        "quiet room",
+        "sensory",
+        "calm",
+        "autism",
+        "noise",
+        "low stimulation"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "flash-alert",
+      "title": "Flash Alert",
+      "states": [
+        "off",
+        "flashing"
+      ],
+      "motion": "a phone's corner LED bursts with radiating rays on and off",
+      "tags": [
+        "flash alert",
+        "led",
+        "deaf",
+        "notification light",
+        "visual alert",
+        "flash"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "color-overlay",
+      "title": "Color Overlay",
+      "states": [
+        "off",
+        "on"
+      ],
+      "motion": "a tinted sheet slides down over a page of text lines and settles",
+      "tags": [
+        "color overlay",
+        "reading overlay",
+        "dyslexia",
+        "tint",
+        "irlen",
+        "reading aid"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "accessible-toilet",
+      "title": "Accessible Toilet",
+      "states": [
+        "vacant",
+        "occupied"
+      ],
+      "motion": "the sign on a door with a wheelchair figure flips from a green dot to a slashed dot",
+      "tags": [
+        "accessible toilet",
+        "restroom",
+        "wc",
+        "wheelchair",
+        "disabled toilet",
+        "facilities"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "reader-mode",
+      "title": "Reader Mode",
+      "states": [
+        "off",
+        "on"
+      ],
+      "motion": "the cluttered page's side blocks slide away leaving clean centered lines",
+      "tags": [
+        "reader mode",
+        "reader view",
+        "simplify",
+        "reading",
+        "clean",
+        "focus"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "line-spacing",
+      "title": "Line Spacing",
+      "states": [
+        "tight",
+        "loose"
+      ],
+      "motion": "three text lines spread apart vertically as arrows grow above and below",
+      "tags": [
+        "line spacing",
+        "line height",
+        "text spacing",
+        "readability",
+        "leading",
+        "typography"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "ramp",
+      "title": "Ramp",
+      "states": [
+        "idle",
+        "accessible"
+      ],
+      "motion": "a slope draws in beside the steps and a small wheelchair glyph rolls up it",
+      "tags": [
+        "ramp",
+        "accessible entrance",
+        "wheelchair",
+        "step free",
+        "access",
+        "building"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "prosthetic",
+      "title": "Prosthetic Limb",
+      "states": [
+        "idle",
+        "moving"
+      ],
+      "motion": "the blade leg flexes and springs back as the knee joint bends",
+      "tags": [
+        "prosthetic",
+        "amputee",
+        "limb",
+        "mobility",
+        "disability",
+        "leg"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "crutches",
+      "title": "Crutches",
+      "states": [
+        "idle",
+        "walking"
+      ],
+      "motion": "the pair of crutches swing forward together and plant down",
+      "tags": [
+        "crutches",
+        "injury",
+        "mobility",
+        "walking aid",
+        "recovery",
+        "disability"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "walker-frame",
+      "title": "Walking Frame",
+      "states": [
+        "idle",
+        "stepping"
+      ],
+      "motion": "the frame lifts and sets down a step ahead, its front wheels turning",
+      "tags": [
+        "walker",
+        "walking frame",
+        "elderly",
+        "mobility",
+        "zimmer",
+        "aid"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "low-vision",
+      "title": "Low Vision",
+      "states": [
+        "blurred",
+        "sharp"
+      ],
+      "motion": "the blurry doubled eye outline snaps into a single crisp eye",
+      "tags": [
+        "low vision",
+        "vision",
+        "blur",
+        "sight",
+        "visual impairment",
+        "sharpen"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "easy-read",
+      "title": "Easy Read",
+      "states": [
+        "standard",
+        "easy"
+      ],
+      "motion": "dense text lines shrink to two short lines next to a simple picture box",
+      "tags": [
+        "easy read",
+        "plain language",
+        "simple",
+        "cognitive",
+        "clarity",
+        "summary"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "tty",
+      "title": "TTY",
+      "states": [
+        "idle",
+        "typing"
+      ],
+      "motion": "the keyboard under the handset blinks keys and text dots stream out",
+      "tags": [
+        "tty",
+        "text telephone",
+        "deaf",
+        "relay",
+        "phone",
+        "typing"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "hearing-loop",
+      "title": "Hearing Loop",
+      "states": [
+        "off",
+        "active"
+      ],
+      "motion": "a loop circle wraps around an ear and a T inside lights with pulsing rings",
+      "tags": [
+        "hearing loop",
+        "t-coil",
+        "induction loop",
+        "ear",
+        "hearing",
+        "venue"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "alt-text",
+      "title": "Alt Text",
+      "states": [
+        "missing",
+        "added"
+      ],
+      "motion": "an image frame gets an ALT tag sliding in from below with a check",
+      "tags": [
+        "alt text",
+        "image description",
+        "screen reader",
+        "accessibility",
+        "image",
+        "caption"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "skip-link",
+      "title": "Skip Link",
+      "states": [
+        "hidden",
+        "focused"
+      ],
+      "motion": "a small button slides down from the top and an arrow jumps past the header lines",
+      "tags": [
+        "skip link",
+        "skip to content",
+        "keyboard",
+        "navigation",
+        "bypass",
+        "web"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "dwell-click",
+      "title": "Dwell Click",
+      "states": [
+        "idle",
+        "dwell"
+      ],
+      "motion": "a ring around the pointer fills clockwise and fires a click burst",
+      "tags": [
+        "dwell click",
+        "hover click",
+        "motor",
+        "assistive",
+        "pointer",
+        "timer"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "sticky-keys",
+      "title": "Sticky Keys",
+      "states": [
+        "off",
+        "on"
+      ],
+      "motion": "a modifier key presses and stays down while a second key taps",
+      "tags": [
+        "sticky keys",
+        "modifier",
+        "keyboard",
+        "shift",
+        "motor",
+        "settings"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "invert-colors",
+      "title": "Invert Colors",
+      "states": [
+        "normal",
+        "inverted"
+      ],
+      "motion": "a half-filled square flips its filled and empty halves with a sweep",
+      "tags": [
+        "invert colors",
+        "negative",
+        "display",
+        "contrast",
+        "vision",
+        "filter"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "grayscale",
+      "title": "Grayscale",
+      "states": [
+        "color",
+        "gray"
+      ],
+      "motion": "a striped circle's bands fade into evenly hatched gray",
+      "tags": [
+        "grayscale",
+        "monochrome",
+        "display",
+        "color filter",
+        "focus",
+        "digital wellbeing"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "dictation",
+      "title": "Dictation",
+      "states": [
+        "idle",
+        "listening"
+      ],
+      "motion": "a small mic pulses and text lines grow out to its right",
+      "tags": [
+        "dictation",
+        "speech to text",
+        "voice typing",
+        "mic",
+        "input",
+        "transcribe"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "touch-target",
+      "title": "Touch Target",
+      "states": [
+        "small",
+        "large"
+      ],
+      "motion": "a fingertip's dashed tap area expands from a small square to a wide one",
+      "tags": [
+        "touch target",
+        "tap area",
+        "motor",
+        "mobile",
+        "button size",
+        "hit area"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "time-extend",
+      "title": "Extend Time",
+      "states": [
+        "default",
+        "extended"
+      ],
+      "motion": "a clock gains a plus and its sweep arc lengthens past the hour",
+      "tags": [
+        "extend time",
+        "timeout",
+        "time limit",
+        "more time",
+        "session",
+        "wcag"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "aac-board",
+      "title": "AAC Board",
+      "states": [
+        "idle",
+        "selected"
+      ],
+      "motion": "one tile in a 2x2 picture grid highlights and lifts as a speech arc appears",
+      "tags": [
+        "aac",
+        "communication board",
+        "nonverbal",
+        "symbols",
+        "autism",
+        "assistive"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "audio-balance",
+      "title": "Audio Balance",
+      "states": [
+        "left",
+        "center",
+        "right"
+      ],
+      "motion": "the knob on an L-R slider glides between left, middle and right",
+      "tags": [
+        "balance",
+        "audio balance",
+        "left right",
+        "hearing",
+        "stereo",
+        "settings"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "sound-recognition",
+      "title": "Sound Recognition",
+      "states": [
+        "listening",
+        "detected"
+      ],
+      "motion": "an ear's sound waves turn into a bell that shakes once",
+      "tags": [
+        "sound recognition",
+        "alerts",
+        "deaf",
+        "doorbell",
+        "detect",
+        "hearing"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "mobility-scooter",
+      "title": "Mobility Scooter",
+      "states": [
+        "idle",
+        "moving"
+      ],
+      "motion": "the scooter's wheels turn and the tiller tilts forward",
+      "tags": [
+        "mobility scooter",
+        "scooter",
+        "elderly",
+        "mobility",
+        "disability",
+        "ride"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "screen-magnifier",
+      "title": "Screen Magnifier",
+      "states": [
+        "off",
+        "on"
+      ],
+      "motion": "a lens slides over a monitor and the text under it grows larger",
+      "tags": [
+        "magnifier",
+        "screen zoom",
+        "low vision",
+        "enlarge",
+        "magnify",
+        "display"
+      ],
+      "tier": "paid"
+    }
+  ]
+}

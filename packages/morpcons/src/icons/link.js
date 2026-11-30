@@ -9,7 +9,7 @@ const d = 1.6; // how far each half travels when unlinked (screen px along the d
 export default registerMorpCon(defineMorpCon({
   name: 'link',
   title: 'Link',
-  category: 'actions',
+  category: 'text',
   tier: 'free',
   tags: ['link', 'chain', 'url', 'hyperlink', 'unlink', 'connect', 'linked', 'unlinked'],
   states: ['linked', 'unlinked'],

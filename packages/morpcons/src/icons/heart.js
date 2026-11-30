@@ -19,7 +19,7 @@ for (let i = 0; i < 6; i++) {
 export default registerMorpCon(defineMorpCon({
   name: 'heart',
   title: 'Like',
-  category: 'toggles',
+  category: 'community',
   tier: 'free',
   tags: ['heart', 'like', 'love', 'favorite', 'wishlist', 'save'],
   states: ['idle', 'liked'],

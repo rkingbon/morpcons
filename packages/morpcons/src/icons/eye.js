@@ -8,7 +8,7 @@ const slash = line(3.5, 3.5, 20.5, 20.5);
 export default registerMorpCon(defineMorpCon({
   name: 'eye',
   title: 'Show / Hide',
-  category: 'toggles',
+  category: 'privacy',
   tier: 'free',
   tags: ['eye', 'visible', 'hidden', 'password', 'show', 'hide', 'visibility'],
   states: ['visible', 'hidden'],

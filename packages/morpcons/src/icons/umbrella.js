@@ -21,7 +21,7 @@ const handle = (y0) => `M 12 ${y0} L 12 19.5 A 2 2 0 0 0 16 19.5`;
 export default registerMorpCon(defineMorpCon({
   name: 'umbrella',
   title: 'Umbrella',
-  category: 'weather',
+  category: 'sky',
   tier: 'paid',
   tags: ['umbrella', 'rain', 'weather', 'protection', 'insurance', 'cover', 'open', 'closed'],
   states: ['closed', 'open'],

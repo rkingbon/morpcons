@@ -5,7 +5,7 @@ import { line, poly } from '../shapes.js';
 export default registerMorpCon(defineMorpCon({
   name: 'edit',
   title: 'Edit',
-  category: 'actions',
+  category: 'text',
   tier: 'free',
   tags: ['edit', 'pencil', 'write', 'rename', 'compose', 'modify', 'done', 'check'],
   states: ['idle', 'done'],

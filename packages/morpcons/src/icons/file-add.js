@@ -5,7 +5,7 @@ import { line } from '../shapes.js';
 export default registerMorpCon(defineMorpCon({
   name: 'file-add',
   title: 'New File',
-  category: 'files',
+  category: 'documents',
   tier: 'free',
   tags: ['file', 'add', 'new file', 'document', 'create', 'page', 'added', 'plus'],
   states: ['idle', 'added'],

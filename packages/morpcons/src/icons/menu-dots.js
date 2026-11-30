@@ -8,7 +8,7 @@ const bar = rect(3.5, 12, 17, 0, 0);
 export default registerMorpCon(defineMorpCon({
   name: 'menu-dots',
   title: 'More',
-  category: 'navigation',
+  category: 'layout',
   tier: 'paid',
   tags: ['more', 'ellipsis', 'dots', 'options', 'menu', 'overflow', 'close', 'actions'],
   states: ['more', 'close'],

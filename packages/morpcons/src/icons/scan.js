@@ -5,7 +5,7 @@ import { line, poly } from '../shapes.js';
 export default registerMorpCon(defineMorpCon({
   name: 'scan',
   title: 'Scan',
-  category: 'actions',
+  category: 'camera',
   tier: 'paid',
   tags: ['scan', 'qr', 'barcode', 'camera', 'capture', 'scanning', 'done', 'focus'],
   states: ['idle', 'scanning', 'done'],

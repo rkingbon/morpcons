@@ -11,7 +11,7 @@ const spin = { origin: C, draw: 0, opacity: 0, syncing: { draw: 1, opacity: 1 } 
 export default registerMorpCon(defineMorpCon({
   name: 'cloud',
   title: 'Cloud Sync',
-  category: 'devices',
+  category: 'networks',
   tier: 'paid',
   tags: ['cloud', 'sync', 'synced', 'syncing', 'offline', 'backup', 'storage', 'upload'],
   states: ['synced', 'syncing', 'offline'],

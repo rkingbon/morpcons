@@ -5,7 +5,7 @@ import { line, rect } from '../shapes.js';
 export default registerMorpCon(defineMorpCon({
   name: 'bag',
   title: 'Add to Bag',
-  category: 'commerce',
+  category: 'retail',
   tier: 'paid',
   tags: ['bag', 'shopping bag', 'add', 'purchase', 'buy', 'store', 'added', 'tote'],
   states: ['idle', 'added'],

@@ -5,7 +5,7 @@ import { line, poly } from '../shapes.js';
 export default registerMorpCon(defineMorpCon({
   name: 'external',
   title: 'External Link',
-  category: 'navigation',
+  category: 'pointers',
   tier: 'paid',
   tags: ['external', 'external link', 'open', 'new tab', 'new window', 'launch', 'link', 'opened'],
   states: ['idle', 'opened'],

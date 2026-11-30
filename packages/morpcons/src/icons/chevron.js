@@ -5,7 +5,7 @@ import { poly } from '../shapes.js';
 export default registerMorpCon(defineMorpCon({
   name: 'chevron',
   title: 'Expand / Collapse',
-  category: 'navigation',
+  category: 'pointers',
   tier: 'free',
   tags: ['chevron', 'expand', 'collapse', 'accordion', 'dropdown', 'caret', 'arrow'],
   states: ['collapsed', 'expanded'],

@@ -19,7 +19,7 @@ rows.forEach((r, i) => {
 export default registerMorpCon(defineMorpCon({
   name: 'captions',
   title: 'Captions',
-  category: 'media',
+  category: 'inclusive',
   tier: 'paid',
   tags: ['captions', 'subtitles', 'cc', 'closed captions', 'transcript', 'accessibility', 'on', 'off'],
   states: ['off', 'on'],

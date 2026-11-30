@@ -1,0 +1,798 @@
+{
+  "category": "hardware",
+  "icons": [
+    {
+      "name": "smartphone",
+      "title": "Smartphone",
+      "states": [
+        "locked",
+        "unlocked"
+      ],
+      "motion": "a phone outline with a dark screen; the screen lights from the bottom and a small lock icon on it springs open",
+      "tags": [
+        "smartphone",
+        "phone",
+        "mobile",
+        "device",
+        "iphone",
+        "android"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "tablet",
+      "title": "Tablet",
+      "states": [
+        "off",
+        "on"
+      ],
+      "motion": "a wide tablet outline; the screen fills with a soft glow and a home bar draws at the bottom",
+      "tags": [
+        "tablet",
+        "ipad",
+        "device",
+        "screen",
+        "touch",
+        "mobile"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "smartwatch",
+      "title": "Smartwatch",
+      "states": [
+        "idle",
+        "notified"
+      ],
+      "motion": "a watch face with straps; a dot pulses on the face and the side crown wiggles",
+      "tags": [
+        "smartwatch",
+        "watch",
+        "wearable",
+        "wrist",
+        "notification",
+        "fitness"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "cpu",
+      "title": "CPU",
+      "states": [
+        "idle",
+        "busy"
+      ],
+      "motion": "a square chip with pins on every side; the inner core square pulses and the pins light in a wave",
+      "tags": [
+        "cpu",
+        "processor",
+        "chip",
+        "compute",
+        "performance",
+        "silicon"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "gpu",
+      "title": "Graphics Card",
+      "states": [
+        "idle",
+        "rendering"
+      ],
+      "motion": "a long card with two fan circles; the fans spin up and the connector edge glows",
+      "tags": [
+        "gpu",
+        "graphics card",
+        "video card",
+        "render",
+        "gaming",
+        "compute"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "ram",
+      "title": "Memory",
+      "states": [
+        "idle",
+        "active"
+      ],
+      "motion": "a long memory stick with a row of chips; the chips light one after another along the stick",
+      "tags": [
+        "ram",
+        "memory",
+        "stick",
+        "dimm",
+        "upgrade",
+        "module"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "hard-drive",
+      "title": "Hard Drive",
+      "states": [
+        "idle",
+        "reading"
+      ],
+      "motion": "a drive case with a platter circle and an arm; the platter spins and the arm swings across",
+      "tags": [
+        "hard drive",
+        "hdd",
+        "disk",
+        "storage",
+        "drive",
+        "data"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "usb-drive",
+      "title": "USB Drive",
+      "states": [
+        "ejected",
+        "inserted"
+      ],
+      "motion": "a flash drive slides down into a port slot and a small light on its body blinks",
+      "tags": [
+        "usb",
+        "flash drive",
+        "thumb drive",
+        "stick",
+        "storage",
+        "pen drive"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "sd-card",
+      "title": "SD Card",
+      "states": [
+        "ejected",
+        "inserted"
+      ],
+      "motion": "a card with a clipped corner slides into a slot outline until only its top shows",
+      "tags": [
+        "sd card",
+        "memory card",
+        "camera",
+        "storage",
+        "microsd",
+        "card"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "earbuds",
+      "title": "Earbuds",
+      "states": [
+        "in-case",
+        "out"
+      ],
+      "motion": "an open charging case; two earbuds lift out of it and tilt apart",
+      "tags": [
+        "earbuds",
+        "airpods",
+        "wireless",
+        "earphones",
+        "audio",
+        "case"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "webcam",
+      "title": "Webcam",
+      "states": [
+        "off",
+        "on"
+      ],
+      "motion": "a round webcam on a clip; a privacy shutter slides off the lens and a dot lights",
+      "tags": [
+        "webcam",
+        "camera",
+        "video",
+        "privacy",
+        "shutter",
+        "meeting"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "pc-tower",
+      "title": "PC Tower",
+      "states": [
+        "off",
+        "on"
+      ],
+      "motion": "a tall case beside a short base; a power LED lights and vents fill in on the side",
+      "tags": [
+        "pc",
+        "desktop",
+        "tower",
+        "computer",
+        "workstation",
+        "case"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "scanner",
+      "title": "Scanner",
+      "states": [
+        "idle",
+        "scanning"
+      ],
+      "motion": "a flatbed scanner lid lifts slightly and a light bar sweeps across the glass",
+      "tags": [
+        "scanner",
+        "flatbed",
+        "scan document",
+        "digitize",
+        "copy",
+        "office"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "trackpad",
+      "title": "Trackpad",
+      "states": [
+        "idle",
+        "swiping"
+      ],
+      "motion": "a rounded rectangle pad; two dots slide across it together leaving a short trail",
+      "tags": [
+        "trackpad",
+        "touchpad",
+        "gesture",
+        "laptop",
+        "swipe",
+        "input"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "stylus",
+      "title": "Stylus",
+      "states": [
+        "idle",
+        "writing"
+      ],
+      "motion": "a pen stylus tilts down until its tip touches a line that starts drawing",
+      "tags": [
+        "stylus",
+        "pen",
+        "apple pencil",
+        "draw",
+        "tablet",
+        "write"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "e-reader",
+      "title": "E-Reader",
+      "states": [
+        "idle",
+        "page-turned"
+      ],
+      "motion": "a slim reader with text lines; the page curls from the right corner and new lines appear",
+      "tags": [
+        "e-reader",
+        "kindle",
+        "ebook",
+        "read",
+        "book",
+        "device"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "storage",
+      "title": "Storage",
+      "states": [
+        "low",
+        "high",
+        "full"
+      ],
+      "motion": "a stacked capacity bar fills segment by segment from left to right",
+      "tags": [
+        "storage",
+        "disk space",
+        "capacity",
+        "usage",
+        "quota",
+        "drive"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "wireless-charger",
+      "title": "Wireless Charger",
+      "states": [
+        "idle",
+        "charging"
+      ],
+      "motion": "a phone resting on a round pad; arcs rise from the pad and a bolt appears on the screen",
+      "tags": [
+        "wireless charging",
+        "qi",
+        "charger",
+        "pad",
+        "phone",
+        "battery"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "command-key",
+      "title": "Command Key",
+      "states": [
+        "idle",
+        "pressed"
+      ],
+      "motion": "a key cap with a looped command symbol presses down and springs back with a shadow",
+      "tags": [
+        "command",
+        "cmd",
+        "shortcut",
+        "keyboard",
+        "mac",
+        "hotkey"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "printer-3d",
+      "title": "3D Printer",
+      "states": [
+        "idle",
+        "printing"
+      ],
+      "motion": "a frame with a nozzle that moves back and forth while layers stack up beneath it",
+      "tags": [
+        "3d printer",
+        "printing",
+        "maker",
+        "prototype",
+        "additive",
+        "model"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "vibrate",
+      "title": "Vibrate",
+      "states": [
+        "off",
+        "on"
+      ],
+      "motion": "a phone outline gets short zigzag lines on both sides and shakes left and right",
+      "tags": [
+        "vibrate",
+        "haptics",
+        "silent",
+        "buzz",
+        "phone",
+        "mode"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "docking-station",
+      "title": "Docking Station",
+      "states": [
+        "undocked",
+        "docked"
+      ],
+      "motion": "a laptop edge slides onto a slim dock and the dock light comes on",
+      "tags": [
+        "dock",
+        "docking station",
+        "laptop",
+        "usb-c",
+        "desk",
+        "ports"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "dual-monitor",
+      "title": "Dual Monitor",
+      "states": [
+        "single",
+        "dual"
+      ],
+      "motion": "one monitor splits into two side-by-side screens on a shared stand",
+      "tags": [
+        "dual monitor",
+        "multi screen",
+        "displays",
+        "extend",
+        "setup",
+        "desk"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "circuit-board",
+      "title": "Circuit Board",
+      "states": [
+        "idle",
+        "powered"
+      ],
+      "motion": "a board with traces ending in dots; current pulses run along the traces to the dots",
+      "tags": [
+        "circuit",
+        "pcb",
+        "board",
+        "electronics",
+        "hardware",
+        "motherboard"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "sensor",
+      "title": "Sensor",
+      "states": [
+        "idle",
+        "detecting"
+      ],
+      "motion": "a small dome on a base sends out arcs that bounce back off a dot",
+      "tags": [
+        "sensor",
+        "detect",
+        "motion",
+        "proximity",
+        "iot",
+        "smart"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "walkie-talkie",
+      "title": "Walkie-Talkie",
+      "states": [
+        "idle",
+        "talking"
+      ],
+      "motion": "a handheld radio with an antenna; the talk button presses and arcs spread from the antenna",
+      "tags": [
+        "walkie-talkie",
+        "radio",
+        "push to talk",
+        "ptt",
+        "intercom",
+        "handheld"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "disc",
+      "title": "Disc",
+      "states": [
+        "idle",
+        "spinning"
+      ],
+      "motion": "a disc with a center hole spins and a light glint sweeps across its surface",
+      "tags": [
+        "disc",
+        "cd",
+        "dvd",
+        "optical",
+        "blu-ray",
+        "media"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "headset",
+      "title": "Headset",
+      "states": [
+        "idle",
+        "talking"
+      ],
+      "motion": "headphones with a mic boom; the boom swings down to the mouth and a dot blinks at its tip",
+      "tags": [
+        "headset",
+        "support",
+        "call center",
+        "mic",
+        "gaming",
+        "headphones"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "item-tracker",
+      "title": "Item Tracker",
+      "states": [
+        "idle",
+        "ringing"
+      ],
+      "motion": "a round tag with a key ring hole; waves ripple outward from it and it jiggles",
+      "tags": [
+        "tracker",
+        "airtag",
+        "find item",
+        "tag",
+        "lost",
+        "locate"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "flip-phone",
+      "title": "Flip Phone",
+      "states": [
+        "closed",
+        "open"
+      ],
+      "motion": "a clamshell phone hinges open, revealing a screen top and a keypad bottom",
+      "tags": [
+        "flip phone",
+        "foldable",
+        "clamshell",
+        "phone",
+        "fold",
+        "mobile"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "touchscreen",
+      "title": "Touchscreen",
+      "states": [
+        "idle",
+        "tapped"
+      ],
+      "motion": "a screen outline with a fingertip; a ripple circle expands at the touch point",
+      "tags": [
+        "touchscreen",
+        "touch",
+        "tap",
+        "screen",
+        "kiosk",
+        "input"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "power-strip",
+      "title": "Power Strip",
+      "states": [
+        "off",
+        "on"
+      ],
+      "motion": "a strip with three sockets and a rocker switch; the switch flips and a light glows",
+      "tags": [
+        "power strip",
+        "extension",
+        "surge",
+        "outlet",
+        "sockets",
+        "electric"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "fm-radio",
+      "title": "Radio",
+      "states": [
+        "off",
+        "on"
+      ],
+      "motion": "a boxy radio with a dial and grille; the dial needle slides and the antenna extends",
+      "tags": [
+        "radio",
+        "fm",
+        "am",
+        "tuner",
+        "broadcast",
+        "station"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "kiosk",
+      "title": "Kiosk",
+      "states": [
+        "idle",
+        "active"
+      ],
+      "motion": "a tall standing screen on a base; the screen lights and a tap ripple appears",
+      "tags": [
+        "kiosk",
+        "self service",
+        "terminal",
+        "check-in",
+        "screen",
+        "stand"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "usb-hub",
+      "title": "USB Hub",
+      "states": [
+        "idle",
+        "connected"
+      ],
+      "motion": "one cable feeding a small hub with three ports; each port lights in turn",
+      "tags": [
+        "usb hub",
+        "ports",
+        "adapter",
+        "dongle",
+        "expand",
+        "connect"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "led",
+      "title": "LED",
+      "states": [
+        "off",
+        "on"
+      ],
+      "motion": "a small diode bulb on two legs; light rays burst out from its dome",
+      "tags": [
+        "led",
+        "light",
+        "indicator",
+        "diode",
+        "status",
+        "lamp"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "smart-glasses",
+      "title": "Smart Glasses",
+      "states": [
+        "off",
+        "on"
+      ],
+      "motion": "a pair of glasses; a small display rectangle fades into one lens",
+      "tags": [
+        "smart glasses",
+        "ar",
+        "augmented reality",
+        "wearable",
+        "glasses",
+        "display"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "power-bank",
+      "title": "Power Bank",
+      "states": [
+        "low",
+        "full"
+      ],
+      "motion": "a slim battery pack with four level dots that light one by one from the bottom up",
+      "tags": [
+        "power bank",
+        "portable charger",
+        "battery pack",
+        "charge",
+        "travel",
+        "usb"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "ssd",
+      "title": "SSD",
+      "states": [
+        "idle",
+        "writing"
+      ],
+      "motion": "a slim NVMe stick with chips; a light runs along the chips from the connector end",
+      "tags": [
+        "ssd",
+        "nvme",
+        "solid state",
+        "storage",
+        "drive",
+        "fast"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "hdmi",
+      "title": "HDMI",
+      "states": [
+        "unplugged",
+        "connected"
+      ],
+      "motion": "a trapezoid HDMI plug slides into its port and a small screen icon lights beside it",
+      "tags": [
+        "hdmi",
+        "display cable",
+        "video out",
+        "port",
+        "connect",
+        "monitor"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "drawing-tablet",
+      "title": "Drawing Tablet",
+      "states": [
+        "idle",
+        "drawing"
+      ],
+      "motion": "a flat pad with an active area; a pen tip touches the pad and a curve draws inside the area",
+      "tags": [
+        "drawing tablet",
+        "pen tablet",
+        "wacom",
+        "design",
+        "draw",
+        "input"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "smart-ring",
+      "title": "Smart Ring",
+      "states": [
+        "idle",
+        "tracking"
+      ],
+      "motion": "a ring viewed at an angle; a small pulse line runs around its band",
+      "tags": [
+        "smart ring",
+        "wearable",
+        "ring",
+        "health",
+        "tracker",
+        "sleep"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "pager",
+      "title": "Pager",
+      "states": [
+        "idle",
+        "buzzing"
+      ],
+      "motion": "a small pager with a display line; it shakes and the line fills with dots",
+      "tags": [
+        "pager",
+        "beeper",
+        "restaurant buzzer",
+        "notify",
+        "alert",
+        "device"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "music-player",
+      "title": "Music Player",
+      "states": [
+        "idle",
+        "playing"
+      ],
+      "motion": "a pocket player with a click wheel; a dot travels around the wheel and the screen shows a note",
+      "tags": [
+        "music player",
+        "mp3",
+        "ipod",
+        "portable",
+        "audio",
+        "device"
+      ],
+      "tier": "paid"
+    }
+  ]
+}

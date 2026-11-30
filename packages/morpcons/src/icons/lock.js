@@ -5,7 +5,7 @@ import { line, rect } from '../shapes.js';
 export default registerMorpCon(defineMorpCon({
   name: 'lock',
   title: 'Lock',
-  category: 'toggles',
+  category: 'privacy',
   tier: 'paid',
   tags: ['lock', 'unlock', 'security', 'private', 'password', 'padlock'],
   states: ['locked', 'unlocked'],

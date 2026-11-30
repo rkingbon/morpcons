@@ -1,0 +1,736 @@
+{
+  "category": "documents",
+  "icons": [
+    {
+      "name": "file-pdf",
+      "title": "PDF File",
+      "states": [
+        "idle",
+        "exported"
+      ],
+      "motion": "the folded corner flips and a PDF label band slides across the page",
+      "tags": [
+        "pdf",
+        "file",
+        "document",
+        "export",
+        "acrobat"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "file-image",
+      "title": "Image File",
+      "states": [
+        "empty",
+        "loaded"
+      ],
+      "motion": "a mountain and sun draw inside the page outline",
+      "tags": [
+        "image file",
+        "photo",
+        "jpg",
+        "png",
+        "picture"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "file-spreadsheet",
+      "title": "Spreadsheet File",
+      "states": [
+        "empty",
+        "filled"
+      ],
+      "motion": "grid cells on the page fill row by row",
+      "tags": [
+        "spreadsheet",
+        "xlsx",
+        "csv",
+        "sheet",
+        "table"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "file-code",
+      "title": "Code File",
+      "states": [
+        "idle",
+        "compiled"
+      ],
+      "motion": "angle brackets on the page slide apart and a slash drops between them",
+      "tags": [
+        "code file",
+        "source",
+        "script",
+        "html",
+        "json"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "file-audio",
+      "title": "Audio File",
+      "states": [
+        "idle",
+        "playing"
+      ],
+      "motion": "a music note on the page bobs and sound bars pulse beside it",
+      "tags": [
+        "audio file",
+        "mp3",
+        "wav",
+        "sound",
+        "recording"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "file-video",
+      "title": "Video File",
+      "states": [
+        "idle",
+        "playing"
+      ],
+      "motion": "the play triangle on the page morphs into pause bars",
+      "tags": [
+        "video file",
+        "mp4",
+        "movie",
+        "clip",
+        "media"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "file-compressed",
+      "title": "Compressed File",
+      "states": [
+        "packed",
+        "extracted"
+      ],
+      "motion": "the zipper teeth down the page unzip and the page widens",
+      "tags": [
+        "zip",
+        "compressed",
+        "archive file",
+        "rar",
+        "extract"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "file-search",
+      "title": "Search Files",
+      "states": [
+        "idle",
+        "found"
+      ],
+      "motion": "a magnifier circles over the page and one text line highlights",
+      "tags": [
+        "search files",
+        "find",
+        "lookup",
+        "document search",
+        "query"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "file-lock",
+      "title": "Locked File",
+      "states": [
+        "unlocked",
+        "locked"
+      ],
+      "motion": "a padlock badge drops onto the page corner and its shackle snaps shut",
+      "tags": [
+        "locked file",
+        "protected",
+        "encrypted",
+        "private",
+        "secure document"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "file-remove",
+      "title": "Remove File",
+      "states": [
+        "idle",
+        "removed"
+      ],
+      "motion": "a minus badge pops on the page and the page fades and shrinks",
+      "tags": [
+        "remove file",
+        "delete",
+        "minus",
+        "discard",
+        "unlink"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "file-check",
+      "title": "Approved File",
+      "states": [
+        "pending",
+        "approved"
+      ],
+      "motion": "the dotted badge on the page fills and a check draws in it",
+      "tags": [
+        "approved",
+        "verified",
+        "reviewed",
+        "accepted",
+        "done"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "file-version",
+      "title": "File Version",
+      "states": [
+        "current",
+        "previous"
+      ],
+      "motion": "the front page slides back and an older page behind it comes forward",
+      "tags": [
+        "version",
+        "revision",
+        "history",
+        "rollback",
+        "v2"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "file-export",
+      "title": "Export File",
+      "states": [
+        "idle",
+        "exported"
+      ],
+      "motion": "an arrow shoots out of the page to the right and the page pulses",
+      "tags": [
+        "export",
+        "save as",
+        "output",
+        "download file",
+        "send out"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "file-import",
+      "title": "Import File",
+      "states": [
+        "idle",
+        "imported"
+      ],
+      "motion": "an arrow slides into the page from the left and the lines fill",
+      "tags": [
+        "import",
+        "load",
+        "open file",
+        "upload",
+        "bring in"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "contract",
+      "title": "Contract",
+      "states": [
+        "unsigned",
+        "signed"
+      ],
+      "motion": "a signature scribbles along the bottom line and a seal stamps beside it",
+      "tags": [
+        "contract",
+        "agreement",
+        "sign",
+        "legal",
+        "terms"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "folder-add",
+      "title": "New Folder",
+      "states": [
+        "idle",
+        "added"
+      ],
+      "motion": "a plus pops on the folder face and the tab lifts",
+      "tags": [
+        "new folder",
+        "create folder",
+        "add",
+        "directory",
+        "organize"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "folder-shared",
+      "title": "Shared Folder",
+      "states": [
+        "private",
+        "shared"
+      ],
+      "motion": "two small user heads slide out from behind the folder",
+      "tags": [
+        "shared folder",
+        "team drive",
+        "collaborate",
+        "access",
+        "share"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "folder-tree",
+      "title": "Folder Tree",
+      "states": [
+        "collapsed",
+        "expanded"
+      ],
+      "motion": "branch lines drop from the top folder and two child folders slide in",
+      "tags": [
+        "folder tree",
+        "directory",
+        "hierarchy",
+        "explorer",
+        "nested"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "sticky-note",
+      "title": "Sticky Note",
+      "states": [
+        "idle",
+        "peeled"
+      ],
+      "motion": "the bottom corner of the square note curls up and flaps",
+      "tags": [
+        "sticky note",
+        "post-it",
+        "memo",
+        "reminder",
+        "note"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "scroll",
+      "title": "Scroll",
+      "states": [
+        "rolled",
+        "unrolled"
+      ],
+      "motion": "the parchment rolls open downward revealing text lines",
+      "tags": [
+        "scroll",
+        "parchment",
+        "decree",
+        "terms",
+        "ancient"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "file-stack",
+      "title": "Documents Stack",
+      "states": [
+        "single",
+        "stacked"
+      ],
+      "motion": "two more pages fan out behind the front page",
+      "tags": [
+        "documents",
+        "pages",
+        "stack",
+        "multiple files",
+        "batch"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "binder",
+      "title": "Ring Binder",
+      "states": [
+        "closed",
+        "open"
+      ],
+      "motion": "the cover swings open showing the rings and the pages inside",
+      "tags": [
+        "binder",
+        "ring binder",
+        "portfolio",
+        "files",
+        "office"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "filing-cabinet",
+      "title": "Filing Cabinet",
+      "states": [
+        "closed",
+        "open"
+      ],
+      "motion": "the top drawer slides out with folder tabs peeking up",
+      "tags": [
+        "filing cabinet",
+        "drawer",
+        "records",
+        "storage",
+        "office"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "stapler",
+      "title": "Stapler",
+      "states": [
+        "open",
+        "stapled"
+      ],
+      "motion": "the stapler arm presses down and a staple mark appears on the pages",
+      "tags": [
+        "stapler",
+        "staple",
+        "office",
+        "bind",
+        "fasten"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "shredder",
+      "title": "Shredder",
+      "states": [
+        "idle",
+        "shredding"
+      ],
+      "motion": "a page feeds into the shredder top and comes out as strips",
+      "tags": [
+        "shredder",
+        "destroy",
+        "shred",
+        "secure delete",
+        "confidential"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "template",
+      "title": "Template",
+      "states": [
+        "blank",
+        "filled"
+      ],
+      "motion": "dashed placeholder blocks on the page turn into solid content lines",
+      "tags": [
+        "template",
+        "layout",
+        "boilerplate",
+        "starter",
+        "preset"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "form",
+      "title": "Form",
+      "states": [
+        "empty",
+        "filled"
+      ],
+      "motion": "the input boxes on the page fill one after another and the last tick box checks",
+      "tags": [
+        "form",
+        "fields",
+        "application",
+        "survey",
+        "fill in"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "recent-files",
+      "title": "Recent Files",
+      "states": [
+        "idle",
+        "updated"
+      ],
+      "motion": "a small clock on the page corner sweeps its hand once",
+      "tags": [
+        "recent",
+        "recently opened",
+        "last edited",
+        "history",
+        "files"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "restore",
+      "title": "Restore File",
+      "states": [
+        "deleted",
+        "restored"
+      ],
+      "motion": "the page rises out of a bin on a curved arrow and settles upright",
+      "tags": [
+        "restore",
+        "recover",
+        "undelete",
+        "trash",
+        "bring back"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "file-preview",
+      "title": "Preview File",
+      "states": [
+        "hidden",
+        "previewing"
+      ],
+      "motion": "an eye on the page opens and a sight ray scans the lines",
+      "tags": [
+        "preview",
+        "quick look",
+        "view",
+        "peek",
+        "open"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "fax",
+      "title": "Fax",
+      "states": [
+        "idle",
+        "sending"
+      ],
+      "motion": "a sheet feeds into the fax machine top and signal waves pulse out",
+      "tags": [
+        "fax",
+        "facsimile",
+        "office",
+        "send",
+        "machine"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "rubber-stamp",
+      "title": "Rubber Stamp",
+      "states": [
+        "idle",
+        "stamped"
+      ],
+      "motion": "the stamp lifts, presses down on the page and leaves a rectangle mark",
+      "tags": [
+        "stamp",
+        "approve",
+        "notary",
+        "official",
+        "seal"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "presentation",
+      "title": "Presentation",
+      "states": [
+        "idle",
+        "presenting"
+      ],
+      "motion": "the easel board flips up and a mini chart draws on the slide",
+      "tags": [
+        "presentation",
+        "slides",
+        "deck",
+        "pptx",
+        "pitch"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "file-move",
+      "title": "Move File",
+      "states": [
+        "idle",
+        "moved"
+      ],
+      "motion": "the page slides along an arrow into a folder that closes over it",
+      "tags": [
+        "move",
+        "relocate",
+        "transfer file",
+        "organize",
+        "drag to folder"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "file-broken",
+      "title": "Broken File",
+      "states": [
+        "ok",
+        "broken"
+      ],
+      "motion": "a jagged crack splits the page and the halves drift apart",
+      "tags": [
+        "broken file",
+        "corrupted",
+        "missing",
+        "error",
+        "unreadable"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "file-annotate",
+      "title": "Annotate File",
+      "states": [
+        "idle",
+        "annotated"
+      ],
+      "motion": "a pen nib scribbles a margin note and a callout loop circles a line",
+      "tags": [
+        "annotate",
+        "markup",
+        "comment",
+        "review",
+        "notes"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "redact",
+      "title": "Redact",
+      "states": [
+        "visible",
+        "redacted"
+      ],
+      "motion": "solid bars slide over two text lines on the page",
+      "tags": [
+        "redact",
+        "censor",
+        "black out",
+        "privacy",
+        "hide text"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "file-convert",
+      "title": "Convert File",
+      "states": [
+        "a",
+        "b"
+      ],
+      "motion": "one page flips over a circular arrow and comes back with a different label",
+      "tags": [
+        "convert",
+        "format",
+        "transform",
+        "pdf to doc",
+        "change type"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "file-modified",
+      "title": "Unsaved Changes",
+      "states": [
+        "saved",
+        "modified"
+      ],
+      "motion": "a dot pops onto the page corner and pulses softly",
+      "tags": [
+        "unsaved",
+        "modified",
+        "changed",
+        "dirty",
+        "pending save"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "newspaper",
+      "title": "Newspaper",
+      "states": [
+        "folded",
+        "open"
+      ],
+      "motion": "the folded paper opens out, showing a headline bar and columns",
+      "tags": [
+        "newspaper",
+        "news",
+        "articles",
+        "press",
+        "daily"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "file-properties",
+      "title": "File Properties",
+      "states": [
+        "idle",
+        "shown"
+      ],
+      "motion": "an info circle pops on the page corner and a small details panel slides out beside it",
+      "tags": [
+        "properties",
+        "file info",
+        "metadata",
+        "details",
+        "attributes"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "file-merge",
+      "title": "Merge Files",
+      "states": [
+        "separate",
+        "merged"
+      ],
+      "motion": "two pages slide together and fuse into one taller page",
+      "tags": [
+        "merge",
+        "combine",
+        "join pdf",
+        "consolidate",
+        "pages"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "file-split",
+      "title": "Split File",
+      "states": [
+        "whole",
+        "split"
+      ],
+      "motion": "a dashed cut line runs across the page and the halves separate",
+      "tags": [
+        "split",
+        "separate",
+        "extract pages",
+        "divide",
+        "pdf"
+      ],
+      "tier": "paid"
+    }
+  ]
+}

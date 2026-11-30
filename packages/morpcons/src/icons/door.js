@@ -29,7 +29,7 @@ const frame = 'M 6 20 L 6 6 A 2 2 0 0 1 8 4 L 16 4 A 2 2 0 0 1 18 6 L 18 20';
 export default registerMorpCon(defineMorpCon({
   name: 'door',
   title: 'Door',
-  category: 'devices',
+  category: 'household',
   tier: 'paid',
   tags: ['door', 'open', 'closed', 'exit', 'enter', 'room', 'entrance', 'leave'],
   states: ['closed', 'open'],

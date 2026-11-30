@@ -8,7 +8,7 @@ const hinge = [3.5, 12];
 export default registerMorpCon(defineMorpCon({
   name: 'gift',
   title: 'Gift',
-  category: 'commerce',
+  category: 'retail',
   tier: 'paid',
   tags: ['gift', 'present', 'reward', 'surprise', 'birthday', 'bonus', 'open', 'box'],
   states: ['closed', 'open'],

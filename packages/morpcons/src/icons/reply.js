@@ -8,7 +8,7 @@ const head = (x) => poly([9 + x, 17], [4 + x, 12], [9 + x, 7]);
 export default registerMorpCon(defineMorpCon({
   name: 'reply',
   title: 'Reply',
-  category: 'actions',
+  category: 'inbox',
   tier: 'paid',
   tags: ['reply', 'reply all', 'respond', 'answer', 'email', 'message', 'back'],
   states: ['reply', 'reply-all'],

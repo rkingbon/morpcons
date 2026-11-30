@@ -1,0 +1,799 @@
+{
+  "category": "networks",
+  "icons": [
+    {
+      "name": "server",
+      "title": "Server",
+      "states": [
+        "idle",
+        "active",
+        "error"
+      ],
+      "motion": "two stacked rack units with status dots; the dots blink in turn, or one turns into a small cross on error",
+      "tags": [
+        "server",
+        "host",
+        "backend",
+        "rack",
+        "infrastructure",
+        "hosting"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "ethernet",
+      "title": "Ethernet",
+      "states": [
+        "unplugged",
+        "connected"
+      ],
+      "motion": "an RJ45 plug slides into a port, clicks, and a link light appears beside it",
+      "tags": [
+        "ethernet",
+        "lan",
+        "cable",
+        "wired",
+        "port",
+        "network"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "nfc",
+      "title": "NFC",
+      "states": [
+        "idle",
+        "tapping"
+      ],
+      "motion": "a card edge with three curved waves that ripple outward one after another",
+      "tags": [
+        "nfc",
+        "tap",
+        "contactless",
+        "pay",
+        "near field",
+        "rfid"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "mobile-data",
+      "title": "Mobile Data",
+      "states": [
+        "off",
+        "on"
+      ],
+      "motion": "an up arrow and a down arrow side by side; a slash erases and the arrows pulse alternately",
+      "tags": [
+        "mobile data",
+        "cellular",
+        "4g",
+        "5g",
+        "data",
+        "lte"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "hotspot",
+      "title": "Hotspot",
+      "states": [
+        "off",
+        "on"
+      ],
+      "motion": "a phone outline with arcs radiating from its top, drawing in one at a time",
+      "tags": [
+        "hotspot",
+        "tethering",
+        "share wifi",
+        "phone",
+        "internet",
+        "mobile"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "router",
+      "title": "Router",
+      "states": [
+        "off",
+        "on"
+      ],
+      "motion": "a flat box with two antennas; front lights blink and small arcs rise above the antennas",
+      "tags": [
+        "router",
+        "wifi",
+        "modem",
+        "home network",
+        "access point",
+        "internet"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "satellite",
+      "title": "Satellite",
+      "states": [
+        "idle",
+        "transmitting"
+      ],
+      "motion": "a satellite body with two panels tilts and beams of short dashes stream down",
+      "tags": [
+        "satellite",
+        "orbit",
+        "space",
+        "gps",
+        "transmit",
+        "uplink"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "vpn",
+      "title": "VPN",
+      "states": [
+        "off",
+        "on"
+      ],
+      "motion": "a shield with a small globe inside; the shield outline closes and a lock dot fills",
+      "tags": [
+        "vpn",
+        "private",
+        "tunnel",
+        "secure",
+        "network",
+        "proxy"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "network",
+      "title": "Network",
+      "states": [
+        "idle",
+        "active"
+      ],
+      "motion": "three nodes in a triangle with links; the links light up one by one around the triangle",
+      "tags": [
+        "network",
+        "nodes",
+        "connections",
+        "topology",
+        "graph",
+        "links"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "quick-share",
+      "title": "Nearby Share",
+      "states": [
+        "idle",
+        "sharing"
+      ],
+      "motion": "two concentric arcs around a dot; an arrow leaves the dot and the arcs ripple outward",
+      "tags": [
+        "nearby",
+        "share",
+        "airdrop",
+        "send",
+        "local",
+        "wireless"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "device-sync",
+      "title": "Device Sync",
+      "states": [
+        "idle",
+        "syncing"
+      ],
+      "motion": "a phone and a laptop facing each other; two curved arrows circle between them",
+      "tags": [
+        "sync",
+        "devices",
+        "handoff",
+        "continuity",
+        "phone",
+        "laptop"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "pairing",
+      "title": "Pairing",
+      "states": [
+        "unpaired",
+        "paired"
+      ],
+      "motion": "two device outlines with link ends; the link halves move together and join into a chain",
+      "tags": [
+        "pair",
+        "pairing",
+        "connect device",
+        "link",
+        "bond",
+        "accessory"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "dns",
+      "title": "DNS",
+      "states": [
+        "idle",
+        "resolving",
+        "resolved"
+      ],
+      "motion": "a name tag line points to a globe; a dot travels from the tag to the globe and lands as a check",
+      "tags": [
+        "dns",
+        "domain",
+        "resolve",
+        "lookup",
+        "nameserver",
+        "record"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "load-balancer",
+      "title": "Load Balancer",
+      "states": [
+        "idle",
+        "balancing"
+      ],
+      "motion": "one incoming arrow splits into three outgoing arrows that light in turn",
+      "tags": [
+        "load balancer",
+        "traffic",
+        "distribute",
+        "scale",
+        "proxy",
+        "servers"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "proxy",
+      "title": "Proxy",
+      "states": [
+        "off",
+        "on"
+      ],
+      "motion": "an arrow travels toward a box, passes through it, and continues out the other side",
+      "tags": [
+        "proxy",
+        "gateway",
+        "forward",
+        "relay",
+        "tunnel",
+        "middle"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "ping",
+      "title": "Ping",
+      "states": [
+        "idle",
+        "pinging"
+      ],
+      "motion": "a dot fires from the left node to the right node and bounces back, a small arc pulses on return",
+      "tags": [
+        "ping",
+        "latency",
+        "response time",
+        "echo",
+        "test",
+        "network"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "speedtest",
+      "title": "Speed Test",
+      "states": [
+        "slow",
+        "fast"
+      ],
+      "motion": "a semicircle gauge whose needle swings from the left end to the right end",
+      "tags": [
+        "speed test",
+        "bandwidth",
+        "mbps",
+        "internet speed",
+        "gauge",
+        "throughput"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "connection",
+      "title": "Connection",
+      "states": [
+        "connected",
+        "disconnected"
+      ],
+      "motion": "two cable ends joined in the middle pull apart and a small spark gap appears",
+      "tags": [
+        "connection",
+        "connect",
+        "disconnect",
+        "offline",
+        "online",
+        "link"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "datacenter",
+      "title": "Data Center",
+      "states": [
+        "idle",
+        "active"
+      ],
+      "motion": "three tall racks side by side; rows of lights ripple up each rack in turn",
+      "tags": [
+        "data center",
+        "servers",
+        "cloud",
+        "hosting",
+        "racks",
+        "infrastructure"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "cell-tower",
+      "title": "Cell Tower",
+      "states": [
+        "idle",
+        "transmitting"
+      ],
+      "motion": "a lattice tower with arcs on both sides that expand outward one pair at a time",
+      "tags": [
+        "cell tower",
+        "cellular",
+        "antenna",
+        "mast",
+        "carrier",
+        "coverage"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "mesh",
+      "title": "Mesh Network",
+      "states": [
+        "idle",
+        "rerouting"
+      ],
+      "motion": "a grid of nodes; one link breaks and a new path lights around it",
+      "tags": [
+        "mesh",
+        "network",
+        "nodes",
+        "reroute",
+        "iot",
+        "coverage"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "peer",
+      "title": "Peer to Peer",
+      "states": [
+        "idle",
+        "transferring"
+      ],
+      "motion": "two equal nodes with a line between them; small dots stream across in both directions",
+      "tags": [
+        "p2p",
+        "peer to peer",
+        "direct",
+        "transfer",
+        "share",
+        "torrent"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "roaming",
+      "title": "Roaming",
+      "states": [
+        "off",
+        "on"
+      ],
+      "motion": "a small R beside signal bars; a globe arc wraps around the bars when roaming turns on",
+      "tags": [
+        "roaming",
+        "travel",
+        "carrier",
+        "international",
+        "cellular",
+        "abroad"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "sim",
+      "title": "SIM Card",
+      "states": [
+        "missing",
+        "inserted"
+      ],
+      "motion": "a SIM card with a clipped corner slides down into a tray outline and its chip lines appear",
+      "tags": [
+        "sim",
+        "esim",
+        "card",
+        "carrier",
+        "mobile",
+        "phone"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "radar",
+      "title": "Radar",
+      "states": [
+        "idle",
+        "scanning"
+      ],
+      "motion": "a circle with a sweep line that rotates and leaves a fading wedge, a blip appears",
+      "tags": [
+        "radar",
+        "scan",
+        "detect",
+        "nearby",
+        "sweep",
+        "search"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "remote-desktop",
+      "title": "Remote Desktop",
+      "states": [
+        "idle",
+        "connected"
+      ],
+      "motion": "a monitor outline with an arrow entering its screen from outside and a cursor appearing",
+      "tags": [
+        "remote desktop",
+        "remote access",
+        "support",
+        "screen",
+        "control",
+        "rdp"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "iot-device",
+      "title": "IoT Device",
+      "states": [
+        "offline",
+        "online"
+      ],
+      "motion": "a small chip square with waves above it; the waves draw in and the chip pins light",
+      "tags": [
+        "iot",
+        "smart device",
+        "sensor",
+        "connected",
+        "device",
+        "internet of things"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "gateway",
+      "title": "Gateway",
+      "states": [
+        "closed",
+        "open"
+      ],
+      "motion": "an arch with a bar across it; the bar lifts and an arrow passes through the arch",
+      "tags": [
+        "gateway",
+        "api gateway",
+        "entry",
+        "ingress",
+        "access",
+        "portal"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "data-packet",
+      "title": "Data Packet",
+      "states": [
+        "idle",
+        "sent"
+      ],
+      "motion": "a small box with a dot rides along a line from left to right and drops off at a node",
+      "tags": [
+        "packet",
+        "data",
+        "send",
+        "transmit",
+        "payload",
+        "network"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "cdn",
+      "title": "CDN",
+      "states": [
+        "idle",
+        "serving"
+      ],
+      "motion": "a globe with nodes around its rim; dots fan out from the center to each node",
+      "tags": [
+        "cdn",
+        "edge",
+        "content delivery",
+        "cache",
+        "global",
+        "fast"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "domain",
+      "title": "Domain",
+      "states": [
+        "unclaimed",
+        "claimed"
+      ],
+      "motion": "a dashed web address bar turns solid and a small flag pops up at its end",
+      "tags": [
+        "domain",
+        "url",
+        "website",
+        "address",
+        "www",
+        "register"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "browser",
+      "title": "Browser",
+      "states": [
+        "idle",
+        "loading"
+      ],
+      "motion": "a window with a tab strip; a small ring spins on the tab then the page lines appear",
+      "tags": [
+        "browser",
+        "web",
+        "window",
+        "page",
+        "internet",
+        "tab"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "repeater",
+      "title": "Wi-Fi Extender",
+      "states": [
+        "off",
+        "on"
+      ],
+      "motion": "a plug-in box with arcs on both sides that draw outward, extending the signal",
+      "tags": [
+        "extender",
+        "repeater",
+        "booster",
+        "range",
+        "wifi",
+        "coverage"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "antenna",
+      "title": "Antenna",
+      "states": [
+        "idle",
+        "receiving"
+      ],
+      "motion": "a dipole antenna on a stand; small waves drift in toward its tips and it glows",
+      "tags": [
+        "antenna",
+        "tv",
+        "receive",
+        "reception",
+        "aerial",
+        "broadcast"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "nas",
+      "title": "Network Storage",
+      "states": [
+        "idle",
+        "syncing"
+      ],
+      "motion": "a box with two drive bays; drive lights blink and a circular arrow loops above",
+      "tags": [
+        "nas",
+        "storage",
+        "network drive",
+        "backup",
+        "file server",
+        "share"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "topology",
+      "title": "Topology",
+      "states": [
+        "collapsed",
+        "expanded"
+      ],
+      "motion": "a single root node grows a tree of child nodes connected downward",
+      "tags": [
+        "topology",
+        "tree",
+        "network map",
+        "hierarchy",
+        "infrastructure",
+        "nodes"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "bandwidth",
+      "title": "Bandwidth",
+      "states": [
+        "low",
+        "high"
+      ],
+      "motion": "two parallel lines forming a narrow pipe widen apart with arrows flowing faster",
+      "tags": [
+        "bandwidth",
+        "throughput",
+        "capacity",
+        "traffic",
+        "data",
+        "pipe"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "ip-address",
+      "title": "IP Address",
+      "states": [
+        "idle",
+        "assigned"
+      ],
+      "motion": "a rounded tag with four short dot-separated segments; the segments fill in one by one",
+      "tags": [
+        "ip",
+        "address",
+        "ipv4",
+        "ipv6",
+        "host",
+        "network"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "frequency",
+      "title": "Frequency",
+      "states": [
+        "low",
+        "high"
+      ],
+      "motion": "a gentle sine wave tightens into a fast wave with many peaks",
+      "tags": [
+        "frequency",
+        "band",
+        "radio",
+        "wave",
+        "hz",
+        "channel"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "hub",
+      "title": "Network Hub",
+      "states": [
+        "idle",
+        "active"
+      ],
+      "motion": "a center node with spokes out to five dots; the spokes light outward in sequence",
+      "tags": [
+        "hub",
+        "switch",
+        "center",
+        "spokes",
+        "network",
+        "connect"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "telemetry",
+      "title": "Telemetry",
+      "states": [
+        "idle",
+        "streaming"
+      ],
+      "motion": "a small line graph with arcs above it; the line scrolls left as new points appear",
+      "tags": [
+        "telemetry",
+        "metrics",
+        "monitoring",
+        "stream",
+        "data",
+        "observability"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "fiber",
+      "title": "Fiber Optic",
+      "states": [
+        "idle",
+        "active"
+      ],
+      "motion": "a curved cable with a glowing tip; a light pulse travels along the cable to the tip",
+      "tags": [
+        "fiber",
+        "optic",
+        "cable",
+        "broadband",
+        "light",
+        "internet"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "websocket",
+      "title": "WebSocket",
+      "states": [
+        "closed",
+        "open"
+      ],
+      "motion": "two vertical bars facing each other; two-way arrows appear between them and keep flowing",
+      "tags": [
+        "websocket",
+        "realtime",
+        "socket",
+        "stream",
+        "connection",
+        "live"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "packet-loss",
+      "title": "Packet Loss",
+      "states": [
+        "stable",
+        "lossy"
+      ],
+      "motion": "a dotted line of packets travels right; gaps open as some dots drop out and fall away",
+      "tags": [
+        "packet loss",
+        "unstable",
+        "lag",
+        "connection quality",
+        "jitter",
+        "drops"
+      ],
+      "tier": "paid"
+    }
+  ]
+}

@@ -17,7 +17,7 @@ Object.entries(lines).forEach(([k, d]) => {
 export default registerMorpCon(defineMorpCon({
   name: 'megaphone',
   title: 'Megaphone',
-  category: 'communication',
+  category: 'messaging',
   tier: 'paid',
   tags: ['megaphone', 'announcement', 'announce', 'broadcast', 'marketing', 'promote', 'loudspeaker', 'news'],
   states: ['idle', 'announcing'],

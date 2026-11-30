@@ -8,7 +8,7 @@ const wave = { origin: W, draw: 0, opacity: 0, on: { draw: 1, opacity: 1 } };
 export default registerMorpCon(defineMorpCon({
   name: 'speaker',
   title: 'Speaker',
-  category: 'devices',
+  category: 'audio-video',
   tier: 'paid',
   tags: ['speaker', 'audio', 'sound', 'music', 'woofer', 'stereo', 'loudspeaker', 'on', 'off'],
   states: ['off', 'on'],

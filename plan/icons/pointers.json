@@ -1,0 +1,749 @@
+{
+  "category": "pointers",
+  "icons": [
+    {
+      "name": "arrow-diagonal",
+      "title": "Diagonal Arrow",
+      "states": [
+        "up-right",
+        "down-right",
+        "down-left",
+        "up-left"
+      ],
+      "motion": "a diagonal arrow rotates in 90 degree steps with its head leading the turn",
+      "tags": [
+        "arrow",
+        "diagonal",
+        "northeast",
+        "direction",
+        "corner",
+        "trend"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "swap",
+      "title": "Swap",
+      "states": [
+        "idle",
+        "swapped"
+      ],
+      "motion": "two opposed horizontal arrows slide past each other and trade places",
+      "tags": [
+        "swap",
+        "switch",
+        "exchange",
+        "reverse",
+        "toggle",
+        "trade"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "merge",
+      "title": "Merge",
+      "states": [
+        "split",
+        "merged"
+      ],
+      "motion": "two arrows coming from the top left and bottom left curve together into one arrow pointing right",
+      "tags": [
+        "merge",
+        "combine",
+        "join",
+        "converge",
+        "unite",
+        "funnel"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "split",
+      "title": "Split",
+      "states": [
+        "single",
+        "split"
+      ],
+      "motion": "one arrow pointing right forks at the middle into two arrows heading up-right and down-right",
+      "tags": [
+        "split",
+        "fork",
+        "divide",
+        "branch",
+        "diverge",
+        "separate"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "enter",
+      "title": "Enter",
+      "states": [
+        "idle",
+        "pressed"
+      ],
+      "motion": "a return arrow that goes down then left presses inward and springs back",
+      "tags": [
+        "enter",
+        "return",
+        "submit",
+        "keyboard",
+        "confirm",
+        "new line"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "arrow-corner",
+      "title": "Corner Arrow",
+      "states": [
+        "down-right",
+        "up-right"
+      ],
+      "motion": "an arrow runs down and turns right at a corner, then flips to run up and turn right",
+      "tags": [
+        "corner",
+        "turn",
+        "arrow",
+        "elbow",
+        "bend",
+        "direction"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "arrow-bar",
+      "title": "Arrow to Bar",
+      "states": [
+        "left",
+        "up",
+        "right",
+        "down"
+      ],
+      "motion": "an arrow pointing at a short bar rotates to each side with the bar travelling with it",
+      "tags": [
+        "arrow to line",
+        "first",
+        "last",
+        "skip",
+        "end",
+        "top"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "caret",
+      "title": "Caret",
+      "states": [
+        "right",
+        "down"
+      ],
+      "motion": "a small solid-outline triangle rotates 90 degrees from pointing right to pointing down",
+      "tags": [
+        "caret",
+        "triangle",
+        "disclosure",
+        "toggle",
+        "tree",
+        "expand"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "redirect",
+      "title": "Redirect",
+      "states": [
+        "idle",
+        "redirected"
+      ],
+      "motion": "a straight arrow bends partway and curves off to a new direction",
+      "tags": [
+        "redirect",
+        "reroute",
+        "forward",
+        "divert",
+        "curve",
+        "arrow"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "flow",
+      "title": "Flow",
+      "states": [
+        "idle",
+        "flowing"
+      ],
+      "motion": "three chevrons in a row light up from left to right in a repeating wave",
+      "tags": [
+        "flow",
+        "process",
+        "sequence",
+        "next",
+        "steps",
+        "progress"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "connector",
+      "title": "Connector",
+      "states": [
+        "straight",
+        "elbow"
+      ],
+      "motion": "a straight line with an arrowhead bends into a right-angle elbow connector",
+      "tags": [
+        "connector",
+        "line",
+        "diagram",
+        "flowchart",
+        "link",
+        "elbow"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "arrow-both",
+      "title": "Two-Way Arrow",
+      "states": [
+        "left",
+        "both",
+        "right"
+      ],
+      "motion": "a horizontal arrow grows a second head on its other end, then loses the first",
+      "tags": [
+        "two way",
+        "bidirectional",
+        "both",
+        "horizontal",
+        "width",
+        "arrows"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "jump",
+      "title": "Jump",
+      "states": [
+        "idle",
+        "jumped"
+      ],
+      "motion": "a dashed arc arrow hops over a small block and lands on the other side",
+      "tags": [
+        "jump",
+        "skip",
+        "hop",
+        "go to",
+        "leap",
+        "arc"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "arrow-circle",
+      "title": "Arrow Circle",
+      "states": [
+        "right",
+        "left"
+      ],
+      "motion": "an arrow inside a circle swings around and points the other way",
+      "tags": [
+        "arrow circle",
+        "next",
+        "previous",
+        "button",
+        "go",
+        "cta"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "chevron-circle",
+      "title": "Chevron Circle",
+      "states": [
+        "collapsed",
+        "expanded"
+      ],
+      "motion": "a chevron inside a circle rotates 180 degrees from down to up",
+      "tags": [
+        "chevron",
+        "circle",
+        "expand",
+        "collapse",
+        "toggle",
+        "more"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "cycle",
+      "title": "Cycle",
+      "states": [
+        "idle",
+        "cycling"
+      ],
+      "motion": "three curved arrows chase each other around a triangle loop",
+      "tags": [
+        "cycle",
+        "loop",
+        "iterate",
+        "process",
+        "lifecycle",
+        "rotate"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "move-into",
+      "title": "Move Into",
+      "states": [
+        "idle",
+        "moved"
+      ],
+      "motion": "an arrow from the left enters an open box outline and the box closes behind it",
+      "tags": [
+        "move to",
+        "move into",
+        "transfer",
+        "put",
+        "place",
+        "file"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "reverse",
+      "title": "Reverse",
+      "states": [
+        "forward",
+        "reversed"
+      ],
+      "motion": "an arrow flips around 180 degrees with a short curved trail showing the turn",
+      "tags": [
+        "reverse",
+        "flip",
+        "turn around",
+        "backward",
+        "invert",
+        "direction"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "selector",
+      "title": "Selector",
+      "states": [
+        "idle",
+        "open"
+      ],
+      "motion": "a chevron up stacked over a chevron down; the two part and slide apart vertically",
+      "tags": [
+        "selector",
+        "select",
+        "up down",
+        "combobox",
+        "picker",
+        "chevrons"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "unfold",
+      "title": "Unfold",
+      "states": [
+        "folded",
+        "unfolded"
+      ],
+      "motion": "two arrows pointing at a center line turn around and push outward away from it",
+      "tags": [
+        "unfold",
+        "fold",
+        "expand vertical",
+        "collapse",
+        "space",
+        "arrows"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "path-arrow",
+      "title": "Path Arrow",
+      "states": [
+        "idle",
+        "traced"
+      ],
+      "motion": "a wavy line draws from left to right and gets an arrowhead at the end",
+      "tags": [
+        "path",
+        "squiggle",
+        "journey",
+        "winding",
+        "arrow",
+        "route"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "rotate-arrow",
+      "title": "Rotate Arrow",
+      "states": [
+        "ccw",
+        "cw"
+      ],
+      "motion": "a three-quarter circle arrow flips its head from counterclockwise to clockwise",
+      "tags": [
+        "rotate",
+        "clockwise",
+        "counterclockwise",
+        "turn",
+        "spin",
+        "orientation"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "reset",
+      "title": "Reset",
+      "states": [
+        "idle",
+        "reset"
+      ],
+      "motion": "a ring arrow sweeps back counterclockwise to a starting dot and stops on it",
+      "tags": [
+        "reset",
+        "restart",
+        "default",
+        "start over",
+        "clear",
+        "initial"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "step-up",
+      "title": "Step Up",
+      "states": [
+        "idle",
+        "climbing"
+      ],
+      "motion": "an arrow follows a staircase line upward, one step at a time",
+      "tags": [
+        "step up",
+        "progress",
+        "growth",
+        "climb",
+        "stairs",
+        "improve"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "arrow-dashed",
+      "title": "Dashed Arrow",
+      "states": [
+        "idle",
+        "moving"
+      ],
+      "motion": "a dashed arrow line whose dashes march toward the arrowhead",
+      "tags": [
+        "dashed arrow",
+        "pending",
+        "dotted",
+        "in transit",
+        "optional",
+        "flow"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "loop",
+      "title": "Loop",
+      "states": [
+        "idle",
+        "looping"
+      ],
+      "motion": "an arrow travels through a single loop-de-loop and exits to the right",
+      "tags": [
+        "loop",
+        "iteration",
+        "repeat",
+        "cycle",
+        "go around",
+        "curl"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "bounce",
+      "title": "Bounce",
+      "states": [
+        "idle",
+        "bounced"
+      ],
+      "motion": "an arrow comes down, touches a floor line, and rebounds upward",
+      "tags": [
+        "bounce",
+        "bounce rate",
+        "rebound",
+        "return",
+        "analytics",
+        "back"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "converge",
+      "title": "Converge",
+      "states": [
+        "apart",
+        "together"
+      ],
+      "motion": "four arrows from the corners slide inward toward a center dot",
+      "tags": [
+        "converge",
+        "focus",
+        "center",
+        "gather",
+        "collapse",
+        "inward"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "spread",
+      "title": "Spread",
+      "states": [
+        "together",
+        "spread"
+      ],
+      "motion": "a center dot bursts into four arrows pointing outward to the corners",
+      "tags": [
+        "spread",
+        "distribute",
+        "radiate",
+        "broadcast",
+        "outward",
+        "expand"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "relay",
+      "title": "Relay",
+      "states": [
+        "idle",
+        "relayed"
+      ],
+      "motion": "an arrow passes from a first dot to a second dot, which then sends it to a third",
+      "tags": [
+        "relay",
+        "pass",
+        "chain",
+        "forward",
+        "hand off",
+        "hop"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "scroll-hint",
+      "title": "Scroll Hint",
+      "states": [
+        "idle",
+        "bouncing"
+      ],
+      "motion": "a chevron below a short line bounces down twice and settles",
+      "tags": [
+        "scroll down",
+        "more",
+        "below",
+        "hint",
+        "landing page",
+        "chevron"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "drill-down",
+      "title": "Drill Down",
+      "states": [
+        "up",
+        "down"
+      ],
+      "motion": "an arrow dives down into a smaller nested box, then climbs back out",
+      "tags": [
+        "drill down",
+        "drill up",
+        "detail",
+        "nested",
+        "zoom in",
+        "data"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "rank-change",
+      "title": "Rank Change",
+      "states": [
+        "up",
+        "same",
+        "down"
+      ],
+      "motion": "a small up triangle flattens into a dash and then flips into a down triangle",
+      "tags": [
+        "rank",
+        "leaderboard",
+        "position",
+        "change",
+        "up down",
+        "delta"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "shortcut-arrow",
+      "title": "Shortcut",
+      "states": [
+        "idle",
+        "linked"
+      ],
+      "motion": "a small curved arrow appears in the lower corner of a square tile",
+      "tags": [
+        "shortcut",
+        "alias",
+        "link",
+        "quick access",
+        "launch",
+        "overlay"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "rotate-360",
+      "title": "360 View",
+      "states": [
+        "idle",
+        "spinning"
+      ],
+      "motion": "a curved arrow runs around an ellipse orbit and the ellipse tilts",
+      "tags": [
+        "360",
+        "rotate",
+        "view",
+        "spin",
+        "3d",
+        "product view"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "inbound",
+      "title": "Incoming / Outgoing",
+      "states": [
+        "incoming",
+        "outgoing"
+      ],
+      "motion": "a diagonal arrow pointing at a corner bar flips to point away from it",
+      "tags": [
+        "incoming",
+        "outgoing",
+        "inbound",
+        "outbound",
+        "call log",
+        "transaction"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "annotation-arrow",
+      "title": "Annotation Arrow",
+      "states": [
+        "idle",
+        "drawn"
+      ],
+      "motion": "a hand-drawn curved arrow sketches toward a point and a small label tag pops at its tail",
+      "tags": [
+        "annotation",
+        "callout",
+        "arrow",
+        "note",
+        "point out",
+        "markup"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "arrow-dot",
+      "title": "Arrow to Dot",
+      "states": [
+        "idle",
+        "arrived"
+      ],
+      "motion": "an arrow drops onto a small dot and the dot ripples outward as it lands",
+      "tags": [
+        "arrive",
+        "destination",
+        "land",
+        "arrow to dot",
+        "target",
+        "end"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "nudge",
+      "title": "Nudge",
+      "states": [
+        "idle",
+        "nudged"
+      ],
+      "motion": "a small arrow taps a box and the box shifts one step to the right",
+      "tags": [
+        "nudge",
+        "shift",
+        "move by one",
+        "step",
+        "keyboard move",
+        "offset"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "load-more",
+      "title": "Load More",
+      "states": [
+        "idle",
+        "loading"
+      ],
+      "motion": "a chevron pointing down with three dots above it; the dots bounce in turn and drop into the chevron",
+      "tags": [
+        "load more",
+        "show more",
+        "more",
+        "infinite scroll",
+        "expand",
+        "next page"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "back-to-top",
+      "title": "Back to Top",
+      "states": [
+        "hidden",
+        "shown"
+      ],
+      "motion": "a circle with an up arrow under a short bar rises in from the bottom and the arrow nudges up",
+      "tags": [
+        "back to top",
+        "scroll top",
+        "top",
+        "up",
+        "page",
+        "return"
+      ],
+      "tier": "paid"
+    }
+  ]
+}

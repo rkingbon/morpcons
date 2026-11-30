@@ -13,7 +13,7 @@ const gear = polygon(...pts);
 export default registerMorpCon(defineMorpCon({
   name: 'settings',
   title: 'Settings',
-  category: 'actions',
+  category: 'workshop',
   tier: 'free',
   tags: ['settings', 'gear', 'cog', 'preferences', 'options', 'config', 'active', 'system'],
   states: ['idle', 'active'],

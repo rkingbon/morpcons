@@ -8,7 +8,7 @@ const turn = Object.fromEntries(Object.entries(dirs).map(([s, deg]) => [s, { rot
 export default registerMorpCon(defineMorpCon({
   name: 'arrow',
   title: 'Arrow',
-  category: 'navigation',
+  category: 'pointers',
   tier: 'paid',
   tags: ['arrow', 'direction', 'left', 'up', 'right', 'down', 'rotate', 'pointer'],
   states: ['left', 'up', 'right', 'down'],

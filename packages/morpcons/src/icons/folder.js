@@ -9,7 +9,7 @@ const front = (tl, tr, y, br) =>
 export default registerMorpCon(defineMorpCon({
   name: 'folder',
   title: 'Folder',
-  category: 'files',
+  category: 'documents',
   tier: 'free',
   tags: ['folder', 'directory', 'files', 'open', 'closed', 'browse', 'archive', 'project'],
   states: ['closed', 'open'],

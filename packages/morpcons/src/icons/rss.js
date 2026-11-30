@@ -8,7 +8,7 @@ const dim = { opacity: 0.35 };
 export default registerMorpCon(defineMorpCon({
   name: 'rss',
   title: 'RSS Feed',
-  category: 'communication',
+  category: 'networks',
   tier: 'paid',
   tags: ['rss', 'feed', 'subscribe', 'broadcast', 'podcast', 'blog', 'news', 'on', 'off'],
   states: ['off', 'on'],

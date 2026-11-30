@@ -24,7 +24,7 @@ LENS.forEach((w, i) => {
 export default registerMorpCon(defineMorpCon({
   name: 'align',
   title: 'Text Align',
-  category: 'editor',
+  category: 'text',
   tier: 'paid',
   tags: ['align', 'text align', 'left', 'center', 'right', 'justify', 'paragraph', 'alignment'],
   states: ['left', 'center', 'right', 'justify'],

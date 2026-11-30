@@ -5,7 +5,7 @@ import { poly } from '../shapes.js';
 export default registerMorpCon(defineMorpCon({
   name: 'forward',
   title: 'Forward',
-  category: 'actions',
+  category: 'inbox',
   tier: 'paid',
   tags: ['forward', 'share', 'pass on', 'redirect', 'email', 'sent', 'done'],
   states: ['idle', 'sent'],

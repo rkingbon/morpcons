@@ -5,7 +5,7 @@ import { line } from '../shapes.js';
 export default registerMorpCon(defineMorpCon({
   name: 'add',
   title: 'Add',
-  category: 'actions',
+  category: 'math',
   tier: 'free',
   tags: ['add', 'plus', 'new', 'create', 'added', 'check', 'done'],
   states: ['idle', 'added'],

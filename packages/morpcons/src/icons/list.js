@@ -19,7 +19,7 @@ YS.forEach((y, i) => {
 export default registerMorpCon(defineMorpCon({
   name: 'list',
   title: 'Bullets / Checklist',
-  category: 'editor',
+  category: 'text',
   tier: 'paid',
   tags: ['list', 'bullets', 'bulleted list', 'checklist', 'todo', 'tasks', 'checkbox', 'unordered'],
   states: ['bullets', 'checklist'],

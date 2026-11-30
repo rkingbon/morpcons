@@ -10,7 +10,7 @@ const clip = (top, low) =>
 export default registerMorpCon(defineMorpCon({
   name: 'attach',
   title: 'Attach',
-  category: 'files',
+  category: 'documents',
   tier: 'paid',
   tags: ['attach', 'attachment', 'paperclip', 'clip', 'file', 'upload', 'attached', 'add file'],
   states: ['idle', 'attached'],

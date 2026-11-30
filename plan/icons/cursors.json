@@ -1,0 +1,782 @@
+{
+  "category": "cursors",
+  "icons": [
+    {
+      "name": "cursor",
+      "title": "Cursor",
+      "states": [
+        "idle",
+        "clicking"
+      ],
+      "motion": "a classic arrow pointer dips down slightly and a click ripple spreads from its tip",
+      "tags": [
+        "cursor",
+        "pointer",
+        "arrow",
+        "mouse",
+        "click",
+        "select"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "tap",
+      "title": "Tap",
+      "states": [
+        "idle",
+        "tapped"
+      ],
+      "motion": "a pointing fingertip presses down and a ring expands from the contact point",
+      "tags": [
+        "tap",
+        "touch",
+        "finger",
+        "press",
+        "mobile",
+        "gesture"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "grab",
+      "title": "Grab",
+      "states": [
+        "open",
+        "grabbing"
+      ],
+      "motion": "an open hand curls its fingers into a closed fist",
+      "tags": [
+        "grab",
+        "grabbing",
+        "hand",
+        "hold",
+        "drag",
+        "pick up"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "i-beam",
+      "title": "Text Cursor",
+      "states": [
+        "idle",
+        "typing"
+      ],
+      "motion": "an I-beam caret blinks, then steps right as a short line of text appears behind it",
+      "tags": [
+        "text cursor",
+        "caret",
+        "i-beam",
+        "type",
+        "insert",
+        "input"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "crosshair",
+      "title": "Crosshair",
+      "states": [
+        "idle",
+        "locked"
+      ],
+      "motion": "a plus with a gap in the middle; the four arms slide inward and a center dot appears",
+      "tags": [
+        "crosshair",
+        "precision",
+        "aim",
+        "cursor",
+        "select",
+        "pick"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "lasso",
+      "title": "Lasso Select",
+      "states": [
+        "idle",
+        "selecting",
+        "selected"
+      ],
+      "motion": "a dashed loop draws freehand around a point and closes with a small knot",
+      "tags": [
+        "lasso",
+        "select",
+        "freehand",
+        "selection",
+        "loop",
+        "tool"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "marquee",
+      "title": "Marquee Select",
+      "states": [
+        "idle",
+        "selecting"
+      ],
+      "motion": "a dashed rectangle drags open from one corner and its dashes start marching",
+      "tags": [
+        "marquee",
+        "select",
+        "rectangle",
+        "selection",
+        "box",
+        "drag"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "select-all",
+      "title": "Select All",
+      "states": [
+        "none",
+        "all"
+      ],
+      "motion": "a dashed square; its four corners fill solid and the dashes join into a full outline",
+      "tags": [
+        "select all",
+        "all",
+        "selection",
+        "everything",
+        "check all",
+        "bulk"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "multi-select",
+      "title": "Multi Select",
+      "states": [
+        "single",
+        "multiple"
+      ],
+      "motion": "one box with a check fans out into three stacked boxes, each getting a check",
+      "tags": [
+        "multi select",
+        "multiple",
+        "bulk",
+        "selection",
+        "many",
+        "checkboxes"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "double-click",
+      "title": "Double Click",
+      "states": [
+        "idle",
+        "double-clicked"
+      ],
+      "motion": "an arrow pointer with two quick ripples expanding one after the other",
+      "tags": [
+        "double click",
+        "open",
+        "click",
+        "mouse",
+        "activate",
+        "twice"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "right-click",
+      "title": "Right Click",
+      "states": [
+        "idle",
+        "menu-open"
+      ],
+      "motion": "an arrow pointer clicks and a small three-line menu pops out to its lower right",
+      "tags": [
+        "right click",
+        "context menu",
+        "secondary",
+        "options",
+        "mouse",
+        "menu"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "long-press",
+      "title": "Long Press",
+      "states": [
+        "idle",
+        "pressed"
+      ],
+      "motion": "a fingertip presses and a ring around it fills clockwise until complete",
+      "tags": [
+        "long press",
+        "hold",
+        "press and hold",
+        "touch",
+        "gesture",
+        "force"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "swipe",
+      "title": "Swipe",
+      "states": [
+        "idle",
+        "swiping"
+      ],
+      "motion": "a finger slides sideways leaving an arrow trail that fades",
+      "tags": [
+        "swipe",
+        "gesture",
+        "slide",
+        "touch",
+        "mobile",
+        "flick"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "pinch",
+      "title": "Pinch",
+      "states": [
+        "open",
+        "pinched"
+      ],
+      "motion": "two fingertips with arrows move toward each other and meet",
+      "tags": [
+        "pinch",
+        "zoom gesture",
+        "two fingers",
+        "touch",
+        "shrink",
+        "gesture"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "scroll",
+      "title": "Scroll",
+      "states": [
+        "idle",
+        "scrolling"
+      ],
+      "motion": "a fingertip with up and down chevrons; the chevrons slide upward in a loop",
+      "tags": [
+        "scroll",
+        "swipe up",
+        "page",
+        "gesture",
+        "touch",
+        "list"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "hover",
+      "title": "Hover",
+      "states": [
+        "idle",
+        "hovering"
+      ],
+      "motion": "a pointer stops over a card and the card lifts with a shadow beneath it",
+      "tags": [
+        "hover",
+        "mouseover",
+        "highlight",
+        "preview",
+        "pointer",
+        "card"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "cursor-wait",
+      "title": "Busy Cursor",
+      "states": [
+        "idle",
+        "busy"
+      ],
+      "motion": "an arrow pointer gets a small ring at its tail that spins",
+      "tags": [
+        "busy",
+        "wait",
+        "loading",
+        "cursor",
+        "progress",
+        "working"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "not-allowed",
+      "title": "Not Allowed",
+      "states": [
+        "allowed",
+        "blocked"
+      ],
+      "motion": "an arrow pointer gains a circle with a slash beside it",
+      "tags": [
+        "not allowed",
+        "blocked",
+        "disabled",
+        "forbidden",
+        "no",
+        "cursor"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "move",
+      "title": "Move",
+      "states": [
+        "idle",
+        "moving"
+      ],
+      "motion": "four small arrows push outward from a center cross and pull back in",
+      "tags": [
+        "move",
+        "drag",
+        "reposition",
+        "arrows",
+        "cursor",
+        "pan"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "resize",
+      "title": "Resize",
+      "states": [
+        "idle",
+        "resizing"
+      ],
+      "motion": "a diagonal double-headed arrow stretches longer and snaps back",
+      "tags": [
+        "resize",
+        "scale",
+        "stretch",
+        "corner",
+        "cursor",
+        "size"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "direct-select",
+      "title": "Direct Select",
+      "states": [
+        "idle",
+        "node-selected"
+      ],
+      "motion": "a hollow arrow pointer touches a path; the anchor point under it fills solid",
+      "tags": [
+        "direct select",
+        "node",
+        "anchor",
+        "vector",
+        "path",
+        "point"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "drop-zone",
+      "title": "Drop Zone",
+      "states": [
+        "empty",
+        "hovered",
+        "dropped"
+      ],
+      "motion": "a dashed area with a down arrow; a file falls in, the dashes go solid and a check appears",
+      "tags": [
+        "drop zone",
+        "drag and drop",
+        "upload",
+        "drop",
+        "file",
+        "area"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "reorder",
+      "title": "Reorder",
+      "states": [
+        "idle",
+        "moved"
+      ],
+      "motion": "a list row lifts up, slides down past the row below, and settles into its new place",
+      "tags": [
+        "reorder",
+        "rearrange",
+        "sort",
+        "drag",
+        "move row",
+        "list"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "focus-ring",
+      "title": "Focus Ring",
+      "states": [
+        "unfocused",
+        "focused"
+      ],
+      "motion": "a dashed rounded rectangle tightens and turns into a solid focus ring",
+      "tags": [
+        "focus",
+        "keyboard",
+        "ring",
+        "outline",
+        "accessible",
+        "active"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "collab-cursor",
+      "title": "Collaborator Cursor",
+      "states": [
+        "idle",
+        "following"
+      ],
+      "motion": "an arrow pointer with a small name tag glides along a curve with the tag trailing",
+      "tags": [
+        "collaboration",
+        "multiplayer",
+        "cursor",
+        "live",
+        "presence",
+        "coworker"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "laser-pointer",
+      "title": "Laser Pointer",
+      "states": [
+        "off",
+        "on"
+      ],
+      "motion": "a pen-shaped pointer emits a dotted beam that ends in a glowing dot",
+      "tags": [
+        "laser",
+        "pointer",
+        "presentation",
+        "highlight",
+        "present",
+        "beam"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "pan",
+      "title": "Pan",
+      "states": [
+        "idle",
+        "panning"
+      ],
+      "motion": "an open hand with arrows on four sides slides diagonally across the canvas",
+      "tags": [
+        "pan",
+        "hand tool",
+        "move canvas",
+        "navigate",
+        "scroll",
+        "hand"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "row-select",
+      "title": "Row Select",
+      "states": [
+        "idle",
+        "selected"
+      ],
+      "motion": "a list row fills with a highlight bar and a check appears at its left",
+      "tags": [
+        "row select",
+        "table",
+        "select row",
+        "highlight",
+        "list",
+        "record"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "invert-selection",
+      "title": "Invert Selection",
+      "states": [
+        "normal",
+        "inverted"
+      ],
+      "motion": "a shaded inner square and empty outer frame swap fills",
+      "tags": [
+        "invert",
+        "selection",
+        "reverse",
+        "inverse",
+        "select",
+        "swap"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "text-select",
+      "title": "Text Select",
+      "states": [
+        "idle",
+        "selected"
+      ],
+      "motion": "an I-beam drags across two lines and a highlight band grows behind them",
+      "tags": [
+        "text select",
+        "highlight",
+        "select text",
+        "copy",
+        "drag",
+        "caret"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "cursor-lock",
+      "title": "Pointer Lock",
+      "states": [
+        "free",
+        "locked"
+      ],
+      "motion": "an arrow pointer inside a dashed frame; a small lock snaps shut at the frame corner",
+      "tags": [
+        "pointer lock",
+        "lock cursor",
+        "game",
+        "capture",
+        "mouse",
+        "lock"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "slide-unlock",
+      "title": "Slide to Unlock",
+      "states": [
+        "idle",
+        "slid"
+      ],
+      "motion": "a knob in a pill-shaped track slides to the right end and turns into a check",
+      "tags": [
+        "slide to unlock",
+        "slider",
+        "swipe",
+        "confirm",
+        "unlock",
+        "track"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "inspect",
+      "title": "Inspect",
+      "states": [
+        "idle",
+        "inspecting"
+      ],
+      "motion": "an arrow pointer hovers over a dashed box and the box outline turns solid with a size label",
+      "tags": [
+        "inspect",
+        "devtools",
+        "element",
+        "picker",
+        "select",
+        "debug"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "pull-refresh",
+      "title": "Pull to Refresh",
+      "states": [
+        "idle",
+        "pulling",
+        "refreshing"
+      ],
+      "motion": "a down arrow stretches as it is pulled, then curls into a spinning loop",
+      "tags": [
+        "pull to refresh",
+        "refresh",
+        "pull down",
+        "mobile",
+        "update",
+        "gesture"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "twist",
+      "title": "Rotate Gesture",
+      "states": [
+        "idle",
+        "rotating"
+      ],
+      "motion": "two fingertips on a circle travel around it in the same direction",
+      "tags": [
+        "rotate gesture",
+        "twist",
+        "two fingers",
+        "touch",
+        "turn",
+        "gesture"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "cursor-copy",
+      "title": "Copy Cursor",
+      "states": [
+        "idle",
+        "copying"
+      ],
+      "motion": "an arrow pointer gets a small plus badge that pops in at its lower right",
+      "tags": [
+        "copy cursor",
+        "duplicate",
+        "alt drag",
+        "add",
+        "cursor",
+        "plus"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "cell-select",
+      "title": "Cell Select",
+      "states": [
+        "idle",
+        "editing"
+      ],
+      "motion": "a grid cell gets a thick border and a caret starts blinking inside it",
+      "tags": [
+        "cell",
+        "spreadsheet",
+        "select",
+        "edit",
+        "grid",
+        "table"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "resize-column",
+      "title": "Column Resize",
+      "states": [
+        "idle",
+        "dragging"
+      ],
+      "motion": "a vertical bar with arrows on both sides slides right as the column edge follows",
+      "tags": [
+        "column resize",
+        "width",
+        "table",
+        "drag",
+        "split",
+        "col"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "cursor-hide",
+      "title": "Hide Cursor",
+      "states": [
+        "visible",
+        "hidden"
+      ],
+      "motion": "an arrow pointer fades out stroke by stroke leaving only a faint dot",
+      "tags": [
+        "hide cursor",
+        "invisible",
+        "idle",
+        "pointer",
+        "hidden",
+        "mouse"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "pointer-trail",
+      "title": "Pointer Trail",
+      "states": [
+        "off",
+        "on"
+      ],
+      "motion": "an arrow pointer moves and a row of fading dots follows behind it",
+      "tags": [
+        "pointer trail",
+        "accessibility",
+        "cursor",
+        "find",
+        "motion",
+        "mouse"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "gesture",
+      "title": "Gesture",
+      "states": [
+        "idle",
+        "recognized"
+      ],
+      "motion": "a fingertip draws a zigzag path and the path turns into a check when recognized",
+      "tags": [
+        "gesture",
+        "draw",
+        "shortcut",
+        "touch",
+        "recognize",
+        "path"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "deselect",
+      "title": "Deselect",
+      "states": [
+        "selected",
+        "cleared"
+      ],
+      "motion": "a dashed selection box around two checked items; an x sweeps across and the box and checks fade",
+      "tags": [
+        "deselect",
+        "clear selection",
+        "select none",
+        "unselect",
+        "cancel",
+        "selection"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "edge-swipe",
+      "title": "Edge Swipe",
+      "states": [
+        "idle",
+        "swiped"
+      ],
+      "motion": "a fingertip starts at the screen edge and slides inward while a panel edge follows it",
+      "tags": [
+        "edge swipe",
+        "back gesture",
+        "swipe in",
+        "mobile",
+        "navigation",
+        "gesture"
+      ],
+      "tier": "paid"
+    }
+  ]
+}

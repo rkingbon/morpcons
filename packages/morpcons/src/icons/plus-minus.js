@@ -5,7 +5,7 @@ import { line } from '../shapes.js';
 export default registerMorpCon(defineMorpCon({
   name: 'plus-minus',
   title: 'Plus / Minus',
-  category: 'actions',
+  category: 'math',
   tier: 'free',
   tags: ['plus', 'minus', 'expand', 'collapse', 'add', 'remove', 'accordion', 'toggle'],
   states: ['plus', 'minus'],

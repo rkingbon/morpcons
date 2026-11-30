@@ -1,0 +1,730 @@
+{
+  "category": "alerts",
+  "icons": [
+    {
+      "name": "siren",
+      "title": "Siren",
+      "states": [
+        "off",
+        "on"
+      ],
+      "motion": "the dome light rotates and rays sweep out from both sides",
+      "tags": [
+        "siren",
+        "emergency",
+        "alarm",
+        "police",
+        "urgent",
+        "beacon"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "do-not-disturb",
+      "title": "Do Not Disturb",
+      "states": [
+        "off",
+        "on"
+      ],
+      "motion": "a crescent moon slides in and a minus bar settles inside a circle",
+      "tags": [
+        "do not disturb",
+        "dnd",
+        "focus",
+        "silence",
+        "quiet",
+        "mute notifications"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "bell-snooze",
+      "title": "Snooze Notifications",
+      "states": [
+        "idle",
+        "snoozed"
+      ],
+      "motion": "the bell tilts sleepily and a small z floats up",
+      "tags": [
+        "snooze",
+        "notifications",
+        "remind later",
+        "bell",
+        "pause",
+        "mute"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "system-alert",
+      "title": "System Alert",
+      "states": [
+        "idle",
+        "critical"
+      ],
+      "motion": "an exclamation mark pops onto a monitor screen and the frame shakes",
+      "tags": [
+        "system alert",
+        "critical",
+        "os warning",
+        "error",
+        "computer",
+        "security"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "app-badge",
+      "title": "App Badge",
+      "states": [
+        "none",
+        "new"
+      ],
+      "motion": "a dot pops onto the corner of a rounded app square and bounces",
+      "tags": [
+        "app badge",
+        "badge count",
+        "unread",
+        "icon badge",
+        "notification dot",
+        "new"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "health-status",
+      "title": "Health Status",
+      "states": [
+        "healthy",
+        "degraded",
+        "down"
+      ],
+      "motion": "a pulse line inside a circle goes from steady beats to jagged to flat",
+      "tags": [
+        "health",
+        "uptime",
+        "status",
+        "monitoring",
+        "heartbeat",
+        "service"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "maintenance",
+      "title": "Maintenance",
+      "states": [
+        "scheduled",
+        "active"
+      ],
+      "motion": "a wrench swings across a small clock and starts turning",
+      "tags": [
+        "maintenance",
+        "downtime",
+        "service",
+        "scheduled",
+        "repair",
+        "under construction"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "sos",
+      "title": "SOS",
+      "states": [
+        "idle",
+        "sending"
+      ],
+      "motion": "the SOS letters flash and signal arcs ripple out",
+      "tags": [
+        "sos",
+        "emergency",
+        "help",
+        "distress",
+        "panic",
+        "rescue"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "alarm-bell",
+      "title": "Alarm Bell",
+      "states": [
+        "idle",
+        "ringing"
+      ],
+      "motion": "the round bell striker hammers back and forth with shake lines",
+      "tags": [
+        "alarm bell",
+        "fire alarm",
+        "school bell",
+        "ringing",
+        "emergency",
+        "alarm"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "reminder",
+      "title": "Reminder",
+      "states": [
+        "idle",
+        "set"
+      ],
+      "motion": "a small bell gets a plus badge that turns into a check",
+      "tags": [
+        "reminder",
+        "remind me",
+        "alert",
+        "set reminder",
+        "todo",
+        "notify"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "push-notification",
+      "title": "Push Notification",
+      "states": [
+        "idle",
+        "received"
+      ],
+      "motion": "a small card drops down onto a phone's screen top and bounces",
+      "tags": [
+        "push notification",
+        "mobile alert",
+        "phone",
+        "banner",
+        "notify",
+        "app"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "quiet-hours",
+      "title": "Quiet Hours",
+      "states": [
+        "off",
+        "scheduled"
+      ],
+      "motion": "a crescent moon slides next to a small clock whose hand sweeps",
+      "tags": [
+        "quiet hours",
+        "bedtime",
+        "schedule",
+        "notifications",
+        "downtime",
+        "sleep"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "pending",
+      "title": "Pending",
+      "states": [
+        "pending",
+        "done"
+      ],
+      "motion": "a dashed circle closes into a solid ring and a check draws inside",
+      "tags": [
+        "pending",
+        "waiting",
+        "in progress",
+        "status",
+        "queued",
+        "awaiting"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "approval",
+      "title": "Approval",
+      "states": [
+        "pending",
+        "approved",
+        "rejected"
+      ],
+      "motion": "a dashed circle stamp lands as a check, or flips to an x",
+      "tags": [
+        "approval",
+        "approve",
+        "reject",
+        "review",
+        "pending",
+        "status"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "forbidden",
+      "title": "Forbidden",
+      "states": [
+        "allowed",
+        "forbidden"
+      ],
+      "motion": "a slash draws across a circle and the circle tightens",
+      "tags": [
+        "forbidden",
+        "denied",
+        "403",
+        "no access",
+        "prohibited",
+        "not allowed"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "not-found",
+      "title": "Not Found",
+      "states": [
+        "searching",
+        "empty"
+      ],
+      "motion": "a magnifier wobbles and a question mark appears in its lens",
+      "tags": [
+        "not found",
+        "404",
+        "no results",
+        "missing",
+        "empty search",
+        "lost"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "timeout",
+      "title": "Timeout",
+      "states": [
+        "running",
+        "expired"
+      ],
+      "motion": "a clock's hand sweeps to the top and an x stamps on the face",
+      "tags": [
+        "timeout",
+        "expired",
+        "timed out",
+        "session",
+        "deadline",
+        "late"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "update",
+      "title": "Update Available",
+      "states": [
+        "idle",
+        "available",
+        "updating"
+      ],
+      "motion": "a dot pops on a circle with a down arrow, then the circle spins",
+      "tags": [
+        "update",
+        "software update",
+        "new version",
+        "upgrade",
+        "install",
+        "download"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "new-label",
+      "title": "New Label",
+      "states": [
+        "idle",
+        "new"
+      ],
+      "motion": "a starburst badge pops in with a short NEW bar inside",
+      "tags": [
+        "new",
+        "label",
+        "badge",
+        "fresh",
+        "feature",
+        "release"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "overdue",
+      "title": "Overdue",
+      "states": [
+        "on-time",
+        "overdue"
+      ],
+      "motion": "a calendar page gets an exclamation mark that shakes",
+      "tags": [
+        "overdue",
+        "late",
+        "past due",
+        "deadline",
+        "missed",
+        "warning"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "escalate",
+      "title": "Escalate",
+      "states": [
+        "normal",
+        "escalated"
+      ],
+      "motion": "an arrow climbs three steps and flashes at the top",
+      "tags": [
+        "escalate",
+        "escalation",
+        "raise",
+        "priority",
+        "support",
+        "urgent"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "priority",
+      "title": "Priority",
+      "states": [
+        "low",
+        "medium",
+        "high"
+      ],
+      "motion": "stacked chevrons fill from one to three pointing up",
+      "tags": [
+        "priority",
+        "urgency",
+        "level",
+        "importance",
+        "triage",
+        "task"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "notification-stack",
+      "title": "Notification Stack",
+      "states": [
+        "one",
+        "stacked"
+      ],
+      "motion": "a single card gets two cards sliding in behind it",
+      "tags": [
+        "notifications",
+        "stack",
+        "grouped",
+        "list",
+        "center",
+        "many"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "acknowledge",
+      "title": "Acknowledge",
+      "states": [
+        "unread",
+        "acknowledged"
+      ],
+      "motion": "a bell's clapper stops and a check lands on its side",
+      "tags": [
+        "acknowledge",
+        "ack",
+        "seen",
+        "confirm",
+        "alert",
+        "read"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "ringer",
+      "title": "Ringer",
+      "states": [
+        "ring",
+        "vibrate",
+        "silent"
+      ],
+      "motion": "the bell shakes, then turns into a phone with zigzags, then gets a slash",
+      "tags": [
+        "ringer",
+        "ring mode",
+        "vibrate",
+        "silent",
+        "sound mode",
+        "phone"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "crash",
+      "title": "Crash",
+      "states": [
+        "running",
+        "crashed"
+      ],
+      "motion": "a window's content cracks into a zigzag and the frame tilts",
+      "tags": [
+        "crash",
+        "app crash",
+        "error",
+        "broken",
+        "failure",
+        "bug"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "retry",
+      "title": "Retry",
+      "states": [
+        "failed",
+        "retrying"
+      ],
+      "motion": "an exclamation inside a circle turns into a spinning circular arrow",
+      "tags": [
+        "retry",
+        "try again",
+        "reload",
+        "failed",
+        "error recovery",
+        "refresh"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "empty-state",
+      "title": "Empty State",
+      "states": [
+        "empty",
+        "filled"
+      ],
+      "motion": "an open box rocks once and small items drop in",
+      "tags": [
+        "empty",
+        "empty state",
+        "nothing here",
+        "no data",
+        "box",
+        "placeholder"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "incident",
+      "title": "Incident",
+      "states": [
+        "open",
+        "resolved"
+      ],
+      "motion": "a flame inside a warning circle shrinks out and a check takes its place",
+      "tags": [
+        "incident",
+        "outage",
+        "on call",
+        "issue",
+        "resolved",
+        "postmortem"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "throttle",
+      "title": "Rate Limit",
+      "states": [
+        "ok",
+        "throttled"
+      ],
+      "motion": "a gauge needle swings into the red zone and a bar caps it",
+      "tags": [
+        "rate limit",
+        "throttle",
+        "limit reached",
+        "quota",
+        "429",
+        "api"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "emergency-exit",
+      "title": "Emergency Exit",
+      "states": [
+        "closed",
+        "open"
+      ],
+      "motion": "the running figure dashes through a door frame as the door swings",
+      "tags": [
+        "emergency exit",
+        "exit",
+        "evacuation",
+        "fire exit",
+        "escape",
+        "safety"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "caution-tape",
+      "title": "Caution Tape",
+      "states": [
+        "idle",
+        "stretched"
+      ],
+      "motion": "a striped band unrolls diagonally across the frame",
+      "tags": [
+        "caution",
+        "warning",
+        "construction",
+        "do not cross",
+        "danger",
+        "restricted"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "attention",
+      "title": "Attention",
+      "states": [
+        "idle",
+        "pulsing"
+      ],
+      "motion": "concentric rings ripple outward from a center dot",
+      "tags": [
+        "attention",
+        "pulse",
+        "highlight",
+        "new",
+        "beacon",
+        "hotspot"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "alert-rule",
+      "title": "Alert Rule",
+      "states": [
+        "idle",
+        "triggered"
+      ],
+      "motion": "a lightning bolt strikes onto a bell and it shakes",
+      "tags": [
+        "alert rule",
+        "trigger",
+        "automation",
+        "condition",
+        "monitoring",
+        "notify"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "threshold",
+      "title": "Threshold",
+      "states": [
+        "below",
+        "above"
+      ],
+      "motion": "a line chart rises across a dashed limit line and a dot flashes",
+      "tags": [
+        "threshold",
+        "limit",
+        "alert",
+        "monitoring",
+        "spike",
+        "exceeded"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "roadblock",
+      "title": "Blocked",
+      "states": [
+        "open",
+        "blocked"
+      ],
+      "motion": "a striped barrier swings down across the path",
+      "tags": [
+        "blocked",
+        "roadblock",
+        "blocker",
+        "impediment",
+        "stuck",
+        "dependency"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "lifebuoy",
+      "title": "Lifebuoy",
+      "states": [
+        "idle",
+        "spinning"
+      ],
+      "motion": "the ring buoy spins a quarter turn and bobs",
+      "tags": [
+        "lifebuoy",
+        "support",
+        "help",
+        "rescue",
+        "assistance",
+        "help center"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "high-voltage",
+      "title": "High Voltage",
+      "states": [
+        "idle",
+        "hazard"
+      ],
+      "motion": "a bolt inside a triangle flashes and small sparks fly",
+      "tags": [
+        "high voltage",
+        "electric hazard",
+        "danger",
+        "shock",
+        "warning",
+        "power"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "restart",
+      "title": "Restart Required",
+      "states": [
+        "idle",
+        "restart"
+      ],
+      "motion": "a power symbol's ring breaks and rotates into a circular arrow",
+      "tags": [
+        "restart",
+        "reboot",
+        "restart required",
+        "update",
+        "power",
+        "reload"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "breaking-news",
+      "title": "Breaking News",
+      "states": [
+        "idle",
+        "breaking"
+      ],
+      "motion": "a ticker bar slides across under a screen and a flash mark pops",
+      "tags": [
+        "breaking news",
+        "news alert",
+        "headline",
+        "urgent",
+        "live news",
+        "ticker"
+      ],
+      "tier": "paid"
+    }
+  ]
+}

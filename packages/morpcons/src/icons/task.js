@@ -15,7 +15,7 @@ const check = poly([7.5, 12.4], [10.6, 15.5], [16.5, 9.2]);
 export default registerMorpCon(defineMorpCon({
   name: 'task',
   title: 'Task Status',
-  category: 'status',
+  category: 'alerts',
   tier: 'paid',
   tags: ['task', 'todo', 'doing', 'done', 'in progress', 'complete', 'checklist', 'status'],
   states: ['todo', 'doing', 'done'],

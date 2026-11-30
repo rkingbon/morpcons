@@ -9,7 +9,7 @@ const drop = 'M 18.5 14.5 C 18.5 14.5 16.5 16.8 16.5 18.5 A 2 2 0 0 0 20.5 18.5 
 export default registerMorpCon(defineMorpCon({
   name: 'pipette',
   title: 'Color Picker',
-  category: 'editor',
+  category: 'creative',
   tier: 'paid',
   tags: ['pipette', 'eyedropper', 'color picker', 'pick color', 'sample', 'dropper', 'picked', 'swatch'],
   states: ['idle', 'picked'],

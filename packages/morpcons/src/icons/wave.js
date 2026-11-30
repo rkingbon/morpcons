@@ -40,7 +40,7 @@ const wrist = [12, 21];
 export default registerMorpCon(defineMorpCon({
   name: 'wave',
   title: 'Wave',
-  category: 'communication',
+  category: 'people',
   tier: 'paid',
   tags: ['wave', 'hello', 'hi', 'greeting', 'hand', 'waving', 'welcome', 'goodbye'],
   states: ['idle', 'waving'],

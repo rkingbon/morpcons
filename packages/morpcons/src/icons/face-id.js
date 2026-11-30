@@ -14,7 +14,7 @@ const feature = { origin: [12, 11], verified: { opacity: 0, scale: 0.6 } };
 export default registerMorpCon(defineMorpCon({
   name: 'face-id',
   title: 'Face ID',
-  category: 'security',
+  category: 'identity',
   tier: 'paid',
   tags: ['face id', 'face', 'biometric', 'scan', 'recognition', 'identity', 'auth', 'verified'],
   states: ['idle', 'scanning', 'verified'],

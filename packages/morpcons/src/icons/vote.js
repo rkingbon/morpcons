@@ -8,7 +8,7 @@ const down = polygon([5.5, 14], [18.5, 14], [12, 20.5]);
 export default registerMorpCon(defineMorpCon({
   name: 'vote',
   title: 'Vote',
-  category: 'actions',
+  category: 'community',
   tier: 'paid',
   tags: ['vote', 'upvote', 'downvote', 'arrow', 'rate', 'up', 'down', 'karma'],
   states: ['none', 'up', 'down'],

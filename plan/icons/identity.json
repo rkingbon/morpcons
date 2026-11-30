@@ -1,0 +1,840 @@
+{
+  "category": "identity",
+  "icons": [
+    {
+      "name": "passkey",
+      "title": "Passkey",
+      "states": [
+        "idle",
+        "created"
+      ],
+      "motion": "a key's bow becomes a person head and shoulders as a small check pops on the blade",
+      "tags": [
+        "passkey",
+        "webauthn",
+        "passwordless",
+        "sign in",
+        "key",
+        "security"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "two-factor",
+      "title": "Two-Factor Auth",
+      "states": [
+        "off",
+        "on"
+      ],
+      "motion": "a phone gets a shield with a check sliding up from the bottom of its screen",
+      "tags": [
+        "2fa",
+        "two factor",
+        "mfa",
+        "authentication",
+        "security",
+        "phone"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "id-card",
+      "title": "ID Card",
+      "states": [
+        "idle",
+        "verified"
+      ],
+      "motion": "a card with a portrait and lines gets a check badge stamped on the corner",
+      "tags": [
+        "id card",
+        "identity",
+        "license",
+        "kyc",
+        "badge",
+        "verification"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "avatar",
+      "title": "Avatar",
+      "states": [
+        "empty",
+        "set"
+      ],
+      "motion": "a dashed circle placeholder fills with a head and shoulders silhouette",
+      "tags": [
+        "avatar",
+        "profile picture",
+        "photo",
+        "user",
+        "account",
+        "upload"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "sign-up",
+      "title": "Sign Up",
+      "states": [
+        "idle",
+        "registered"
+      ],
+      "motion": "a form's blank lines fill in and a plus badge becomes a check",
+      "tags": [
+        "sign up",
+        "register",
+        "create account",
+        "join",
+        "onboarding",
+        "form"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "password",
+      "title": "Password",
+      "states": [
+        "hidden",
+        "shown"
+      ],
+      "motion": "a row of asterisks flips into letter-like strokes one by one",
+      "tags": [
+        "password",
+        "secret",
+        "masked",
+        "show password",
+        "field",
+        "credentials"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "password-reset",
+      "title": "Password Reset",
+      "states": [
+        "forgot",
+        "reset"
+      ],
+      "motion": "a circular arrow wraps around the asterisk row and closes with a check",
+      "tags": [
+        "reset password",
+        "forgot password",
+        "recover",
+        "credentials",
+        "change",
+        "account"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "password-strength",
+      "title": "Password Strength",
+      "states": [
+        "weak",
+        "medium",
+        "strong"
+      ],
+      "motion": "three bars under the asterisks fill in one, two, then all three",
+      "tags": [
+        "password strength",
+        "meter",
+        "weak",
+        "strong",
+        "security",
+        "signup"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "security-key",
+      "title": "Security Key",
+      "states": [
+        "idle",
+        "tapped"
+      ],
+      "motion": "a USB key's contact pad glows and a ripple pulses from a tapping finger",
+      "tags": [
+        "security key",
+        "yubikey",
+        "hardware key",
+        "fido",
+        "u2f",
+        "usb"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "authenticator",
+      "title": "Authenticator App",
+      "states": [
+        "idle",
+        "code"
+      ],
+      "motion": "a phone screen's shield gives way to a six-dot code with a countdown arc",
+      "tags": [
+        "authenticator",
+        "totp",
+        "code generator",
+        "2fa",
+        "app",
+        "mfa"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "qr-login",
+      "title": "QR Login",
+      "states": [
+        "idle",
+        "scanned"
+      ],
+      "motion": "a scan line sweeps a QR square and the corner brackets snap into a check",
+      "tags": [
+        "qr login",
+        "scan to sign in",
+        "qr code",
+        "device link",
+        "pair",
+        "web login"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "magic-link",
+      "title": "Magic Link",
+      "states": [
+        "idle",
+        "sent"
+      ],
+      "motion": "an envelope with a link loop sparkles and slides out to the right",
+      "tags": [
+        "magic link",
+        "passwordless",
+        "email login",
+        "link",
+        "sign in",
+        "sparkle"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "single-sign-on",
+      "title": "Single Sign-On",
+      "states": [
+        "idle",
+        "connected"
+      ],
+      "motion": "one key's shaft branches into three lines that each end in a lit dot",
+      "tags": [
+        "sso",
+        "single sign on",
+        "saml",
+        "oauth",
+        "enterprise",
+        "login"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "iris-scan",
+      "title": "Iris Scan",
+      "states": [
+        "idle",
+        "scanning",
+        "verified"
+      ],
+      "motion": "scan brackets close around an eye, a ring scans the iris, then a check forms",
+      "tags": [
+        "iris scan",
+        "eye scan",
+        "retina",
+        "biometric",
+        "verify",
+        "unlock"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "voice-print",
+      "title": "Voice ID",
+      "states": [
+        "idle",
+        "listening",
+        "verified"
+      ],
+      "motion": "a waveform inside a rounded frame animates, then settles into a check",
+      "tags": [
+        "voice id",
+        "voice print",
+        "speaker recognition",
+        "biometric",
+        "verify",
+        "voice"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "palm-scan",
+      "title": "Palm Scan",
+      "states": [
+        "idle",
+        "scanning",
+        "verified"
+      ],
+      "motion": "a scan line runs over an open palm and the brackets turn into a check",
+      "tags": [
+        "palm scan",
+        "palm vein",
+        "biometric",
+        "hand",
+        "verify",
+        "access"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "account-switch",
+      "title": "Switch Account",
+      "states": [
+        "a",
+        "b"
+      ],
+      "motion": "two overlapping avatars swap front and back along a circular arrow",
+      "tags": [
+        "switch account",
+        "accounts",
+        "profiles",
+        "swap user",
+        "multi account",
+        "change"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "session",
+      "title": "Session",
+      "states": [
+        "active",
+        "expired"
+      ],
+      "motion": "a timer ring around a user head drains and the head turns to an outline with a slash",
+      "tags": [
+        "session",
+        "expired",
+        "timeout",
+        "signed out",
+        "login",
+        "activity"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "device-trust",
+      "title": "Trusted Device",
+      "states": [
+        "untrusted",
+        "trusted"
+      ],
+      "motion": "a laptop outline gets a small shield badge that fills with a check",
+      "tags": [
+        "trusted device",
+        "remember device",
+        "device",
+        "security",
+        "known",
+        "laptop"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "captcha",
+      "title": "Captcha",
+      "states": [
+        "unchecked",
+        "verifying",
+        "verified"
+      ],
+      "motion": "a checkbox spins a circular arrow, then resolves into a check",
+      "tags": [
+        "captcha",
+        "recaptcha",
+        "human check",
+        "bot",
+        "verify",
+        "robot"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "selfie-check",
+      "title": "Selfie Check",
+      "states": [
+        "idle",
+        "matching",
+        "matched"
+      ],
+      "motion": "a face in a phone frame gets a scanning oval, then a check badge",
+      "tags": [
+        "selfie",
+        "liveness",
+        "kyc",
+        "face match",
+        "identity check",
+        "verify"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "handle",
+      "title": "Username",
+      "states": [
+        "available",
+        "taken"
+      ],
+      "motion": "an @ sign in a field gets a check, then flips to an x",
+      "tags": [
+        "username",
+        "handle",
+        "at",
+        "available",
+        "taken",
+        "profile name"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "pin-pad",
+      "title": "PIN Pad",
+      "states": [
+        "idle",
+        "entering",
+        "accepted"
+      ],
+      "motion": "keys in a 3x3 grid light up one by one, then the grid collapses into a check",
+      "tags": [
+        "pin",
+        "keypad",
+        "passcode",
+        "unlock",
+        "code entry",
+        "numeric"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "pattern-lock",
+      "title": "Pattern Lock",
+      "states": [
+        "idle",
+        "drawn"
+      ],
+      "motion": "a path draws through the dots of a 3x3 grid in an L shape",
+      "tags": [
+        "pattern lock",
+        "unlock",
+        "android",
+        "gesture",
+        "dots",
+        "swipe"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "guest",
+      "title": "Guest",
+      "states": [
+        "guest",
+        "member"
+      ],
+      "motion": "a dashed person outline solidifies and a small badge pops on the shoulder",
+      "tags": [
+        "guest",
+        "anonymous",
+        "visitor",
+        "member",
+        "checkout",
+        "login"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "account-locked",
+      "title": "Account Locked",
+      "states": [
+        "active",
+        "locked"
+      ],
+      "motion": "a small padlock drops onto the user's shoulder and its shackle snaps shut",
+      "tags": [
+        "account locked",
+        "suspended",
+        "locked out",
+        "security",
+        "user",
+        "blocked"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "account-link",
+      "title": "Linked Account",
+      "states": [
+        "unlinked",
+        "linked"
+      ],
+      "motion": "two chain halves next to an avatar slide together and join",
+      "tags": [
+        "link account",
+        "connected accounts",
+        "social login",
+        "oauth",
+        "connect",
+        "linked"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "backup-codes",
+      "title": "Backup Codes",
+      "states": [
+        "hidden",
+        "revealed"
+      ],
+      "motion": "a list of dotted lines unmasks into short code strokes",
+      "tags": [
+        "backup codes",
+        "recovery codes",
+        "2fa",
+        "emergency",
+        "codes",
+        "account recovery"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "security-question",
+      "title": "Security Question",
+      "states": [
+        "unanswered",
+        "answered"
+      ],
+      "motion": "a question mark inside a shield redraws into a check",
+      "tags": [
+        "security question",
+        "recovery",
+        "question",
+        "verify",
+        "account",
+        "answer"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "profile-edit",
+      "title": "Edit Profile",
+      "states": [
+        "idle",
+        "editing"
+      ],
+      "motion": "a pencil swings in over the avatar's shoulder and writes a short stroke",
+      "tags": [
+        "edit profile",
+        "profile",
+        "account settings",
+        "user",
+        "change",
+        "bio"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "name-tag",
+      "title": "Name Tag",
+      "states": [
+        "blank",
+        "filled"
+      ],
+      "motion": "a sticker tag's empty band writes a scribbled name across it",
+      "tags": [
+        "name tag",
+        "hello",
+        "badge",
+        "event",
+        "attendee",
+        "label"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "age-check",
+      "title": "Age Verification",
+      "states": [
+        "unverified",
+        "verified"
+      ],
+      "motion": "an 18+ label inside a shield gains a check as the shield fills",
+      "tags": [
+        "age verification",
+        "18+",
+        "adult",
+        "restricted",
+        "age gate",
+        "verify"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "email-confirm",
+      "title": "Confirm Email",
+      "states": [
+        "pending",
+        "confirmed"
+      ],
+      "motion": "an envelope's clock badge turns into a check badge",
+      "tags": [
+        "confirm email",
+        "verify email",
+        "activation",
+        "signup",
+        "email",
+        "link"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "sms-verify",
+      "title": "SMS Verification",
+      "states": [
+        "pending",
+        "confirmed"
+      ],
+      "motion": "a speech bubble with dots drops onto a phone and turns into a check",
+      "tags": [
+        "sms code",
+        "phone verification",
+        "text code",
+        "otp",
+        "mobile",
+        "verify"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "autofill",
+      "title": "Autofill",
+      "states": [
+        "empty",
+        "filled"
+      ],
+      "motion": "a key icon in a field slides right as asterisks fill in behind it",
+      "tags": [
+        "autofill",
+        "password manager",
+        "keychain",
+        "saved login",
+        "fill",
+        "credentials"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "access-badge",
+      "title": "Access Badge",
+      "states": [
+        "idle",
+        "tapped"
+      ],
+      "motion": "a lanyard badge tilts toward a reader and contactless arcs flash",
+      "tags": [
+        "access badge",
+        "keycard",
+        "lanyard",
+        "employee",
+        "door access",
+        "nfc"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "devices-sign-out",
+      "title": "Sign Out Everywhere",
+      "states": [
+        "signed-in",
+        "signed-out"
+      ],
+      "motion": "a phone and laptop each get an exit arrow that slides out of them",
+      "tags": [
+        "sign out all",
+        "devices",
+        "sessions",
+        "log out everywhere",
+        "security",
+        "revoke"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "alias",
+      "title": "Alias",
+      "states": [
+        "real",
+        "masked"
+      ],
+      "motion": "a simple eye mask slides down over the avatar's face",
+      "tags": [
+        "alias",
+        "pseudonym",
+        "mask",
+        "anonymous profile",
+        "persona",
+        "hide identity"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "pronouns",
+      "title": "Pronouns",
+      "states": [
+        "idle",
+        "set"
+      ],
+      "motion": "a small speech tag beside an avatar draws a slash between two short strokes",
+      "tags": [
+        "pronouns",
+        "gender",
+        "identity",
+        "profile",
+        "inclusive",
+        "she they"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "smart-card",
+      "title": "Smart Card",
+      "states": [
+        "idle",
+        "inserted"
+      ],
+      "motion": "a chip card slides down into a reader slot and an indicator dot lights",
+      "tags": [
+        "smart card",
+        "chip card",
+        "reader",
+        "cac",
+        "piv",
+        "login"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "account-delete",
+      "title": "Delete Account",
+      "states": [
+        "active",
+        "deleted"
+      ],
+      "motion": "the avatar fades out as a trash lid closes beside it",
+      "tags": [
+        "delete account",
+        "remove account",
+        "close account",
+        "gdpr",
+        "erase",
+        "user"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "member-card",
+      "title": "Membership Card",
+      "states": [
+        "basic",
+        "pro"
+      ],
+      "motion": "a card's plain stripe gains a star and a shine sweeps across",
+      "tags": [
+        "membership",
+        "member card",
+        "loyalty",
+        "pro",
+        "tier",
+        "subscription"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "invite-code",
+      "title": "Invite Code",
+      "states": [
+        "empty",
+        "redeemed"
+      ],
+      "motion": "a ticket stub's dashed code fills and the stub tears off along its perforation",
+      "tags": [
+        "invite code",
+        "referral code",
+        "access code",
+        "beta",
+        "redeem",
+        "join"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "waitlist",
+      "title": "Waitlist",
+      "states": [
+        "waiting",
+        "approved"
+      ],
+      "motion": "a person at the end of a short queue line moves to the front with a check",
+      "tags": [
+        "waitlist",
+        "queue",
+        "early access",
+        "beta",
+        "approval",
+        "signup"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "terms",
+      "title": "Terms",
+      "states": [
+        "unread",
+        "accepted"
+      ],
+      "motion": "a scroll's lines scroll up and a checkbox at the bottom ticks",
+      "tags": [
+        "terms",
+        "agreement",
+        "tos",
+        "accept",
+        "legal",
+        "consent"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "push-approve",
+      "title": "Push Approval",
+      "states": [
+        "pending",
+        "approved"
+      ],
+      "motion": "a phone shows a prompt with two buttons and the right one presses into a check",
+      "tags": [
+        "push approval",
+        "mfa prompt",
+        "approve login",
+        "2fa",
+        "phone",
+        "confirm"
+      ],
+      "tier": "paid"
+    }
+  ]
+}

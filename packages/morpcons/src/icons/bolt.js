@@ -14,7 +14,7 @@ const sparks = {};
 export default registerMorpCon(defineMorpCon({
   name: 'bolt',
   title: 'Bolt',
-  category: 'social',
+  category: 'ecology',
   tier: 'paid',
   tags: ['bolt', 'lightning', 'zap', 'energy', 'power', 'flash', 'charged', 'boost'],
   states: ['idle', 'charged'],

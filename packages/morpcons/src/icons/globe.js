@@ -15,7 +15,7 @@ const head = { origin: S, opacity: 0, translating: { opacity: 1 } };
 export default registerMorpCon(defineMorpCon({
   name: 'globe',
   title: 'Globe',
-  category: 'communication',
+  category: 'maps',
   tier: 'paid',
   tags: ['globe', 'language', 'translate', 'translating', 'world', 'internet', 'international', 'locale'],
   states: ['idle', 'translating'],

@@ -13,7 +13,7 @@ const corners = {};
 export default registerMorpCon(defineMorpCon({
   name: 'fullscreen',
   title: 'Fullscreen',
-  category: 'navigation',
+  category: 'layout',
   tier: 'paid',
   tags: ['fullscreen', 'exit fullscreen', 'maximize', 'minimize', 'screen', 'video', 'corners'],
   states: ['off', 'on'],

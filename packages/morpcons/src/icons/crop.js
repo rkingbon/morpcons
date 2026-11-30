@@ -8,7 +8,7 @@ const markB = (x0, y0, cx, cy, x1) => `M ${x0} ${y0} L ${cx} ${cy + 2} Q ${cx} $
 export default registerMorpCon(defineMorpCon({
   name: 'crop',
   title: 'Crop',
-  category: 'editor',
+  category: 'creative',
   tier: 'paid',
   tags: ['crop', 'trim', 'cut', 'resize', 'image', 'frame', 'edit', 'cropping'],
   states: ['idle', 'cropping'],

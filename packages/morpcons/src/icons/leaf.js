@@ -8,7 +8,7 @@ const vein = line(5.5, 18.5, 14.5, 9.5);
 export default registerMorpCon(defineMorpCon({
   name: 'leaf',
   title: 'Eco',
-  category: 'weather',
+  category: 'ecology',
   tier: 'paid',
   tags: ['leaf', 'eco', 'green', 'nature', 'sustainable', 'environment', 'plant', 'energy saving'],
   states: ['off', 'eco'],

@@ -16,6 +16,9 @@
   ],
   "main": "./src/index.js",
   "types": "./types/index.d.ts",
+  "scripts": {
+    "prepublishOnly": "node ../../scripts/check-release.mjs"
+  },
   "exports": {
     ".": {
       "types": "./types/index.d.ts",

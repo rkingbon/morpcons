@@ -7,7 +7,7 @@ const gone = { rotate: 90, scale: 0.3, opacity: 0 };
 export default registerMorpCon(defineMorpCon({
   name: 'playlist-add',
   title: 'Add to Playlist',
-  category: 'media',
+  category: 'audio-video',
   tier: 'paid',
   tags: ['playlist', 'add', 'queue', 'list', 'plus', 'added', 'music', 'library'],
   states: ['idle', 'added'],

@@ -17,7 +17,7 @@ const check = poly([8.5, 12], [11, 14.5], [15.5, 10]);
 export default registerMorpCon(defineMorpCon({
   name: 'verified',
   title: 'Verified',
-  category: 'security',
+  category: 'identity',
   tier: 'paid',
   tags: ['verified', 'badge', 'check', 'approved', 'certified', 'trusted', 'official', 'seal'],
   states: ['idle', 'verified'],

@@ -4,7 +4,7 @@ import { defineMorpCon, registerMorpCon } from '../core.js';
 export default registerMorpCon(defineMorpCon({
   name: 'bookmark',
   title: 'Bookmark',
-  category: 'toggles',
+  category: 'documents',
   tier: 'paid',
   tags: ['bookmark', 'save', 'saved', 'favorite', 'read later', 'flag'],
   states: ['idle', 'saved'],

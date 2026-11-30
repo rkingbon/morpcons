@@ -19,7 +19,7 @@ const stagger = (rev) => Object.fromEntries(barKeys.map((k, i) => [k, { delay: (
 export default registerMorpCon(defineMorpCon({
   name: 'battery',
   title: 'Battery',
-  category: 'devices',
+  category: 'hardware',
   tier: 'free',
   tags: ['battery', 'power', 'charge', 'charging', 'level', 'low battery', 'energy', 'full'],
   states,

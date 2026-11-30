@@ -7,7 +7,7 @@ const door = 'M 9.5 21 L 9.5 15 A 1 1 0 0 1 10.5 14 L 13.5 14 A 1 1 0 0 1 14.5 1
 export default registerMorpCon(defineMorpCon({
   name: 'home',
   title: 'Home',
-  category: 'navigation',
+  category: 'household',
   tier: 'free',
   tags: ['home', 'house', 'start', 'main', 'dashboard', 'index', 'active'],
   states: ['idle', 'active'],

@@ -11,7 +11,7 @@ const rise = (t) => {
 export default registerMorpCon(defineMorpCon({
   name: 'cloud-upload',
   title: 'Cloud Upload',
-  category: 'files',
+  category: 'networks',
   tier: 'paid',
   tags: ['upload', 'cloud', 'sync', 'backup', 'uploading', 'save', 'done', 'storage'],
   states: ['idle', 'uploading', 'done'],

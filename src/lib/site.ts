@@ -10,14 +10,15 @@ import {
   PUBLIC_PRICE_TEAM,
   PUBLIC_TEAM_SEATS,
 } from 'astro:env/client';
+import { VERSION } from 'morpcons/core';
 
 const httpsUrl = (v?: string) => (v && /^https:\/\/[^\s]+$/.test(v.trim()) ? v.trim() : null);
 
 export const site = {
   name: 'MorpCons',
   tagline: 'Icons that morph between states.',
-  version: '0.3.0',
-  freeZip: '/downloads/morpcons-free-0.3.0.zip',
+  version: VERSION,
+  freeZip: `/downloads/morpcons-free-${VERSION}.zip`,
   portalUrl: httpsUrl(PUBLIC_POLAR_PORTAL_URL),
   plans: {
     personal: {

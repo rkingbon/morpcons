@@ -1,0 +1,746 @@
+{
+  "category": "type",
+  "icons": [
+    {
+      "name": "number-badge",
+      "title": "Number Badge",
+      "states": [
+        "idle",
+        "incremented"
+      ],
+      "motion": "a circle with a 1 inside; the digit flips over to a 2 and the circle pops",
+      "tags": [
+        "number badge",
+        "count",
+        "step",
+        "numbered",
+        "circle number",
+        "counter"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "letter-badge",
+      "title": "Letter Badge",
+      "states": [
+        "a",
+        "b"
+      ],
+      "motion": "a circle with an A inside; the letter flips over to a B like a split-flap",
+      "tags": [
+        "letter badge",
+        "option",
+        "choice",
+        "a b",
+        "circle letter",
+        "label"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "ampersand",
+      "title": "Ampersand",
+      "states": [
+        "idle",
+        "joined"
+      ],
+      "motion": "two short words drift together and an ampersand draws between them",
+      "tags": [
+        "ampersand",
+        "and",
+        "join",
+        "with",
+        "symbol",
+        "combine"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "alphabet",
+      "title": "Alphabet",
+      "states": [
+        "shuffled",
+        "sorted"
+      ],
+      "motion": "the letters A B C in a jumbled order slide into alphabetical order",
+      "tags": [
+        "alphabet",
+        "abc",
+        "letters",
+        "order",
+        "learn",
+        "sort"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "sort-alpha",
+      "title": "Sort A to Z",
+      "states": [
+        "asc",
+        "desc"
+      ],
+      "motion": "an A above a Z beside a down arrow; the letters swap places and the arrow flips",
+      "tags": [
+        "sort",
+        "a to z",
+        "alphabetical",
+        "order",
+        "ascending",
+        "descending"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "sort-numeric",
+      "title": "Sort 1 to 9",
+      "states": [
+        "asc",
+        "desc"
+      ],
+      "motion": "a 1 above a 9 beside an arrow; the digits swap places and the arrow flips",
+      "tags": [
+        "sort",
+        "numeric",
+        "1 to 9",
+        "order",
+        "ascending",
+        "descending"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "font",
+      "title": "Font",
+      "states": [
+        "serif",
+        "sans"
+      ],
+      "motion": "the letters Aa lose their serifs and their strokes even out",
+      "tags": [
+        "font",
+        "typeface",
+        "typography",
+        "family",
+        "serif",
+        "sans"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "type-tool",
+      "title": "Type Tool",
+      "states": [
+        "idle",
+        "active"
+      ],
+      "motion": "a capital T outline gets a caret blinking beside its stem",
+      "tags": [
+        "type tool",
+        "text tool",
+        "t",
+        "add text",
+        "typography",
+        "insert"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "monogram",
+      "title": "Monogram",
+      "states": [
+        "idle",
+        "framed"
+      ],
+      "motion": "two capital letters slide together and a circle draws around them",
+      "tags": [
+        "monogram",
+        "initials",
+        "logo",
+        "brand",
+        "letters",
+        "avatar"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "caps-lock",
+      "title": "Caps Lock",
+      "states": [
+        "off",
+        "on"
+      ],
+      "motion": "an outlined up arrow above a bar fills solid and the bar lights",
+      "tags": [
+        "caps lock",
+        "uppercase",
+        "shift",
+        "keyboard",
+        "capitals",
+        "lock"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "diacritic",
+      "title": "Diacritic",
+      "states": [
+        "plain",
+        "accented"
+      ],
+      "motion": "an accent mark drops onto a lowercase e and settles with a bounce",
+      "tags": [
+        "accent",
+        "diacritic",
+        "special characters",
+        "umlaut",
+        "language",
+        "letter"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "symbol",
+      "title": "Special Character",
+      "states": [
+        "idle",
+        "inserted"
+      ],
+      "motion": "an omega sign pops out of a small grid and lands in a text line",
+      "tags": [
+        "special character",
+        "symbol",
+        "omega",
+        "character map",
+        "glyph",
+        "insert"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "section-sign",
+      "title": "Section Sign",
+      "states": [
+        "hidden",
+        "shown"
+      ],
+      "motion": "a section sign draws its two stacked loops beside a short text line",
+      "tags": [
+        "section",
+        "legal",
+        "paragraph",
+        "clause",
+        "law",
+        "sign"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "roman-numeral",
+      "title": "Roman Numeral",
+      "states": [
+        "arabic",
+        "roman"
+      ],
+      "motion": "the digit 4 breaks into strokes that rearrange into IV",
+      "tags": [
+        "roman numeral",
+        "numerals",
+        "iv",
+        "classic",
+        "number",
+        "chapter"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "ordinal",
+      "title": "Ordinal",
+      "states": [
+        "plain",
+        "ordinal"
+      ],
+      "motion": "a digit 1 gets a small raised st sliding in at its upper right",
+      "tags": [
+        "ordinal",
+        "1st",
+        "rank",
+        "position",
+        "place",
+        "number"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "glyph",
+      "title": "Glyph",
+      "states": [
+        "idle",
+        "selected"
+      ],
+      "motion": "a letter g gets anchor points and curve handles appearing along its outline",
+      "tags": [
+        "glyph",
+        "letterform",
+        "vector",
+        "font design",
+        "outline",
+        "character"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "baseline",
+      "title": "Baseline",
+      "states": [
+        "idle",
+        "aligned"
+      ],
+      "motion": "letters of uneven height drop until they all sit on a line that draws beneath them",
+      "tags": [
+        "baseline",
+        "alignment",
+        "typography",
+        "line",
+        "grid",
+        "letters"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "ligature",
+      "title": "Ligature",
+      "states": [
+        "separate",
+        "joined"
+      ],
+      "motion": "an f and an i slide together and the dot merges into the f hook",
+      "tags": [
+        "ligature",
+        "fi",
+        "typography",
+        "joined",
+        "font",
+        "letters"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "handwriting",
+      "title": "Handwriting",
+      "states": [
+        "idle",
+        "writing"
+      ],
+      "motion": "a cursive line loops from left to right as if written by an invisible pen",
+      "tags": [
+        "handwriting",
+        "cursive",
+        "script",
+        "signature",
+        "writing",
+        "font"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "letter-tile",
+      "title": "Letter Tile",
+      "states": [
+        "idle",
+        "placed"
+      ],
+      "motion": "a square tile with a letter and a tiny point number drops into a row and clicks",
+      "tags": [
+        "letter tile",
+        "word game",
+        "scrabble",
+        "tile",
+        "spell",
+        "letters"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "page-number",
+      "title": "Page Number",
+      "states": [
+        "idle",
+        "next"
+      ],
+      "motion": "a page corner with a hash and a digit that flips to the next number",
+      "tags": [
+        "page number",
+        "pagination",
+        "page",
+        "numbering",
+        "document",
+        "footer"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "asterisk",
+      "title": "Asterisk",
+      "states": [
+        "idle",
+        "spinning"
+      ],
+      "motion": "a six-armed asterisk rotates a sixth of a turn and pulses",
+      "tags": [
+        "asterisk",
+        "required",
+        "footnote",
+        "wildcard",
+        "star",
+        "mandatory"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "trademark",
+      "title": "Trademark",
+      "states": [
+        "trademark",
+        "registered",
+        "copyright"
+      ],
+      "motion": "a small TM collapses into a circled R, then the R morphs into a circled C",
+      "tags": [
+        "trademark",
+        "registered",
+        "copyright",
+        "tm",
+        "legal",
+        "brand"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "segment-display",
+      "title": "Digital Digit",
+      "states": [
+        "idle",
+        "counting"
+      ],
+      "motion": "a seven-segment digit lights its segments in turn to change number",
+      "tags": [
+        "seven segment",
+        "digital",
+        "digit",
+        "led display",
+        "clock digits",
+        "counter"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "plus-one",
+      "title": "Plus One",
+      "states": [
+        "idle",
+        "added"
+      ],
+      "motion": "a small +1 floats up from a point and fades at the top",
+      "tags": [
+        "plus one",
+        "+1",
+        "increment",
+        "add",
+        "count",
+        "upvote"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "count-overflow",
+      "title": "Count Overflow",
+      "states": [
+        "normal",
+        "overflow"
+      ],
+      "motion": "a 9 inside a pill is joined by a plus sign as the pill stretches wider",
+      "tags": [
+        "overflow",
+        "99+",
+        "count",
+        "badge",
+        "max",
+        "limit"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "monospace",
+      "title": "Monospace",
+      "states": [
+        "proportional",
+        "monospace"
+      ],
+      "motion": "letters of different widths snap into equal-width cells of a faint grid",
+      "tags": [
+        "monospace",
+        "fixed width",
+        "code font",
+        "mono",
+        "typewriter font",
+        "grid"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "char-limit",
+      "title": "Character Limit",
+      "states": [
+        "under",
+        "near",
+        "over"
+      ],
+      "motion": "a small ring around a count fills clockwise and closes once the limit is reached",
+      "tags": [
+        "character limit",
+        "count",
+        "max length",
+        "limit",
+        "tweet",
+        "input"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "input-language",
+      "title": "Input Language",
+      "states": [
+        "latin",
+        "other"
+      ],
+      "motion": "a keyboard outline with an A key that flips to show a different script glyph",
+      "tags": [
+        "input language",
+        "keyboard layout",
+        "language",
+        "ime",
+        "switch",
+        "alphabet"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "morse",
+      "title": "Morse Code",
+      "states": [
+        "idle",
+        "transmitting"
+      ],
+      "motion": "a row of dots and dashes blinks in sequence from left to right",
+      "tags": [
+        "morse",
+        "code",
+        "dots",
+        "dashes",
+        "signal",
+        "telegraph"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "queue-number",
+      "title": "Queue Ticket",
+      "states": [
+        "waiting",
+        "called"
+      ],
+      "motion": "a small ticket with a number; the number flips to the next and the ticket bounces",
+      "tags": [
+        "queue",
+        "ticket number",
+        "waiting",
+        "turn",
+        "line",
+        "service"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "cipher",
+      "title": "Cipher",
+      "states": [
+        "plain",
+        "encrypted"
+      ],
+      "motion": "three letters in a row shift and scramble into different letters",
+      "tags": [
+        "cipher",
+        "encrypt",
+        "code",
+        "scramble",
+        "secret",
+        "encode"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "slash-command",
+      "title": "Slash Command",
+      "states": [
+        "idle",
+        "open"
+      ],
+      "motion": "a forward slash in a text line opens a small menu of three lines below it",
+      "tags": [
+        "slash command",
+        "commands",
+        "menu",
+        "shortcut",
+        "insert",
+        "editor"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "dot-matrix",
+      "title": "Dot Matrix",
+      "states": [
+        "idle",
+        "scrolling"
+      ],
+      "motion": "a letter made of dots scrolls left across a grid as a new letter enters",
+      "tags": [
+        "dot matrix",
+        "led sign",
+        "marquee",
+        "display",
+        "ticker",
+        "scrolling text"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "font-weight",
+      "title": "Font Weight",
+      "states": [
+        "light",
+        "regular",
+        "bold"
+      ],
+      "motion": "a capital A whose strokes thicken in two steps beside a short slider",
+      "tags": [
+        "font weight",
+        "thin",
+        "regular",
+        "bold",
+        "variable font",
+        "typography"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "neon-text",
+      "title": "Neon Sign",
+      "states": [
+        "off",
+        "on"
+      ],
+      "motion": "a cursive word outline flickers twice and then glows steady",
+      "tags": [
+        "neon",
+        "sign",
+        "glow",
+        "night",
+        "open sign",
+        "lettering"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "split-flap",
+      "title": "Split-Flap Display",
+      "states": [
+        "idle",
+        "flipping"
+      ],
+      "motion": "a letter card splits in the middle and its top half flips down to reveal the next letter",
+      "tags": [
+        "split flap",
+        "flip board",
+        "departure board",
+        "letters",
+        "display",
+        "solari"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "letter-blanks",
+      "title": "Letter Blanks",
+      "states": [
+        "empty",
+        "spelled"
+      ],
+      "motion": "a row of short underscores; letters drop onto them one by one",
+      "tags": [
+        "word puzzle",
+        "blanks",
+        "spell",
+        "guess",
+        "hangman",
+        "letters"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "curved-text",
+      "title": "Text on Path",
+      "states": [
+        "straight",
+        "curved"
+      ],
+      "motion": "a straight row of letters bends upward along an arc",
+      "tags": [
+        "text on path",
+        "curved text",
+        "arc text",
+        "typography",
+        "logo",
+        "badge"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "numerals",
+      "title": "Numerals",
+      "states": [
+        "idle",
+        "counting"
+      ],
+      "motion": "the digits 1 2 3 in a row hop up one after another and land",
+      "tags": [
+        "numbers",
+        "numerals",
+        "123",
+        "digits",
+        "numeric",
+        "count"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "text-outline",
+      "title": "Outline Text",
+      "states": [
+        "solid",
+        "outline"
+      ],
+      "motion": "a solid letter A splits into a hollow double-stroke outline",
+      "tags": [
+        "outline text",
+        "hollow",
+        "stroke",
+        "typography",
+        "letter",
+        "style"
+      ],
+      "tier": "paid"
+    }
+  ]
+}

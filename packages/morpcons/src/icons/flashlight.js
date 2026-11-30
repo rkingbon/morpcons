@@ -35,7 +35,7 @@ const beam = (x1, y1, x2, y2) => ({ d: place(line(x1, y1, x2, y2), ON), draw: 0,
 export default registerMorpCon(defineMorpCon({
   name: 'flashlight',
   title: 'Flashlight',
-  category: 'devices',
+  category: 'workshop',
   tier: 'paid',
   tags: ['flashlight', 'torch', 'light', 'lamp', 'beam', 'on', 'off'],
   states: ['off', 'on'],

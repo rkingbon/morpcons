@@ -23,7 +23,7 @@ function ccwHead(cx, cy, r, deg, size = 3) {
 export default registerMorpCon(defineMorpCon({
   name: 'replay',
   title: 'Replay',
-  category: 'media',
+  category: 'audio-video',
   tier: 'paid',
   tags: ['replay', 'restart', 'again', 'ended', 'pause', 'media', 'video', 'loop'],
   states: ['playing', 'ended'],

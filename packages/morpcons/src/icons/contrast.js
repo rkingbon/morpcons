@@ -14,7 +14,7 @@ const phase = (X) =>
 export default registerMorpCon(defineMorpCon({
   name: 'contrast',
   title: 'Contrast',
-  category: 'theme',
+  category: 'inclusive',
   tier: 'free',
   tags: ['contrast', 'theme', 'light', 'dark', 'system', 'auto', 'appearance', 'mode'],
   states: ['light', 'dark', 'system'],

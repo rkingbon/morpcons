@@ -14,7 +14,7 @@ const ccw = { draw: 0, opacity: 0, landscape: { draw: 1, opacity: 1 } };
 export default registerMorpCon(defineMorpCon({
   name: 'rotate-device',
   title: 'Rotate Device',
-  category: 'devices',
+  category: 'hardware',
   tier: 'paid',
   tags: ['rotate', 'orientation', 'portrait', 'landscape', 'phone', 'screen rotation', 'device', 'turn'],
   states: ['portrait', 'landscape'],

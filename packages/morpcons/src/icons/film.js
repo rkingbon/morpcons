@@ -14,7 +14,7 @@ for (let i = 0; i < 4; i++) {
 export default registerMorpCon(defineMorpCon({
   name: 'film',
   title: 'Film Reel',
-  category: 'media',
+  category: 'audio-video',
   tier: 'paid',
   tags: ['film', 'reel', 'movie', 'cinema', 'video', 'playing', 'reel to reel', 'footage'],
   states: ['idle', 'playing'],

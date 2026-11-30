@@ -7,7 +7,7 @@ const row = (y) => line(4, y, 20, y);
 export default registerMorpCon(defineMorpCon({
   name: 'density',
   title: 'Density',
-  category: 'theme',
+  category: 'layout',
   tier: 'paid',
   tags: ['density', 'spacing', 'compact', 'comfortable', 'rows', 'list', 'layout', 'line height'],
   states: ['comfortable', 'compact'],

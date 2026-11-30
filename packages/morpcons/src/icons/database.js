@@ -11,7 +11,7 @@ const pulse = (t, phase) => {
 export default registerMorpCon(defineMorpCon({
   name: 'database',
   title: 'Database',
-  category: 'files',
+  category: 'developer',
   tier: 'paid',
   tags: ['database', 'storage', 'server', 'data', 'sync', 'syncing', 'synced', 'backup'],
   states: ['idle', 'syncing', 'synced'],

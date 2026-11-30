@@ -1,0 +1,800 @@
+{
+  "category": "maps",
+  "icons": [
+    {
+      "name": "directions",
+      "title": "Directions",
+      "states": [
+        "left",
+        "right"
+      ],
+      "motion": "the arrow panel on the signpost flips to point the other way",
+      "tags": [
+        "directions",
+        "signpost",
+        "way",
+        "turn",
+        "navigate"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "navigation-arrow",
+      "title": "Navigation Arrow",
+      "states": [
+        "idle",
+        "following"
+      ],
+      "motion": "the arrowhead fills and rotates to the heading with a soft pulse",
+      "tags": [
+        "navigation",
+        "gps",
+        "heading",
+        "arrow",
+        "follow"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "cluster",
+      "title": "Cluster",
+      "states": [
+        "collapsed",
+        "expanded"
+      ],
+      "motion": "a numbered bubble splits apart into three pins that spread out",
+      "tags": [
+        "cluster",
+        "pins",
+        "group",
+        "markers",
+        "map"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "basemap",
+      "title": "Basemap",
+      "states": [
+        "map",
+        "satellite",
+        "terrain"
+      ],
+      "motion": "the grid streets fade into a textured satellite tile, then contour lines",
+      "tags": [
+        "basemap",
+        "satellite",
+        "terrain",
+        "view",
+        "layer"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "street-view",
+      "title": "Street View",
+      "states": [
+        "idle",
+        "dropped"
+      ],
+      "motion": "the small figure lifts off, then drops onto the road with a ring",
+      "tags": [
+        "street",
+        "view",
+        "figure",
+        "panorama",
+        "explore"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "traffic-flow",
+      "title": "Traffic Flow",
+      "states": [
+        "clear",
+        "slow",
+        "jammed"
+      ],
+      "motion": "road segments thicken and dash tighter as congestion builds",
+      "tags": [
+        "traffic",
+        "congestion",
+        "jam",
+        "road",
+        "commute"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "waypoint",
+      "title": "Waypoint",
+      "states": [
+        "idle",
+        "reached"
+      ],
+      "motion": "the diamond marker fills and a check draws inside it",
+      "tags": [
+        "waypoint",
+        "stop",
+        "marker",
+        "checkpoint",
+        "route"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "distance",
+      "title": "Distance",
+      "states": [
+        "idle",
+        "measuring"
+      ],
+      "motion": "a dashed line stretches between two dots and a tick label pops",
+      "tags": [
+        "distance",
+        "measure",
+        "ruler",
+        "length",
+        "map"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "geofence",
+      "title": "Geofence",
+      "states": [
+        "off",
+        "on"
+      ],
+      "motion": "a dashed ring around the pin turns solid and pulses once",
+      "tags": [
+        "geofence",
+        "radius",
+        "area",
+        "zone",
+        "boundary"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "u-turn",
+      "title": "U-Turn",
+      "states": [
+        "idle",
+        "turning"
+      ],
+      "motion": "the arrow travels up and curves back down the other lane",
+      "tags": [
+        "u",
+        "turn",
+        "reverse",
+        "direction",
+        "navigate"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "roundabout",
+      "title": "Roundabout",
+      "states": [
+        "idle",
+        "exiting"
+      ],
+      "motion": "the arrow circles the ring and peels off at the exit",
+      "tags": [
+        "roundabout",
+        "rotary",
+        "circle",
+        "exit",
+        "navigate"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "road-fork",
+      "title": "Road Fork",
+      "states": [
+        "left",
+        "right"
+      ],
+      "motion": "the highlight shifts from the left branch to the right branch of the fork",
+      "tags": [
+        "fork",
+        "junction",
+        "split",
+        "road",
+        "keep"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "detour",
+      "title": "Detour",
+      "states": [
+        "planned",
+        "rerouted"
+      ],
+      "motion": "a block appears on the straight path and the line bends around it",
+      "tags": [
+        "detour",
+        "reroute",
+        "diversion",
+        "closure",
+        "route"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "elevation",
+      "title": "Elevation",
+      "states": [
+        "flat",
+        "climb"
+      ],
+      "motion": "the profile line rises into a hill with a peak marker",
+      "tags": [
+        "elevation",
+        "altitude",
+        "profile",
+        "hill",
+        "climb"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "topo-map",
+      "title": "Topo Map",
+      "states": [
+        "flat",
+        "raised"
+      ],
+      "motion": "contour rings stack upward into a layered hill",
+      "tags": [
+        "topographic",
+        "contour",
+        "terrain",
+        "relief",
+        "hiking"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "scenic-route",
+      "title": "Scenic Route",
+      "states": [
+        "idle",
+        "scenic"
+      ],
+      "motion": "the winding route draws over a hill and a small sparkle pops at the view",
+      "tags": [
+        "scenic",
+        "route",
+        "drive",
+        "view",
+        "road",
+        "trip"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "landmark",
+      "title": "Landmark",
+      "states": [
+        "idle",
+        "visited"
+      ],
+      "motion": "the arch monument gets a star badge that pops at its corner",
+      "tags": [
+        "landmark",
+        "monument",
+        "sight",
+        "attraction",
+        "visited"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "coordinates",
+      "title": "Coordinates",
+      "states": [
+        "idle",
+        "copied"
+      ],
+      "motion": "the crosshair grid snaps and two number lines draw beside it",
+      "tags": [
+        "coordinates",
+        "latitude",
+        "longitude",
+        "position",
+        "gps"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "border",
+      "title": "Border",
+      "states": [
+        "open",
+        "closed"
+      ],
+      "motion": "the dashed border line turns solid and a bar drops across it",
+      "tags": [
+        "border",
+        "boundary",
+        "country",
+        "region",
+        "crossing"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "place-favorite",
+      "title": "Favorite Place",
+      "states": [
+        "idle",
+        "saved"
+      ],
+      "motion": "a heart inside the pin fills with a small pop",
+      "tags": [
+        "favorite",
+        "place",
+        "saved",
+        "spot",
+        "heart"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "beacon",
+      "title": "Beacon",
+      "states": [
+        "off",
+        "broadcasting"
+      ],
+      "motion": "rings radiate outward from the pin tip in waves",
+      "tags": [
+        "beacon",
+        "share",
+        "location",
+        "broadcast",
+        "live"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "nearby",
+      "title": "Nearby",
+      "states": [
+        "idle",
+        "scanning"
+      ],
+      "motion": "a radar sweep circles around the center dot revealing small dots",
+      "tags": [
+        "nearby",
+        "around",
+        "radar",
+        "discover",
+        "local"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "recenter",
+      "title": "Recenter",
+      "states": [
+        "off-center",
+        "centered"
+      ],
+      "motion": "the dot slides back into the crosshair and the ring snaps tight",
+      "tags": [
+        "recenter",
+        "my",
+        "position",
+        "focus",
+        "crosshair"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "transit-line",
+      "title": "Transit Line",
+      "states": [
+        "idle",
+        "active"
+      ],
+      "motion": "stop dots on the transit line light up in sequence",
+      "tags": [
+        "transit",
+        "metro",
+        "subway",
+        "line",
+        "stops"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "check-in",
+      "title": "Check-In",
+      "states": [
+        "idle",
+        "checked"
+      ],
+      "motion": "the pin bounces and a check mark replaces its dot",
+      "tags": [
+        "check",
+        "in",
+        "visit",
+        "place",
+        "arrive",
+        "social"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "map-legend",
+      "title": "Map Legend",
+      "states": [
+        "collapsed",
+        "expanded"
+      ],
+      "motion": "the key box expands, revealing swatch rows",
+      "tags": [
+        "legend",
+        "key",
+        "symbols",
+        "map",
+        "guide"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "gps-track",
+      "title": "GPS Track",
+      "states": [
+        "idle",
+        "recording"
+      ],
+      "motion": "the path draws behind a moving dot and a record dot pulses",
+      "tags": [
+        "track",
+        "recording",
+        "path",
+        "trail",
+        "activity"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "travel-mode",
+      "title": "Travel Mode",
+      "states": [
+        "walk",
+        "bike",
+        "car",
+        "transit"
+      ],
+      "motion": "the walking figure morphs into a bike, then a car, then a bus",
+      "tags": [
+        "travel",
+        "mode",
+        "walk",
+        "drive",
+        "transit",
+        "commute"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "region",
+      "title": "Region",
+      "states": [
+        "idle",
+        "selected"
+      ],
+      "motion": "the outlined region fills with diagonal hatching",
+      "tags": [
+        "region",
+        "area",
+        "zone",
+        "district",
+        "select"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "north-up",
+      "title": "North Up",
+      "states": [
+        "north-up",
+        "heading-up"
+      ],
+      "motion": "the map frame rotates and the small N arrow swings to the top",
+      "tags": [
+        "orientation",
+        "north",
+        "heading",
+        "rotate",
+        "map"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "tilt-3d",
+      "title": "3D Tilt",
+      "states": [
+        "2d",
+        "3d"
+      ],
+      "motion": "the flat grid tilts back into perspective and blocks extrude",
+      "tags": [
+        "tilt",
+        "3d",
+        "perspective",
+        "view",
+        "buildings"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "arrival",
+      "title": "Arrival",
+      "states": [
+        "en-route",
+        "arrived"
+      ],
+      "motion": "the clock face in the pin sweeps to full and turns into a check",
+      "tags": [
+        "arrival",
+        "eta",
+        "destination",
+        "time",
+        "arrive"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "atlas",
+      "title": "Atlas",
+      "states": [
+        "closed",
+        "open"
+      ],
+      "motion": "the book opens and a folded map spreads across both pages",
+      "tags": [
+        "atlas",
+        "book",
+        "maps",
+        "world",
+        "geography"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "journey",
+      "title": "Journey",
+      "states": [
+        "idle",
+        "started"
+      ],
+      "motion": "a dot travels from circle A along the dashed line to pin B",
+      "tags": [
+        "journey",
+        "trip",
+        "origin",
+        "destination",
+        "start"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "stops",
+      "title": "Stops",
+      "states": [
+        "one",
+        "two",
+        "three"
+      ],
+      "motion": "extra stop dots pop onto the route line one at a time",
+      "tags": [
+        "stops",
+        "multi",
+        "stop",
+        "route",
+        "add",
+        "waypoints"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "shortcut",
+      "title": "Shortcut",
+      "states": [
+        "long",
+        "short"
+      ],
+      "motion": "the curved path straightens into a direct line",
+      "tags": [
+        "shortcut",
+        "faster",
+        "route",
+        "quick",
+        "path"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "avoid-tolls",
+      "title": "Avoid Tolls",
+      "states": [
+        "off",
+        "on"
+      ],
+      "motion": "a slash draws across the coin on the road sign",
+      "tags": [
+        "avoid",
+        "tolls",
+        "toll",
+        "road",
+        "route",
+        "options"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "worldwide",
+      "title": "Worldwide",
+      "states": [
+        "local",
+        "global"
+      ],
+      "motion": "the pin expands into a globe with meridian lines",
+      "tags": [
+        "worldwide",
+        "global",
+        "international",
+        "everywhere",
+        "world"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "calibrate",
+      "title": "Calibrate",
+      "states": [
+        "idle",
+        "calibrating"
+      ],
+      "motion": "a dot traces a figure-eight around the small needle",
+      "tags": [
+        "calibrate",
+        "compass",
+        "sensor",
+        "accuracy",
+        "phone"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "floor-picker",
+      "title": "Floor Picker",
+      "states": [
+        "ground",
+        "first",
+        "second"
+      ],
+      "motion": "stacked level plates highlight one floor higher each step",
+      "tags": [
+        "floor",
+        "level",
+        "indoor",
+        "map",
+        "building",
+        "storey"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "ride-pickup",
+      "title": "Ride Pickup",
+      "states": [
+        "waiting",
+        "arrived"
+      ],
+      "motion": "a car dot slides along the street up to the person marker",
+      "tags": [
+        "pickup",
+        "ride",
+        "share",
+        "meet",
+        "driver"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "flight-path",
+      "title": "Flight Path",
+      "states": [
+        "idle",
+        "flying"
+      ],
+      "motion": "a small plane traces the dashed arc between two dots",
+      "tags": [
+        "flight",
+        "path",
+        "route",
+        "arc",
+        "plane",
+        "air"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "geotag",
+      "title": "Geotag",
+      "states": [
+        "idle",
+        "tagged"
+      ],
+      "motion": "a pin drops onto the photo corner with a bounce",
+      "tags": [
+        "geotag",
+        "photo",
+        "location",
+        "tag",
+        "place"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "meetup",
+      "title": "Meetup",
+      "states": [
+        "apart",
+        "met"
+      ],
+      "motion": "two pins slide toward each other and merge with a spark",
+      "tags": [
+        "meetup",
+        "meet",
+        "friends",
+        "rendezvous",
+        "pins"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "milepost",
+      "title": "Milepost",
+      "states": [
+        "idle",
+        "passed"
+      ],
+      "motion": "the post number ticks up and a speed line passes it",
+      "tags": [
+        "milepost",
+        "marker",
+        "mile",
+        "kilometer",
+        "road"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "gps-fix",
+      "title": "GPS Fix",
+      "states": [
+        "searching",
+        "fixed"
+      ],
+      "motion": "signal arcs around the satellite blink, then hold solid",
+      "tags": [
+        "gps",
+        "satellite",
+        "signal",
+        "fix",
+        "positioning"
+      ],
+      "tier": "free"
+    }
+  ]
+}

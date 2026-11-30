@@ -8,7 +8,7 @@ const prongs = (t, len) => `M 9.5 ${t} L 9.5 ${t - len} M 14.5 ${t} L 14.5 ${t -
 export default registerMorpCon(defineMorpCon({
   name: 'plug',
   title: 'Plug',
-  category: 'devices',
+  category: 'hardware',
   tier: 'paid',
   tags: ['plug', 'unplug', 'power', 'connect', 'disconnect', 'socket', 'outlet', 'plugged'],
   states: ['unplugged', 'plugged'],

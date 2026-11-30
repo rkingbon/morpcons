@@ -1,0 +1,837 @@
+{
+  "category": "layout",
+  "icons": [
+    {
+      "name": "tabs",
+      "title": "Tabs",
+      "states": [
+        "first",
+        "second"
+      ],
+      "motion": "a row of two tab outlines; the active underline slides from the first tab to the second",
+      "tags": [
+        "tabs",
+        "tab bar",
+        "switch",
+        "navigation",
+        "sections",
+        "views"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "modal",
+      "title": "Modal",
+      "states": [
+        "closed",
+        "open"
+      ],
+      "motion": "a small window scales up from the center over a frame whose background dims",
+      "tags": [
+        "modal",
+        "dialog",
+        "popup",
+        "overlay",
+        "window",
+        "lightbox"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "accordion",
+      "title": "Accordion",
+      "states": [
+        "collapsed",
+        "expanded"
+      ],
+      "motion": "three stacked bars; the middle bar opens downward to show two lines and its chevron flips",
+      "tags": [
+        "accordion",
+        "collapse",
+        "expand",
+        "faq",
+        "sections",
+        "disclosure"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "dropdown",
+      "title": "Dropdown",
+      "states": [
+        "closed",
+        "open"
+      ],
+      "motion": "a select box with a chevron; the chevron flips and a short list drops out below",
+      "tags": [
+        "dropdown",
+        "select",
+        "menu",
+        "picker",
+        "options",
+        "combobox"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "range",
+      "title": "Range Slider",
+      "states": [
+        "min",
+        "max"
+      ],
+      "motion": "a horizontal track with a knob that slides from the left end to the right end as the fill follows",
+      "tags": [
+        "range",
+        "slider",
+        "track",
+        "value",
+        "volume",
+        "adjust"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "pagination",
+      "title": "Pagination",
+      "states": [
+        "previous",
+        "next"
+      ],
+      "motion": "three page dots between two small chevrons; the active dot slides one place right",
+      "tags": [
+        "pagination",
+        "pages",
+        "next",
+        "previous",
+        "paging",
+        "dots"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "carousel",
+      "title": "Carousel",
+      "states": [
+        "idle",
+        "next"
+      ],
+      "motion": "three cards in a row; they slide left and a new card enters from the right",
+      "tags": [
+        "carousel",
+        "slider",
+        "gallery",
+        "swipe",
+        "cards",
+        "slideshow"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "breadcrumb",
+      "title": "Breadcrumb",
+      "states": [
+        "collapsed",
+        "expanded"
+      ],
+      "motion": "a short path with an ellipsis between two chevrons expands into three labeled steps",
+      "tags": [
+        "breadcrumb",
+        "path",
+        "navigation",
+        "trail",
+        "hierarchy",
+        "location"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "tooltip",
+      "title": "Tooltip",
+      "states": [
+        "hidden",
+        "shown"
+      ],
+      "motion": "a small speech box with a pointer tail pops up above a dot and bounces once",
+      "tags": [
+        "tooltip",
+        "hint",
+        "popover",
+        "help",
+        "info",
+        "hover"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "kanban",
+      "title": "Kanban",
+      "states": [
+        "idle",
+        "moved"
+      ],
+      "motion": "three columns of cards; a card lifts from the first column and drops into the second",
+      "tags": [
+        "kanban",
+        "board",
+        "columns",
+        "cards",
+        "trello",
+        "workflow"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "masonry",
+      "title": "Masonry",
+      "states": [
+        "idle",
+        "reflowed"
+      ],
+      "motion": "tiles of uneven heights shift and repack into tighter columns",
+      "tags": [
+        "masonry",
+        "pinterest",
+        "grid",
+        "tiles",
+        "gallery",
+        "layout"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "minimize",
+      "title": "Minimize",
+      "states": [
+        "normal",
+        "minimized"
+      ],
+      "motion": "a window frame shrinks down into a short bar at the bottom edge",
+      "tags": [
+        "minimize",
+        "window",
+        "collapse",
+        "hide",
+        "shrink",
+        "dock"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "header",
+      "title": "Header",
+      "states": [
+        "hidden",
+        "shown"
+      ],
+      "motion": "a top bar slides down into a page frame and pushes the content lines lower",
+      "tags": [
+        "header",
+        "top bar",
+        "navbar",
+        "app bar",
+        "page",
+        "sticky"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "app-grid",
+      "title": "App Launcher",
+      "states": [
+        "closed",
+        "open"
+      ],
+      "motion": "a three by three dot grid expands into a grid of small rounded squares",
+      "tags": [
+        "apps",
+        "launcher",
+        "grid",
+        "waffle",
+        "switcher",
+        "menu"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "widget",
+      "title": "Widget",
+      "states": [
+        "idle",
+        "added"
+      ],
+      "motion": "a square tile with a plus; the plus spins into a small chart line inside the tile",
+      "tags": [
+        "widget",
+        "add widget",
+        "tile",
+        "card",
+        "home screen",
+        "block"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "text-field",
+      "title": "Text Field",
+      "states": [
+        "empty",
+        "focused",
+        "filled"
+      ],
+      "motion": "an input box border thickens, a caret blinks inside, then a text line types in",
+      "tags": [
+        "text field",
+        "input",
+        "textbox",
+        "field",
+        "form",
+        "entry"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "chip",
+      "title": "Chip",
+      "states": [
+        "idle",
+        "removed"
+      ],
+      "motion": "a pill with a short label and a small x; the x presses and the pill shrinks away",
+      "tags": [
+        "chip",
+        "tag",
+        "pill",
+        "filter chip",
+        "token",
+        "label"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "tree-view",
+      "title": "Tree View",
+      "states": [
+        "collapsed",
+        "expanded"
+      ],
+      "motion": "a parent row with a caret opens to show two indented child rows",
+      "tags": [
+        "tree",
+        "nested",
+        "hierarchy",
+        "folders",
+        "outline",
+        "explorer"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "arrange",
+      "title": "Arrange",
+      "states": [
+        "back",
+        "front"
+      ],
+      "motion": "two overlapping squares; the rear square slides up and over to sit in front",
+      "tags": [
+        "arrange",
+        "bring to front",
+        "send to back",
+        "order",
+        "stack",
+        "z-index"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "padding",
+      "title": "Padding",
+      "states": [
+        "none",
+        "padded"
+      ],
+      "motion": "an inner box filling its frame shrinks inward leaving an even gap on all sides",
+      "tags": [
+        "padding",
+        "margin",
+        "spacing",
+        "inset",
+        "box model",
+        "gap"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "responsive",
+      "title": "Responsive",
+      "states": [
+        "desktop",
+        "tablet",
+        "mobile"
+      ],
+      "motion": "a wide screen frame narrows into a tablet and then a phone while its content reflows",
+      "tags": [
+        "responsive",
+        "breakpoints",
+        "mobile",
+        "device",
+        "adaptive",
+        "preview"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "wireframe",
+      "title": "Wireframe",
+      "states": [
+        "idle",
+        "filled"
+      ],
+      "motion": "boxes with crossed X placeholders fill in with an image mound and text lines",
+      "tags": [
+        "wireframe",
+        "mockup",
+        "prototype",
+        "placeholder",
+        "sketch",
+        "ux"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "window-snap",
+      "title": "Window Snap",
+      "states": [
+        "idle",
+        "snapped"
+      ],
+      "motion": "a frame split into four zones; one zone highlights and a small window slides into it",
+      "tags": [
+        "snap",
+        "window",
+        "tile",
+        "split screen",
+        "arrange",
+        "zones"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "steps",
+      "title": "Steps",
+      "states": [
+        "step-1",
+        "step-2",
+        "step-3"
+      ],
+      "motion": "three dots on a line; each dot fills in turn and the line between them draws forward",
+      "tags": [
+        "steps",
+        "wizard",
+        "stepper",
+        "progress",
+        "onboarding",
+        "checkout"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "timeline",
+      "title": "Timeline",
+      "states": [
+        "collapsed",
+        "expanded"
+      ],
+      "motion": "a vertical line with dots grows longer and short event bars slide out from each dot",
+      "tags": [
+        "timeline",
+        "history",
+        "activity",
+        "events",
+        "feed",
+        "log"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "full-width",
+      "title": "Full Width",
+      "states": [
+        "contained",
+        "full"
+      ],
+      "motion": "a centered content block stretches out to touch both edges of the frame",
+      "tags": [
+        "full width",
+        "stretch",
+        "container",
+        "wide",
+        "layout",
+        "edge"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "group-by",
+      "title": "Group By",
+      "states": [
+        "flat",
+        "grouped"
+      ],
+      "motion": "a flat list of rows splits into two clusters each under a short header bar",
+      "tags": [
+        "group by",
+        "grouping",
+        "sections",
+        "categorize",
+        "table",
+        "list"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "segmented",
+      "title": "Segmented Control",
+      "states": [
+        "left",
+        "right"
+      ],
+      "motion": "a pill split into two halves; the filled highlight slides from the left half to the right",
+      "tags": [
+        "segmented control",
+        "toggle group",
+        "switch",
+        "options",
+        "tabs",
+        "pill"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "command-palette",
+      "title": "Command Palette",
+      "states": [
+        "closed",
+        "open"
+      ],
+      "motion": "a search box with a command glyph drops down and a short list of results appears",
+      "tags": [
+        "command palette",
+        "quick open",
+        "search",
+        "shortcut",
+        "spotlight",
+        "actions"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "fab",
+      "title": "Floating Button",
+      "states": [
+        "closed",
+        "open"
+      ],
+      "motion": "a round plus button rotates into an x and three small dots fan out above it",
+      "tags": [
+        "fab",
+        "floating action",
+        "add",
+        "speed dial",
+        "button",
+        "create"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "rows",
+      "title": "Rows",
+      "states": [
+        "one",
+        "two",
+        "three"
+      ],
+      "motion": "a single block splits horizontally into two and then three stacked rows",
+      "tags": [
+        "rows",
+        "stack",
+        "horizontal split",
+        "layout",
+        "sections",
+        "grid"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "toolbar",
+      "title": "Toolbar",
+      "states": [
+        "collapsed",
+        "expanded"
+      ],
+      "motion": "a bar with three icons; the overflow dots slide open into two more icon slots",
+      "tags": [
+        "toolbar",
+        "actions",
+        "controls",
+        "bar",
+        "tools",
+        "overflow"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "scrollbar",
+      "title": "Scrollbar",
+      "states": [
+        "idle",
+        "scrolling"
+      ],
+      "motion": "a thin track with a thumb that slides from the top to the middle",
+      "tags": [
+        "scrollbar",
+        "scroll",
+        "track",
+        "thumb",
+        "overflow",
+        "page"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "workspace",
+      "title": "Workspace",
+      "states": [
+        "first",
+        "second"
+      ],
+      "motion": "a desktop frame slides left and a second frame slides in with a dot indicator moving",
+      "tags": [
+        "workspace",
+        "desktop",
+        "switch",
+        "spaces",
+        "virtual desktop",
+        "project"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "window-stack",
+      "title": "Windows",
+      "states": [
+        "single",
+        "stacked"
+      ],
+      "motion": "a single window duplicates into two offset windows stacked behind each other",
+      "tags": [
+        "windows",
+        "multiple windows",
+        "stack",
+        "cascade",
+        "new window",
+        "tabs"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "fit-screen",
+      "title": "Fit to Screen",
+      "states": [
+        "fitted",
+        "actual"
+      ],
+      "motion": "four corner brackets move inward to hug a rectangle and then outward to the frame edge",
+      "tags": [
+        "fit",
+        "fit to screen",
+        "zoom to fit",
+        "frame",
+        "actual size",
+        "view"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "dock",
+      "title": "Dock",
+      "states": [
+        "hidden",
+        "shown"
+      ],
+      "motion": "a row of small rounded squares slides up from the bottom edge and the middle one grows",
+      "tags": [
+        "dock",
+        "taskbar",
+        "apps",
+        "bar",
+        "launcher",
+        "bottom bar"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "list-detail",
+      "title": "List and Detail",
+      "states": [
+        "list",
+        "detail"
+      ],
+      "motion": "a list pane on the left narrows as a detail pane slides in from the right",
+      "tags": [
+        "list detail",
+        "master detail",
+        "split view",
+        "inbox layout",
+        "two pane",
+        "preview"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "bottom-nav",
+      "title": "Bottom Navigation",
+      "states": [
+        "first",
+        "second"
+      ],
+      "motion": "a bar at the bottom of a phone frame with three dots; the active dot jumps to the next slot and grows",
+      "tags": [
+        "bottom navigation",
+        "tab bar",
+        "mobile nav",
+        "app bar",
+        "navigation",
+        "tabs"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "hero",
+      "title": "Hero Section",
+      "states": [
+        "hidden",
+        "shown"
+      ],
+      "motion": "a wide block with a large heading line and a button slides into the top of a page frame",
+      "tags": [
+        "hero",
+        "landing page",
+        "header",
+        "banner",
+        "above the fold",
+        "marketing"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "split-button",
+      "title": "Split Button",
+      "states": [
+        "closed",
+        "open"
+      ],
+      "motion": "a button with a divider and a chevron on its right; the chevron flips and a short menu drops below",
+      "tags": [
+        "split button",
+        "button menu",
+        "more actions",
+        "dropdown button",
+        "options",
+        "action"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "nav-rail",
+      "title": "Navigation Rail",
+      "states": [
+        "collapsed",
+        "expanded"
+      ],
+      "motion": "a narrow column of icon dots widens and short labels slide out beside each dot",
+      "tags": [
+        "nav rail",
+        "navigation",
+        "side nav",
+        "collapse",
+        "menu",
+        "rail"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "bento",
+      "title": "Bento Grid",
+      "states": [
+        "idle",
+        "rearranged"
+      ],
+      "motion": "a grid of mixed-size tiles; the large tile and a small tile swap places and resize",
+      "tags": [
+        "bento",
+        "grid",
+        "tiles",
+        "cards",
+        "layout",
+        "features"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "focus-mode",
+      "title": "Focus Mode",
+      "states": [
+        "off",
+        "on"
+      ],
+      "motion": "side panels slide off both edges leaving a single centered column",
+      "tags": [
+        "focus mode",
+        "zen",
+        "distraction free",
+        "center",
+        "hide panels",
+        "writing"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "menu-bar",
+      "title": "Menu Bar",
+      "states": [
+        "closed",
+        "open"
+      ],
+      "motion": "a top bar with three short labels; the first label highlights and a menu drops below it",
+      "tags": [
+        "menu bar",
+        "menubar",
+        "top menu",
+        "app menu",
+        "desktop",
+        "navigation"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "picker-wheel",
+      "title": "Picker Wheel",
+      "states": [
+        "idle",
+        "scrolled"
+      ],
+      "motion": "three stacked rows inside a highlight band roll upward like a drum and settle",
+      "tags": [
+        "picker",
+        "wheel",
+        "spinner",
+        "select",
+        "date picker",
+        "ios"
+      ],
+      "tier": "paid"
+    }
+  ]
+}

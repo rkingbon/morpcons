@@ -19,7 +19,7 @@ xs.forEach((x, i) => {
 export default registerMorpCon(defineMorpCon({
   name: 'equalizer',
   title: 'Equalizer',
-  category: 'media',
+  category: 'audio-video',
   tier: 'paid',
   tags: ['equalizer', 'audio', 'levels', 'music', 'playing', 'paused', 'sound', 'visualizer', 'bars'],
   states: ['paused', 'playing'],

@@ -17,7 +17,7 @@ xs.forEach((x, i) => {
 export default registerMorpCon(defineMorpCon({
   name: 'otp',
   title: 'One-Time Code',
-  category: 'security',
+  category: 'identity',
   tier: 'paid',
   tags: ['otp', 'one-time code', 'pin', 'passcode', '2fa', 'verification code', 'mfa', 'password'],
   states: ['empty', 'entering', 'done'],

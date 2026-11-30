@@ -1,0 +1,834 @@
+{
+  "category": "messaging",
+  "icons": [
+    {
+      "name": "conversation",
+      "title": "Conversation",
+      "states": [
+        "idle",
+        "new"
+      ],
+      "motion": "a second speech bubble pops out behind the first and both bob once",
+      "tags": [
+        "conversation",
+        "chat",
+        "messages",
+        "dialog",
+        "talk",
+        "discussion"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "call-missed",
+      "title": "Missed Call",
+      "states": [
+        "idle",
+        "missed"
+      ],
+      "motion": "an arrow beside a handset bends into a downward V and the handset tilts",
+      "tags": [
+        "missed call",
+        "call log",
+        "unanswered",
+        "phone",
+        "notification",
+        "calls"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "call-hold",
+      "title": "Call On Hold",
+      "states": [
+        "active",
+        "on-hold"
+      ],
+      "motion": "a pause sign slides in beside the handset and sound arcs fade",
+      "tags": [
+        "on hold",
+        "hold call",
+        "pause",
+        "phone",
+        "waiting",
+        "call"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "call-transfer",
+      "title": "Call Transfer",
+      "states": [
+        "idle",
+        "transferred"
+      ],
+      "motion": "an arrow sweeps from the handset to a small second handset on the right",
+      "tags": [
+        "transfer call",
+        "forward call",
+        "redirect",
+        "phone",
+        "switch",
+        "call"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "voicemail",
+      "title": "Voicemail",
+      "states": [
+        "empty",
+        "new"
+      ],
+      "motion": "the two tape reels link up and a dot badge pops on the corner",
+      "tags": [
+        "voicemail",
+        "voice message",
+        "answering machine",
+        "phone",
+        "missed",
+        "listen"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "conference",
+      "title": "Conference Call",
+      "states": [
+        "idle",
+        "live"
+      ],
+      "motion": "three small heads appear around a handset and sound arcs pulse",
+      "tags": [
+        "conference call",
+        "group call",
+        "meeting",
+        "dial in",
+        "multi party",
+        "bridge"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "speakerphone",
+      "title": "Speakerphone",
+      "states": [
+        "off",
+        "on"
+      ],
+      "motion": "sound arcs grow out of the handset's earpiece one after another",
+      "tags": [
+        "speakerphone",
+        "loudspeaker",
+        "hands free",
+        "speaker",
+        "phone",
+        "call audio"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "dialpad",
+      "title": "Dial Pad",
+      "states": [
+        "hidden",
+        "shown"
+      ],
+      "motion": "a 3x4 grid of dots rises up from the bottom and settles",
+      "tags": [
+        "dialpad",
+        "keypad",
+        "dial",
+        "phone",
+        "numbers",
+        "call"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "voice-message",
+      "title": "Voice Message",
+      "states": [
+        "idle",
+        "recording",
+        "sent"
+      ],
+      "motion": "a waveform grows inside a speech bubble, then the bubble flies off with a tick",
+      "tags": [
+        "voice message",
+        "voice note",
+        "audio message",
+        "record",
+        "chat",
+        "walkie"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "emoji-picker",
+      "title": "Emoji Picker",
+      "states": [
+        "closed",
+        "open"
+      ],
+      "motion": "a smiley in a chat field pops up into a small grid panel",
+      "tags": [
+        "emoji picker",
+        "emoji",
+        "smileys",
+        "insert emoji",
+        "keyboard",
+        "chat"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "gif",
+      "title": "GIF",
+      "states": [
+        "idle",
+        "playing"
+      ],
+      "motion": "the GIF frame's corner flickers and its inner lines cycle positions",
+      "tags": [
+        "gif",
+        "animated",
+        "meme",
+        "reaction",
+        "chat",
+        "media"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "mention",
+      "title": "Mention",
+      "states": [
+        "idle",
+        "mentioned"
+      ],
+      "motion": "an @ sign spins once inside a bubble and a dot badge pops",
+      "tags": [
+        "mention",
+        "at",
+        "tag",
+        "ping",
+        "notify",
+        "reply"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "thread",
+      "title": "Thread",
+      "states": [
+        "collapsed",
+        "expanded"
+      ],
+      "motion": "a bubble drops a vertical line that sprouts two smaller reply bubbles",
+      "tags": [
+        "thread",
+        "replies",
+        "discussion",
+        "nested",
+        "conversation",
+        "slack"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "message-edit",
+      "title": "Edit Message",
+      "states": [
+        "idle",
+        "edited"
+      ],
+      "motion": "a pencil swings into the bubble and leaves a small underline",
+      "tags": [
+        "edit message",
+        "edited",
+        "correct",
+        "change",
+        "chat",
+        "update"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "disappearing",
+      "title": "Disappearing Messages",
+      "states": [
+        "off",
+        "on"
+      ],
+      "motion": "a dashed timer ring closes around a bubble and the bubble fades out",
+      "tags": [
+        "disappearing messages",
+        "ephemeral",
+        "self destruct",
+        "timer",
+        "privacy",
+        "chat"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "chat-encrypted",
+      "title": "Encrypted Chat",
+      "states": [
+        "plain",
+        "encrypted"
+      ],
+      "motion": "a small lock drops into the bubble's corner and its lines turn to dots",
+      "tags": [
+        "encrypted chat",
+        "e2ee",
+        "secure messaging",
+        "private",
+        "lock",
+        "signal"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "spoiler",
+      "title": "Spoiler",
+      "states": [
+        "hidden",
+        "revealed"
+      ],
+      "motion": "a dotted veil over the bubble's text lines dissolves away",
+      "tags": [
+        "spoiler",
+        "hidden text",
+        "reveal",
+        "blur",
+        "secret",
+        "chat"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "channel",
+      "title": "Channel",
+      "states": [
+        "idle",
+        "joined"
+      ],
+      "motion": "a # sign inside a bubble tilts and a check badge appears",
+      "tags": [
+        "channel",
+        "room",
+        "topic",
+        "slack",
+        "discord",
+        "group"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "push-to-talk",
+      "title": "Push to Talk",
+      "states": [
+        "idle",
+        "talking"
+      ],
+      "motion": "a finger presses and holds a mic button in a bubble as sound arcs pulse",
+      "tags": [
+        "push to talk",
+        "ptt",
+        "hold to talk",
+        "voice",
+        "chat",
+        "radio"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "intercom",
+      "title": "Intercom",
+      "states": [
+        "idle",
+        "buzzing"
+      ],
+      "motion": "the wall unit's speaker grille pulses and the call button lights",
+      "tags": [
+        "intercom",
+        "buzzer",
+        "entry phone",
+        "door phone",
+        "building",
+        "call"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "pager",
+      "title": "Pager",
+      "states": [
+        "idle",
+        "beeping"
+      ],
+      "motion": "the small screen lights up with a line of dots and the body buzzes",
+      "tags": [
+        "pager",
+        "beeper",
+        "alert",
+        "on call",
+        "hospital",
+        "notification"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "call-record",
+      "title": "Record Call",
+      "states": [
+        "idle",
+        "recording"
+      ],
+      "motion": "a red dot pulses beside the handset and a ring timer grows around it",
+      "tags": [
+        "record call",
+        "call recording",
+        "voice record",
+        "phone",
+        "compliance",
+        "record"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "call-merge",
+      "title": "Merge Calls",
+      "states": [
+        "two",
+        "merged"
+      ],
+      "motion": "two handsets slide together and their arrows join into one",
+      "tags": [
+        "merge calls",
+        "join calls",
+        "conference",
+        "three way",
+        "combine",
+        "phone"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "chat-unread",
+      "title": "Unread Chat",
+      "states": [
+        "read",
+        "unread"
+      ],
+      "motion": "a dot pops onto the bubble's top corner",
+      "tags": [
+        "unread",
+        "new message",
+        "chat",
+        "badge",
+        "notification",
+        "inbox"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "chat-mute",
+      "title": "Mute Chat",
+      "states": [
+        "unmuted",
+        "muted"
+      ],
+      "motion": "a bubble gets a small bell beside it that is crossed by a slash",
+      "tags": [
+        "mute chat",
+        "silence",
+        "notifications off",
+        "conversation",
+        "quiet",
+        "group"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "quick-reply",
+      "title": "Quick Reply",
+      "states": [
+        "idle",
+        "sent"
+      ],
+      "motion": "a bolt flashes inside the bubble and it zips off to the right",
+      "tags": [
+        "quick reply",
+        "instant reply",
+        "canned response",
+        "shortcut",
+        "chat",
+        "template"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "message-schedule",
+      "title": "Schedule Message",
+      "states": [
+        "idle",
+        "scheduled"
+      ],
+      "motion": "a small clock slides onto the bubble's corner and its hand ticks",
+      "tags": [
+        "schedule message",
+        "send later",
+        "timed",
+        "delay",
+        "chat",
+        "calendar"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "message-failed",
+      "title": "Failed Message",
+      "states": [
+        "sending",
+        "failed"
+      ],
+      "motion": "a spinning arc on a bubble stops and turns into an exclamation badge",
+      "tags": [
+        "failed",
+        "not sent",
+        "error",
+        "retry",
+        "message",
+        "undelivered"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "live-chat",
+      "title": "Live Chat",
+      "states": [
+        "offline",
+        "online"
+      ],
+      "motion": "a headset arc lands on a speech bubble and a status dot lights",
+      "tags": [
+        "live chat",
+        "support chat",
+        "help",
+        "customer service",
+        "chat widget",
+        "agent"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "call-block",
+      "title": "Block Number",
+      "states": [
+        "allowed",
+        "blocked"
+      ],
+      "motion": "a slashed circle swings over the handset",
+      "tags": [
+        "block number",
+        "block caller",
+        "spam call",
+        "reject",
+        "phone",
+        "blocked"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "call-log",
+      "title": "Call Log",
+      "states": [
+        "idle",
+        "updated"
+      ],
+      "motion": "a list of rows with small handsets shifts down as a new row slides in",
+      "tags": [
+        "call log",
+        "call history",
+        "recent calls",
+        "phone",
+        "list",
+        "calls"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "lobby",
+      "title": "Waiting Room",
+      "states": [
+        "waiting",
+        "admitted"
+      ],
+      "motion": "a person by a door outline steps through as the door swings open",
+      "tags": [
+        "waiting room",
+        "lobby",
+        "admit",
+        "meeting",
+        "join",
+        "host"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "direct-message",
+      "title": "Direct Message",
+      "states": [
+        "idle",
+        "sent"
+      ],
+      "motion": "a bubble with a small person inside flies off with a short trail",
+      "tags": [
+        "direct message",
+        "dm",
+        "private message",
+        "pm",
+        "inbox",
+        "chat"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "video-message",
+      "title": "Video Message",
+      "states": [
+        "idle",
+        "recording"
+      ],
+      "motion": "a round video bubble's border fills clockwise like a timer",
+      "tags": [
+        "video message",
+        "video note",
+        "record",
+        "circle video",
+        "chat",
+        "clip"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "huddle",
+      "title": "Huddle",
+      "states": [
+        "idle",
+        "joined"
+      ],
+      "motion": "a headphone band arcs over a bubble and sound waves pulse",
+      "tags": [
+        "huddle",
+        "audio room",
+        "voice chat",
+        "quick call",
+        "slack",
+        "talk"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "comment-resolve",
+      "title": "Resolve Comment",
+      "states": [
+        "open",
+        "resolved"
+      ],
+      "motion": "a check draws inside the comment bubble and the bubble collapses",
+      "tags": [
+        "resolve",
+        "resolved comment",
+        "done",
+        "review",
+        "thread",
+        "feedback"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "call-outgoing",
+      "title": "Outgoing Call",
+      "states": [
+        "idle",
+        "calling"
+      ],
+      "motion": "an arrow shoots up-right from the handset in repeating pulses",
+      "tags": [
+        "outgoing call",
+        "calling",
+        "dial",
+        "phone",
+        "call",
+        "ring out"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "call-quality",
+      "title": "Call Quality",
+      "states": [
+        "poor",
+        "good"
+      ],
+      "motion": "signal bars beside a handset rise from one to four",
+      "tags": [
+        "call quality",
+        "connection",
+        "network",
+        "signal",
+        "audio quality",
+        "hd voice"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "slow-mode",
+      "title": "Slow Mode",
+      "states": [
+        "off",
+        "on"
+      ],
+      "motion": "a small clock lands on the bubble and the bubble's motion lines slow",
+      "tags": [
+        "slow mode",
+        "rate limit",
+        "chat",
+        "throttle",
+        "moderation",
+        "cooldown"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "speed-dial",
+      "title": "Speed Dial",
+      "states": [
+        "idle",
+        "dialing"
+      ],
+      "motion": "a star on the handset spins and dial pulses ripple out",
+      "tags": [
+        "speed dial",
+        "favorite",
+        "shortcut",
+        "quick call",
+        "phone",
+        "contact"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "call-upgrade",
+      "title": "Switch to Video",
+      "states": [
+        "voice",
+        "video"
+      ],
+      "motion": "the handset morphs into a video camera with its lens triangle",
+      "tags": [
+        "switch to video",
+        "video call",
+        "upgrade call",
+        "camera",
+        "facetime",
+        "call"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "background-blur",
+      "title": "Background Blur",
+      "states": [
+        "off",
+        "on"
+      ],
+      "motion": "the area behind a head-and-shoulders silhouette turns into soft dots",
+      "tags": [
+        "background blur",
+        "virtual background",
+        "video call",
+        "blur",
+        "privacy",
+        "webcam"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "call-grid",
+      "title": "Call Layout",
+      "states": [
+        "speaker",
+        "grid"
+      ],
+      "motion": "one large tile splits into a 2x2 grid of small tiles",
+      "tags": [
+        "gallery view",
+        "speaker view",
+        "layout",
+        "video call",
+        "tiles",
+        "participants"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "call-waiting",
+      "title": "Call Waiting",
+      "states": [
+        "idle",
+        "waiting"
+      ],
+      "motion": "a second handset appears behind the first with three blinking dots",
+      "tags": [
+        "call waiting",
+        "second call",
+        "incoming",
+        "phone",
+        "hold",
+        "switch"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "chat-disabled",
+      "title": "Comments Off",
+      "states": [
+        "enabled",
+        "disabled"
+      ],
+      "motion": "a slash draws across the bubble as its lines fade",
+      "tags": [
+        "comments off",
+        "disable chat",
+        "turn off",
+        "closed",
+        "locked",
+        "read only"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "message-quote",
+      "title": "Quote Message",
+      "states": [
+        "idle",
+        "quoted"
+      ],
+      "motion": "a quote mark slides into a bubble and a bar line draws on its left",
+      "tags": [
+        "quote",
+        "quote message",
+        "cite",
+        "reply",
+        "blockquote",
+        "chat"
+      ],
+      "tier": "paid"
+    }
+  ]
+}

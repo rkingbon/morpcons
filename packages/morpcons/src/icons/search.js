@@ -5,7 +5,7 @@ import { arc, line } from '../shapes.js';
 export default registerMorpCon(defineMorpCon({
   name: 'search',
   title: 'Search',
-  category: 'navigation',
+  category: 'layout',
   tier: 'free',
   tags: ['search', 'find', 'magnifier', 'lookup', 'close', 'clear', 'query'],
   states: ['idle', 'active'],

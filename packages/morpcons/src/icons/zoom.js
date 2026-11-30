@@ -5,7 +5,7 @@ import { circle, line } from '../shapes.js';
 export default registerMorpCon(defineMorpCon({
   name: 'zoom',
   title: 'Zoom In / Out',
-  category: 'navigation',
+  category: 'layout',
   tier: 'paid',
   tags: ['zoom', 'zoom in', 'zoom out', 'magnify', 'scale', 'plus', 'minus', 'magnifier'],
   states: ['in', 'out'],

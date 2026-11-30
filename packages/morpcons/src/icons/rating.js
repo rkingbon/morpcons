@@ -9,7 +9,7 @@ const star = polygon(...pts);
 export default registerMorpCon(defineMorpCon({
   name: 'rating',
   title: 'Rating',
-  category: 'commerce',
+  category: 'community',
   tier: 'paid',
   tags: ['star', 'rating', 'review', 'favorite', 'half star', 'score', 'feedback', 'full'],
   states: ['empty', 'half', 'full'],

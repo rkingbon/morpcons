@@ -1,0 +1,850 @@
+{
+  "category": "ai",
+  "icons": [
+    {
+      "name": "agent",
+      "title": "AI Agent",
+      "states": [
+        "idle",
+        "working",
+        "done"
+      ],
+      "motion": "a small rounded bot head gets an orbiting dot that circles it while working, then the orbit collapses into a check beside the head",
+      "tags": [
+        "agent",
+        "ai",
+        "assistant",
+        "autonomous",
+        "bot",
+        "task"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "prompt",
+      "title": "Prompt",
+      "states": [
+        "empty",
+        "typing"
+      ],
+      "motion": "a caret blinks in an empty rounded input, then three text lines draw in left to right as a sparkle pops at the corner",
+      "tags": [
+        "prompt",
+        "input",
+        "ai",
+        "ask",
+        "instruction",
+        "query"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "workflow",
+      "title": "Workflow",
+      "states": [
+        "idle",
+        "running"
+      ],
+      "motion": "three nodes joined by elbow connectors; a pulse dot travels node to node and each node fills as it passes",
+      "tags": [
+        "workflow",
+        "automation",
+        "flow",
+        "nodes",
+        "process",
+        "pipeline"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "automation",
+      "title": "Automation",
+      "states": [
+        "off",
+        "on"
+      ],
+      "motion": "a cog sits still with a dim bolt inside; the bolt strikes bright and the cog starts turning",
+      "tags": [
+        "automation",
+        "auto",
+        "gear",
+        "bolt",
+        "rules",
+        "zap"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "trigger",
+      "title": "Trigger",
+      "states": [
+        "idle",
+        "fired"
+      ],
+      "motion": "a bolt inside a circle shoots forward and a ring bursts outward from the circle edge",
+      "tags": [
+        "trigger",
+        "event",
+        "fire",
+        "start",
+        "automation",
+        "webhook"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "neural-net",
+      "title": "Neural Network",
+      "states": [
+        "idle",
+        "active"
+      ],
+      "motion": "three columns of node circles; the links between them light up column by column left to right",
+      "tags": [
+        "neural",
+        "network",
+        "model",
+        "deep learning",
+        "ai",
+        "nodes"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "model",
+      "title": "AI Model",
+      "states": [
+        "unloaded",
+        "loading",
+        "ready"
+      ],
+      "motion": "an isometric cube outline draws its edges one by one, then a sparkle settles on the top face",
+      "tags": [
+        "model",
+        "llm",
+        "cube",
+        "ai",
+        "weights",
+        "load"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "dataset",
+      "title": "Dataset",
+      "states": [
+        "empty",
+        "loaded"
+      ],
+      "motion": "an empty stacked-table outline fills row by row with short cell lines, a small sparkle at the corner",
+      "tags": [
+        "dataset",
+        "data",
+        "training data",
+        "table",
+        "rows",
+        "ai"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "training",
+      "title": "Model Training",
+      "states": [
+        "idle",
+        "training",
+        "trained"
+      ],
+      "motion": "a loss curve draws downward across two axes, the end dot settles and a check pops beside it",
+      "tags": [
+        "training",
+        "learn",
+        "loss",
+        "curve",
+        "model",
+        "fit"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "fine-tune",
+      "title": "Fine-Tune",
+      "states": [
+        "base",
+        "tuned"
+      ],
+      "motion": "a dial knob rotates from left to right in small notches and a sparkle appears above the pointer",
+      "tags": [
+        "fine-tune",
+        "tune",
+        "adjust",
+        "custom model",
+        "dial",
+        "ai"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "embedding",
+      "title": "Embedding",
+      "states": [
+        "raw",
+        "embedded"
+      ],
+      "motion": "scattered dots drift together into two tidy clusters on a faint axis cross",
+      "tags": [
+        "embedding",
+        "vector",
+        "cluster",
+        "similarity",
+        "semantic",
+        "ai"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "context",
+      "title": "Context Window",
+      "states": [
+        "empty",
+        "half",
+        "full"
+      ],
+      "motion": "a pair of square brackets fills with stacked text lines from the bottom up until no gap is left",
+      "tags": [
+        "context",
+        "window",
+        "tokens",
+        "memory",
+        "limit",
+        "length"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "knowledge-base",
+      "title": "Knowledge Base",
+      "states": [
+        "idle",
+        "indexed"
+      ],
+      "motion": "an open book with three dots above it; lines draw between the dots into a small connected graph",
+      "tags": [
+        "knowledge",
+        "docs",
+        "index",
+        "rag",
+        "library",
+        "base"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "retrieve",
+      "title": "Retrieve",
+      "states": [
+        "idle",
+        "searching",
+        "found"
+      ],
+      "motion": "a magnifier sweeps across a document, then the page lines highlight and a sparkle pops on the lens",
+      "tags": [
+        "retrieve",
+        "search",
+        "rag",
+        "find",
+        "sources",
+        "lookup"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "reasoning",
+      "title": "Reasoning",
+      "states": [
+        "idle",
+        "thinking",
+        "done"
+      ],
+      "motion": "a small tree of dots branches downward; dots light one path step by step and the final dot becomes a check",
+      "tags": [
+        "reasoning",
+        "think",
+        "chain",
+        "logic",
+        "steps",
+        "thought"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "fact-check",
+      "title": "Fact Check",
+      "states": [
+        "unchecked",
+        "verified",
+        "flagged"
+      ],
+      "motion": "a document with a small badge; the badge draws a check when verified or swaps to an exclamation when flagged",
+      "tags": [
+        "fact check",
+        "verify",
+        "hallucination",
+        "truth",
+        "source",
+        "accuracy"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "guardrail",
+      "title": "Guardrail",
+      "states": [
+        "idle",
+        "blocked"
+      ],
+      "motion": "two posts with a rail between them; a small arrow runs into the rail and stops with a bump as the rail flashes",
+      "tags": [
+        "guardrail",
+        "safety",
+        "policy",
+        "block",
+        "moderation",
+        "limit"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "autocomplete",
+      "title": "Autocomplete",
+      "states": [
+        "idle",
+        "suggesting",
+        "accepted"
+      ],
+      "motion": "a solid text line is followed by a dashed ghost extension; the dashes fill in solid when accepted",
+      "tags": [
+        "autocomplete",
+        "suggest",
+        "complete",
+        "ghost text",
+        "copilot",
+        "inline"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "image-sparkle",
+      "title": "AI Image",
+      "states": [
+        "idle",
+        "generating",
+        "done"
+      ],
+      "motion": "a picture frame with a mountain; the mountain draws in from noise dots while a sparkle spins at the corner",
+      "tags": [
+        "ai image",
+        "generate",
+        "picture",
+        "art",
+        "create",
+        "image"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "pen-sparkle",
+      "title": "AI Write",
+      "states": [
+        "idle",
+        "writing",
+        "done"
+      ],
+      "motion": "a pen tip glides drawing a wavy line while a sparkle twinkles above it, then the line settles straight",
+      "tags": [
+        "ai write",
+        "compose",
+        "draft",
+        "pen",
+        "generate",
+        "writer"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "code-sparkle",
+      "title": "AI Code",
+      "states": [
+        "idle",
+        "generating",
+        "done"
+      ],
+      "motion": "angle brackets open apart and short code lines type in between them, a sparkle pops on the corner",
+      "tags": [
+        "ai code",
+        "generate",
+        "code",
+        "copilot",
+        "assistant",
+        "brackets"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "transcribe",
+      "title": "Transcribe",
+      "states": [
+        "idle",
+        "transcribing",
+        "done"
+      ],
+      "motion": "vertical sound bars on the left flatten and slide right, turning into neat text lines",
+      "tags": [
+        "transcribe",
+        "speech to text",
+        "dictation",
+        "caption",
+        "audio",
+        "notes"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "read-aloud",
+      "title": "Read Aloud",
+      "states": [
+        "idle",
+        "speaking"
+      ],
+      "motion": "lines of a document shrink on the right as sound arcs ripple outward from the page edge",
+      "tags": [
+        "read aloud",
+        "text to speech",
+        "tts",
+        "listen",
+        "voice",
+        "speak"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "vision",
+      "title": "AI Vision",
+      "states": [
+        "idle",
+        "analyzing"
+      ],
+      "motion": "an eye outline with a sparkle; a scan line sweeps top to bottom across the eye and the pupil narrows",
+      "tags": [
+        "vision",
+        "image analysis",
+        "computer vision",
+        "see",
+        "recognize",
+        "ai"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "classify",
+      "title": "Classify",
+      "states": [
+        "mixed",
+        "sorted"
+      ],
+      "motion": "a jumble of small circles and squares slides apart into two separate columns",
+      "tags": [
+        "classify",
+        "sort",
+        "categorize",
+        "label",
+        "group",
+        "ai"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "bounding-box",
+      "title": "Object Detection",
+      "states": [
+        "idle",
+        "detected"
+      ],
+      "motion": "four corner brackets fly in and snap around a small shape, a tiny label tab pops on top",
+      "tags": [
+        "detect",
+        "object",
+        "bounding box",
+        "recognition",
+        "vision",
+        "frame"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "handoff",
+      "title": "Agent Handoff",
+      "states": [
+        "idle",
+        "handed-off"
+      ],
+      "motion": "two rounded nodes; a dot slides along an arc from the left node to the right one and the right node lights",
+      "tags": [
+        "handoff",
+        "agent",
+        "transfer",
+        "escalate",
+        "relay",
+        "pass"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "tool-call",
+      "title": "Tool Call",
+      "states": [
+        "idle",
+        "calling",
+        "done"
+      ],
+      "motion": "a wrench inside round brackets turns a quarter turn, then the brackets close with a check",
+      "tags": [
+        "tool call",
+        "function",
+        "tool use",
+        "agent",
+        "action",
+        "plugin"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "human-review",
+      "title": "Human Review",
+      "states": [
+        "pending",
+        "approved",
+        "rejected"
+      ],
+      "motion": "a person bust next to a small loop arrow; the arrow stops and a check or a cross draws beside the person",
+      "tags": [
+        "human in the loop",
+        "review",
+        "approve",
+        "reject",
+        "oversight",
+        "moderation"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "creativity",
+      "title": "Creativity Dial",
+      "states": [
+        "low",
+        "high"
+      ],
+      "motion": "a straight line morphs into a lively squiggle as a small dial needle swings from left to right",
+      "tags": [
+        "temperature",
+        "creativity",
+        "randomness",
+        "setting",
+        "variation",
+        "ai"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "persona",
+      "title": "Persona",
+      "states": [
+        "idle",
+        "switched"
+      ],
+      "motion": "a mask outline slides aside and a second mask with a different smile slides into place",
+      "tags": [
+        "persona",
+        "role",
+        "character",
+        "mask",
+        "voice",
+        "style"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "cutout",
+      "title": "Remove Background",
+      "states": [
+        "with",
+        "removed"
+      ],
+      "motion": "a person silhouette inside a frame; the frame fills with a checkerboard grid behind the figure",
+      "tags": [
+        "remove background",
+        "cutout",
+        "mask",
+        "photo",
+        "isolate",
+        "matting"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "upscale",
+      "title": "Upscale",
+      "states": [
+        "low",
+        "high"
+      ],
+      "motion": "a small pixelated square grows into a larger smooth square with a sparkle at its corner",
+      "tags": [
+        "upscale",
+        "enhance",
+        "resolution",
+        "sharpen",
+        "enlarge",
+        "image"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "citation",
+      "title": "Citation",
+      "states": [
+        "hidden",
+        "shown"
+      ],
+      "motion": "a short text line gets a small bracketed number that pops up above its end with a bounce",
+      "tags": [
+        "citation",
+        "source",
+        "reference",
+        "footnote",
+        "cite",
+        "ai answer"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "research",
+      "title": "Deep Research",
+      "states": [
+        "idle",
+        "researching",
+        "done"
+      ],
+      "motion": "a magnifier with small dots orbiting the lens that speed up, then settle into a check inside the glass",
+      "tags": [
+        "research",
+        "deep research",
+        "investigate",
+        "web",
+        "sources",
+        "search"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "computer-use",
+      "title": "Computer Use",
+      "states": [
+        "idle",
+        "acting"
+      ],
+      "motion": "a monitor outline with a pointer that moves across the screen and clicks with a ripple",
+      "tags": [
+        "computer use",
+        "agent",
+        "automation",
+        "browser",
+        "click",
+        "operate"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "eval",
+      "title": "Evaluation",
+      "states": [
+        "idle",
+        "running",
+        "passed"
+      ],
+      "motion": "a clipboard with three rows; checks tick down the rows one by one and the clip gets a small sparkle",
+      "tags": [
+        "eval",
+        "evaluation",
+        "benchmark",
+        "test",
+        "score",
+        "quality"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "rewrite",
+      "title": "Rewrite",
+      "states": [
+        "original",
+        "rewritten"
+      ],
+      "motion": "three uneven text lines shuffle and reflow into even lines while a sparkle sweeps across them",
+      "tags": [
+        "rewrite",
+        "rephrase",
+        "paraphrase",
+        "improve",
+        "edit",
+        "tone"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "explain",
+      "title": "Explain",
+      "states": [
+        "idle",
+        "explaining"
+      ],
+      "motion": "a question mark inside a speech bubble unfurls into three text lines",
+      "tags": [
+        "explain",
+        "why",
+        "answer",
+        "clarify",
+        "bubble",
+        "help"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "condition",
+      "title": "Condition",
+      "states": [
+        "idle",
+        "yes",
+        "no"
+      ],
+      "motion": "a diamond decision node with two exits; an arrow swings to the left exit for yes or the right exit for no",
+      "tags": [
+        "condition",
+        "if",
+        "branch",
+        "decision",
+        "logic",
+        "rule"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "robot-arm",
+      "title": "Robot Arm",
+      "states": [
+        "idle",
+        "moving"
+      ],
+      "motion": "an industrial arm on a base bends at its joints and the gripper closes on a small box",
+      "tags": [
+        "robot arm",
+        "automation",
+        "industrial",
+        "manufacturing",
+        "pick",
+        "assembly"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "autopilot",
+      "title": "Autopilot",
+      "states": [
+        "off",
+        "on"
+      ],
+      "motion": "a letter A inside a ring; a circular arrow appears and spins around the ring",
+      "tags": [
+        "autopilot",
+        "auto mode",
+        "automatic",
+        "hands free",
+        "ai",
+        "mode"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "ai-badge",
+      "title": "AI Label",
+      "states": [
+        "hidden",
+        "shown"
+      ],
+      "motion": "a rounded tag with the letters AI slides in from the left and a tiny sparkle blinks on its corner",
+      "tags": [
+        "ai label",
+        "ai generated",
+        "badge",
+        "disclosure",
+        "tag",
+        "content"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "crystal-ball",
+      "title": "Prediction",
+      "states": [
+        "idle",
+        "predicting"
+      ],
+      "motion": "a crystal ball on a stand; a swirl inside rotates and brightens into a sparkle",
+      "tags": [
+        "prediction",
+        "forecast",
+        "predict",
+        "future",
+        "insight",
+        "crystal ball"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "batch-run",
+      "title": "Batch Run",
+      "states": [
+        "idle",
+        "running"
+      ],
+      "motion": "three stacked cards with a play triangle; the cards flick forward one after another",
+      "tags": [
+        "batch",
+        "bulk",
+        "run",
+        "jobs",
+        "queue",
+        "process"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "token",
+      "title": "Token Count",
+      "states": [
+        "low",
+        "high"
+      ],
+      "motion": "a single hex chip grows into a stack of three hex chips as a small counter ticks up",
+      "tags": [
+        "tokens",
+        "count",
+        "usage",
+        "quota",
+        "cost",
+        "limit"
+      ],
+      "tier": "paid"
+    }
+  ]
+}

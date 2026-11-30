@@ -1,0 +1,833 @@
+{
+  "category": "faces",
+  "icons": [
+    {
+      "name": "face-laugh",
+      "title": "Laugh",
+      "states": [
+        "idle",
+        "laughing"
+      ],
+      "motion": "the eyes squeeze into arcs and the mouth opens wide, the face bobbing twice",
+      "tags": [
+        "laugh",
+        "lol",
+        "funny",
+        "haha",
+        "joy",
+        "emoji"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "face-wink",
+      "title": "Wink",
+      "states": [
+        "open",
+        "wink"
+      ],
+      "motion": "one eye closes into a curve as the smile tilts up on that side",
+      "tags": [
+        "wink",
+        "flirt",
+        "joke",
+        "playful",
+        "cheeky",
+        "emoji"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "face-cry",
+      "title": "Crying",
+      "states": [
+        "sad",
+        "crying"
+      ],
+      "motion": "the frown deepens and tear drops run down from both eyes",
+      "tags": [
+        "cry",
+        "crying",
+        "tears",
+        "sad",
+        "upset",
+        "emoji"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "face-angry",
+      "title": "Angry",
+      "states": [
+        "calm",
+        "angry"
+      ],
+      "motion": "the brows slam down into a V and the mouth tightens into a flat frown",
+      "tags": [
+        "angry",
+        "mad",
+        "annoyed",
+        "rage",
+        "frustrated",
+        "emoji"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "face-surprised",
+      "title": "Surprised",
+      "states": [
+        "idle",
+        "surprised"
+      ],
+      "motion": "the eyes widen into circles, brows lift and the mouth drops into an O",
+      "tags": [
+        "surprised",
+        "wow",
+        "shocked",
+        "amazed",
+        "omg",
+        "emoji"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "face-love",
+      "title": "Love",
+      "states": [
+        "idle",
+        "heart-eyes"
+      ],
+      "motion": "both eyes pop into small hearts and the smile widens",
+      "tags": [
+        "love",
+        "heart eyes",
+        "adore",
+        "crush",
+        "in love",
+        "emoji"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "face-sleepy",
+      "title": "Sleepy",
+      "states": [
+        "awake",
+        "asleep"
+      ],
+      "motion": "the eyes droop shut and a small z floats up from the corner",
+      "tags": [
+        "sleepy",
+        "tired",
+        "asleep",
+        "zzz",
+        "bored",
+        "emoji"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "face-cool",
+      "title": "Cool",
+      "states": [
+        "idle",
+        "sunglasses"
+      ],
+      "motion": "sunglasses slide down from above onto the eyes and the smile smirks",
+      "tags": [
+        "cool",
+        "sunglasses",
+        "chill",
+        "confident",
+        "swag",
+        "emoji"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "face-kiss",
+      "title": "Kiss",
+      "states": [
+        "idle",
+        "kissing"
+      ],
+      "motion": "the mouth puckers and a small heart floats off to the side",
+      "tags": [
+        "kiss",
+        "love",
+        "smooch",
+        "affection",
+        "blow kiss",
+        "emoji"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "face-tongue",
+      "title": "Tongue Out",
+      "states": [
+        "idle",
+        "tongue-out"
+      ],
+      "motion": "the mouth opens and a tongue drops out with one eye winking",
+      "tags": [
+        "tongue",
+        "silly",
+        "playful",
+        "goofy",
+        "cheeky",
+        "emoji"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "face-confused",
+      "title": "Confused",
+      "states": [
+        "idle",
+        "confused"
+      ],
+      "motion": "one brow arches, the mouth turns into a squiggle and a small question mark appears",
+      "tags": [
+        "confused",
+        "puzzled",
+        "unsure",
+        "huh",
+        "question",
+        "emoji"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "face-thinking",
+      "title": "Thinking",
+      "states": [
+        "idle",
+        "thinking"
+      ],
+      "motion": "a hand rises to the chin and one brow lifts as the eyes look up",
+      "tags": [
+        "thinking",
+        "hmm",
+        "pondering",
+        "considering",
+        "idea",
+        "emoji"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "face-worried",
+      "title": "Worried",
+      "states": [
+        "idle",
+        "worried"
+      ],
+      "motion": "the brows tilt up in the middle and the mouth wobbles into a frown",
+      "tags": [
+        "worried",
+        "anxious",
+        "concerned",
+        "nervous",
+        "uneasy",
+        "emoji"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "face-scared",
+      "title": "Scared",
+      "states": [
+        "idle",
+        "scared"
+      ],
+      "motion": "the eyes stretch tall, the mouth opens in a grimace and the face trembles",
+      "tags": [
+        "scared",
+        "fear",
+        "afraid",
+        "horror",
+        "frightened",
+        "emoji"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "face-sick",
+      "title": "Sick",
+      "states": [
+        "well",
+        "sick"
+      ],
+      "motion": "a thermometer slides into the mouth and the eyes droop",
+      "tags": [
+        "sick",
+        "ill",
+        "fever",
+        "unwell",
+        "flu",
+        "emoji"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "face-dizzy",
+      "title": "Dizzy",
+      "states": [
+        "idle",
+        "dizzy"
+      ],
+      "motion": "the eyes spin into spirals and small stars circle the head",
+      "tags": [
+        "dizzy",
+        "spinning",
+        "woozy",
+        "confused",
+        "stunned",
+        "emoji"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "mind-blown",
+      "title": "Mind Blown",
+      "states": [
+        "idle",
+        "blown"
+      ],
+      "motion": "the top of the head pops off in a burst of lines",
+      "tags": [
+        "mind blown",
+        "amazed",
+        "shocked",
+        "wow",
+        "explode",
+        "emoji"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "face-party",
+      "title": "Party Face",
+      "states": [
+        "idle",
+        "celebrating"
+      ],
+      "motion": "a cone hat drops on top and a party horn unrolls from the mouth",
+      "tags": [
+        "party",
+        "celebrate",
+        "birthday",
+        "festive",
+        "fun",
+        "emoji"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "face-angel",
+      "title": "Angel",
+      "states": [
+        "idle",
+        "halo"
+      ],
+      "motion": "a halo ring descends and settles above the head as the smile softens",
+      "tags": [
+        "angel",
+        "halo",
+        "innocent",
+        "good",
+        "blessed",
+        "emoji"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "face-devil",
+      "title": "Devil",
+      "states": [
+        "idle",
+        "horns"
+      ],
+      "motion": "two small horns pop up from the head and the smile turns sly",
+      "tags": [
+        "devil",
+        "mischief",
+        "evil",
+        "naughty",
+        "horns",
+        "emoji"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "face-zip",
+      "title": "Zipped Mouth",
+      "states": [
+        "open",
+        "zipped"
+      ],
+      "motion": "a zipper slides across the mouth line and closes it",
+      "tags": [
+        "zip it",
+        "secret",
+        "quiet",
+        "no comment",
+        "silence",
+        "emoji"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "face-shush",
+      "title": "Shush",
+      "states": [
+        "idle",
+        "shush"
+      ],
+      "motion": "a finger rises in front of the lips as the eyes narrow",
+      "tags": [
+        "shush",
+        "quiet",
+        "hush",
+        "secret",
+        "silence",
+        "emoji"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "face-eye-roll",
+      "title": "Eye Roll",
+      "states": [
+        "idle",
+        "rolled"
+      ],
+      "motion": "both pupils roll up to the top of the eyes and the mouth flattens",
+      "tags": [
+        "eye roll",
+        "annoyed",
+        "whatever",
+        "sarcasm",
+        "bored",
+        "emoji"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "face-smirk",
+      "title": "Smirk",
+      "states": [
+        "neutral",
+        "smirk"
+      ],
+      "motion": "one corner of the mouth pulls up and the eyes half close",
+      "tags": [
+        "smirk",
+        "sly",
+        "smug",
+        "knowing",
+        "flirt",
+        "emoji"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "face-grimace",
+      "title": "Grimace",
+      "states": [
+        "idle",
+        "grimace"
+      ],
+      "motion": "the mouth stretches into a wide toothy rectangle",
+      "tags": [
+        "grimace",
+        "awkward",
+        "yikes",
+        "cringe",
+        "oops",
+        "emoji"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "face-sweat",
+      "title": "Nervous Sweat",
+      "states": [
+        "idle",
+        "sweating"
+      ],
+      "motion": "a sweat drop slides down the temple as the smile turns tight",
+      "tags": [
+        "sweat",
+        "nervous",
+        "phew",
+        "stress",
+        "anxious",
+        "emoji"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "face-blush",
+      "title": "Blush",
+      "states": [
+        "idle",
+        "blushing"
+      ],
+      "motion": "small hatched ovals appear on the cheeks and the eyes close into arcs",
+      "tags": [
+        "blush",
+        "shy",
+        "flattered",
+        "embarrassed",
+        "cute",
+        "emoji"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "face-unamused",
+      "title": "Unamused",
+      "states": [
+        "idle",
+        "unamused"
+      ],
+      "motion": "the eyes flatten to half-lids glancing aside and the mouth sets flat",
+      "tags": [
+        "unamused",
+        "meh",
+        "bored",
+        "unimpressed",
+        "annoyed",
+        "emoji"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "face-drool",
+      "title": "Drool",
+      "states": [
+        "idle",
+        "drooling"
+      ],
+      "motion": "the mouth opens slightly and a drop runs from its corner",
+      "tags": [
+        "drool",
+        "hungry",
+        "yummy",
+        "crave",
+        "want",
+        "emoji"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "face-cold",
+      "title": "Freezing",
+      "states": [
+        "idle",
+        "freezing"
+      ],
+      "motion": "the mouth clenches into a zigzag and small icicles drip from the chin",
+      "tags": [
+        "cold",
+        "freezing",
+        "frozen",
+        "chilly",
+        "winter",
+        "emoji"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "face-hot",
+      "title": "Overheated",
+      "states": [
+        "idle",
+        "overheated"
+      ],
+      "motion": "the tongue hangs out and heat wave lines rise above the head",
+      "tags": [
+        "hot",
+        "overheated",
+        "heat",
+        "sweaty",
+        "summer",
+        "emoji"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "face-masked",
+      "title": "Medical Mask",
+      "states": [
+        "idle",
+        "masked"
+      ],
+      "motion": "a mask band slides up over the lower face with loops behind the ears",
+      "tags": [
+        "mask",
+        "medical mask",
+        "sick",
+        "covid",
+        "protection",
+        "emoji"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "face-star-eyes",
+      "title": "Star Struck",
+      "states": [
+        "idle",
+        "star-eyes"
+      ],
+      "motion": "the eyes spin into stars and the smile widens",
+      "tags": [
+        "star struck",
+        "amazed",
+        "excited",
+        "fan",
+        "wow",
+        "emoji"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "face-money",
+      "title": "Money Face",
+      "states": [
+        "idle",
+        "money-eyes"
+      ],
+      "motion": "the eyes turn into dollar signs and the tongue pops out",
+      "tags": [
+        "money",
+        "rich",
+        "greedy",
+        "dollar",
+        "profit",
+        "emoji"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "face-upside-down",
+      "title": "Upside Down",
+      "states": [
+        "upright",
+        "flipped"
+      ],
+      "motion": "the whole face rotates 180 degrees, smile ending on top",
+      "tags": [
+        "upside down",
+        "silly",
+        "ironic",
+        "sarcasm",
+        "flip",
+        "emoji"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "face-cowboy",
+      "title": "Cowboy",
+      "states": [
+        "idle",
+        "hat-tip"
+      ],
+      "motion": "a wide brimmed hat drops onto the head and tips forward",
+      "tags": [
+        "cowboy",
+        "yeehaw",
+        "western",
+        "hat",
+        "fun",
+        "emoji"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "face-nerd",
+      "title": "Nerd",
+      "states": [
+        "idle",
+        "glasses"
+      ],
+      "motion": "round glasses slide onto the eyes and two buck teeth pop out",
+      "tags": [
+        "nerd",
+        "geek",
+        "smart",
+        "glasses",
+        "study",
+        "emoji"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "face-relieved",
+      "title": "Relieved",
+      "states": [
+        "tense",
+        "relieved"
+      ],
+      "motion": "tight brows relax, eyes close into soft arcs and a breath puff drifts out",
+      "tags": [
+        "relieved",
+        "phew",
+        "calm",
+        "relaxed",
+        "content",
+        "emoji"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "face-pleading",
+      "title": "Pleading",
+      "states": [
+        "idle",
+        "pleading"
+      ],
+      "motion": "the eyes grow large with shiny highlights and the brows lift",
+      "tags": [
+        "pleading",
+        "puppy eyes",
+        "please",
+        "beg",
+        "cute",
+        "emoji"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "face-sigh",
+      "title": "Sigh",
+      "states": [
+        "idle",
+        "sighing"
+      ],
+      "motion": "the cheeks puff and a cloud of breath blows out to the side",
+      "tags": [
+        "sigh",
+        "exhale",
+        "tired",
+        "relief",
+        "frustrated",
+        "emoji"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "face-melt",
+      "title": "Melting Face",
+      "states": [
+        "solid",
+        "melting"
+      ],
+      "motion": "the lower half of the face sags and drips into a puddle line",
+      "tags": [
+        "melting",
+        "embarrassed",
+        "hot",
+        "overwhelmed",
+        "dissolve",
+        "emoji"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "salute",
+      "title": "Salute",
+      "states": [
+        "idle",
+        "saluting"
+      ],
+      "motion": "a hand rises sharply to the brow beside the face",
+      "tags": [
+        "salute",
+        "respect",
+        "yes sir",
+        "acknowledge",
+        "honor",
+        "emoji"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "face-peek",
+      "title": "Peeking",
+      "states": [
+        "hidden",
+        "peeking"
+      ],
+      "motion": "two hands cover the face, then one finger gap opens over an eye",
+      "tags": [
+        "peek",
+        "peeking",
+        "shy",
+        "hide",
+        "spoiler",
+        "emoji"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "facepalm",
+      "title": "Facepalm",
+      "states": [
+        "idle",
+        "facepalm"
+      ],
+      "motion": "a palm swings up and covers the eyes as the head tilts down",
+      "tags": [
+        "facepalm",
+        "ugh",
+        "oops",
+        "embarrassed",
+        "mistake",
+        "emoji"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "shrug",
+      "title": "Shrug",
+      "states": [
+        "idle",
+        "shrugging"
+      ],
+      "motion": "both hands rise palm up at the sides and the shoulders lift",
+      "tags": [
+        "shrug",
+        "dunno",
+        "whatever",
+        "unsure",
+        "idk",
+        "emoji"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "face-nauseous",
+      "title": "Nauseous",
+      "states": [
+        "idle",
+        "nauseous"
+      ],
+      "motion": "the cheeks puff, the mouth wobbles and swirl lines appear beside the head",
+      "tags": [
+        "nauseous",
+        "sick",
+        "gross",
+        "queasy",
+        "disgust",
+        "emoji"
+      ],
+      "tier": "paid"
+    }
+  ]
+}

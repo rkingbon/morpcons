@@ -1,0 +1,787 @@
+{
+  "category": "trips",
+  "icons": [
+    {
+      "name": "luggage",
+      "title": "Luggage",
+      "states": [
+        "idle",
+        "rolling"
+      ],
+      "motion": "the handle extends up and the wheels roll forward",
+      "tags": [
+        "luggage",
+        "suitcase",
+        "travel",
+        "trolley",
+        "bag"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "passport",
+      "title": "Passport",
+      "states": [
+        "closed",
+        "open"
+      ],
+      "motion": "the cover swings open revealing a photo page",
+      "tags": [
+        "passport",
+        "travel",
+        "document",
+        "id",
+        "border"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "boarding-pass",
+      "title": "Boarding Pass",
+      "states": [
+        "pending",
+        "boarding"
+      ],
+      "motion": "the gate field flips and a small plane slides across the pass",
+      "tags": [
+        "boarding",
+        "pass",
+        "flight",
+        "ticket",
+        "gate"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "hotel",
+      "title": "Hotel",
+      "states": [
+        "vacant",
+        "booked"
+      ],
+      "motion": "windows on the building light up and a check pops on the sign",
+      "tags": [
+        "hotel",
+        "stay",
+        "lodging",
+        "booking",
+        "room"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "visa",
+      "title": "Visa",
+      "states": [
+        "pending",
+        "approved"
+      ],
+      "motion": "the document stamp lands and a check draws in the stamp ring",
+      "tags": [
+        "visa",
+        "entry",
+        "permit",
+        "travel",
+        "document",
+        "approval"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "keycard",
+      "title": "Keycard",
+      "states": [
+        "idle",
+        "tapped"
+      ],
+      "motion": "the card taps the reader and the light turns from dot to check",
+      "tags": [
+        "keycard",
+        "room",
+        "key",
+        "hotel",
+        "access"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "lounger",
+      "title": "Lounger",
+      "states": [
+        "upright",
+        "reclined"
+      ],
+      "motion": "the backrest lowers flat on the beach chair",
+      "tags": [
+        "lounger",
+        "sunbed",
+        "deck",
+        "chair",
+        "beach"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "bag-scanner",
+      "title": "Bag Scanner",
+      "states": [
+        "idle",
+        "scanned"
+      ],
+      "motion": "a bag slides through the arch and a scan beam passes over it",
+      "tags": [
+        "security",
+        "scanner",
+        "airport",
+        "bag",
+        "xray",
+        "screening"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "tent",
+      "title": "Tent",
+      "states": [
+        "closed",
+        "open"
+      ],
+      "motion": "the front flap rolls back and ties up",
+      "tags": [
+        "tent",
+        "camping",
+        "camp",
+        "outdoors",
+        "shelter"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "campervan",
+      "title": "Campervan",
+      "states": [
+        "parked",
+        "camping"
+      ],
+      "motion": "the roof pops up and an awning extends from the side",
+      "tags": [
+        "campervan",
+        "rv",
+        "camper",
+        "motorhome",
+        "road",
+        "trip"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "world-tour",
+      "title": "World Tour",
+      "states": [
+        "idle",
+        "flying"
+      ],
+      "motion": "a small plane circles the globe along a dashed orbit",
+      "tags": [
+        "world",
+        "tour",
+        "trip",
+        "travel",
+        "global"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "layover",
+      "title": "Layover",
+      "states": [
+        "idle",
+        "connecting"
+      ],
+      "motion": "two flight arcs meet at a middle dot and a small clock ticks there",
+      "tags": [
+        "layover",
+        "connection",
+        "transfer",
+        "stopover",
+        "flight"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "travel-journal",
+      "title": "Travel Journal",
+      "states": [
+        "closed",
+        "written"
+      ],
+      "motion": "the journal opens, lines write in and a small photo tucks into the page",
+      "tags": [
+        "travel",
+        "journal",
+        "diary",
+        "notes",
+        "memories"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "pool",
+      "title": "Pool",
+      "states": [
+        "calm",
+        "splash"
+      ],
+      "motion": "the waterline ripples and splash drops jump beside the ladder",
+      "tags": [
+        "pool",
+        "swimming",
+        "resort",
+        "water"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "postcard",
+      "title": "Postcard",
+      "states": [
+        "blank",
+        "written"
+      ],
+      "motion": "lines write in on the left and a stamp lands on the corner",
+      "tags": [
+        "postcard",
+        "mail",
+        "greetings",
+        "souvenir"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "itinerary",
+      "title": "Itinerary",
+      "states": [
+        "empty",
+        "planned"
+      ],
+      "motion": "timeline dots and rows draw down the list one after another",
+      "tags": [
+        "itinerary",
+        "plan",
+        "schedule",
+        "trip",
+        "agenda"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "luggage-tag",
+      "title": "Luggage Tag",
+      "states": [
+        "blank",
+        "tagged"
+      ],
+      "motion": "the string loops through the hole and text lines appear",
+      "tags": [
+        "luggage",
+        "tag",
+        "label",
+        "bag",
+        "name"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "baggage-claim",
+      "title": "Baggage Claim",
+      "states": [
+        "waiting",
+        "arrived"
+      ],
+      "motion": "a bag slides along the conveyor line and stops",
+      "tags": [
+        "baggage",
+        "claim",
+        "carousel",
+        "arrival",
+        "bags"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "departure-board",
+      "title": "Departure Board",
+      "states": [
+        "on-time",
+        "delayed"
+      ],
+      "motion": "flap rows flip and one row turns to a warning",
+      "tags": [
+        "departures",
+        "board",
+        "flights",
+        "schedule",
+        "delay"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "seat-recline",
+      "title": "Seat Recline",
+      "states": [
+        "upright",
+        "reclined"
+      ],
+      "motion": "the airplane seat back tilts back on its pivot",
+      "tags": [
+        "seat",
+        "recline",
+        "airplane",
+        "cabin",
+        "comfort"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "seat-map",
+      "title": "Seat Map",
+      "states": [
+        "empty",
+        "selected"
+      ],
+      "motion": "one seat in the small grid fills with a check",
+      "tags": [
+        "seat",
+        "map",
+        "select",
+        "booking",
+        "cabin"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "snorkel",
+      "title": "Snorkel",
+      "states": [
+        "idle",
+        "submerged"
+      ],
+      "motion": "the mask dips below the wave line and bubbles rise from the tube",
+      "tags": [
+        "snorkel",
+        "diving",
+        "mask",
+        "underwater",
+        "sea"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "surfboard",
+      "title": "Surfboard",
+      "states": [
+        "idle",
+        "riding"
+      ],
+      "motion": "a wave curls up under the board and it tilts",
+      "tags": [
+        "surf",
+        "surfboard",
+        "wave",
+        "beach"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "sandcastle",
+      "title": "Sandcastle",
+      "states": [
+        "building",
+        "built"
+      ],
+      "motion": "towers rise from the sand mound and a flag pops up",
+      "tags": [
+        "sandcastle",
+        "beach",
+        "kids",
+        "sand"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "carry-on",
+      "title": "Carry On",
+      "states": [
+        "fits",
+        "too-big"
+      ],
+      "motion": "the bag grows past the sizer frame and the frame edge flashes",
+      "tags": [
+        "carry",
+        "on",
+        "cabin",
+        "bag",
+        "size",
+        "luggage"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "lifeguard-tower",
+      "title": "Lifeguard Tower",
+      "states": [
+        "idle",
+        "alert"
+      ],
+      "motion": "the flag on the stilted hut raises and waves",
+      "tags": [
+        "lifeguard",
+        "tower",
+        "beach",
+        "safety",
+        "swim"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "jet-lag",
+      "title": "Jet Lag",
+      "states": [
+        "rested",
+        "jet-lagged"
+      ],
+      "motion": "the sun and moon swap places over the clock and the hands spin",
+      "tags": [
+        "jet",
+        "lag",
+        "time",
+        "zone",
+        "travel",
+        "sleep"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "ferris-wheel",
+      "title": "Ferris Wheel",
+      "states": [
+        "idle",
+        "turning"
+      ],
+      "motion": "the wheel rotates while gondolas stay level",
+      "tags": [
+        "ferris",
+        "wheel",
+        "fair",
+        "amusement",
+        "ride"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "roller-coaster",
+      "title": "Roller Coaster",
+      "states": [
+        "idle",
+        "riding"
+      ],
+      "motion": "a car crests the hill and dives along the track",
+      "tags": [
+        "roller",
+        "coaster",
+        "theme",
+        "park",
+        "ride",
+        "thrill"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "carousel",
+      "title": "Carousel",
+      "states": [
+        "idle",
+        "spinning"
+      ],
+      "motion": "horses bob up and down as the canopy turns",
+      "tags": [
+        "carousel",
+        "merry-go-round",
+        "fair",
+        "ride"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "tour-guide",
+      "title": "Tour Guide",
+      "states": [
+        "idle",
+        "leading"
+      ],
+      "motion": "the flag on a pole waves and follower dots step behind",
+      "tags": [
+        "tour",
+        "guide",
+        "group",
+        "excursion",
+        "flag"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "luggage-scale",
+      "title": "Luggage Scale",
+      "states": [
+        "ok",
+        "overweight"
+      ],
+      "motion": "the needle swings to the red and the bag sags on the hook",
+      "tags": [
+        "luggage",
+        "scale",
+        "weight",
+        "overweight",
+        "bag"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "door-hanger",
+      "title": "Door Hanger",
+      "states": [
+        "clean-room",
+        "do-not-disturb"
+      ],
+      "motion": "the hanger flips over on the handle showing a moon",
+      "tags": [
+        "door",
+        "hanger",
+        "privacy",
+        "hotel",
+        "housekeeping"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "fireworks",
+      "title": "Fireworks",
+      "states": [
+        "idle",
+        "bursting"
+      ],
+      "motion": "a trail shoots up and bursts into rays",
+      "tags": [
+        "fireworks",
+        "celebration",
+        "festival",
+        "new",
+        "year"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "neck-pillow",
+      "title": "Neck Pillow",
+      "states": [
+        "flat",
+        "inflated"
+      ],
+      "motion": "the U pillow puffs up in rounded segments",
+      "tags": [
+        "neck",
+        "pillow",
+        "travel",
+        "comfort",
+        "flight"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "luggage-cart",
+      "title": "Luggage Cart",
+      "states": [
+        "empty",
+        "loaded"
+      ],
+      "motion": "bags stack onto the trolley and it rolls slightly",
+      "tags": [
+        "luggage",
+        "cart",
+        "trolley",
+        "airport",
+        "bags"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "viewpoint",
+      "title": "Viewpoint",
+      "states": [
+        "idle",
+        "scenic"
+      ],
+      "motion": "corner brackets close around a mountain view",
+      "tags": [
+        "viewpoint",
+        "scenic",
+        "lookout",
+        "vista",
+        "photo"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "lifebuoy",
+      "title": "Lifebuoy",
+      "states": [
+        "idle",
+        "thrown"
+      ],
+      "motion": "the ring spins out on its rope and settles on a wave",
+      "tags": [
+        "lifebuoy",
+        "life",
+        "ring",
+        "rescue",
+        "safety"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "kayak",
+      "title": "Kayak",
+      "states": [
+        "idle",
+        "paddling"
+      ],
+      "motion": "the paddle dips left then right as ripples trail",
+      "tags": [
+        "kayak",
+        "canoe",
+        "paddle",
+        "river"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "water-slide",
+      "title": "Water Slide",
+      "states": [
+        "idle",
+        "sliding"
+      ],
+      "motion": "a drop rides down the curving slide into a splash",
+      "tags": [
+        "water",
+        "slide",
+        "park",
+        "fun",
+        "summer"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "beach-ball",
+      "title": "Beach Ball",
+      "states": [
+        "still",
+        "bouncing"
+      ],
+      "motion": "the striped ball bounces and spins with a shadow under it",
+      "tags": [
+        "beach",
+        "ball",
+        "summer",
+        "play",
+        "pool"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "bumper-car",
+      "title": "Bumper Car",
+      "states": [
+        "idle",
+        "bump"
+      ],
+      "motion": "the car bounces back from a wall with impact lines and the pole sparks",
+      "tags": [
+        "bumper",
+        "car",
+        "fair",
+        "amusement",
+        "ride",
+        "dodgem"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "wristband",
+      "title": "Wristband",
+      "states": [
+        "idle",
+        "tapped"
+      ],
+      "motion": "the band taps a reader and a check light pops",
+      "tags": [
+        "wristband",
+        "festival",
+        "resort",
+        "access",
+        "pass"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "zipline",
+      "title": "Zipline",
+      "states": [
+        "idle",
+        "zipping"
+      ],
+      "motion": "the rider pulley slides down the sloped cable",
+      "tags": [
+        "zipline",
+        "adventure",
+        "ride",
+        "cable"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "cooler",
+      "title": "Cooler",
+      "states": [
+        "closed",
+        "open"
+      ],
+      "motion": "the lid lifts and chill lines rise out",
+      "tags": [
+        "cooler",
+        "ice",
+        "box",
+        "drinks",
+        "chest"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "snow-globe",
+      "title": "Snow Globe",
+      "states": [
+        "still",
+        "shaken"
+      ],
+      "motion": "the globe tilts and flakes swirl inside before settling",
+      "tags": [
+        "snow",
+        "globe",
+        "souvenir",
+        "gift",
+        "winter"
+      ],
+      "tier": "paid"
+    }
+  ]
+}

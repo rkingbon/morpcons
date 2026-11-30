@@ -5,7 +5,7 @@ import { line, poly } from '../shapes.js';
 export default registerMorpCon(defineMorpCon({
   name: 'trash',
   title: 'Delete',
-  category: 'actions',
+  category: 'documents',
   tier: 'paid',
   tags: ['trash', 'delete', 'remove', 'bin', 'deleted', 'discard'],
   states: ['idle', 'deleted'],

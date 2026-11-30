@@ -9,7 +9,7 @@ const B = [6.5, 17.5];
 export default registerMorpCon(defineMorpCon({
   name: 'expand',
   title: 'Expand / Collapse',
-  category: 'navigation',
+  category: 'layout',
   tier: 'free',
   tags: ['expand', 'collapse', 'maximize', 'minimize', 'resize', 'enlarge', 'shrink', 'arrows'],
   states: ['collapsed', 'expanded'],

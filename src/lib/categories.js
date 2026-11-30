@@ -1,0 +1,55 @@
+/**
+ * The MorpCons icon taxonomy: 45 categories for the main icon set.
+ * `covers` describes what belongs in each one (used by the icon plan and its agents).
+ * The Unique pack keeps its own 8 story categories (see pages/library/unique.astro).
+ */
+export const categories = [
+  { id: 'inclusive', label: 'Inclusive design', covers: 'accessibility aids: captions, contrast, text size, screen readers, sign language, wheelchair, hearing, braille' },
+  { id: 'identity', label: 'Identity & login', covers: 'accounts and sign-in: login, logout, passkeys, 2FA codes, face/fingerprint unlock, verified badges, profiles' },
+  { id: 'ai', label: 'AI & automation', covers: 'AI assistants and automation: chat, generate, sparkles, summarize, agents, prompts, workflows, bots' },
+  { id: 'creatures', label: 'Creatures', covers: 'animals, birds, fish, insects, pets, paw prints' },
+  { id: 'pointers', label: 'Pointers & flow', covers: 'arrows, chevrons, refresh/sync cycles, undo/redo curves, swap, merge, split, upload/download arrows' },
+  { id: 'architecture', label: 'Architecture', covers: 'buildings and structures: houses, offices, factories, banks, schools, churches, bridges, towers' },
+  { id: 'data-visuals', label: 'Data visuals', covers: 'charts and graphs: bar, line, pie, area, scatter, gauges, trends, KPIs, tables of data' },
+  { id: 'messaging', label: 'Messaging & calls', covers: 'chat bubbles, comments, phone and video calls, announcements, screen sharing, read receipts' },
+  { id: 'networks', label: 'Networks & signal', covers: 'connectivity: wifi, bluetooth, cellular, cloud sync, servers, ethernet, NFC, RSS, casting, links between devices' },
+  { id: 'cursors', label: 'Selection & cursors', covers: 'mouse pointers, text cursors, hand/grab, drag, click, lasso, marquee selection, crosshair' },
+  { id: 'creative', label: 'Creative tools', covers: 'design and drawing: brush, pen, crop, layers, eyedropper, eraser, shapes tools, color palette, vector nodes' },
+  { id: 'developer', label: 'Developer', covers: 'coding: code brackets, terminal, git branches, bugs, APIs, databases, deploy, containers, CI' },
+  { id: 'hardware', label: 'Hardware', covers: 'devices: laptop, phone, tablet, monitor, keyboard, mouse, printer, battery, power, cpu, storage, watch' },
+  { id: 'learning', label: 'Learning', covers: 'education: books, graduation, school, notebook, quiz, certificate, backpack, lessons, library' },
+  { id: 'faces', label: 'Faces & feelings', covers: 'emoji-style faces and emotions: smile, laugh, wink, sad, angry, surprised, love, sleepy' },
+  { id: 'documents', label: 'Documents', covers: 'files and folders: file types, save, archive, clipboard, notes, attachments, trash, bookmarks' },
+  { id: 'money', label: 'Money & payments', covers: 'finance: coins, cash, cards, wallets, banks, receipts, invoices, currency, savings, transfers' },
+  { id: 'food', label: 'Food & drink', covers: 'food, drinks, cooking, cutlery, restaurants, fruit, coffee, groceries' },
+  { id: 'games', label: 'Play & games', covers: 'gaming: controllers, dice, cards, chess, trophies, achievements, levels, joysticks, puzzles' },
+  { id: 'household', label: 'Household', covers: 'home life: rooms, furniture, appliances, lights, doors, keys, plants indoors, cleaning, laundry' },
+  { id: 'layout', label: 'Interface layout', covers: 'UI structure: menus, panels, sidebars, columns, grids, tabs, toggles, checkboxes, sliders, filters, search, zoom' },
+  { id: 'type', label: 'Type & numerals', covers: 'letters, digits, numbered/lettered badges, monograms, alphabets, number signs' },
+  { id: 'shipping', label: 'Shipping & delivery', covers: 'logistics: packages, trucks, warehouses, pallets, tracking, containers, forklifts, delivery' },
+  { id: 'inbox', label: 'Inbox & email', covers: 'mail: envelopes, inbox, outbox, reply, forward, drafts, spam, attachments in mail, newsletters' },
+  { id: 'math', label: 'Math & symbols', covers: 'mathematics: plus, minus, divide, equals, percent, sigma, pi, infinity, functions, calculator' },
+  { id: 'health', label: 'Health & care', covers: 'medical: heart rate, pills, syringe, stethoscope, hospital, first aid, DNA, thermometer, care' },
+  { id: 'audio-video', label: 'Audio & video', covers: 'media playback: play, pause, record, volume, music, mic, playlists, equalizer, captions on video, streaming' },
+  { id: 'outdoors', label: 'Outdoors & plants', covers: 'nature: trees, flowers, mountains, rivers, camping, leaves, sprouts, landscapes' },
+  { id: 'maps', label: 'Maps & location', covers: 'navigation and places: pins, maps, compass, routes, globe, directions, landmarks, GPS' },
+  { id: 'alerts', label: 'Alerts & status', covers: 'notifications and status: bells, badges, warnings, info, help, progress, loading, success, errors, live' },
+  { id: 'people', label: 'Users & teams', covers: 'people: users, groups, add/remove user, roles, contacts, presence, hand raise, org charts' },
+  { id: 'camera', label: 'Camera & photo', covers: 'photography: cameras, shutter, lens, flash, images, galleries, focus, aperture, film rolls' },
+  { id: 'lab', label: 'Lab & research', covers: 'science: flasks, atoms, microscopes, telescopes, magnets, test tubes, orbits, experiments' },
+  { id: 'privacy', label: 'Privacy & protection', covers: 'security: locks, shields, keys, eye/hide, firewall, permissions, encryption, alarms, safes' },
+  { id: 'geometry', label: 'Geometry', covers: 'shapes: circle, square, triangle, polygon, star shape, cube, sphere, spiral, hexagon' },
+  { id: 'retail', label: 'Retail & cart', covers: 'shopping: carts, bags, stores, tags, barcodes, gift, discounts, checkout, wishlist' },
+  { id: 'community', label: 'Community & reactions', covers: 'social: likes, stars, shares, reposts, votes, followers, ratings, reactions, badges' },
+  { id: 'fitness', label: 'Fitness & sport', covers: 'sports and exercise: balls, dumbbells, running, bikes, swimming, medals, stopwatch, yoga' },
+  { id: 'ecology', label: 'Energy & ecology', covers: 'sustainability: recycling, solar, wind power, batteries, leaves, water saving, carbon, EV charging, bolts' },
+  { id: 'text', label: 'Text editing', covers: 'text formatting: bold, italic, underline, alignment, lists, indent, headings, links, copy, quotes, spellcheck' },
+  { id: 'time', label: 'Dates & time', covers: 'clocks, calendars, alarms, timers, hourglass, stopwatch, schedule, history' },
+  { id: 'workshop', label: 'Workshop & utilities', covers: 'tools: wrench, hammer, screwdriver, settings cog, sliders, ruler, toolbox, flashlight, magnet' },
+  { id: 'vehicles', label: 'Vehicles', covers: 'transportation: cars, buses, trains, bikes, scooters, planes, boats, rockets, parking, fuel' },
+  { id: 'trips', label: 'Trips & leisure', covers: 'travel: luggage, tickets, passports, hotels, beaches, tents, tours, cameras on trips, landmarks visits' },
+  { id: 'sky', label: 'Sky & climate', covers: 'weather: sun, moon, clouds, rain, snow, wind, storms, temperature, umbrella, sunrise' },
+];
+
+export const categoryLabels = Object.fromEntries(categories.map((c) => [c.id, c.label]));
+export const categoryIds = categories.map((c) => c.id);

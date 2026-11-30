@@ -5,7 +5,7 @@ import { poly, rect } from '../shapes.js';
 export default registerMorpCon(defineMorpCon({
   name: 'copy',
   title: 'Copy',
-  category: 'actions',
+  category: 'text',
   tier: 'free',
   tags: ['copy', 'clipboard', 'duplicate', 'copied', 'done', 'check'],
   states: ['idle', 'done'],

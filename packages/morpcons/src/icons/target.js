@@ -22,7 +22,7 @@ const ticks = {
 export default registerMorpCon(defineMorpCon({
   name: 'target',
   title: 'Target',
-  category: 'theme',
+  category: 'geometry',
   tier: 'paid',
   tags: ['target', 'focus', 'crosshair', 'aim', 'lock on', 'goal', 'locked', 'scope'],
   states: ['idle', 'locked'],

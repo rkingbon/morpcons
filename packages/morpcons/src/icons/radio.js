@@ -5,7 +5,7 @@ import { circle } from '../shapes.js';
 export default registerMorpCon(defineMorpCon({
   name: 'radio',
   title: 'Radio',
-  category: 'actions',
+  category: 'layout',
   tier: 'free',
   tags: ['radio', 'option', 'select', 'choice', 'on', 'off', 'selected', 'form'],
   states: ['off', 'on'],

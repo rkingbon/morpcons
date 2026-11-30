@@ -11,7 +11,7 @@ const dashes = {};
 export default registerMorpCon(defineMorpCon({
   name: 'flip',
   title: 'Flip',
-  category: 'editor',
+  category: 'creative',
   tier: 'paid',
   tags: ['flip', 'mirror', 'reflect', 'flip horizontal', 'symmetry', 'transform', 'image', 'flipped'],
   states: ['normal', 'flipped'],

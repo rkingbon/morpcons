@@ -5,7 +5,7 @@ import { polygon } from '../shapes.js';
 export default registerMorpCon(defineMorpCon({
   name: 'filter',
   title: 'Filter',
-  category: 'navigation',
+  category: 'layout',
   tier: 'free',
   tags: ['filter', 'funnel', 'refine', 'narrow', 'search', 'active', 'facets'],
   states: ['idle', 'active'],

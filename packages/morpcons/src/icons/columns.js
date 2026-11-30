@@ -7,7 +7,7 @@ const div = (x) => line(x, 3, x, 21);
 export default registerMorpCon(defineMorpCon({
   name: 'columns',
   title: 'Columns',
-  category: 'navigation',
+  category: 'layout',
   tier: 'paid',
   tags: ['columns', 'layout', 'grid', 'split', 'panes', 'one column', 'two columns', 'three columns'],
   states: ['one', 'two', 'three'],

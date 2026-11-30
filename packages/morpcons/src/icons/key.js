@@ -7,7 +7,7 @@ const turned = { rotate: 90 };
 export default registerMorpCon(defineMorpCon({
   name: 'key',
   title: 'Key',
-  category: 'security',
+  category: 'privacy',
   tier: 'paid',
   tags: ['key', 'access', 'password', 'unlock', 'credentials', 'auth', 'turn', 'login'],
   states: ['idle', 'turned'],

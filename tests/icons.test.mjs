@@ -3,6 +3,7 @@ import assert from 'node:assert/strict';
 import { icons } from '../packages/morpcons/src/icons/index.js';
 import { createMorpCon, defineMorpCon, getMorpCon, listMorpCons, toSVG } from '../packages/morpcons/src/core.js';
 import { line } from '../packages/morpcons/src/shapes.js';
+import { categoryIds } from '../src/lib/categories.js';
 
 /* ---------- minimal DOM with a controllable clock ---------- */
 class Node {
@@ -74,7 +75,7 @@ test('every icon has complete metadata', () => {
     assert.match(i.name, /^[a-z0-9]+(-[a-z0-9]+)*$/, `${i.name}: kebab-case name`);
     assert.ok(i.title && i.title !== i.name, `${i.name}: human title`);
     assert.ok(['free', 'paid'].includes(i.tier), `${i.name}: tier`);
-    assert.ok(i.category && i.category !== 'general', `${i.name}: category`);
+    assert.ok(categoryIds.includes(i.category), `${i.name}: category "${i.category}" is in src/lib/categories.js`);
     assert.ok(i.tags.length >= 3, `${i.name}: at least 3 tags`);
   }
 });

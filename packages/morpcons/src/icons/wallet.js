@@ -20,7 +20,7 @@ const out = card(0);
 export default registerMorpCon(defineMorpCon({
   name: 'wallet',
   title: 'Wallet',
-  category: 'commerce',
+  category: 'money',
   tier: 'paid',
   tags: ['wallet', 'payment', 'money', 'balance', 'card', 'pay', 'open', 'funds'],
   states: ['closed', 'open'],

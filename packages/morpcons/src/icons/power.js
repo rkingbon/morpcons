@@ -7,7 +7,7 @@ const slash = line(3.5, 3.5, 20.5, 20.5);
 export default registerMorpCon(defineMorpCon({
   name: 'power',
   title: 'Power',
-  category: 'actions',
+  category: 'hardware',
   tier: 'paid',
   tags: ['power', 'on', 'off', 'shutdown', 'turn off', 'switch', 'standby', 'disable'],
   states: ['on', 'off'],

@@ -24,7 +24,7 @@ const diag = curve([L(0), L(1 / 9), L(2 / 9), L(1 / 3), L(4 / 9), L(5 / 9), L(2 
 export default registerMorpCon(defineMorpCon({
   name: 'help',
   title: 'Help',
-  category: 'status',
+  category: 'alerts',
   tier: 'paid',
   tags: ['help', 'question', 'faq', 'support', 'unknown', 'close', 'dismiss', 'hint'],
   states: ['question', 'close'],

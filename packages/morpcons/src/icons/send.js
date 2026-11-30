@@ -5,7 +5,7 @@ import { line, poly, polygon } from '../shapes.js';
 export default registerMorpCon(defineMorpCon({
   name: 'send',
   title: 'Send',
-  category: 'actions',
+  category: 'messaging',
   tier: 'paid',
   tags: ['send', 'sent', 'paper plane', 'message', 'submit', 'email'],
   states: ['idle', 'sent'],

@@ -7,7 +7,7 @@ const C = [12, 13.5];
 export default registerMorpCon(defineMorpCon({
   name: 'speed',
   title: 'Speed',
-  category: 'media',
+  category: 'audio-video',
   tier: 'paid',
   tags: ['speed', 'playback rate', 'gauge', 'speedometer', 'slow', 'normal', 'fast', 'tempo'],
   states: ['slow', 'normal', 'fast'],

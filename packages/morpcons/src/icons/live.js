@@ -7,7 +7,7 @@ const w = (t, phase) => 0.5 - 0.5 * Math.cos((t / 1200 - phase) * Math.PI * 2);
 export default registerMorpCon(defineMorpCon({
   name: 'live',
   title: 'Live',
-  category: 'status',
+  category: 'alerts',
   tier: 'paid',
   tags: ['live', 'broadcast', 'streaming', 'on air', 'radio', 'signal', 'podcast', 'idle'],
   states: ['idle', 'live'],

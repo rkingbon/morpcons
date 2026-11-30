@@ -33,7 +33,7 @@ for (const a of states) {
 export default registerMorpCon(defineMorpCon({
   name: 'signal',
   title: 'Signal',
-  category: 'devices',
+  category: 'networks',
   tier: 'paid',
   tags: ['signal', 'cellular', 'bars', 'reception', 'strength', 'network', 'mobile', 'coverage'],
   states,

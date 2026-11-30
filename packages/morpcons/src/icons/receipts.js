@@ -17,7 +17,7 @@ const both = (s) => `${one[s]} ${two[s]}`;
 export default registerMorpCon(defineMorpCon({
   name: 'receipts',
   title: 'Read Receipts',
-  category: 'communication',
+  category: 'messaging',
   tier: 'paid',
   tags: ['receipts', 'read', 'delivered', 'sent', 'seen', 'double check', 'message status', 'chat'],
   states: ['sent', 'delivered', 'read'],

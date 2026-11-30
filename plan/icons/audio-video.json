@@ -1,0 +1,748 @@
+{
+  "category": "audio-video",
+  "icons": [
+    {
+      "name": "track-next",
+      "title": "Next Track",
+      "states": [
+        "idle",
+        "skipped"
+      ],
+      "motion": "the triangle jumps forward through the bar",
+      "tags": [
+        "next",
+        "skip",
+        "forward",
+        "track"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "track-prev",
+      "title": "Previous Track",
+      "states": [
+        "idle",
+        "skipped"
+      ],
+      "motion": "the triangle jumps back through the bar",
+      "tags": [
+        "previous",
+        "back",
+        "track",
+        "skip"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "fast-forward",
+      "title": "Fast Forward",
+      "states": [
+        "idle",
+        "seeking"
+      ],
+      "motion": "the double triangles slide right in a loop",
+      "tags": [
+        "fast",
+        "forward",
+        "seek",
+        "speed"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "rewind",
+      "title": "Rewind",
+      "states": [
+        "idle",
+        "seeking"
+      ],
+      "motion": "the double triangles slide left in a loop",
+      "tags": [
+        "rewind",
+        "seek",
+        "back",
+        "reverse"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "tuner",
+      "title": "Tuner",
+      "states": [
+        "off",
+        "tuned"
+      ],
+      "motion": "the dial needle slides and the antenna extends",
+      "tags": [
+        "radio",
+        "tuner",
+        "fm",
+        "station"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "podcast",
+      "title": "Podcast",
+      "states": [
+        "paused",
+        "streaming"
+      ],
+      "motion": "arcs pulse out around the mic head",
+      "tags": [
+        "podcast",
+        "show",
+        "episode",
+        "audio"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "turntable",
+      "title": "Turntable",
+      "states": [
+        "stopped",
+        "spinning"
+      ],
+      "motion": "the tonearm lowers onto the record and it spins",
+      "tags": [
+        "turntable",
+        "vinyl",
+        "record",
+        "player"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "cassette",
+      "title": "Cassette",
+      "states": [
+        "stopped",
+        "playing"
+      ],
+      "motion": "both reels turn and the tape runs",
+      "tags": [
+        "cassette",
+        "tape",
+        "mixtape",
+        "retro"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "boombox",
+      "title": "Boombox",
+      "states": [
+        "off",
+        "on"
+      ],
+      "motion": "the speaker cones pulse with sound arcs",
+      "tags": [
+        "boombox",
+        "stereo",
+        "radio",
+        "music"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "audio-track",
+      "title": "Audio Track",
+      "states": [
+        "one",
+        "two"
+      ],
+      "motion": "the speech bubble number switches to two",
+      "tags": [
+        "audio",
+        "track",
+        "language",
+        "dub"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "tv",
+      "title": "TV",
+      "states": [
+        "off",
+        "on"
+      ],
+      "motion": "the screen lights and the antennas wiggle",
+      "tags": [
+        "tv",
+        "television",
+        "watch",
+        "screen"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "remote",
+      "title": "Remote",
+      "states": [
+        "idle",
+        "pressed"
+      ],
+      "motion": "a button presses and IR arcs fly out",
+      "tags": [
+        "remote",
+        "control",
+        "tv",
+        "clicker"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "projector",
+      "title": "Projector",
+      "states": [
+        "off",
+        "on"
+      ],
+      "motion": "a beam cone spreads out from the lens",
+      "tags": [
+        "projector",
+        "cinema",
+        "presentation",
+        "beam"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "clapperboard",
+      "title": "Clapperboard",
+      "states": [
+        "open",
+        "clap"
+      ],
+      "motion": "the striped clapper snaps shut",
+      "tags": [
+        "clapperboard",
+        "film",
+        "action",
+        "take"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "on-air",
+      "title": "On Air",
+      "states": [
+        "off",
+        "on"
+      ],
+      "motion": "the sign lights and glow lines pulse",
+      "tags": [
+        "on",
+        "air",
+        "live",
+        "broadcast",
+        "studio"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "metronome",
+      "title": "Metronome",
+      "states": [
+        "idle",
+        "ticking"
+      ],
+      "motion": "the arm swings side to side",
+      "tags": [
+        "metronome",
+        "tempo",
+        "beat",
+        "bpm"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "guitar",
+      "title": "Guitar",
+      "states": [
+        "idle",
+        "strumming"
+      ],
+      "motion": "the strings vibrate with wavy lines",
+      "tags": [
+        "guitar",
+        "music",
+        "instrument",
+        "strum"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "piano",
+      "title": "Piano",
+      "states": [
+        "idle",
+        "playing"
+      ],
+      "motion": "keys press down in sequence",
+      "tags": [
+        "piano",
+        "keys",
+        "keyboard",
+        "music"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "drum",
+      "title": "Drum",
+      "states": [
+        "idle",
+        "hit"
+      ],
+      "motion": "the sticks strike and vibration arcs pop",
+      "tags": [
+        "drum",
+        "beat",
+        "percussion",
+        "rhythm"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "trumpet",
+      "title": "Trumpet",
+      "states": [
+        "idle",
+        "playing"
+      ],
+      "motion": "notes puff out of the bell",
+      "tags": [
+        "trumpet",
+        "brass",
+        "horn",
+        "jazz"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "tuning-fork",
+      "title": "Tuning Fork",
+      "states": [
+        "idle",
+        "ringing"
+      ],
+      "motion": "the prongs vibrate with arcs",
+      "tags": [
+        "tuning",
+        "fork",
+        "pitch",
+        "tune"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "knob",
+      "title": "Knob",
+      "states": [
+        "low",
+        "high"
+      ],
+      "motion": "the dial rotates and the arc fills",
+      "tags": [
+        "knob",
+        "dial",
+        "gain",
+        "level"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "surround",
+      "title": "Surround",
+      "states": [
+        "stereo",
+        "surround"
+      ],
+      "motion": "sound arcs spread around both sides",
+      "tags": [
+        "surround",
+        "sound",
+        "spatial",
+        "audio"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "noise-cancel",
+      "title": "Noise Cancelling",
+      "states": [
+        "off",
+        "on"
+      ],
+      "motion": "incoming waves flatten into a straight line",
+      "tags": [
+        "noise",
+        "cancelling",
+        "anc",
+        "quiet"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "resolution",
+      "title": "Resolution",
+      "states": [
+        "sd",
+        "hd",
+        "4k"
+      ],
+      "motion": "the label grows and the frame sharpens",
+      "tags": [
+        "resolution",
+        "quality",
+        "hd",
+        "4k"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "cinema-mode",
+      "title": "Cinema Mode",
+      "states": [
+        "off",
+        "on"
+      ],
+      "motion": "the frame widens and black bars appear",
+      "tags": [
+        "cinema",
+        "mode",
+        "theater",
+        "wide"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "sleep-timer",
+      "title": "Sleep Timer",
+      "states": [
+        "off",
+        "on"
+      ],
+      "motion": "a moon appears with a countdown ring",
+      "tags": [
+        "sleep",
+        "timer",
+        "bedtime",
+        "stop"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "lyrics",
+      "title": "Lyrics",
+      "states": [
+        "hidden",
+        "shown"
+      ],
+      "motion": "quote lines scroll up",
+      "tags": [
+        "lyrics",
+        "words",
+        "song",
+        "text"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "karaoke",
+      "title": "Karaoke",
+      "states": [
+        "idle",
+        "singing"
+      ],
+      "motion": "the mic tilts and stars pop",
+      "tags": [
+        "karaoke",
+        "sing",
+        "mic",
+        "party"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "audiobook",
+      "title": "Audiobook",
+      "states": [
+        "closed",
+        "playing"
+      ],
+      "motion": "the book opens and a play wave plays",
+      "tags": [
+        "audiobook",
+        "listen",
+        "book",
+        "story"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "trim",
+      "title": "Trim",
+      "states": [
+        "full",
+        "trimmed"
+      ],
+      "motion": "the handles slide inward on the clip",
+      "tags": [
+        "trim",
+        "cut",
+        "clip",
+        "edit"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "split-clip",
+      "title": "Split Clip",
+      "states": [
+        "whole",
+        "split"
+      ],
+      "motion": "a razor line splits the clip in two",
+      "tags": [
+        "split",
+        "clip",
+        "cut",
+        "razor",
+        "edit"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "keyframe",
+      "title": "Keyframe",
+      "states": [
+        "idle",
+        "set"
+      ],
+      "motion": "the diamond fills on the timeline",
+      "tags": [
+        "keyframe",
+        "animation",
+        "timeline",
+        "motion"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "chapters",
+      "title": "Chapters",
+      "states": [
+        "collapsed",
+        "expanded"
+      ],
+      "motion": "the timeline splits into segments",
+      "tags": [
+        "chapters",
+        "sections",
+        "segments",
+        "video"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "watch-later",
+      "title": "Watch Later",
+      "states": [
+        "idle",
+        "added"
+      ],
+      "motion": "a clock pops onto the video card",
+      "tags": [
+        "watch",
+        "later",
+        "save",
+        "queue"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "screen-record",
+      "title": "Screen Record",
+      "states": [
+        "idle",
+        "recording"
+      ],
+      "motion": "a red dot pulses inside the screen frame",
+      "tags": [
+        "screen",
+        "record",
+        "capture",
+        "recording"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "song-id",
+      "title": "Song ID",
+      "states": [
+        "idle",
+        "listening",
+        "found"
+      ],
+      "motion": "pulse rings grow around the note, then it turns to a check",
+      "tags": [
+        "song",
+        "id",
+        "identify",
+        "recognize",
+        "music"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "crossfade",
+      "title": "Crossfade",
+      "states": [
+        "off",
+        "on"
+      ],
+      "motion": "two waves slide over each other",
+      "tags": [
+        "crossfade",
+        "blend",
+        "transition",
+        "mix"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "gif-play",
+      "title": "GIF Play",
+      "states": [
+        "static",
+        "animated"
+      ],
+      "motion": "the frames cycle and the label pulses",
+      "tags": [
+        "gif",
+        "animated",
+        "loop",
+        "meme"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "multiroom",
+      "title": "Multi-Room Audio",
+      "states": [
+        "one",
+        "all"
+      ],
+      "motion": "speakers link with lines into a group",
+      "tags": [
+        "multiroom",
+        "speakers",
+        "group",
+        "home"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "stereo-balance",
+      "title": "Stereo Balance",
+      "states": [
+        "left",
+        "center",
+        "right"
+      ],
+      "motion": "the dot slides along the bar between L and R",
+      "tags": [
+        "balance",
+        "stereo",
+        "pan",
+        "left",
+        "right"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "eject",
+      "title": "Eject",
+      "states": [
+        "idle",
+        "ejected"
+      ],
+      "motion": "the triangle lifts above the bar",
+      "tags": [
+        "eject",
+        "disc",
+        "remove",
+        "media"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "transcript",
+      "title": "Transcript",
+      "states": [
+        "hidden",
+        "shown"
+      ],
+      "motion": "text lines draw in under the speech bubble",
+      "tags": [
+        "transcript",
+        "text",
+        "speech",
+        "captions"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "smart-speaker",
+      "title": "Smart Speaker",
+      "states": [
+        "idle",
+        "listening"
+      ],
+      "motion": "the light ring rotates on top",
+      "tags": [
+        "smart",
+        "speaker",
+        "assistant",
+        "voice"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "violin",
+      "title": "Violin",
+      "states": [
+        "idle",
+        "bowing"
+      ],
+      "motion": "the bow slides across the strings",
+      "tags": [
+        "violin",
+        "strings",
+        "orchestra",
+        "classical"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "jukebox",
+      "title": "Jukebox",
+      "states": [
+        "idle",
+        "playing"
+      ],
+      "motion": "a record lifts and the arch lights cycle",
+      "tags": [
+        "jukebox",
+        "retro",
+        "music",
+        "diner"
+      ],
+      "tier": "paid"
+    }
+  ]
+}

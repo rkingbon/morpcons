@@ -5,7 +5,7 @@ import { line, poly, rect } from '../shapes.js';
 export default registerMorpCon(defineMorpCon({
   name: 'print',
   title: 'Print',
-  category: 'actions',
+  category: 'hardware',
   tier: 'paid',
   tags: ['print', 'printer', 'paper', 'document', 'printing', 'done', 'output'],
   states: ['idle', 'printing', 'done'],

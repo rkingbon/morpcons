@@ -8,7 +8,7 @@ const gone = { rotate: 90, scale: 0.3, opacity: 0 };
 export default registerMorpCon(defineMorpCon({
   name: 'user-add',
   title: 'Add User',
-  category: 'communication',
+  category: 'people',
   tier: 'free',
   tags: ['user', 'add', 'person', 'invite', 'contact', 'friend', 'follow', 'added', 'member'],
   states: ['idle', 'added'],

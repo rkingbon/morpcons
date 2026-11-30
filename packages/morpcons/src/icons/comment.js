@@ -5,7 +5,7 @@ import { line } from '../shapes.js';
 export default registerMorpCon(defineMorpCon({
   name: 'comment',
   title: 'Comment',
-  category: 'communication',
+  category: 'messaging',
   tier: 'paid',
   tags: ['comment', 'reply', 'feedback', 'discussion', 'speech bubble', 'chat', 'added', 'note'],
   states: ['idle', 'added'],

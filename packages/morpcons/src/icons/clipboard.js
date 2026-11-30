@@ -5,7 +5,7 @@ import { line, poly, rect } from '../shapes.js';
 export default registerMorpCon(defineMorpCon({
   name: 'clipboard',
   title: 'Clipboard',
-  category: 'actions',
+  category: 'documents',
   tier: 'paid',
   tags: ['clipboard', 'copy', 'paste', 'copied', 'board', 'done', 'check'],
   states: ['idle', 'copied'],

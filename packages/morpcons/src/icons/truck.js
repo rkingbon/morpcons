@@ -15,7 +15,7 @@ const dash = (t, phase, x0) => {
 export default registerMorpCon(defineMorpCon({
   name: 'truck',
   title: 'Delivery',
-  category: 'commerce',
+  category: 'shipping',
   tier: 'paid',
   tags: ['truck', 'delivery', 'shipping', 'van', 'transport', 'delivering', 'delivered', 'logistics'],
   states: ['idle', 'delivering', 'delivered'],

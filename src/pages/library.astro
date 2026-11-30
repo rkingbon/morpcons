@@ -5,25 +5,10 @@ import { icons } from 'morpcons/icons';
 import { loaders } from 'morpcons/loaders';
 import { effects } from 'morpcons/effects';
 import { unique } from 'morpcons/unique';
+import { categoryLabels } from '../lib/categories.js';
 
-const catLabels: Record<string, string> = {
-  actions: 'Actions',
-  toggles: 'Toggles',
-  navigation: 'Navigation',
-  editor: 'Editor',
-  media: 'Media',
-  communication: 'Communication',
-  social: 'Social',
-  commerce: 'Commerce',
-  files: 'Files',
-  data: 'Data & time',
-  devices: 'Devices',
-  security: 'Security',
-  status: 'Status',
-  theme: 'Theme & settings',
-  ai: 'AI',
-  weather: 'Weather',
-};
+// The 45-category taxonomy (src/lib/categories.js), in display order.
+const catLabels: Record<string, string> = categoryLabels;
 const free = icons.filter((i) => i.tier === 'free').length;
 ---
 <IconLibrary

@@ -14,7 +14,7 @@ const dots = {};
 export default registerMorpCon(defineMorpCon({
   name: 'drag',
   title: 'Drag Handle',
-  category: 'navigation',
+  category: 'cursors',
   tier: 'paid',
   tags: ['drag', 'grip', 'handle', 'reorder', 'move', 'grab', 'grabbing', 'sortable'],
   states: ['idle', 'grabbing'],

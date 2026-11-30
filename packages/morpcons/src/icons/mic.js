@@ -7,7 +7,7 @@ const slash = line(3.5, 3.5, 20.5, 20.5);
 export default registerMorpCon(defineMorpCon({
   name: 'mic',
   title: 'Microphone',
-  category: 'media',
+  category: 'audio-video',
   tier: 'paid',
   tags: ['microphone', 'mic', 'mute', 'audio', 'voice', 'record', 'call'],
   states: ['on', 'off'],

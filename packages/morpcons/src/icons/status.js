@@ -5,7 +5,7 @@ import { circle, line, poly } from '../shapes.js';
 export default registerMorpCon(defineMorpCon({
   name: 'status',
   title: 'Status',
-  category: 'status',
+  category: 'alerts',
   tier: 'paid',
   tags: ['loading', 'success', 'error', 'spinner', 'check', 'fail', 'progress', 'result'],
   states: ['loading', 'success', 'error'],

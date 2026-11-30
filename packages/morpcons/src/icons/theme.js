@@ -17,7 +17,7 @@ for (let i = 0; i < 8; i++) {
 export default registerMorpCon(defineMorpCon({
   name: 'theme',
   title: 'Light / Dark',
-  category: 'theme',
+  category: 'sky',
   tier: 'free',
   tags: ['sun', 'moon', 'dark mode', 'light mode', 'theme', 'appearance'],
   states: ['light', 'dark'],

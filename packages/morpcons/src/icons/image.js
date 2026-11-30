@@ -8,7 +8,7 @@ const sun = circle(8.5, 8.5, 1.8);
 export default registerMorpCon(defineMorpCon({
   name: 'image',
   title: 'Image',
-  category: 'media',
+  category: 'camera',
   tier: 'paid',
   tags: ['image', 'picture', 'photo', 'gallery', 'media', 'loaded', 'empty', 'placeholder'],
   states: ['empty', 'loaded'],

@@ -7,7 +7,7 @@ const B = [19.5, 4.5];
 export default registerMorpCon(defineMorpCon({
   name: 'inbox',
   title: 'Inbox',
-  category: 'communication',
+  category: 'inbox',
   tier: 'paid',
   tags: ['inbox', 'mail', 'new message', 'tray', 'unread', 'notification', 'badge', 'email'],
   states: ['empty', 'new'],

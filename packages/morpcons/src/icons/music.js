@@ -8,7 +8,7 @@ const note = { origin: [10.5, 17.5], ...shift, playing: { x: 0 } };
 export default registerMorpCon(defineMorpCon({
   name: 'music',
   title: 'Music',
-  category: 'media',
+  category: 'audio-video',
   tier: 'paid',
   tags: ['music', 'note', 'song', 'audio', 'playing', 'paused', 'sound', 'track'],
   states: ['paused', 'playing'],

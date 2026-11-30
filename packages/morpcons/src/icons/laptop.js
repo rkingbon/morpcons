@@ -26,7 +26,7 @@ function quad(pts, r) {
 export default registerMorpCon(defineMorpCon({
   name: 'laptop',
   title: 'Laptop',
-  category: 'devices',
+  category: 'hardware',
   tier: 'paid',
   tags: ['laptop', 'notebook', 'computer', 'macbook', 'device', 'open', 'closed', 'sleep'],
   states: ['open', 'closed'],

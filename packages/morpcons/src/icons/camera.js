@@ -7,7 +7,7 @@ const slash = line(3.5, 3.5, 20.5, 20.5);
 export default registerMorpCon(defineMorpCon({
   name: 'camera',
   title: 'Camera',
-  category: 'devices',
+  category: 'camera',
   tier: 'paid',
   tags: ['camera', 'video', 'webcam', 'video camera', 'call', 'record', 'off', 'on'],
   states: ['on', 'off'],

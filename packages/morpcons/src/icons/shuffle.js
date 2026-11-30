@@ -7,7 +7,7 @@ const track = (y0, y1) => `M 3 ${y0} L 6 ${y0} C 11 ${y0} 13 ${y1} 18 ${y1} L 20
 export default registerMorpCon(defineMorpCon({
   name: 'shuffle',
   title: 'Shuffle',
-  category: 'media',
+  category: 'audio-video',
   tier: 'paid',
   tags: ['shuffle', 'random', 'mix', 'playlist', 'order', 'music', 'on', 'off'],
   states: ['off', 'on'],

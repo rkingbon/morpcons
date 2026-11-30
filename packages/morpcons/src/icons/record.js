@@ -5,7 +5,7 @@ import { circle } from '../shapes.js';
 export default registerMorpCon(defineMorpCon({
   name: 'record',
   title: 'Record',
-  category: 'media',
+  category: 'audio-video',
   tier: 'paid',
   tags: ['record', 'recording', 'rec', 'capture', 'live', 'video', 'audio', 'dot'],
   states: ['idle', 'recording'],

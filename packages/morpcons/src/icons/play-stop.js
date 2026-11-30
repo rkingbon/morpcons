@@ -5,7 +5,7 @@ import { polygon } from '../shapes.js';
 export default registerMorpCon(defineMorpCon({
   name: 'play-stop',
   title: 'Play / Stop',
-  category: 'media',
+  category: 'audio-video',
   tier: 'free',
   tags: ['play', 'stop', 'media', 'player', 'video', 'audio', 'start', 'end'],
   states: ['play', 'stop'],

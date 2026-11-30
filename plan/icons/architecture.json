@@ -1,0 +1,796 @@
+{
+  "category": "architecture",
+  "icons": [
+    {
+      "name": "office-building",
+      "title": "Office Building",
+      "states": [
+        "closed",
+        "open"
+      ],
+      "motion": "glass doors slide apart and lobby window dots light up floor by floor",
+      "tags": [
+        "office",
+        "building",
+        "workplace",
+        "company",
+        "business",
+        "headquarters"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "factory",
+      "title": "Factory",
+      "states": [
+        "idle",
+        "running"
+      ],
+      "motion": "smoke puffs rise and drift from the chimneys while a sawtooth roof window lights",
+      "tags": [
+        "factory",
+        "industry",
+        "manufacturing",
+        "plant",
+        "production"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "museum",
+      "title": "Museum",
+      "states": [
+        "closed",
+        "open"
+      ],
+      "motion": "the doorway between the columns opens and a banner unrolls down the facade",
+      "tags": [
+        "museum",
+        "gallery",
+        "exhibition",
+        "culture",
+        "columns"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "schoolhouse",
+      "title": "Schoolhouse",
+      "states": [
+        "idle",
+        "ringing"
+      ],
+      "motion": "the bell in the gable tower swings side to side with small sound arcs",
+      "tags": [
+        "school",
+        "education",
+        "building",
+        "classroom",
+        "bell"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "church",
+      "title": "Church",
+      "states": [
+        "idle",
+        "ringing"
+      ],
+      "motion": "the bell under the steeple swings and two sound arcs pulse from the tower",
+      "tags": [
+        "church",
+        "chapel",
+        "worship",
+        "religion",
+        "steeple"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "mosque",
+      "title": "Mosque",
+      "states": [
+        "idle",
+        "lit"
+      ],
+      "motion": "the dome fills softly and a crescent finial rises on top of the minaret",
+      "tags": [
+        "mosque",
+        "worship",
+        "religion",
+        "dome",
+        "minaret"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "temple",
+      "title": "Temple",
+      "states": [
+        "idle",
+        "lit"
+      ],
+      "motion": "lanterns under the stacked pagoda roofs light up one after another",
+      "tags": [
+        "temple",
+        "pagoda",
+        "shrine",
+        "worship",
+        "asia"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "castle",
+      "title": "Castle",
+      "states": [
+        "closed",
+        "open"
+      ],
+      "motion": "the portcullis bars rise into the gate arch and a pennant flutters on a tower",
+      "tags": [
+        "castle",
+        "fortress",
+        "palace",
+        "medieval",
+        "kingdom"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "skyscraper",
+      "title": "Skyscraper",
+      "states": [
+        "building",
+        "complete"
+      ],
+      "motion": "floors stack upward one band at a time until the spire draws on top",
+      "tags": [
+        "skyscraper",
+        "tower",
+        "highrise",
+        "city",
+        "construction"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "tower-crane",
+      "title": "Tower Crane",
+      "states": [
+        "idle",
+        "lifting"
+      ],
+      "motion": "the hook line shortens, hoisting a beam that swings slightly under the jib",
+      "tags": [
+        "crane",
+        "construction",
+        "lifting",
+        "site",
+        "building"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "bridge",
+      "title": "Bridge",
+      "states": [
+        "closed",
+        "raised"
+      ],
+      "motion": "the two bascule leaves lift apart from the middle on their pivots",
+      "tags": [
+        "bridge",
+        "drawbridge",
+        "river",
+        "crossing",
+        "structure"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "clock-tower",
+      "title": "Clock Tower",
+      "states": [
+        "idle",
+        "chiming"
+      ],
+      "motion": "the clock hands sweep to the hour and the tower face pulses with sound arcs",
+      "tags": [
+        "clock",
+        "tower",
+        "landmark",
+        "town",
+        "hall",
+        "hour"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "lighthouse",
+      "title": "Lighthouse",
+      "states": [
+        "off",
+        "on"
+      ],
+      "motion": "the lamp room fills and twin light beams sweep out from the top",
+      "tags": [
+        "lighthouse",
+        "beacon",
+        "coast",
+        "harbor",
+        "navigation"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "windmill",
+      "title": "Windmill",
+      "states": [
+        "still",
+        "turning"
+      ],
+      "motion": "the four sails rotate around the hub on the tapered tower",
+      "tags": [
+        "windmill",
+        "mill",
+        "farm",
+        "rural",
+        "sails"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "barn",
+      "title": "Barn",
+      "states": [
+        "closed",
+        "open"
+      ],
+      "motion": "the big double doors with the cross brace swing outward",
+      "tags": [
+        "barn",
+        "farm",
+        "agriculture",
+        "storage",
+        "ranch"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "post-office",
+      "title": "Post Office",
+      "states": [
+        "closed",
+        "open"
+      ],
+      "motion": "the mail slot flap lifts and a letter slides in under the gable",
+      "tags": [
+        "post",
+        "office",
+        "mail",
+        "postal",
+        "letters",
+        "service"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "apartments",
+      "title": "Apartments",
+      "states": [
+        "vacant",
+        "occupied"
+      ],
+      "motion": "window squares on the block light up one by one from the bottom",
+      "tags": [
+        "apartments",
+        "flats",
+        "housing",
+        "residential",
+        "condo",
+        "rent"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "stadium",
+      "title": "Stadium",
+      "states": [
+        "idle",
+        "live"
+      ],
+      "motion": "the floodlight poles switch on and beams fan down over the oval bowl",
+      "tags": [
+        "stadium",
+        "arena",
+        "sports",
+        "venue",
+        "event"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "igloo",
+      "title": "Igloo",
+      "states": [
+        "idle",
+        "lit"
+      ],
+      "motion": "a warm glow fills the arched entrance and ice block lines brighten",
+      "tags": [
+        "igloo",
+        "snow",
+        "ice",
+        "shelter",
+        "arctic"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "cabin",
+      "title": "Cabin",
+      "states": [
+        "cold",
+        "warm"
+      ],
+      "motion": "a curl of smoke rises from the chimney and the small window lights",
+      "tags": [
+        "cabin",
+        "hut",
+        "lodge",
+        "cottage",
+        "woods"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "gate",
+      "title": "Gate",
+      "states": [
+        "closed",
+        "open"
+      ],
+      "motion": "the two barred gate leaves swing inward on their posts",
+      "tags": [
+        "gate",
+        "entrance",
+        "fence",
+        "access",
+        "entry"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "bricks",
+      "title": "Bricks",
+      "states": [
+        "empty",
+        "stacked"
+      ],
+      "motion": "bricks drop in and stack into an offset wall pattern, row by row",
+      "tags": [
+        "bricks",
+        "wall",
+        "masonry",
+        "build",
+        "construction"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "tunnel",
+      "title": "Tunnel",
+      "states": [
+        "idle",
+        "lit"
+      ],
+      "motion": "lamps along the tunnel arch light up in sequence toward the vanishing point",
+      "tags": [
+        "tunnel",
+        "underpass",
+        "passage",
+        "road",
+        "mountain"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "aqueduct",
+      "title": "Aqueduct",
+      "states": [
+        "dry",
+        "flowing"
+      ],
+      "motion": "water runs along the channel on top of the arches and drips at the end",
+      "tags": [
+        "aqueduct",
+        "arches",
+        "water",
+        "channel",
+        "roman"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "elevator",
+      "title": "Elevator",
+      "states": [
+        "closed",
+        "open"
+      ],
+      "motion": "the two doors slide apart while the up arrow above them lights",
+      "tags": [
+        "elevator",
+        "lift",
+        "floors",
+        "building",
+        "doors"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "escalator",
+      "title": "Escalator",
+      "states": [
+        "idle",
+        "moving"
+      ],
+      "motion": "the step notches glide up the diagonal and the handrail runs",
+      "tags": [
+        "escalator",
+        "moving",
+        "stairs",
+        "mall",
+        "station"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "stairs",
+      "title": "Stairs",
+      "states": [
+        "idle",
+        "climbing"
+      ],
+      "motion": "a highlight steps up the staircase one tread at a time",
+      "tags": [
+        "stairs",
+        "steps",
+        "staircase",
+        "climb",
+        "floor"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "blueprint",
+      "title": "Blueprint",
+      "states": [
+        "rolled",
+        "unrolled"
+      ],
+      "motion": "the scroll unrolls flat and a floor grid with walls draws in",
+      "tags": [
+        "blueprint",
+        "plan",
+        "architect",
+        "design",
+        "drawing"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "floor-plan",
+      "title": "Floor Plan",
+      "states": [
+        "outline",
+        "measured"
+      ],
+      "motion": "dimension lines with end ticks draw along the walls of the plan",
+      "tags": [
+        "floor",
+        "plan",
+        "layout",
+        "rooms",
+        "measure",
+        "architect"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "realty-sign",
+      "title": "Realty Sign",
+      "states": [
+        "for-sale",
+        "sold"
+      ],
+      "motion": "the hanging sign flips on its post and a sold strip slaps across it",
+      "tags": [
+        "real",
+        "estate",
+        "sale",
+        "sold",
+        "property",
+        "listing",
+        "house"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "water-tower",
+      "title": "Water Tower",
+      "states": [
+        "empty",
+        "full"
+      ],
+      "motion": "the water level rises inside the tank on its stilted legs",
+      "tags": [
+        "water",
+        "tower",
+        "tank",
+        "supply",
+        "utility"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "silo",
+      "title": "Silo",
+      "states": [
+        "empty",
+        "full"
+      ],
+      "motion": "grain fills the tall cylinder up to the domed top",
+      "tags": [
+        "silo",
+        "grain",
+        "farm",
+        "storage",
+        "agriculture"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "cooling-tower",
+      "title": "Cooling Tower",
+      "states": [
+        "idle",
+        "steaming"
+      ],
+      "motion": "steam clouds billow from the top of the curved tower",
+      "tags": [
+        "cooling",
+        "tower",
+        "power",
+        "plant",
+        "energy",
+        "industry"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "watchtower",
+      "title": "Watchtower",
+      "states": [
+        "off",
+        "on"
+      ],
+      "motion": "the searchlight on the lookout platform switches on and its beam pans",
+      "tags": [
+        "watchtower",
+        "lookout",
+        "tower",
+        "guard",
+        "observation"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "treehouse",
+      "title": "Treehouse",
+      "states": [
+        "idle",
+        "occupied"
+      ],
+      "motion": "the rope ladder drops from the platform and the little window lights",
+      "tags": [
+        "treehouse",
+        "kids",
+        "tree",
+        "hideout",
+        "play"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "city",
+      "title": "City",
+      "states": [
+        "day",
+        "night"
+      ],
+      "motion": "the sun sinks behind the skyline, a moon rises and window dots appear",
+      "tags": [
+        "city",
+        "skyline",
+        "urban",
+        "downtown",
+        "town"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "fountain",
+      "title": "Fountain",
+      "states": [
+        "off",
+        "on"
+      ],
+      "motion": "water arcs spring from the top basin and splash into the pool",
+      "tags": [
+        "fountain",
+        "plaza",
+        "park",
+        "water",
+        "square"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "well",
+      "title": "Well",
+      "states": [
+        "idle",
+        "drawing"
+      ],
+      "motion": "the crank turns and the bucket rises up from the shaft on its rope",
+      "tags": [
+        "well",
+        "water",
+        "village",
+        "rural",
+        "bucket"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "roof",
+      "title": "Roof",
+      "states": [
+        "damaged",
+        "repaired"
+      ],
+      "motion": "missing shingles slide back into the gaps on the pitched roof",
+      "tags": [
+        "roof",
+        "roofing",
+        "repair",
+        "shingles",
+        "house"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "fire-station",
+      "title": "Fire Station",
+      "states": [
+        "idle",
+        "alarm"
+      ],
+      "motion": "the roof beacon flashes and the bay door rolls up",
+      "tags": [
+        "fire",
+        "station",
+        "firehouse",
+        "emergency",
+        "department"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "capitol",
+      "title": "Capitol",
+      "states": [
+        "idle",
+        "session"
+      ],
+      "motion": "a flag rises on the dome mast and the front columns brighten",
+      "tags": [
+        "capitol",
+        "government",
+        "parliament",
+        "dome",
+        "civic"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "hangar",
+      "title": "Hangar",
+      "states": [
+        "closed",
+        "open"
+      ],
+      "motion": "the curved hangar door panels slide aside to show the dark bay",
+      "tags": [
+        "hangar",
+        "aircraft",
+        "shed",
+        "airport",
+        "storage"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "courthouse",
+      "title": "Courthouse",
+      "states": [
+        "idle",
+        "session"
+      ],
+      "motion": "a gavel taps beside the columned facade with a small impact line",
+      "tags": [
+        "courthouse",
+        "court",
+        "law",
+        "justice",
+        "legal"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "theater",
+      "title": "Theater",
+      "states": [
+        "closed",
+        "open"
+      ],
+      "motion": "the stage curtains part to both sides under the arch",
+      "tags": [
+        "theater",
+        "stage",
+        "curtain",
+        "show",
+        "venue"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "power-pylon",
+      "title": "Power Pylon",
+      "states": [
+        "off",
+        "on"
+      ],
+      "motion": "sparks travel along the wires hanging from the lattice tower",
+      "tags": [
+        "pylon",
+        "power",
+        "line",
+        "electricity",
+        "grid",
+        "utility"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "fence",
+      "title": "Fence",
+      "states": [
+        "idle",
+        "built"
+      ],
+      "motion": "pickets rise one after another and a rail draws across them",
+      "tags": [
+        "fence",
+        "picket",
+        "yard",
+        "boundary",
+        "garden"
+      ],
+      "tier": "paid"
+    }
+  ]
+}

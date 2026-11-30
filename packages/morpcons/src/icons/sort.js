@@ -9,7 +9,7 @@ const dim = 0.35;
 export default registerMorpCon(defineMorpCon({
   name: 'sort',
   title: 'Sort',
-  category: 'navigation',
+  category: 'layout',
   tier: 'free',
   tags: ['sort', 'order', 'ascending', 'descending', 'asc', 'desc', 'arrows', 'table'],
   states: ['none', 'asc', 'desc'],

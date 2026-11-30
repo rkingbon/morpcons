@@ -5,7 +5,7 @@ import { line, rect } from '../shapes.js';
 export default registerMorpCon(defineMorpCon({
   name: 'monitor',
   title: 'Monitor',
-  category: 'devices',
+  category: 'hardware',
   tier: 'paid',
   tags: ['monitor', 'display', 'screen', 'desktop', 'computer', 'power', 'on', 'off'],
   states: ['off', 'on'],

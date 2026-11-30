@@ -8,7 +8,7 @@ const tick = (y) => poly([6.8, y + 0.1], [8, y + 1.3], [10.3, y - 1.1]);
 export default registerMorpCon(defineMorpCon({
   name: 'tasks',
   title: 'Tasks',
-  category: 'files',
+  category: 'documents',
   tier: 'paid',
   tags: ['tasks', 'checklist', 'todo', 'clipboard', 'done', 'list', 'complete', 'checked'],
   states: ['todo', 'done'],

@@ -9,7 +9,7 @@ const ticks = (y) => line(17.5, y, 19.5, y);
 export default registerMorpCon(defineMorpCon({
   name: 'thermometer',
   title: 'Thermometer',
-  category: 'weather',
+  category: 'sky',
   tier: 'paid',
   tags: ['thermometer', 'temperature', 'heat', 'cold', 'weather', 'climate', 'low', 'high'],
   states: ['low', 'high'],

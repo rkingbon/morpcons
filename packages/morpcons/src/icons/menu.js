@@ -5,7 +5,7 @@ import { line } from '../shapes.js';
 export default registerMorpCon(defineMorpCon({
   name: 'menu',
   title: 'Menu',
-  category: 'navigation',
+  category: 'layout',
   tier: 'free',
   tags: ['hamburger', 'close', 'x', 'navigation', 'drawer'],
   states: ['menu', 'close'],

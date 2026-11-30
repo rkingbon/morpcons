@@ -8,7 +8,7 @@ const hand =
 export default registerMorpCon(defineMorpCon({
   name: 'thumbs',
   title: 'Thumbs Up',
-  category: 'actions',
+  category: 'community',
   tier: 'paid',
   tags: ['thumbs up', 'like', 'approve', 'upvote', 'agree', 'liked', 'good'],
   states: ['idle', 'liked'],

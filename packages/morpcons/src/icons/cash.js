@@ -5,7 +5,7 @@ import { circle, line, poly, rect } from '../shapes.js';
 export default registerMorpCon(defineMorpCon({
   name: 'cash',
   title: 'Cash',
-  category: 'commerce',
+  category: 'money',
   tier: 'paid',
   tags: ['cash', 'money', 'banknote', 'bill', 'payment', 'pay', 'paid', 'currency'],
   states: ['idle', 'paid'],

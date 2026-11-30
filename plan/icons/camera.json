@@ -1,0 +1,747 @@
+{
+  "category": "camera",
+  "icons": [
+    {
+      "name": "aperture",
+      "title": "Aperture",
+      "states": [
+        "open",
+        "closed"
+      ],
+      "motion": "the iris blades rotate inward to a smaller opening",
+      "tags": [
+        "aperture",
+        "lens",
+        "iris",
+        "f-stop",
+        "photo"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "flash",
+      "title": "Flash",
+      "states": [
+        "off",
+        "auto",
+        "on"
+      ],
+      "motion": "the slash draws away, then an A appears, then the bolt fills",
+      "tags": [
+        "flash",
+        "flashlight",
+        "photo",
+        "lighting"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "focus",
+      "title": "Focus",
+      "states": [
+        "blurred",
+        "focused"
+      ],
+      "motion": "the corner brackets snap in around the center dot",
+      "tags": [
+        "focus",
+        "autofocus",
+        "sharp",
+        "lens"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "face-detect",
+      "title": "Face Detect",
+      "states": [
+        "idle",
+        "detected"
+      ],
+      "motion": "a square snaps around the face outline",
+      "tags": [
+        "face",
+        "detect",
+        "recognition",
+        "portrait"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "self-timer",
+      "title": "Self Timer",
+      "states": [
+        "off",
+        "counting"
+      ],
+      "motion": "the dial sweeps around as a countdown ring shrinks",
+      "tags": [
+        "self",
+        "timer",
+        "countdown",
+        "delay"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "gallery",
+      "title": "Gallery",
+      "states": [
+        "grid",
+        "fanned"
+      ],
+      "motion": "the photo grid fans out into stacked cards",
+      "tags": [
+        "gallery",
+        "photos",
+        "images",
+        "library"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "photo-add",
+      "title": "Add Photo",
+      "states": [
+        "idle",
+        "added"
+      ],
+      "motion": "a plus pops on the corner of the photo",
+      "tags": [
+        "add",
+        "photo",
+        "upload",
+        "image",
+        "new"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "album",
+      "title": "Album",
+      "states": [
+        "closed",
+        "open"
+      ],
+      "motion": "the cover opens to show photo corners",
+      "tags": [
+        "album",
+        "photos",
+        "collection",
+        "book"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "film-canister",
+      "title": "Film Canister",
+      "states": [
+        "idle",
+        "winding"
+      ],
+      "motion": "film pulls out of the canister and its sprocket ticks",
+      "tags": [
+        "film",
+        "roll",
+        "analog",
+        "35mm"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "instant-camera",
+      "title": "Instant Camera",
+      "states": [
+        "idle",
+        "printed"
+      ],
+      "motion": "a photo slides out of the bottom and develops",
+      "tags": [
+        "instant",
+        "camera",
+        "polaroid",
+        "print"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "tripod",
+      "title": "Tripod",
+      "states": [
+        "folded",
+        "extended"
+      ],
+      "motion": "the legs spread and the mount rises",
+      "tags": [
+        "tripod",
+        "stand",
+        "stability",
+        "mount"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "zoom-lens",
+      "title": "Zoom Lens",
+      "states": [
+        "wide",
+        "tele"
+      ],
+      "motion": "the lens barrel extends forward",
+      "tags": [
+        "zoom",
+        "lens",
+        "telephoto",
+        "focal"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "lens-switch",
+      "title": "Switch Lens",
+      "states": [
+        "rear",
+        "front"
+      ],
+      "motion": "arrows rotate around the lens and it swaps sides",
+      "tags": [
+        "switch",
+        "camera",
+        "selfie",
+        "front",
+        "rear"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "hdr",
+      "title": "HDR",
+      "states": [
+        "off",
+        "on"
+      ],
+      "motion": "the HDR letters fill and a split sun brightens",
+      "tags": [
+        "hdr",
+        "high",
+        "dynamic",
+        "range"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "exposure",
+      "title": "Exposure",
+      "states": [
+        "low",
+        "high"
+      ],
+      "motion": "the diagonal split shifts and plus and minus swap brightness",
+      "tags": [
+        "exposure",
+        "brightness",
+        "ev",
+        "compensation"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "white-balance",
+      "title": "White Balance",
+      "states": [
+        "cool",
+        "warm"
+      ],
+      "motion": "the bulb tint slides from cool to warm",
+      "tags": [
+        "white",
+        "balance",
+        "temperature",
+        "color"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "grid-overlay",
+      "title": "Grid Overlay",
+      "states": [
+        "off",
+        "on"
+      ],
+      "motion": "rule-of-thirds lines draw across the frame",
+      "tags": [
+        "grid",
+        "overlay",
+        "thirds",
+        "composition"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "bokeh",
+      "title": "Bokeh",
+      "states": [
+        "off",
+        "on"
+      ],
+      "motion": "soft circles blur in behind the figure",
+      "tags": [
+        "bokeh",
+        "portrait",
+        "blur",
+        "background"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "night-mode",
+      "title": "Night Mode",
+      "states": [
+        "off",
+        "on"
+      ],
+      "motion": "a moon rises inside the lens and stars twinkle",
+      "tags": [
+        "night",
+        "mode",
+        "low",
+        "light",
+        "dark"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "panorama",
+      "title": "Panorama",
+      "states": [
+        "idle",
+        "sweeping"
+      ],
+      "motion": "the frame widens to the right with an arrow sweep",
+      "tags": [
+        "panorama",
+        "wide",
+        "sweep",
+        "landscape"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "burst",
+      "title": "Burst",
+      "states": [
+        "single",
+        "burst"
+      ],
+      "motion": "frames stack behind the first in quick sequence",
+      "tags": [
+        "burst",
+        "continuous",
+        "shots",
+        "sequence"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "slow-motion",
+      "title": "Slow Motion",
+      "states": [
+        "normal",
+        "slow"
+      ],
+      "motion": "the dotted ring slows and spreads its dots",
+      "tags": [
+        "slow",
+        "motion",
+        "slomo",
+        "video"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "timelapse",
+      "title": "Timelapse",
+      "states": [
+        "idle",
+        "recording"
+      ],
+      "motion": "ticks around the ring light one after another",
+      "tags": [
+        "timelapse",
+        "interval",
+        "video",
+        "hyperlapse"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "live-photo",
+      "title": "Live Photo",
+      "states": [
+        "off",
+        "on"
+      ],
+      "motion": "concentric rings pulse out from the center",
+      "tags": [
+        "live",
+        "photo",
+        "motion",
+        "moment"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "photo-filter",
+      "title": "Photo Filter",
+      "states": [
+        "none",
+        "applied"
+      ],
+      "motion": "three overlapping circles tint and blend",
+      "tags": [
+        "filter",
+        "preset",
+        "photo",
+        "look"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "photo-frame",
+      "title": "Photo Frame",
+      "states": [
+        "empty",
+        "framed"
+      ],
+      "motion": "a picture appears inside the frame and it settles straight",
+      "tags": [
+        "photo",
+        "frame",
+        "picture",
+        "wall"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "slideshow",
+      "title": "Slideshow",
+      "states": [
+        "paused",
+        "playing"
+      ],
+      "motion": "frames slide left in sequence under a play triangle",
+      "tags": [
+        "slideshow",
+        "photos",
+        "presentation",
+        "play"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "photo-tag",
+      "title": "Photo Tag",
+      "states": [
+        "idle",
+        "tagged"
+      ],
+      "motion": "a person outline appears with a small tag",
+      "tags": [
+        "tag",
+        "people",
+        "photo",
+        "face"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "studio-light",
+      "title": "Studio Light",
+      "states": [
+        "off",
+        "on"
+      ],
+      "motion": "the softbox fills and light rays spread out",
+      "tags": [
+        "studio",
+        "light",
+        "softbox",
+        "lighting"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "lens-cap",
+      "title": "Lens Cap",
+      "states": [
+        "capped",
+        "uncapped"
+      ],
+      "motion": "the cap pops off the lens front",
+      "tags": [
+        "lens",
+        "cap",
+        "cover",
+        "protect"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "retouch",
+      "title": "Retouch",
+      "states": [
+        "idle",
+        "retouched"
+      ],
+      "motion": "sparkles appear on the portrait and blemish dots vanish",
+      "tags": [
+        "retouch",
+        "edit",
+        "enhance",
+        "beauty"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "before-after",
+      "title": "Before / After",
+      "states": [
+        "before",
+        "after"
+      ],
+      "motion": "the slider wipes across the image",
+      "tags": [
+        "before",
+        "after",
+        "compare",
+        "edit"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "screenshot",
+      "title": "Screenshot",
+      "states": [
+        "idle",
+        "captured"
+      ],
+      "motion": "the corners flash and the frame shrinks into a thumbnail",
+      "tags": [
+        "screenshot",
+        "capture",
+        "screen",
+        "grab"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "cctv",
+      "title": "CCTV",
+      "states": [
+        "idle",
+        "recording"
+      ],
+      "motion": "the camera head pans and a red dot blinks",
+      "tags": [
+        "cctv",
+        "security",
+        "surveillance",
+        "camera"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "photo-strip",
+      "title": "Photo Strip",
+      "states": [
+        "idle",
+        "printing"
+      ],
+      "motion": "three frames print down the strip",
+      "tags": [
+        "photo",
+        "booth",
+        "strip",
+        "print"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "negative",
+      "title": "Negative",
+      "states": [
+        "negative",
+        "positive"
+      ],
+      "motion": "the tones invert across the frame",
+      "tags": [
+        "negative",
+        "film",
+        "invert",
+        "analog"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "horizon-level",
+      "title": "Horizon Level",
+      "states": [
+        "tilted",
+        "level"
+      ],
+      "motion": "the line rotates to horizontal and turns solid",
+      "tags": [
+        "horizon",
+        "level",
+        "straighten",
+        "tilt"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "reflector",
+      "title": "Reflector",
+      "states": [
+        "folded",
+        "open"
+      ],
+      "motion": "the folded disc pops open into a circle and a glare line bounces off",
+      "tags": [
+        "reflector",
+        "bounce",
+        "light",
+        "photo",
+        "studio"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "macro",
+      "title": "Macro",
+      "states": [
+        "off",
+        "on"
+      ],
+      "motion": "the tulip grows larger in the frame",
+      "tags": [
+        "macro",
+        "close",
+        "up",
+        "detail"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "ring-light",
+      "title": "Ring Light",
+      "states": [
+        "off",
+        "on"
+      ],
+      "motion": "the ring glows and a phone mount appears in the center",
+      "tags": [
+        "ring",
+        "light",
+        "selfie",
+        "lighting"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "collage",
+      "title": "Collage",
+      "states": [
+        "single",
+        "collage"
+      ],
+      "motion": "the frame splits into four tiles",
+      "tags": [
+        "collage",
+        "layout",
+        "photos",
+        "grid"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "watermark",
+      "title": "Watermark",
+      "states": [
+        "off",
+        "on"
+      ],
+      "motion": "a diagonal mark fades across the image",
+      "tags": [
+        "watermark",
+        "copyright",
+        "brand",
+        "protect"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "light-meter",
+      "title": "Light Meter",
+      "states": [
+        "low",
+        "ok"
+      ],
+      "motion": "the needle swings into the center zone",
+      "tags": [
+        "light",
+        "meter",
+        "exposure",
+        "reading"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "vignette",
+      "title": "Vignette",
+      "states": [
+        "off",
+        "on"
+      ],
+      "motion": "dark corners fade in around the frame",
+      "tags": [
+        "vignette",
+        "edge",
+        "darken",
+        "effect"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "selfie-stick",
+      "title": "Selfie Stick",
+      "states": [
+        "folded",
+        "extended"
+      ],
+      "motion": "the pole telescopes out with the phone on top",
+      "tags": [
+        "selfie",
+        "stick",
+        "pole",
+        "extend"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "lens-filter",
+      "title": "Lens Filter",
+      "states": [
+        "clear",
+        "polarized"
+      ],
+      "motion": "the disc rotates and glare lines fade",
+      "tags": [
+        "lens",
+        "filter",
+        "polarizer",
+        "nd"
+      ],
+      "tier": "paid"
+    }
+  ]
+}

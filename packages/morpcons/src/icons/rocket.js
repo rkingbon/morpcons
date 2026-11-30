@@ -8,7 +8,7 @@ const ship = (extra = {}) => ({ launched: { ...LIFT, ...extra } });
 export default registerMorpCon(defineMorpCon({
   name: 'rocket',
   title: 'Rocket',
-  category: 'social',
+  category: 'vehicles',
   tier: 'paid',
   tags: ['rocket', 'launch', 'start', 'boost', 'ship', 'deploy', 'launched', 'space'],
   states: ['idle', 'launched'],

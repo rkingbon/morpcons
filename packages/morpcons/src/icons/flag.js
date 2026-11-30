@@ -11,7 +11,7 @@ const cloth = (k) => {
 export default registerMorpCon(defineMorpCon({
   name: 'flag',
   title: 'Flag',
-  category: 'actions',
+  category: 'alerts',
   tier: 'paid',
   tags: ['flag', 'report', 'mark', 'milestone', 'flagged', 'important', 'priority'],
   states: ['idle', 'flagged'],

@@ -5,7 +5,7 @@ import { line, poly, rect } from '../shapes.js';
 export default registerMorpCon(defineMorpCon({
   name: 'terminal',
   title: 'Terminal',
-  category: 'files',
+  category: 'developer',
   tier: 'paid',
   tags: ['terminal', 'console', 'command line', 'shell', 'cli', 'prompt', 'run', 'running'],
   states: ['idle', 'running'],

@@ -9,7 +9,7 @@ const tag =
 export default registerMorpCon(defineMorpCon({
   name: 'tag',
   title: 'Price Tag',
-  category: 'commerce',
+  category: 'retail',
   tier: 'paid',
   tags: ['tag', 'price', 'discount', 'coupon', 'sale', 'label', 'promo', 'applied'],
   states: ['idle', 'applied'],

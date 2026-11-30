@@ -5,7 +5,7 @@ import { line, poly } from '../shapes.js';
 export default registerMorpCon(defineMorpCon({
   name: 'indent',
   title: 'Indent / Outdent',
-  category: 'editor',
+  category: 'text',
   tier: 'paid',
   tags: ['indent', 'outdent', 'increase indent', 'decrease indent', 'tab', 'paragraph', 'text', 'nest'],
   states: ['in', 'out'],

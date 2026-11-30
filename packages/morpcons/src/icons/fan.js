@@ -25,7 +25,7 @@ const blade = (deg) => ({ d: turn(BLADE, deg), on: { rotate: 60 } });
 export default registerMorpCon(defineMorpCon({
   name: 'fan',
   title: 'Fan',
-  category: 'devices',
+  category: 'household',
   tier: 'paid',
   tags: ['fan', 'cooling', 'air', 'ventilation', 'ac', 'climate', 'spin', 'on', 'off'],
   states: ['off', 'on'],

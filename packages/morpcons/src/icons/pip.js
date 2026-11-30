@@ -5,7 +5,7 @@ import { rect } from '../shapes.js';
 export default registerMorpCon(defineMorpCon({
   name: 'pip',
   title: 'Picture in Picture',
-  category: 'media',
+  category: 'audio-video',
   tier: 'paid',
   tags: ['pip', 'picture in picture', 'mini player', 'float', 'window', 'video', 'overlay', 'minimize'],
   states: ['off', 'on'],

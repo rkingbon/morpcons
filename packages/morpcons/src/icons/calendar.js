@@ -5,7 +5,7 @@ import { line, rect } from '../shapes.js';
 export default registerMorpCon(defineMorpCon({
   name: 'calendar',
   title: 'Add to Calendar',
-  category: 'data',
+  category: 'time',
   tier: 'free',
   tags: ['calendar', 'date', 'schedule', 'event', 'add event', 'booking', 'added', 'plan'],
   states: ['idle', 'added'],

@@ -13,7 +13,7 @@ xs.forEach((x, i) => {
 export default registerMorpCon(defineMorpCon({
   name: 'message',
   title: 'Message',
-  category: 'communication',
+  category: 'messaging',
   tier: 'free',
   tags: ['message', 'chat', 'typing', 'sent', 'conversation', 'bubble', 'comment', 'reply'],
   states: ['idle', 'typing', 'sent'],

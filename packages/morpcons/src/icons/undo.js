@@ -16,7 +16,7 @@ const head = (m) => {
 export default registerMorpCon(defineMorpCon({
   name: 'undo',
   title: 'Undo / Redo',
-  category: 'actions',
+  category: 'text',
   tier: 'paid',
   tags: ['undo', 'redo', 'back', 'revert', 'history', 'restore', 'repeat'],
   states: ['undo', 'redo'],

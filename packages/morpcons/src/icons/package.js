@@ -7,7 +7,7 @@ import { line, poly, polygon } from '../shapes.js';
 export default registerMorpCon(defineMorpCon({
   name: 'package',
   title: 'Package',
-  category: 'commerce',
+  category: 'shipping',
   tier: 'paid',
   tags: ['package', 'box', 'parcel', 'shipping', 'unbox', 'order', 'open', 'delivery'],
   states: ['closed', 'open'],

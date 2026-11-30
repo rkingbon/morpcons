@@ -7,7 +7,7 @@ const slash = line(3.5, 3.5, 20.5, 20.5);
 export default registerMorpCon(defineMorpCon({
   name: 'bluetooth',
   title: 'Bluetooth',
-  category: 'devices',
+  category: 'networks',
   tier: 'paid',
   tags: ['bluetooth', 'wireless', 'pairing', 'connect', 'device', 'on', 'off'],
   states: ['off', 'on'],

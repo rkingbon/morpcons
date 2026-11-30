@@ -7,7 +7,7 @@ const B = [18.5, 4.5];
 export default registerMorpCon(defineMorpCon({
   name: 'bell-badge',
   title: 'Notification Badge',
-  category: 'communication',
+  category: 'alerts',
   tier: 'paid',
   tags: ['bell', 'notification', 'badge', 'unread', 'new', 'alert', 'inbox', 'dot'],
   states: ['idle', 'new'],

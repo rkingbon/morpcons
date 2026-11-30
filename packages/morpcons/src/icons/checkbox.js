@@ -8,7 +8,7 @@ const dash = poly([8, 12], [12, 12], [16, 12]);
 export default registerMorpCon(defineMorpCon({
   name: 'checkbox',
   title: 'Checkbox',
-  category: 'actions',
+  category: 'layout',
   tier: 'free',
   tags: ['checkbox', 'check', 'tick', 'select', 'checked', 'unchecked', 'indeterminate', 'todo'],
   states: ['unchecked', 'checked', 'indeterminate'],

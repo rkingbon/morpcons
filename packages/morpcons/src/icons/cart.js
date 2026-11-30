@@ -7,7 +7,7 @@ const basket = 'M 2.5 3 L 4.6 3 L 7.1 14.3 A 1.5 1.5 0 0 0 8.6 15.5 L 17.4 15.5 
 export default registerMorpCon(defineMorpCon({
   name: 'cart',
   title: 'Add to Cart',
-  category: 'commerce',
+  category: 'retail',
   tier: 'free',
   tags: ['cart', 'shopping', 'basket', 'add to cart', 'checkout', 'store', 'added', 'buy'],
   states: ['empty', 'added'],

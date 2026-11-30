@@ -7,7 +7,7 @@ const gust = (x0, y, x1, r, ex, ey, sweep) => `M ${x0} ${y} L ${x1} ${y} A ${r} 
 export default registerMorpCon(defineMorpCon({
   name: 'wind',
   title: 'Wind',
-  category: 'weather',
+  category: 'sky',
   tier: 'paid',
   tags: ['wind', 'breeze', 'air', 'weather', 'gust', 'fan', 'calm', 'windy'],
   states: ['calm', 'windy'],

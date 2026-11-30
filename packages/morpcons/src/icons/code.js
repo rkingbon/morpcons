@@ -24,7 +24,7 @@ const pupil = `M 15 12 C 15 ${12 + k} ${12 + k} 15 12 15 C ${12 - k} 15 9 ${12 +
 export default registerMorpCon(defineMorpCon({
   name: 'code',
   title: 'Code / Preview',
-  category: 'files',
+  category: 'developer',
   tier: 'paid',
   tags: ['code', 'preview', 'source', 'html', 'developer', 'view', 'eye', 'brackets'],
   states: ['code', 'preview'],

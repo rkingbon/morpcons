@@ -7,7 +7,7 @@ const handset =
 export default registerMorpCon(defineMorpCon({
   name: 'phone',
   title: 'Phone',
-  category: 'communication',
+  category: 'messaging',
   tier: 'paid',
   tags: ['phone', 'call', 'ringing', 'hang up', 'end call', 'telephone', 'incoming', 'contact'],
   states: ['idle', 'ringing', 'ended'],

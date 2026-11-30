@@ -6,7 +6,7 @@ import { poly } from '../shapes.js';
 export default registerMorpCon(defineMorpCon({
   name: 'repost',
   title: 'Repost',
-  category: 'social',
+  category: 'community',
   tier: 'paid',
   tags: ['repost', 'retweet', 'share', 'boost', 'reblog', 'repeat', 'reposted', 'social'],
   states: ['idle', 'reposted'],

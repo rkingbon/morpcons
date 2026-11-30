@@ -5,7 +5,7 @@ import { circle, rect } from '../shapes.js';
 export default registerMorpCon(defineMorpCon({
   name: 'switch',
   title: 'Switch',
-  category: 'actions',
+  category: 'layout',
   tier: 'free',
   tags: ['switch', 'toggle', 'on', 'off', 'enable', 'disable', 'setting', 'control'],
   states: ['off', 'on'],

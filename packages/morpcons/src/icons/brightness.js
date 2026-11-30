@@ -15,7 +15,7 @@ for (let i = 0; i < 8; i++) {
 export default registerMorpCon(defineMorpCon({
   name: 'brightness',
   title: 'Brightness',
-  category: 'theme',
+  category: 'hardware',
   tier: 'paid',
   tags: ['brightness', 'sun', 'display', 'screen', 'dim', 'bright', 'low', 'high'],
   states: ['low', 'high'],

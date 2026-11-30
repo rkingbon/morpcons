@@ -6,7 +6,7 @@ import { line } from '../shapes.js';
 export default registerMorpCon(defineMorpCon({
   name: 'menu-back',
   title: 'Menu / Back',
-  category: 'navigation',
+  category: 'layout',
   tier: 'paid',
   tags: ['hamburger', 'menu', 'back', 'arrow', 'return', 'previous', 'navigation', 'drawer'],
   states: ['menu', 'back'],

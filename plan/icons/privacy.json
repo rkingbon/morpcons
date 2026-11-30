@@ -1,0 +1,837 @@
+{
+  "category": "privacy",
+  "icons": [
+    {
+      "name": "safe",
+      "title": "Safe",
+      "states": [
+        "closed",
+        "open"
+      ],
+      "motion": "the dial spins and the heavy door swings open on its hinge",
+      "tags": [
+        "safe",
+        "vault",
+        "strongbox",
+        "secure",
+        "storage",
+        "bank"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "firewall",
+      "title": "Firewall",
+      "states": [
+        "off",
+        "on"
+      ],
+      "motion": "a brick wall builds up row by row and a flame on top flickers to life",
+      "tags": [
+        "firewall",
+        "network security",
+        "block",
+        "wall",
+        "protection",
+        "traffic"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "encrypt",
+      "title": "Encrypt",
+      "states": [
+        "plain",
+        "encrypted"
+      ],
+      "motion": "text lines on a page scramble into asterisks and a tiny lock snaps onto the corner",
+      "tags": [
+        "encrypt",
+        "encryption",
+        "cipher",
+        "secure",
+        "e2ee",
+        "data"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "incognito",
+      "title": "Incognito",
+      "states": [
+        "off",
+        "on"
+      ],
+      "motion": "a brimmed hat drops down and round glasses slide in beneath it",
+      "tags": [
+        "incognito",
+        "private browsing",
+        "anonymous",
+        "spy",
+        "hidden",
+        "private mode"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "permission",
+      "title": "Permission",
+      "states": [
+        "denied",
+        "granted"
+      ],
+      "motion": "a raised stop hand turns over into an open palm with a check",
+      "tags": [
+        "permission",
+        "access",
+        "allow",
+        "deny",
+        "grant",
+        "consent"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "data-protection",
+      "title": "Data Protection",
+      "states": [
+        "exposed",
+        "protected"
+      ],
+      "motion": "a shield wraps around a database cylinder from behind and fills",
+      "tags": [
+        "data protection",
+        "gdpr",
+        "database security",
+        "protect data",
+        "privacy",
+        "backup"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "motion-sensor",
+      "title": "Motion Sensor",
+      "states": [
+        "idle",
+        "triggered"
+      ],
+      "motion": "a small dome emits arcs that turn jagged as a walking figure crosses",
+      "tags": [
+        "motion sensor",
+        "pir",
+        "intrusion",
+        "detector",
+        "alarm",
+        "security"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "cookie-consent",
+      "title": "Cookie Consent",
+      "states": [
+        "idle",
+        "accepted"
+      ],
+      "motion": "a cookie's chocolate dots pop in and a bite mark snaps out with a check",
+      "tags": [
+        "cookie",
+        "consent",
+        "gdpr",
+        "tracking",
+        "banner",
+        "web privacy"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "tracker-block",
+      "title": "Tracker Blocker",
+      "states": [
+        "allowed",
+        "blocked"
+      ],
+      "motion": "a crosshair with a dot gets a slash drawn across and the dot drops out",
+      "tags": [
+        "tracker",
+        "block tracking",
+        "do not track",
+        "ad tracking",
+        "privacy",
+        "blocker"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "screen-lock",
+      "title": "Screen Lock",
+      "states": [
+        "unlocked",
+        "locked"
+      ],
+      "motion": "a phone screen dims and a padlock drops into its center",
+      "tags": [
+        "screen lock",
+        "lock screen",
+        "auto lock",
+        "device",
+        "phone",
+        "idle"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "secure-folder",
+      "title": "Secure Folder",
+      "states": [
+        "visible",
+        "hidden"
+      ],
+      "motion": "a folder's front flap closes and a small shield pops on its tab",
+      "tags": [
+        "secure folder",
+        "private folder",
+        "hidden files",
+        "vault",
+        "protected",
+        "files"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "face-blur",
+      "title": "Face Blur",
+      "states": [
+        "sharp",
+        "blurred"
+      ],
+      "motion": "a face outline breaks into a grid of soft squares",
+      "tags": [
+        "blur face",
+        "pixelate",
+        "anonymize",
+        "photo privacy",
+        "censor",
+        "redact"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "eavesdrop",
+      "title": "Eavesdrop Guard",
+      "states": [
+        "exposed",
+        "blocked"
+      ],
+      "motion": "sound waves heading toward an ear are cut by a slash",
+      "tags": [
+        "eavesdropping",
+        "wiretap",
+        "listening",
+        "surveillance",
+        "privacy",
+        "audio"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "visibility",
+      "title": "Visibility",
+      "states": [
+        "public",
+        "private"
+      ],
+      "motion": "a globe outline morphs into a padlock",
+      "tags": [
+        "visibility",
+        "public",
+        "private",
+        "audience",
+        "sharing",
+        "who can see"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "camera-cover",
+      "title": "Webcam Cover",
+      "states": [
+        "open",
+        "covered"
+      ],
+      "motion": "a slider glides across the webcam lens and closes over it",
+      "tags": [
+        "webcam cover",
+        "camera privacy",
+        "shutter",
+        "laptop camera",
+        "cover",
+        "spy"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "antivirus",
+      "title": "Antivirus",
+      "states": [
+        "idle",
+        "scanning",
+        "clean"
+      ],
+      "motion": "a scan line sweeps a shield, a bug inside fades out, and a check appears",
+      "tags": [
+        "antivirus",
+        "malware",
+        "scan",
+        "virus",
+        "protection",
+        "security"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "phishing",
+      "title": "Phishing",
+      "states": [
+        "idle",
+        "caught"
+      ],
+      "motion": "a fishing hook drops onto an envelope and a warning mark flashes",
+      "tags": [
+        "phishing",
+        "scam",
+        "fraud",
+        "email scam",
+        "hook",
+        "security awareness"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "breach",
+      "title": "Data Breach",
+      "states": [
+        "secure",
+        "breached"
+      ],
+      "motion": "a crack zigzags down a shield and two small pieces drift apart",
+      "tags": [
+        "breach",
+        "data leak",
+        "hacked",
+        "compromised",
+        "incident",
+        "leak"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "ssl",
+      "title": "SSL Certificate",
+      "states": [
+        "insecure",
+        "secure"
+      ],
+      "motion": "an address bar's warning triangle turns into a small padlock",
+      "tags": [
+        "ssl",
+        "https",
+        "tls",
+        "certificate",
+        "secure site",
+        "browser"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "privacy-screen",
+      "title": "Privacy Screen",
+      "states": [
+        "off",
+        "on"
+      ],
+      "motion": "vertical slats slide over a monitor, narrowing the view from the sides",
+      "tags": [
+        "privacy screen",
+        "privacy filter",
+        "monitor",
+        "shoulder surfing",
+        "display",
+        "office"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "tamper-seal",
+      "title": "Tamper Seal",
+      "states": [
+        "intact",
+        "broken"
+      ],
+      "motion": "a round seal sticker across a seam tears along a zigzag",
+      "tags": [
+        "tamper seal",
+        "tamper evident",
+        "seal",
+        "integrity",
+        "package",
+        "security"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "parental-control",
+      "title": "Parental Controls",
+      "states": [
+        "off",
+        "on"
+      ],
+      "motion": "a small child figure gets a shield wrapped around it from behind a larger figure",
+      "tags": [
+        "parental controls",
+        "kids",
+        "family safety",
+        "screen time",
+        "child",
+        "restrictions"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "key-pair",
+      "title": "Key Pair",
+      "states": [
+        "idle",
+        "matched"
+      ],
+      "motion": "two keys slide toward each other and their teeth interlock",
+      "tags": [
+        "key pair",
+        "public key",
+        "private key",
+        "ssh",
+        "pgp",
+        "crypto"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "policy",
+      "title": "Privacy Policy",
+      "states": [
+        "closed",
+        "open"
+      ],
+      "motion": "a document with a small shield unfolds and its lines draw in",
+      "tags": [
+        "privacy policy",
+        "policy",
+        "terms",
+        "legal",
+        "data policy",
+        "document"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "ad-block",
+      "title": "Ad Blocker",
+      "states": [
+        "allowed",
+        "blocked"
+      ],
+      "motion": "an AD box gets a stop hand pressed over it and fades",
+      "tags": [
+        "ad block",
+        "adblock",
+        "ads",
+        "blocker",
+        "content filter",
+        "browser"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "mic-guard",
+      "title": "Mic Guard",
+      "states": [
+        "open",
+        "blocked"
+      ],
+      "motion": "a small shield slides in front of a microphone and its capsule dims",
+      "tags": [
+        "mic permission",
+        "microphone privacy",
+        "mic access",
+        "block mic",
+        "recording",
+        "guard"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "location-privacy",
+      "title": "Location Privacy",
+      "states": [
+        "shared",
+        "hidden"
+      ],
+      "motion": "a location pin fades to dashed and an eye-slash badge appears on it",
+      "tags": [
+        "location privacy",
+        "hide location",
+        "gps off",
+        "tracking",
+        "precise location",
+        "privacy"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "security-level",
+      "title": "Security Level",
+      "states": [
+        "low",
+        "medium",
+        "high"
+      ],
+      "motion": "bars inside a shield fill from one to three",
+      "tags": [
+        "security level",
+        "strength",
+        "protection",
+        "risk",
+        "score",
+        "settings"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "data-request",
+      "title": "Data Request",
+      "states": [
+        "idle",
+        "exported"
+      ],
+      "motion": "an arrow lifts out of a database stack into a downloadable box",
+      "tags": [
+        "data request",
+        "download my data",
+        "gdpr",
+        "export",
+        "dsar",
+        "takeout"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "ip-mask",
+      "title": "Hide IP",
+      "states": [
+        "exposed",
+        "masked"
+      ],
+      "motion": "an IP label's digits scramble behind a mask outline",
+      "tags": [
+        "hide ip",
+        "ip address",
+        "mask",
+        "anonymous",
+        "network privacy",
+        "proxy"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "safe-search",
+      "title": "Safe Search",
+      "states": [
+        "off",
+        "on"
+      ],
+      "motion": "a shield slides behind a magnifying glass and fills",
+      "tags": [
+        "safe search",
+        "content filter",
+        "family",
+        "search",
+        "explicit",
+        "kids"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "audit-log",
+      "title": "Audit Log",
+      "states": [
+        "idle",
+        "logged"
+      ],
+      "motion": "a new line writes onto a clipboard list with a small clock tick beside it",
+      "tags": [
+        "audit log",
+        "activity log",
+        "history",
+        "compliance",
+        "trail",
+        "events"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "compliance",
+      "title": "Compliance",
+      "states": [
+        "pending",
+        "compliant"
+      ],
+      "motion": "a rosette badge's dashed edge closes and a check stamps in the middle",
+      "tags": [
+        "compliance",
+        "gdpr",
+        "hipaa",
+        "soc2",
+        "certified",
+        "regulation"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "security-patch",
+      "title": "Security Patch",
+      "states": [
+        "vulnerable",
+        "patched"
+      ],
+      "motion": "a bandage strip slides diagonally over a crack in a shield",
+      "tags": [
+        "security patch",
+        "update",
+        "vulnerability",
+        "fix",
+        "hotfix",
+        "cve"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "alarm-panel",
+      "title": "Alarm Panel",
+      "states": [
+        "disarmed",
+        "home",
+        "away"
+      ],
+      "motion": "a keypad panel's indicator moves between an open house, a house with a dot, and a locked house",
+      "tags": [
+        "alarm panel",
+        "security system",
+        "arm",
+        "disarm",
+        "home alarm",
+        "keypad"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "glass-break",
+      "title": "Glass Break Sensor",
+      "states": [
+        "intact",
+        "broken"
+      ],
+      "motion": "cracks spread from a point across a window pane and a sensor dot flashes",
+      "tags": [
+        "glass break",
+        "window sensor",
+        "burglary",
+        "break in",
+        "alarm",
+        "detector"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "confidential",
+      "title": "Confidential",
+      "states": [
+        "open",
+        "sealed"
+      ],
+      "motion": "a folder closes and a diagonal stamp bar thumps across its front",
+      "tags": [
+        "confidential",
+        "classified",
+        "secret",
+        "nda",
+        "sensitive",
+        "folder"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "lockdown",
+      "title": "Lockdown",
+      "states": [
+        "normal",
+        "lockdown"
+      ],
+      "motion": "bars slide down over a building's door and windows",
+      "tags": [
+        "lockdown",
+        "shelter in place",
+        "secure building",
+        "emergency",
+        "lock all",
+        "campus"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "door-sensor",
+      "title": "Door Sensor",
+      "states": [
+        "closed",
+        "open"
+      ],
+      "motion": "a door swings open and the two sensor blocks on its edge separate with a pulse",
+      "tags": [
+        "door sensor",
+        "contact sensor",
+        "open close",
+        "smart home",
+        "entry",
+        "alarm"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "consent",
+      "title": "Consent",
+      "states": [
+        "pending",
+        "given"
+      ],
+      "motion": "a toggle beside a document line slides on and a check appears",
+      "tags": [
+        "consent",
+        "opt in",
+        "agree",
+        "permission",
+        "gdpr",
+        "preferences"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "access-list",
+      "title": "Allow / Block List",
+      "states": [
+        "allowed",
+        "blocked"
+      ],
+      "motion": "a list's leading checks flip one by one into slashed circles",
+      "tags": [
+        "allowlist",
+        "blocklist",
+        "whitelist",
+        "blacklist",
+        "rules",
+        "filter"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "rfid-block",
+      "title": "RFID Blocking",
+      "states": [
+        "exposed",
+        "shielded"
+      ],
+      "motion": "wireless arcs coming off a card are cut by a sleeve that slides over it",
+      "tags": [
+        "rfid",
+        "nfc block",
+        "contactless",
+        "skimming",
+        "card sleeve",
+        "wallet"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "remote-wipe",
+      "title": "Remote Wipe",
+      "states": [
+        "idle",
+        "wiping",
+        "wiped"
+      ],
+      "motion": "waves sweep down a phone screen and its content lines vanish",
+      "tags": [
+        "remote wipe",
+        "erase device",
+        "lost phone",
+        "mdm",
+        "factory reset",
+        "find device"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "sensitive-content",
+      "title": "Sensitive Content",
+      "states": [
+        "hidden",
+        "revealed"
+      ],
+      "motion": "a frosted cover with an eye-slash lifts off an image frame",
+      "tags": [
+        "sensitive content",
+        "nsfw",
+        "content warning",
+        "blur media",
+        "spoiler",
+        "mature"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "turnstile",
+      "title": "Turnstile",
+      "states": [
+        "locked",
+        "open"
+      ],
+      "motion": "the three-arm rotor turns a third of a rotation to let through",
+      "tags": [
+        "turnstile",
+        "gate",
+        "access control",
+        "entry",
+        "barrier",
+        "station"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "keyhole",
+      "title": "Keyhole",
+      "states": [
+        "covered",
+        "uncovered"
+      ],
+      "motion": "the swing cover over a keyhole pivots aside to reveal the slot",
+      "tags": [
+        "keyhole",
+        "lock",
+        "peek",
+        "door",
+        "access",
+        "escutcheon"
+      ],
+      "tier": "paid"
+    }
+  ]
+}

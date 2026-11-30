@@ -1,0 +1,746 @@
+{
+  "category": "creative",
+  "icons": [
+    {
+      "name": "pen-tool",
+      "title": "Pen Tool",
+      "states": [
+        "idle",
+        "drawing"
+      ],
+      "motion": "the nib traces a bezier path and an anchor node appears",
+      "tags": [
+        "pen",
+        "tool",
+        "vector",
+        "path",
+        "bezier"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "sketch",
+      "title": "Sketch",
+      "states": [
+        "blank",
+        "sketched"
+      ],
+      "motion": "a scribble line draws across the pad",
+      "tags": [
+        "sketch",
+        "draw",
+        "doodle",
+        "pad"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "palette",
+      "title": "Palette",
+      "states": [
+        "idle",
+        "mixing"
+      ],
+      "motion": "paint dabs pop in and swirl together",
+      "tags": [
+        "palette",
+        "paint",
+        "color",
+        "artist"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "swatches",
+      "title": "Swatches",
+      "states": [
+        "stacked",
+        "fanned"
+      ],
+      "motion": "the color cards fan out from a pivot",
+      "tags": [
+        "swatches",
+        "colors",
+        "samples",
+        "palette"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "color-wheel",
+      "title": "Color Wheel",
+      "states": [
+        "idle",
+        "picking"
+      ],
+      "motion": "a marker orbits the hue ring and stops",
+      "tags": [
+        "color",
+        "wheel",
+        "hue",
+        "picker"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "gradient",
+      "title": "Gradient",
+      "states": [
+        "linear",
+        "radial"
+      ],
+      "motion": "the bands morph into rings",
+      "tags": [
+        "gradient",
+        "blend",
+        "fill",
+        "color"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "bezier",
+      "title": "Bezier",
+      "states": [
+        "straight",
+        "curved"
+      ],
+      "motion": "handles pull the line into a curve",
+      "tags": [
+        "bezier",
+        "curve",
+        "vector",
+        "handles"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "shape-tool",
+      "title": "Shape Tool",
+      "states": [
+        "square",
+        "circle",
+        "triangle"
+      ],
+      "motion": "the shape morphs between forms",
+      "tags": [
+        "shapes",
+        "tool",
+        "draw",
+        "vector"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "artboard",
+      "title": "Artboard",
+      "states": [
+        "empty",
+        "framed"
+      ],
+      "motion": "a frame with a label grows on the canvas",
+      "tags": [
+        "artboard",
+        "frame",
+        "canvas",
+        "page"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "distribute",
+      "title": "Distribute",
+      "states": [
+        "idle",
+        "distributed"
+      ],
+      "motion": "boxes spread to equal gaps",
+      "tags": [
+        "distribute",
+        "spacing",
+        "even",
+        "align"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "group",
+      "title": "Group",
+      "states": [
+        "ungrouped",
+        "grouped"
+      ],
+      "motion": "a dashed bound wraps the objects",
+      "tags": [
+        "group",
+        "objects",
+        "combine",
+        "select"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "boolean",
+      "title": "Boolean",
+      "states": [
+        "union",
+        "subtract",
+        "intersect"
+      ],
+      "motion": "two circles merge, cut, then overlap",
+      "tags": [
+        "boolean",
+        "union",
+        "subtract",
+        "intersect"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "mask",
+      "title": "Mask",
+      "states": [
+        "off",
+        "on"
+      ],
+      "motion": "a circle clips the image inside it",
+      "tags": [
+        "mask",
+        "clip",
+        "hide",
+        "crop"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "opacity",
+      "title": "Opacity",
+      "states": [
+        "solid",
+        "transparent"
+      ],
+      "motion": "a checkerboard shows through the shape",
+      "tags": [
+        "opacity",
+        "transparency",
+        "alpha",
+        "fade"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "spray-can",
+      "title": "Spray Can",
+      "states": [
+        "idle",
+        "spraying"
+      ],
+      "motion": "dots burst from the nozzle",
+      "tags": [
+        "spray",
+        "can",
+        "paint",
+        "graffiti"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "paint-roller",
+      "title": "Paint Roller",
+      "states": [
+        "idle",
+        "rolling"
+      ],
+      "motion": "the roller rolls and leaves a stripe",
+      "tags": [
+        "paint",
+        "roller",
+        "wall",
+        "paint"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "paint-bucket",
+      "title": "Paint Bucket",
+      "states": [
+        "empty",
+        "filled"
+      ],
+      "motion": "paint pours and fills the shape",
+      "tags": [
+        "paint",
+        "bucket",
+        "fill",
+        "color"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "clone-stamp",
+      "title": "Clone Stamp",
+      "states": [
+        "idle",
+        "stamped"
+      ],
+      "motion": "the stamp presses and a copy appears",
+      "tags": [
+        "clone",
+        "stamp",
+        "duplicate",
+        "retouch"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "marker",
+      "title": "Marker",
+      "states": [
+        "capped",
+        "uncapped"
+      ],
+      "motion": "the cap pops off and a stroke draws",
+      "tags": [
+        "marker",
+        "highlighter",
+        "pen",
+        "draw"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "nib",
+      "title": "Nib",
+      "states": [
+        "idle",
+        "writing"
+      ],
+      "motion": "ink flows from the nib into a curl",
+      "tags": [
+        "nib",
+        "fountain",
+        "pen",
+        "calligraphy"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "easel",
+      "title": "Easel",
+      "states": [
+        "blank",
+        "painted"
+      ],
+      "motion": "strokes appear on the canvas",
+      "tags": [
+        "easel",
+        "canvas",
+        "painting",
+        "art"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "scissors",
+      "title": "Scissors",
+      "states": [
+        "open",
+        "cut"
+      ],
+      "motion": "the blades close and a dashed line splits",
+      "tags": [
+        "scissors",
+        "cut",
+        "trim",
+        "craft"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "snap",
+      "title": "Snap",
+      "states": [
+        "off",
+        "on"
+      ],
+      "motion": "a magnet pulls a box into the grid",
+      "tags": [
+        "snap",
+        "grid",
+        "magnet",
+        "align"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "guides",
+      "title": "Guides",
+      "states": [
+        "hidden",
+        "shown"
+      ],
+      "motion": "dashed guide lines draw across the canvas",
+      "tags": [
+        "guides",
+        "lines",
+        "ruler",
+        "layout"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "smudge",
+      "title": "Smudge",
+      "states": [
+        "idle",
+        "smudging"
+      ],
+      "motion": "a fingertip drags across a line and the line softens and smears",
+      "tags": [
+        "smudge",
+        "blend",
+        "finger",
+        "soften"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "transform",
+      "title": "Transform",
+      "states": [
+        "small",
+        "large"
+      ],
+      "motion": "handles drag outward and the box scales",
+      "tags": [
+        "transform",
+        "scale",
+        "resize",
+        "handles"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "skew",
+      "title": "Skew",
+      "states": [
+        "straight",
+        "skewed"
+      ],
+      "motion": "the rectangle leans into a parallelogram",
+      "tags": [
+        "skew",
+        "slant",
+        "shear",
+        "distort"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "warp",
+      "title": "Warp",
+      "states": [
+        "flat",
+        "warped"
+      ],
+      "motion": "the mesh bends into a wave",
+      "tags": [
+        "warp",
+        "distort",
+        "mesh",
+        "bend"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "corner-radius",
+      "title": "Corner Radius",
+      "states": [
+        "sharp",
+        "rounded"
+      ],
+      "motion": "the corner rounds off",
+      "tags": [
+        "corner",
+        "radius",
+        "round",
+        "border"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "stroke-width",
+      "title": "Stroke Width",
+      "states": [
+        "thin",
+        "thick"
+      ],
+      "motion": "the line thickens",
+      "tags": [
+        "stroke",
+        "width",
+        "weight",
+        "border"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "stroke-dash",
+      "title": "Stroke Dash",
+      "states": [
+        "solid",
+        "dashed"
+      ],
+      "motion": "the line breaks into dashes",
+      "tags": [
+        "dash",
+        "dashed",
+        "stroke",
+        "style"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "blur",
+      "title": "Blur",
+      "states": [
+        "sharp",
+        "blurred"
+      ],
+      "motion": "the edges soften with rings",
+      "tags": [
+        "blur",
+        "soften",
+        "effect",
+        "focus"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "shadow",
+      "title": "Shadow",
+      "states": [
+        "off",
+        "on"
+      ],
+      "motion": "an offset shadow shape slides out",
+      "tags": [
+        "shadow",
+        "drop",
+        "effect",
+        "depth"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "component",
+      "title": "Component",
+      "states": [
+        "main",
+        "instance"
+      ],
+      "motion": "the four diamonds turn from filled to outline",
+      "tags": [
+        "component",
+        "instance",
+        "symbol",
+        "design",
+        "system"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "prototype",
+      "title": "Prototype",
+      "states": [
+        "idle",
+        "linked"
+      ],
+      "motion": "an arrow connects two frames",
+      "tags": [
+        "prototype",
+        "link",
+        "flow",
+        "interaction"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "moodboard",
+      "title": "Moodboard",
+      "states": [
+        "empty",
+        "pinned"
+      ],
+      "motion": "images pin onto the board",
+      "tags": [
+        "moodboard",
+        "inspiration",
+        "board",
+        "collage"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "sticker",
+      "title": "Sticker",
+      "states": [
+        "idle",
+        "peeled"
+      ],
+      "motion": "the corner peels up",
+      "tags": [
+        "sticker",
+        "decal",
+        "peel",
+        "label"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "easing",
+      "title": "Easing",
+      "states": [
+        "linear",
+        "ease"
+      ],
+      "motion": "the line bends into an S curve",
+      "tags": [
+        "easing",
+        "curve",
+        "animation",
+        "timing"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "slice",
+      "title": "Slice",
+      "states": [
+        "whole",
+        "sliced"
+      ],
+      "motion": "a knife line splits the shape",
+      "tags": [
+        "slice",
+        "knife",
+        "cut",
+        "export"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "sewing-needle",
+      "title": "Sewing Needle",
+      "states": [
+        "idle",
+        "stitching"
+      ],
+      "motion": "thread loops through the eye and stitches dash",
+      "tags": [
+        "sewing",
+        "needle",
+        "thread",
+        "stitch",
+        "craft"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "yarn",
+      "title": "Yarn",
+      "states": [
+        "ball",
+        "unraveling"
+      ],
+      "motion": "the thread pulls out from the ball",
+      "tags": [
+        "yarn",
+        "knitting",
+        "wool",
+        "craft"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "glue",
+      "title": "Glue",
+      "states": [
+        "closed",
+        "squeezing"
+      ],
+      "motion": "a drop squeezes from the tip",
+      "tags": [
+        "glue",
+        "adhesive",
+        "craft",
+        "stick"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "extrude",
+      "title": "Extrude",
+      "states": [
+        "flat",
+        "extruded"
+      ],
+      "motion": "the face pulls out into a box",
+      "tags": [
+        "extrude",
+        "3d",
+        "depth",
+        "model"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "color-swap",
+      "title": "Color Swap",
+      "states": [
+        "default",
+        "swapped"
+      ],
+      "motion": "two squares exchange places along an arc",
+      "tags": [
+        "swap",
+        "colors",
+        "foreground",
+        "background"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "pattern",
+      "title": "Pattern",
+      "states": [
+        "off",
+        "tiled"
+      ],
+      "motion": "the motif repeats across the tile",
+      "tags": [
+        "pattern",
+        "tile",
+        "repeat",
+        "texture"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "grain",
+      "title": "Grain",
+      "states": [
+        "off",
+        "on"
+      ],
+      "motion": "noise dots sprinkle over the shape",
+      "tags": [
+        "grain",
+        "noise",
+        "texture",
+        "film"
+      ],
+      "tier": "paid"
+    }
+  ]
+}

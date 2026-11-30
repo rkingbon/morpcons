@@ -7,7 +7,7 @@ const band = (x1, x2) => `M ${x1} 15 L ${x1} 12.5 A ${(x2 - x1) / 2} ${(x2 - x1)
 export default registerMorpCon(defineMorpCon({
   name: 'headphones',
   title: 'Headphones',
-  category: 'devices',
+  category: 'audio-video',
   tier: 'paid',
   tags: ['headphones', 'headset', 'audio', 'music', 'listen', 'sound', 'on', 'off'],
   states: ['off', 'on'],

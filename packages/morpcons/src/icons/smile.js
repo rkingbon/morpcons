@@ -7,7 +7,7 @@ const mouth = (y0, yc) => `M 8 ${y0} C 9.5 ${yc} 14.5 ${yc} 16 ${y0}`;
 export default registerMorpCon(defineMorpCon({
   name: 'smile',
   title: 'Mood',
-  category: 'communication',
+  category: 'faces',
   tier: 'free',
   tags: ['smile', 'emoji', 'face', 'mood', 'happy', 'sad', 'neutral', 'reaction', 'feedback'],
   states: ['neutral', 'happy', 'sad'],

@@ -46,7 +46,7 @@ const ring = roundShape(12, 12, 9, [-90, 30, 150], 16);
 export default registerMorpCon(defineMorpCon({
   name: 'alert',
   title: 'Alert',
-  category: 'status',
+  category: 'alerts',
   tier: 'free',
   tags: ['alert', 'warning', 'caution', 'resolved', 'triangle', 'exclamation', 'check', 'notice'],
   states: ['warning', 'resolved'],

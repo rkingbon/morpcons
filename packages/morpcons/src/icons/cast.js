@@ -10,7 +10,7 @@ const waves = ['dot', 'w1', 'w2'];
 export default registerMorpCon(defineMorpCon({
   name: 'cast',
   title: 'Cast',
-  category: 'devices',
+  category: 'networks',
   tier: 'paid',
   tags: ['cast', 'chromecast', 'airplay', 'stream', 'tv', 'mirror', 'casting', 'screen'],
   states: ['idle', 'casting'],

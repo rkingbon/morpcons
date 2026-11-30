@@ -1,0 +1,784 @@
+{
+  "category": "games",
+  "icons": [
+    {
+      "name": "gamepad",
+      "title": "Gamepad",
+      "states": [
+        "disconnected",
+        "connected"
+      ],
+      "motion": "the center LED lights and small vibration lines pulse at the grips",
+      "tags": [
+        "gamepad",
+        "controller",
+        "console",
+        "gaming",
+        "play"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "joystick",
+      "title": "Joystick",
+      "states": [
+        "center",
+        "tilted"
+      ],
+      "motion": "the stick tilts on its base and the button presses down",
+      "tags": [
+        "joystick",
+        "arcade",
+        "stick",
+        "control",
+        "retro"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "arcade-machine",
+      "title": "Arcade Machine",
+      "states": [
+        "idle",
+        "playing"
+      ],
+      "motion": "the cabinet screen lights and pixel dots move across it",
+      "tags": [
+        "arcade",
+        "machine",
+        "cabinet",
+        "retro",
+        "coin"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "handheld",
+      "title": "Handheld",
+      "states": [
+        "off",
+        "on"
+      ],
+      "motion": "the screen lights and the d-pad presses",
+      "tags": [
+        "handheld",
+        "console",
+        "portable",
+        "gaming",
+        "device"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "vr-headset",
+      "title": "VR Headset",
+      "states": [
+        "off",
+        "on"
+      ],
+      "motion": "the lenses glow and view lines spread from the visor",
+      "tags": [
+        "vr",
+        "virtual",
+        "reality",
+        "headset",
+        "immersive"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "playing-cards",
+      "title": "Playing Cards",
+      "states": [
+        "stacked",
+        "fanned"
+      ],
+      "motion": "the stacked cards fan out into an arc",
+      "tags": [
+        "cards",
+        "playing",
+        "poker",
+        "deck",
+        "card",
+        "game"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "chess",
+      "title": "Chess",
+      "states": [
+        "idle",
+        "moved"
+      ],
+      "motion": "the knight lifts and hops an L-shape onto a new square",
+      "tags": [
+        "chess",
+        "knight",
+        "strategy",
+        "board",
+        "move"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "checkmate",
+      "title": "Checkmate",
+      "states": [
+        "check",
+        "mate"
+      ],
+      "motion": "the king wobbles and tips over onto its side",
+      "tags": [
+        "checkmate",
+        "chess",
+        "king",
+        "win",
+        "defeat"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "board-game",
+      "title": "Board Game",
+      "states": [
+        "idle",
+        "moving"
+      ],
+      "motion": "a pawn hops from square to square along the board path",
+      "tags": [
+        "board",
+        "game",
+        "pawn",
+        "tabletop",
+        "family"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "level-up",
+      "title": "Level Up",
+      "states": [
+        "idle",
+        "leveled"
+      ],
+      "motion": "an arrow rises inside the badge and the number ticks up",
+      "tags": [
+        "level",
+        "up",
+        "rank",
+        "progress",
+        "upgrade"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "xp-bar",
+      "title": "XP Bar",
+      "states": [
+        "empty",
+        "filling",
+        "full"
+      ],
+      "motion": "the bar fills left to right and sparks at the end",
+      "tags": [
+        "xp",
+        "experience",
+        "points",
+        "progress",
+        "bar"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "hit-points",
+      "title": "Hit Points",
+      "states": [
+        "full",
+        "half",
+        "empty"
+      ],
+      "motion": "the hearts empty one by one from the right",
+      "tags": [
+        "hearts",
+        "lives",
+        "health",
+        "hp",
+        "game"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "mystery-box",
+      "title": "Mystery Box",
+      "states": [
+        "closed",
+        "open"
+      ],
+      "motion": "the question block bumps up and a coin pops out",
+      "tags": [
+        "mystery",
+        "box",
+        "question",
+        "loot",
+        "surprise"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "chest",
+      "title": "Chest",
+      "states": [
+        "closed",
+        "open"
+      ],
+      "motion": "the lid flips open and sparkles rise from inside",
+      "tags": [
+        "treasure",
+        "chest",
+        "loot",
+        "reward",
+        "box"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "sword",
+      "title": "Sword",
+      "states": [
+        "idle",
+        "slash"
+      ],
+      "motion": "the sword swings and leaves a curved trail",
+      "tags": [
+        "sword",
+        "attack",
+        "weapon",
+        "fight",
+        "rpg"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "bow",
+      "title": "Bow",
+      "states": [
+        "drawn",
+        "released"
+      ],
+      "motion": "the string snaps forward and the arrow flies off",
+      "tags": [
+        "bow",
+        "archery",
+        "arrow",
+        "shoot",
+        "ranged"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "potion",
+      "title": "Potion",
+      "states": [
+        "full",
+        "empty"
+      ],
+      "motion": "the liquid drains and a bubble pops at the neck",
+      "tags": [
+        "potion",
+        "elixir",
+        "magic",
+        "health",
+        "rpg"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "skull",
+      "title": "Skull",
+      "states": [
+        "idle",
+        "defeated"
+      ],
+      "motion": "the eye sockets turn into crosses and the jaw drops",
+      "tags": [
+        "skull",
+        "game",
+        "over",
+        "death",
+        "defeat"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "ghost",
+      "title": "Ghost",
+      "states": [
+        "idle",
+        "scared"
+      ],
+      "motion": "the ghost wobbles and its eyes widen as it shrinks",
+      "tags": [
+        "ghost",
+        "spooky",
+        "halloween",
+        "phantom"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "bomb",
+      "title": "Bomb",
+      "states": [
+        "idle",
+        "lit",
+        "boom"
+      ],
+      "motion": "the fuse sparks and burns down, then the bomb bursts into rays",
+      "tags": [
+        "bomb",
+        "explosive",
+        "fuse",
+        "blast"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "leaderboard",
+      "title": "Leaderboard",
+      "states": [
+        "idle",
+        "climbed"
+      ],
+      "motion": "podium bars rise and a highlight moves up one place",
+      "tags": [
+        "leaderboard",
+        "ranking",
+        "scores",
+        "top"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "achievement",
+      "title": "Achievement",
+      "states": [
+        "locked",
+        "earned"
+      ],
+      "motion": "the badge shines and a ribbon unfurls below it",
+      "tags": [
+        "achievement",
+        "badge",
+        "unlock",
+        "reward"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "quest",
+      "title": "Quest",
+      "states": [
+        "open",
+        "complete"
+      ],
+      "motion": "the scroll rolls closed and a check stamps on it",
+      "tags": [
+        "quest",
+        "mission",
+        "task",
+        "scroll",
+        "objective"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "multiplayer",
+      "title": "Multiplayer",
+      "states": [
+        "solo",
+        "party"
+      ],
+      "motion": "a second figure slides in beside the first",
+      "tags": [
+        "multiplayer",
+        "coop",
+        "party",
+        "players",
+        "online"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "puzzle-cube",
+      "title": "Puzzle Cube",
+      "states": [
+        "scrambled",
+        "solved"
+      ],
+      "motion": "the top layer twists and the face lines align",
+      "tags": [
+        "puzzle",
+        "cube",
+        "rubik",
+        "brain",
+        "twist"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "tic-tac-toe",
+      "title": "Tic-Tac-Toe",
+      "states": [
+        "empty",
+        "won"
+      ],
+      "motion": "marks fill the grid and a line strikes through three",
+      "tags": [
+        "tic",
+        "tac",
+        "toe",
+        "noughts",
+        "crosses",
+        "grid"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "slot-machine",
+      "title": "Slot Machine",
+      "states": [
+        "idle",
+        "spinning",
+        "jackpot"
+      ],
+      "motion": "the reels blur, then stop on three matching symbols",
+      "tags": [
+        "slot",
+        "machine",
+        "casino",
+        "jackpot",
+        "spin"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "claw-machine",
+      "title": "Claw Machine",
+      "states": [
+        "idle",
+        "grabbing"
+      ],
+      "motion": "the claw drops down and closes around a prize",
+      "tags": [
+        "claw",
+        "machine",
+        "prize",
+        "grab",
+        "arcade"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "yoyo",
+      "title": "Yo-Yo",
+      "states": [
+        "up",
+        "down"
+      ],
+      "motion": "the yo-yo drops down the string and spins",
+      "tags": [
+        "yo-yo",
+        "toy",
+        "string",
+        "trick"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "fidget-spinner",
+      "title": "Fidget Spinner",
+      "states": [
+        "idle",
+        "spinning"
+      ],
+      "motion": "the three lobes spin with motion arcs",
+      "tags": [
+        "fidget",
+        "spinner",
+        "toy",
+        "spin"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "toy-blocks",
+      "title": "Toy Blocks",
+      "states": [
+        "loose",
+        "stacked"
+      ],
+      "motion": "the blocks jump into a neat stack",
+      "tags": [
+        "blocks",
+        "toy",
+        "building",
+        "kids",
+        "stack"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "pinball",
+      "title": "Pinball",
+      "states": [
+        "idle",
+        "bumping"
+      ],
+      "motion": "the ball bounces off the round bumper and the flipper kicks up",
+      "tags": [
+        "pinball",
+        "arcade",
+        "flipper",
+        "ball",
+        "table"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "alien",
+      "title": "Alien",
+      "states": [
+        "idle",
+        "moving"
+      ],
+      "motion": "the legs step and the arms wave in two frames",
+      "tags": [
+        "alien",
+        "invader",
+        "pixel",
+        "retro"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "ufo",
+      "title": "UFO",
+      "states": [
+        "idle",
+        "beaming"
+      ],
+      "motion": "a beam cone spreads down from the saucer",
+      "tags": [
+        "ufo",
+        "saucer",
+        "space",
+        "alien",
+        "abduction"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "checkpoint",
+      "title": "Checkpoint",
+      "states": [
+        "idle",
+        "reached"
+      ],
+      "motion": "the flag rises up its pole and a light flashes",
+      "tags": [
+        "checkpoint",
+        "save",
+        "point",
+        "flag",
+        "progress"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "bracket",
+      "title": "Bracket",
+      "states": [
+        "open",
+        "decided"
+      ],
+      "motion": "the lines join step by step to the winner slot",
+      "tags": [
+        "bracket",
+        "tournament",
+        "knockout",
+        "competition"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "versus",
+      "title": "Versus",
+      "states": [
+        "idle",
+        "fight"
+      ],
+      "motion": "the V and S slam together with impact lines",
+      "tags": [
+        "versus",
+        "vs",
+        "battle",
+        "match",
+        "duel"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "power-up",
+      "title": "Power Up",
+      "states": [
+        "idle",
+        "charged"
+      ],
+      "motion": "the orb glows, a bolt inside it flashes and rays pulse out",
+      "tags": [
+        "power",
+        "up",
+        "boost",
+        "buff",
+        "energy",
+        "bonus"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "domino",
+      "title": "Domino",
+      "states": [
+        "standing",
+        "toppled"
+      ],
+      "motion": "the tiles fall in a chain one after another",
+      "tags": [
+        "domino",
+        "tiles",
+        "chain",
+        "topple"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "scratch-card",
+      "title": "Scratch Card",
+      "states": [
+        "covered",
+        "scratched"
+      ],
+      "motion": "the coating scrapes away revealing a star",
+      "tags": [
+        "scratch",
+        "card",
+        "lottery",
+        "prize",
+        "reveal"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "prize-wheel",
+      "title": "Prize Wheel",
+      "states": [
+        "idle",
+        "spinning"
+      ],
+      "motion": "the wheel spins and the pointer ticks over the segments",
+      "tags": [
+        "prize",
+        "wheel",
+        "spin",
+        "fortune",
+        "reward"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "cartridge",
+      "title": "Cartridge",
+      "states": [
+        "ejected",
+        "inserted"
+      ],
+      "motion": "the cartridge slides down into the slot",
+      "tags": [
+        "cartridge",
+        "game",
+        "retro",
+        "console"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "maze",
+      "title": "Maze",
+      "states": [
+        "unsolved",
+        "solved"
+      ],
+      "motion": "a path draws through the maze to the exit",
+      "tags": [
+        "maze",
+        "labyrinth",
+        "puzzle",
+        "path"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "rock-paper-scissors",
+      "title": "Rock Paper Scissors",
+      "states": [
+        "rock",
+        "paper",
+        "scissors"
+      ],
+      "motion": "the fist opens into a flat hand, then two fingers part",
+      "tags": [
+        "rock",
+        "paper",
+        "scissors",
+        "hand",
+        "game"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "coin-flip",
+      "title": "Coin Flip",
+      "states": [
+        "heads",
+        "tails"
+      ],
+      "motion": "the coin flips on its edge and lands on the other face",
+      "tags": [
+        "coin",
+        "flip",
+        "toss",
+        "chance",
+        "decide"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "gem",
+      "title": "Gem",
+      "states": [
+        "idle",
+        "collected"
+      ],
+      "motion": "the gem spins and sparkles pop as it shrinks",
+      "tags": [
+        "gem",
+        "jewel",
+        "crystal",
+        "collect",
+        "reward"
+      ],
+      "tier": "paid"
+    }
+  ]
+}

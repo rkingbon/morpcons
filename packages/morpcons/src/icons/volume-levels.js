@@ -16,7 +16,7 @@ const wave = (r, a) => {
 export default registerMorpCon(defineMorpCon({
   name: 'volume-levels',
   title: 'Volume Levels',
-  category: 'media',
+  category: 'audio-video',
   tier: 'paid',
   tags: ['volume', 'sound', 'speaker', 'level', 'mute', 'muted', 'low', 'high', 'audio'],
   states: ['muted', 'low', 'high'],

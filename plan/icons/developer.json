@@ -1,0 +1,845 @@
+{
+  "category": "developer",
+  "icons": [
+    {
+      "name": "bug",
+      "title": "Bug",
+      "states": [
+        "idle",
+        "crawling"
+      ],
+      "motion": "a beetle outline with six legs; the legs step in alternation and the antennae twitch",
+      "tags": [
+        "bug",
+        "issue",
+        "defect",
+        "debug",
+        "error",
+        "beetle"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "api",
+      "title": "API",
+      "states": [
+        "idle",
+        "requesting",
+        "responded"
+      ],
+      "motion": "two arrows between curly braces; one shoots right as a request, then the other returns left and the braces flash",
+      "tags": [
+        "api",
+        "endpoint",
+        "request",
+        "response",
+        "rest",
+        "integration"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "webhook",
+      "title": "Webhook",
+      "states": [
+        "idle",
+        "fired"
+      ],
+      "motion": "a hook-shaped curve with a dot at its tail; the dot runs along the curve and bursts at the tip",
+      "tags": [
+        "webhook",
+        "callback",
+        "event",
+        "hook",
+        "trigger",
+        "http"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "deploy",
+      "title": "Deploy",
+      "states": [
+        "idle",
+        "deploying",
+        "deployed"
+      ],
+      "motion": "a box rises off a base line on an up arrow, then the arrow turns into a check beside the box",
+      "tags": [
+        "deploy",
+        "ship",
+        "release",
+        "publish",
+        "production",
+        "launch"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "pod",
+      "title": "Container",
+      "states": [
+        "stopped",
+        "running"
+      ],
+      "motion": "a box split into three stacked cells; the cells light one by one and a small running dot pulses",
+      "tags": [
+        "container",
+        "docker",
+        "pod",
+        "image",
+        "runtime",
+        "service"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "cluster",
+      "title": "Cluster",
+      "states": [
+        "idle",
+        "scaling"
+      ],
+      "motion": "three hexagon nodes in a triangle; a fourth and fifth hexagon pop in as links draw to them",
+      "tags": [
+        "cluster",
+        "kubernetes",
+        "nodes",
+        "scale",
+        "orchestration",
+        "infra"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "pipeline",
+      "title": "CI Pipeline",
+      "states": [
+        "idle",
+        "running",
+        "passed",
+        "failed"
+      ],
+      "motion": "three dots on a horizontal line light up in sequence, then the last dot becomes a check or a cross",
+      "tags": [
+        "ci",
+        "pipeline",
+        "build",
+        "checks",
+        "actions",
+        "cd"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "build",
+      "title": "Build",
+      "states": [
+        "idle",
+        "building",
+        "built"
+      ],
+      "motion": "small blocks drop and stack into a tower, the top block lands with a check",
+      "tags": [
+        "build",
+        "compile",
+        "bundle",
+        "make",
+        "artifact",
+        "assemble"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "test",
+      "title": "Run Tests",
+      "states": [
+        "idle",
+        "running",
+        "passed",
+        "failed"
+      ],
+      "motion": "two dots inside round brackets turn into a check or a cross as a ring spins",
+      "tags": [
+        "test",
+        "unit test",
+        "spec",
+        "qa",
+        "passing",
+        "failing"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "commit",
+      "title": "Commit",
+      "states": [
+        "idle",
+        "committed"
+      ],
+      "motion": "a ring on a horizontal line; the ring fills solid and the line extends a step to the right",
+      "tags": [
+        "commit",
+        "git",
+        "save",
+        "change",
+        "history",
+        "version"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "pull-request",
+      "title": "Pull Request",
+      "states": [
+        "open",
+        "merged",
+        "closed"
+      ],
+      "motion": "two branch dots with an arrow from one to the other; the arrow curves into a merge or gets a cross",
+      "tags": [
+        "pull request",
+        "pr",
+        "merge request",
+        "review",
+        "git",
+        "branch"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "repo-fork",
+      "title": "Fork",
+      "states": [
+        "idle",
+        "forked"
+      ],
+      "motion": "a single line from a dot splits into a Y with two dots at the ends",
+      "tags": [
+        "fork",
+        "repository",
+        "copy",
+        "git",
+        "clone",
+        "branch"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "repo",
+      "title": "Repository",
+      "states": [
+        "private",
+        "public"
+      ],
+      "motion": "a book-like repo outline with a small lock; the shackle lifts away and a globe dot appears",
+      "tags": [
+        "repository",
+        "repo",
+        "project",
+        "source",
+        "git",
+        "codebase"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "diff",
+      "title": "Diff",
+      "states": [
+        "unified",
+        "split"
+      ],
+      "motion": "stacked lines with plus and minus marks slide apart into two side-by-side panes",
+      "tags": [
+        "diff",
+        "changes",
+        "compare",
+        "patch",
+        "split",
+        "unified"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "merge-conflict",
+      "title": "Merge Conflict",
+      "states": [
+        "conflicted",
+        "resolved"
+      ],
+      "motion": "two arrows meet head on with a cross between them, then turn and align side by side",
+      "tags": [
+        "conflict",
+        "merge",
+        "resolve",
+        "git",
+        "clash",
+        "rebase"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "release",
+      "title": "Release",
+      "states": [
+        "draft",
+        "published"
+      ],
+      "motion": "a dashed tag outline turns solid and a small star pops from its hole",
+      "tags": [
+        "release",
+        "version",
+        "tag",
+        "changelog",
+        "publish",
+        "semver"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "dependency",
+      "title": "Dependencies",
+      "states": [
+        "resolving",
+        "installed"
+      ],
+      "motion": "three small cubes linked by lines; links draw in and each cube gets a tick",
+      "tags": [
+        "dependency",
+        "package",
+        "npm",
+        "modules",
+        "install",
+        "library"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "cache",
+      "title": "Cache",
+      "states": [
+        "cold",
+        "warm"
+      ],
+      "motion": "a layered disk stack with a bolt; the bolt flashes and the layers glow from bottom to top",
+      "tags": [
+        "cache",
+        "fast",
+        "memory",
+        "speed",
+        "redis",
+        "store"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "lambda",
+      "title": "Serverless Function",
+      "states": [
+        "idle",
+        "invoked"
+      ],
+      "motion": "a lambda glyph inside a rounded square; a ring pulses outward as the glyph bounces",
+      "tags": [
+        "lambda",
+        "serverless",
+        "function",
+        "cloud",
+        "invoke",
+        "faas"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "variable",
+      "title": "Variable",
+      "states": [
+        "idle",
+        "assigned"
+      ],
+      "motion": "an x between parentheses; an equals sign slides in and a value dot drops beside it",
+      "tags": [
+        "variable",
+        "var",
+        "value",
+        "assign",
+        "parameter",
+        "code"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "braces",
+      "title": "Braces",
+      "states": [
+        "collapsed",
+        "expanded"
+      ],
+      "motion": "a pair of curly braces with three dots between them springs apart to make room for two indented lines",
+      "tags": [
+        "braces",
+        "json",
+        "object",
+        "code",
+        "curly",
+        "data"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "regex",
+      "title": "Regex",
+      "states": [
+        "idle",
+        "matched"
+      ],
+      "motion": "a dot followed by an asterisk; the asterisk spins and an underline sweeps across the match",
+      "tags": [
+        "regex",
+        "regular expression",
+        "pattern",
+        "match",
+        "search",
+        "code"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "logs",
+      "title": "Logs",
+      "states": [
+        "idle",
+        "streaming"
+      ],
+      "motion": "stacked log lines scroll upward, the newest line types in at the bottom",
+      "tags": [
+        "logs",
+        "console",
+        "output",
+        "events",
+        "stream",
+        "debug"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "breakpoint",
+      "title": "Breakpoint",
+      "states": [
+        "off",
+        "on"
+      ],
+      "motion": "a gutter line with an empty circle; the circle fills solid and a short arrow points at it",
+      "tags": [
+        "breakpoint",
+        "debug",
+        "pause",
+        "stop",
+        "gutter",
+        "code"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "step-over",
+      "title": "Step Over",
+      "states": [
+        "idle",
+        "stepped"
+      ],
+      "motion": "an arc arrow hops over a dot and lands on the next line marker",
+      "tags": [
+        "step over",
+        "debugger",
+        "next",
+        "step",
+        "debug",
+        "continue"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "profiler",
+      "title": "Profiler",
+      "states": [
+        "idle",
+        "profiling"
+      ],
+      "motion": "stacked flame-graph bars grow from the bottom at different widths",
+      "tags": [
+        "profiler",
+        "performance",
+        "flame graph",
+        "cpu",
+        "trace",
+        "optimize"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "env",
+      "title": "Environment",
+      "states": [
+        "dev",
+        "staging",
+        "prod"
+      ],
+      "motion": "three stacked layers; the highlight climbs from the bottom layer to the top one",
+      "tags": [
+        "environment",
+        "env",
+        "staging",
+        "production",
+        "development",
+        "config"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "secrets",
+      "title": "Secrets",
+      "states": [
+        "masked",
+        "revealed"
+      ],
+      "motion": "a row of asterisks inside angle brackets morphs into short letter strokes",
+      "tags": [
+        "secrets",
+        "env vars",
+        "api key",
+        "token",
+        "masked",
+        "credentials"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "feature-flag",
+      "title": "Feature Flag",
+      "states": [
+        "off",
+        "on"
+      ],
+      "motion": "a small flag on a toggle track; the knob slides right and the flag unfurls",
+      "tags": [
+        "feature flag",
+        "toggle",
+        "rollout",
+        "experiment",
+        "flag",
+        "release"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "rollback",
+      "title": "Rollback",
+      "states": [
+        "idle",
+        "rolling-back",
+        "done"
+      ],
+      "motion": "an up arrow from a box curls backward into a counterclockwise loop and lands with a check",
+      "tags": [
+        "rollback",
+        "revert",
+        "undo deploy",
+        "restore",
+        "previous",
+        "recover"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "issue",
+      "title": "Issue",
+      "states": [
+        "open",
+        "closed"
+      ],
+      "motion": "a circle with a dot in the middle; the dot morphs into a check as the circle closes its stroke",
+      "tags": [
+        "issue",
+        "ticket",
+        "task",
+        "bug report",
+        "open",
+        "closed"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "code-review",
+      "title": "Code Review",
+      "states": [
+        "pending",
+        "approved",
+        "changes"
+      ],
+      "motion": "an eye above angle brackets; the eye closes into a check or turns into a small comment bubble",
+      "tags": [
+        "code review",
+        "review",
+        "approve",
+        "request changes",
+        "pr",
+        "feedback"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "snippet",
+      "title": "Snippet",
+      "states": [
+        "idle",
+        "inserted"
+      ],
+      "motion": "a scissors pair snips a short code line out and the clipped piece slides into a box",
+      "tags": [
+        "snippet",
+        "code",
+        "clip",
+        "template",
+        "reuse",
+        "insert"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "query",
+      "title": "Query",
+      "states": [
+        "idle",
+        "running",
+        "done"
+      ],
+      "motion": "a small cylinder with a magnifier; the lens circles the cylinder then a check appears",
+      "tags": [
+        "query",
+        "sql",
+        "database",
+        "select",
+        "search",
+        "fetch"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "schema",
+      "title": "Schema",
+      "states": [
+        "collapsed",
+        "expanded"
+      ],
+      "motion": "one table box splits into three linked boxes connected by relation lines",
+      "tags": [
+        "schema",
+        "erd",
+        "tables",
+        "relations",
+        "model",
+        "database"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "migration",
+      "title": "Migration",
+      "states": [
+        "pending",
+        "applied"
+      ],
+      "motion": "an arrow travels from a dashed cylinder to a solid one and the dashed one fades",
+      "tags": [
+        "migration",
+        "database",
+        "migrate",
+        "schema change",
+        "upgrade",
+        "move"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "cron",
+      "title": "Cron Job",
+      "states": [
+        "idle",
+        "scheduled"
+      ],
+      "motion": "a clock face inside angle brackets; the hand sweeps and a small repeat arrow wraps the clock",
+      "tags": [
+        "cron",
+        "schedule",
+        "job",
+        "recurring",
+        "task",
+        "timer"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "queue",
+      "title": "Queue",
+      "states": [
+        "empty",
+        "busy"
+      ],
+      "motion": "a horizontal channel; small blocks slide in from the left and line up, the first one exits right",
+      "tags": [
+        "queue",
+        "jobs",
+        "messages",
+        "buffer",
+        "worker",
+        "fifo"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "extension",
+      "title": "Extension",
+      "states": [
+        "disabled",
+        "enabled"
+      ],
+      "motion": "a jigsaw piece outline slides sideways and clicks into a notch, then fills",
+      "tags": [
+        "extension",
+        "plugin",
+        "add-on",
+        "addon",
+        "integration",
+        "install"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "binary",
+      "title": "Binary",
+      "states": [
+        "idle",
+        "streaming"
+      ],
+      "motion": "columns of ones and zeros shift down by one row in a loop",
+      "tags": [
+        "binary",
+        "bits",
+        "data",
+        "machine code",
+        "digital",
+        "bytes"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "compile",
+      "title": "Compile",
+      "states": [
+        "source",
+        "compiled"
+      ],
+      "motion": "curly braces fold inward and collapse into a solid cube outline",
+      "tags": [
+        "compile",
+        "build",
+        "transpile",
+        "bundle",
+        "source",
+        "binary"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "prettify",
+      "title": "Format Code",
+      "states": [
+        "messy",
+        "formatted"
+      ],
+      "motion": "misaligned code lines slide left and right until their indents line up",
+      "tags": [
+        "format",
+        "prettier",
+        "lint",
+        "indent",
+        "clean code",
+        "beautify"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "playground",
+      "title": "Playground",
+      "states": [
+        "idle",
+        "running"
+      ],
+      "motion": "angle brackets around a play triangle; the triangle pulses and output lines appear below",
+      "tags": [
+        "playground",
+        "sandbox",
+        "repl",
+        "try",
+        "run",
+        "demo"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "html-tag",
+      "title": "HTML Tag",
+      "states": [
+        "open",
+        "closed"
+      ],
+      "motion": "angle brackets pair up and a slash draws in between them to close the tag",
+      "tags": [
+        "html",
+        "tag",
+        "markup",
+        "xml",
+        "element",
+        "web"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "hotfix",
+      "title": "Hotfix",
+      "states": [
+        "idle",
+        "patched"
+      ],
+      "motion": "a bandage strip slides diagonally over a pair of angle brackets and a spark fades",
+      "tags": [
+        "hotfix",
+        "patch",
+        "quick fix",
+        "repair",
+        "urgent",
+        "fix"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "stack-trace",
+      "title": "Stack Trace",
+      "states": [
+        "collapsed",
+        "expanded"
+      ],
+      "motion": "a single error line with a small warning mark unfolds into a stack of indented frame lines",
+      "tags": [
+        "stack trace",
+        "error",
+        "exception",
+        "traceback",
+        "debug",
+        "crash"
+      ],
+      "tier": "paid"
+    }
+  ]
+}

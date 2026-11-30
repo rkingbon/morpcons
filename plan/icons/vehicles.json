@@ -1,0 +1,822 @@
+{
+  "category": "vehicles",
+  "icons": [
+    {
+      "name": "car",
+      "title": "Car",
+      "states": [
+        "idle",
+        "driving"
+      ],
+      "motion": "wheels spin and speed lines streak behind the car body",
+      "tags": [
+        "car",
+        "auto",
+        "drive",
+        "vehicle",
+        "sedan"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "bus",
+      "title": "Bus",
+      "states": [
+        "waiting",
+        "departing"
+      ],
+      "motion": "the door folds shut and the bus slides forward with wheels turning",
+      "tags": [
+        "bus",
+        "coach",
+        "public",
+        "transport",
+        "commute"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "train",
+      "title": "Train",
+      "states": [
+        "idle",
+        "moving"
+      ],
+      "motion": "the train rocks slightly as track sleepers scroll underneath",
+      "tags": [
+        "train",
+        "rail",
+        "railway",
+        "locomotive",
+        "commute"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "tram",
+      "title": "Tram",
+      "states": [
+        "idle",
+        "moving"
+      ],
+      "motion": "the tram glides along the rail and the pantograph sparks on the wire",
+      "tags": [
+        "tram",
+        "streetcar",
+        "trolley",
+        "light",
+        "rail"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "metro",
+      "title": "Metro",
+      "states": [
+        "closed",
+        "open"
+      ],
+      "motion": "the front doors slide apart on the rounded metro car",
+      "tags": [
+        "metro",
+        "subway",
+        "underground",
+        "tube",
+        "transit"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "bicycle",
+      "title": "Bicycle",
+      "states": [
+        "idle",
+        "riding"
+      ],
+      "motion": "both wheels spin and the pedal crank turns",
+      "tags": [
+        "bicycle",
+        "bike",
+        "cycle",
+        "ride",
+        "cycling"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "scooter",
+      "title": "Scooter",
+      "states": [
+        "locked",
+        "unlocked"
+      ],
+      "motion": "the kickstand folds up and the handlebar light turns on",
+      "tags": [
+        "scooter",
+        "e-scooter",
+        "kick",
+        "rental",
+        "micromobility"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "motorcycle",
+      "title": "Motorcycle",
+      "states": [
+        "idle",
+        "revving"
+      ],
+      "motion": "puffs burst from the exhaust and the bike leans forward",
+      "tags": [
+        "motorcycle",
+        "motorbike",
+        "bike",
+        "rider"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "taxi",
+      "title": "Taxi",
+      "states": [
+        "busy",
+        "available"
+      ],
+      "motion": "the roof sign lights up and a small check flashes on it",
+      "tags": [
+        "taxi",
+        "cab",
+        "ride",
+        "hail",
+        "available"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "ambulance",
+      "title": "Ambulance",
+      "states": [
+        "idle",
+        "siren"
+      ],
+      "motion": "the roof light flashes and alert arcs pulse from both sides",
+      "tags": [
+        "ambulance",
+        "emergency",
+        "medical",
+        "siren",
+        "paramedic"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "fire-truck",
+      "title": "Fire Truck",
+      "states": [
+        "idle",
+        "extended"
+      ],
+      "motion": "the ladder rises from the roof at an angle and extends",
+      "tags": [
+        "fire",
+        "truck",
+        "engine",
+        "ladder",
+        "emergency"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "police-car",
+      "title": "Police Car",
+      "states": [
+        "idle",
+        "siren"
+      ],
+      "motion": "the roof beacon alternates left and right with flash rays",
+      "tags": [
+        "police",
+        "car",
+        "patrol",
+        "siren",
+        "emergency",
+        "cop"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "helicopter",
+      "title": "Helicopter",
+      "states": [
+        "idle",
+        "flying"
+      ],
+      "motion": "the rotor blur spins and the body lifts off the skids",
+      "tags": [
+        "helicopter",
+        "chopper",
+        "rotor",
+        "air",
+        "flight"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "plane-takeoff",
+      "title": "Plane Takeoff",
+      "states": [
+        "ground",
+        "airborne"
+      ],
+      "motion": "the nose tilts up, the plane leaves the runway line and the gear tucks in",
+      "tags": [
+        "plane",
+        "takeoff",
+        "departure",
+        "flight",
+        "airport"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "sailboat",
+      "title": "Sailboat",
+      "states": [
+        "calm",
+        "sailing"
+      ],
+      "motion": "the sail fills into a curve and the boat leans with a wave",
+      "tags": [
+        "sailboat",
+        "sail",
+        "yacht",
+        "boat",
+        "sea"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "ship",
+      "title": "Ship",
+      "states": [
+        "docked",
+        "sailing"
+      ],
+      "motion": "smoke rises from the funnel and waves roll past the hull",
+      "tags": [
+        "ship",
+        "cruise",
+        "ferry",
+        "liner",
+        "sea"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "submarine",
+      "title": "Submarine",
+      "states": [
+        "surfaced",
+        "diving"
+      ],
+      "motion": "the periscope retracts, the hull sinks below the wave line and bubbles rise",
+      "tags": [
+        "submarine",
+        "underwater",
+        "dive",
+        "sub",
+        "navy"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "hot-air-balloon",
+      "title": "Hot Air Balloon",
+      "states": [
+        "grounded",
+        "flying"
+      ],
+      "motion": "a burner flame flickers and the balloon rises with its basket",
+      "tags": [
+        "hot",
+        "air",
+        "balloon",
+        "flight",
+        "ride",
+        "sky"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "parking",
+      "title": "Parking",
+      "states": [
+        "free",
+        "occupied"
+      ],
+      "motion": "a car slides into the bay below the P sign",
+      "tags": [
+        "parking",
+        "lot",
+        "space",
+        "spot",
+        "garage"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "fuel-pump",
+      "title": "Fuel Pump",
+      "states": [
+        "idle",
+        "fueling"
+      ],
+      "motion": "the nozzle hose drips and the gauge window fills",
+      "tags": [
+        "fuel",
+        "gas",
+        "petrol",
+        "station",
+        "pump"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "fuel-gauge",
+      "title": "Fuel Gauge",
+      "states": [
+        "empty",
+        "half",
+        "full"
+      ],
+      "motion": "the needle sweeps from E across the arc to F",
+      "tags": [
+        "fuel",
+        "gauge",
+        "tank",
+        "level",
+        "gas"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "speedometer",
+      "title": "Speedometer",
+      "states": [
+        "slow",
+        "fast"
+      ],
+      "motion": "the needle swings across the dial to the high end",
+      "tags": [
+        "speedometer",
+        "speed",
+        "dashboard",
+        "gauge",
+        "velocity"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "steering-wheel",
+      "title": "Steering Wheel",
+      "states": [
+        "straight",
+        "turning"
+      ],
+      "motion": "the wheel rotates a quarter turn on its hub",
+      "tags": [
+        "steering",
+        "wheel",
+        "drive",
+        "turn",
+        "control"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "traffic-light",
+      "title": "Traffic Light",
+      "states": [
+        "red",
+        "amber",
+        "green"
+      ],
+      "motion": "the active lamp moves down the housing from red to amber to green",
+      "tags": [
+        "traffic",
+        "light",
+        "signal",
+        "stop",
+        "go"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "boom-barrier",
+      "title": "Boom Barrier",
+      "states": [
+        "closed",
+        "open"
+      ],
+      "motion": "the striped arm swings up from horizontal to vertical",
+      "tags": [
+        "barrier",
+        "boom",
+        "gate",
+        "toll",
+        "checkpoint"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "tire",
+      "title": "Tire",
+      "states": [
+        "inflated",
+        "flat"
+      ],
+      "motion": "the tire squashes at the bottom and a warning mark appears",
+      "tags": [
+        "tire",
+        "tyre",
+        "pressure",
+        "flat",
+        "wheel"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "seatbelt",
+      "title": "Seatbelt",
+      "states": [
+        "unbuckled",
+        "buckled"
+      ],
+      "motion": "the strap draws across the seated figure and clicks into the buckle",
+      "tags": [
+        "seatbelt",
+        "safety",
+        "buckle",
+        "seat",
+        "car"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "key-fob",
+      "title": "Key Fob",
+      "states": [
+        "idle",
+        "unlocking"
+      ],
+      "motion": "a button presses in and signal arcs fly out of the fob",
+      "tags": [
+        "key",
+        "fob",
+        "remote",
+        "car",
+        "unlock"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "engine",
+      "title": "Engine",
+      "states": [
+        "ok",
+        "warning"
+      ],
+      "motion": "the engine outline tightens and an exclamation mark pops beside it",
+      "tags": [
+        "engine",
+        "check",
+        "motor",
+        "warning",
+        "service"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "headlight",
+      "title": "Headlight",
+      "states": [
+        "low",
+        "high"
+      ],
+      "motion": "the light beams swing from angled down to straight and longer",
+      "tags": [
+        "headlight",
+        "beam",
+        "lights",
+        "high",
+        "low"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "wiper",
+      "title": "Wiper",
+      "states": [
+        "idle",
+        "wiping"
+      ],
+      "motion": "the wiper arm sweeps an arc across the windshield and drops clear",
+      "tags": [
+        "wiper",
+        "windshield",
+        "rain",
+        "wipe",
+        "car"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "tow-truck",
+      "title": "Tow Truck",
+      "states": [
+        "idle",
+        "towing"
+      ],
+      "motion": "the hook arm lifts and a small car tilts up behind the truck",
+      "tags": [
+        "tow",
+        "truck",
+        "roadside",
+        "breakdown",
+        "recovery"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "cable-car",
+      "title": "Cable Car",
+      "states": [
+        "idle",
+        "moving"
+      ],
+      "motion": "the cabin slides along the sloped cable between two pylons",
+      "tags": [
+        "cable",
+        "car",
+        "gondola",
+        "ropeway",
+        "lift"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "car-wash",
+      "title": "Car Wash",
+      "states": [
+        "idle",
+        "washing"
+      ],
+      "motion": "droplets fall from an arch and round brushes spin by the car",
+      "tags": [
+        "car",
+        "wash",
+        "clean",
+        "wash",
+        "bay"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "tractor",
+      "title": "Tractor",
+      "states": [
+        "idle",
+        "plowing"
+      ],
+      "motion": "the large rear wheel turns and soil lines trail behind",
+      "tags": [
+        "tractor",
+        "farm",
+        "agriculture",
+        "plow"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "bulldozer",
+      "title": "Bulldozer",
+      "states": [
+        "idle",
+        "pushing"
+      ],
+      "motion": "the blade lowers and pushes forward as the tracks roll",
+      "tags": [
+        "bulldozer",
+        "dozer",
+        "construction",
+        "earthmover"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "excavator",
+      "title": "Excavator",
+      "states": [
+        "idle",
+        "digging"
+      ],
+      "motion": "the arm curls and the bucket scoops down and back up",
+      "tags": [
+        "excavator",
+        "digger",
+        "construction",
+        "backhoe"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "bus-stop",
+      "title": "Bus Stop",
+      "states": [
+        "waiting",
+        "arriving"
+      ],
+      "motion": "a bus approaches the stop sign and halts beside it",
+      "tags": [
+        "bus",
+        "stop",
+        "station",
+        "shelter",
+        "transit"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "speed-limit",
+      "title": "Speed Limit",
+      "states": [
+        "normal",
+        "exceeded"
+      ],
+      "motion": "the round sign ring flashes and the number shakes",
+      "tags": [
+        "speed",
+        "limit",
+        "sign",
+        "road",
+        "warning"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "gear-shift",
+      "title": "Gear Shift",
+      "states": [
+        "p",
+        "r",
+        "n",
+        "d"
+      ],
+      "motion": "the lever knob slides through the gate positions",
+      "tags": [
+        "gear",
+        "shift",
+        "transmission",
+        "park",
+        "drive"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "brake",
+      "title": "Brake",
+      "states": [
+        "released",
+        "pressed"
+      ],
+      "motion": "the pedal tilts down and arc lines grip the disc",
+      "tags": [
+        "brake",
+        "pedal",
+        "stop",
+        "braking"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "horn",
+      "title": "Horn",
+      "states": [
+        "idle",
+        "honking"
+      ],
+      "motion": "sound arcs burst from the horn bell with a slight shake",
+      "tags": [
+        "horn",
+        "honk",
+        "beep",
+        "sound",
+        "car"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "drone",
+      "title": "Drone",
+      "states": [
+        "grounded",
+        "flying"
+      ],
+      "motion": "the four rotors spin up and the drone lifts with a shadow below",
+      "tags": [
+        "drone",
+        "quadcopter",
+        "aerial",
+        "uav"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "walk-signal",
+      "title": "Walk Signal",
+      "states": [
+        "wait",
+        "walk"
+      ],
+      "motion": "the raised hand morphs into a walking figure",
+      "tags": [
+        "walk",
+        "signal",
+        "crosswalk",
+        "pedestrian",
+        "crossing"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "license-plate",
+      "title": "License Plate",
+      "states": [
+        "idle",
+        "scanned"
+      ],
+      "motion": "a scan line sweeps across the plate and corner brackets lock",
+      "tags": [
+        "license",
+        "plate",
+        "number",
+        "registration",
+        "anpr"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "turn-signal",
+      "title": "Turn Signal",
+      "states": [
+        "off",
+        "left",
+        "right"
+      ],
+      "motion": "the left or right arrow blinks on its side",
+      "tags": [
+        "turn",
+        "signal",
+        "indicator",
+        "blinker",
+        "direction"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "hazard-lights",
+      "title": "Hazard Lights",
+      "states": [
+        "off",
+        "on"
+      ],
+      "motion": "the nested triangles blink alternately",
+      "tags": [
+        "hazard",
+        "lights",
+        "warning",
+        "emergency",
+        "flashers"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "parking-meter",
+      "title": "Parking Meter",
+      "states": [
+        "expired",
+        "paid"
+      ],
+      "motion": "a coin drops in and the dial needle swings back to full",
+      "tags": [
+        "parking",
+        "meter",
+        "pay",
+        "time",
+        "coin"
+      ],
+      "tier": "paid"
+    }
+  ]
+}

@@ -9,7 +9,7 @@ const O = [12, 13];
 export default registerMorpCon(defineMorpCon({
   name: 'pin',
   title: 'Pin',
-  category: 'actions',
+  category: 'maps',
   tier: 'paid',
   tags: ['pin', 'pushpin', 'stick', 'fix', 'keep', 'pinned', 'unpinned', 'favorite'],
   states: ['unpinned', 'pinned'],

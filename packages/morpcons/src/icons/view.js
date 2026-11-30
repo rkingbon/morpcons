@@ -5,7 +5,7 @@ import { rect } from '../shapes.js';
 export default registerMorpCon(defineMorpCon({
   name: 'view',
   title: 'Grid / List',
-  category: 'navigation',
+  category: 'layout',
   tier: 'free',
   tags: ['view', 'grid', 'list', 'layout', 'tiles', 'rows', 'gallery', 'display'],
   states: ['grid', 'list'],

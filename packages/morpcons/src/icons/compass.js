@@ -5,7 +5,7 @@ import { circle, polygon } from '../shapes.js';
 export default registerMorpCon(defineMorpCon({
   name: 'compass',
   title: 'Compass',
-  category: 'navigation',
+  category: 'maps',
   tier: 'paid',
   tags: ['compass', 'navigate', 'navigation', 'explore', 'direction', 'heading', 'north', 'discover'],
   states: ['idle', 'navigating'],

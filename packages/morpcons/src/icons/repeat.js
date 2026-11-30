@@ -7,7 +7,7 @@ const dim = { opacity: 0.4, rotate: -180 };
 export default registerMorpCon(defineMorpCon({
   name: 'repeat',
   title: 'Repeat',
-  category: 'media',
+  category: 'audio-video',
   tier: 'paid',
   tags: ['repeat', 'loop', 'repeat one', 'repeat all', 'playlist', 'music', 'cycle', 'off'],
   states: ['off', 'all', 'one'],

@@ -7,7 +7,7 @@ const keys = (pts) => pts.map(([x, y]) => `M ${x} ${y} L ${x + 0.01} ${y}`).join
 export default registerMorpCon(defineMorpCon({
   name: 'keyboard',
   title: 'Keyboard',
-  category: 'devices',
+  category: 'hardware',
   tier: 'paid',
   tags: ['keyboard', 'type', 'input', 'keys', 'hide keyboard', 'show keyboard', 'visible', 'hidden'],
   states: ['visible', 'hidden'],

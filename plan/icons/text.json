@@ -1,0 +1,765 @@
+{
+  "category": "text",
+  "icons": [
+    {
+      "name": "bold",
+      "title": "Bold",
+      "states": [
+        "off",
+        "on"
+      ],
+      "motion": "a letter B stroke thickens outward and settles with a small press",
+      "tags": [
+        "bold",
+        "strong",
+        "format",
+        "weight",
+        "text",
+        "b"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "italic",
+      "title": "Italic",
+      "states": [
+        "off",
+        "on"
+      ],
+      "motion": "an upright I leans right into a slanted I with its serifs sliding",
+      "tags": [
+        "italic",
+        "emphasis",
+        "slant",
+        "format",
+        "text",
+        "i"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "underline",
+      "title": "Underline",
+      "states": [
+        "off",
+        "on"
+      ],
+      "motion": "a letter U sits above a baseline that draws in from left to right",
+      "tags": [
+        "underline",
+        "format",
+        "text",
+        "u",
+        "emphasis",
+        "line"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "strikethrough",
+      "title": "Strikethrough",
+      "states": [
+        "off",
+        "on"
+      ],
+      "motion": "a horizontal line slices through the middle of an S from left to right",
+      "tags": [
+        "strikethrough",
+        "strike",
+        "cross out",
+        "delete",
+        "format",
+        "text"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "heading",
+      "title": "Heading",
+      "states": [
+        "h1",
+        "h2",
+        "h3"
+      ],
+      "motion": "a letter H with a small number beside it that rolls from 1 to 2 to 3",
+      "tags": [
+        "heading",
+        "title",
+        "h1",
+        "h2",
+        "h3",
+        "header"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "quote",
+      "title": "Quote",
+      "states": [
+        "idle",
+        "quoted"
+      ],
+      "motion": "two quote marks drop in above a text line and the line indents behind a left bar",
+      "tags": [
+        "quote",
+        "blockquote",
+        "citation",
+        "quotation",
+        "testimonial",
+        "text"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "spellcheck",
+      "title": "Spellcheck",
+      "states": [
+        "idle",
+        "checking",
+        "correct"
+      ],
+      "motion": "a wavy red-style underline under abc straightens and turns into a check",
+      "tags": [
+        "spellcheck",
+        "spelling",
+        "typo",
+        "proofread",
+        "grammar",
+        "check"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "paste",
+      "title": "Paste",
+      "states": [
+        "idle",
+        "pasted"
+      ],
+      "motion": "a clipboard with an arrow sliding down into a document that gains lines",
+      "tags": [
+        "paste",
+        "clipboard",
+        "insert",
+        "ctrl v",
+        "text",
+        "put"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "cut",
+      "title": "Cut",
+      "states": [
+        "idle",
+        "cut"
+      ],
+      "motion": "a scissors blades close and snip a dashed line in two",
+      "tags": [
+        "cut",
+        "scissors",
+        "clip",
+        "ctrl x",
+        "remove",
+        "trim"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "find-replace",
+      "title": "Find and Replace",
+      "states": [
+        "idle",
+        "replaced"
+      ],
+      "motion": "a magnifier over an A; the A flips into a B with a small swap arrow",
+      "tags": [
+        "find",
+        "replace",
+        "search",
+        "substitute",
+        "edit",
+        "text"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "text-color",
+      "title": "Text Color",
+      "states": [
+        "idle",
+        "applied"
+      ],
+      "motion": "a letter A with a bar beneath it; the bar fills solid from left to right",
+      "tags": [
+        "text color",
+        "font color",
+        "color",
+        "a",
+        "format",
+        "paint"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "highlight",
+      "title": "Highlight",
+      "states": [
+        "off",
+        "on"
+      ],
+      "motion": "a marker tip sweeps across a text line and a wide band appears behind it",
+      "tags": [
+        "highlight",
+        "marker",
+        "highlighter",
+        "emphasis",
+        "mark",
+        "text"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "line-height",
+      "title": "Line Height",
+      "states": [
+        "tight",
+        "loose"
+      ],
+      "motion": "three text lines spread apart vertically while a double arrow beside them stretches",
+      "tags": [
+        "line height",
+        "leading",
+        "spacing",
+        "lines",
+        "typography",
+        "text"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "letter-spacing",
+      "title": "Letter Spacing",
+      "states": [
+        "tight",
+        "loose"
+      ],
+      "motion": "two letters drift apart horizontally while a double arrow under them stretches",
+      "tags": [
+        "letter spacing",
+        "tracking",
+        "kerning",
+        "spacing",
+        "typography",
+        "text"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "superscript",
+      "title": "Superscript",
+      "states": [
+        "off",
+        "on"
+      ],
+      "motion": "a small 2 rises from the baseline to the upper right of an x",
+      "tags": [
+        "superscript",
+        "exponent",
+        "power",
+        "raised",
+        "format",
+        "math"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "subscript",
+      "title": "Subscript",
+      "states": [
+        "off",
+        "on"
+      ],
+      "motion": "a small 2 drops from the baseline to the lower right of an x",
+      "tags": [
+        "subscript",
+        "chemical",
+        "index",
+        "lowered",
+        "format",
+        "text"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "clear-format",
+      "title": "Clear Formatting",
+      "states": [
+        "idle",
+        "cleared"
+      ],
+      "motion": "a letter T gets a diagonal slash drawn through it and the T thins",
+      "tags": [
+        "clear formatting",
+        "remove format",
+        "plain text",
+        "reset",
+        "clean",
+        "text"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "numbered-list",
+      "title": "Numbered List",
+      "states": [
+        "idle",
+        "numbered"
+      ],
+      "motion": "three text lines get small 1 2 3 numbers drawing in at their left",
+      "tags": [
+        "numbered list",
+        "ordered list",
+        "numbers",
+        "list",
+        "steps",
+        "ol"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "horizontal-rule",
+      "title": "Divider",
+      "states": [
+        "hidden",
+        "shown"
+      ],
+      "motion": "a line draws across between two text blocks and they move apart to make room",
+      "tags": [
+        "divider",
+        "horizontal rule",
+        "separator",
+        "hr",
+        "line",
+        "break"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "paragraph",
+      "title": "Paragraph Mark",
+      "states": [
+        "hidden",
+        "shown"
+      ],
+      "motion": "a pilcrow mark draws its loop and two stems beside a short text line",
+      "tags": [
+        "paragraph",
+        "pilcrow",
+        "formatting marks",
+        "invisible",
+        "show marks",
+        "text"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "text-wrap",
+      "title": "Text Wrap",
+      "states": [
+        "nowrap",
+        "wrap"
+      ],
+      "motion": "a line running past the edge bends down with an arrow and continues on the next line",
+      "tags": [
+        "text wrap",
+        "wrap",
+        "word wrap",
+        "overflow",
+        "line",
+        "break"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "word-count",
+      "title": "Word Count",
+      "states": [
+        "idle",
+        "counting"
+      ],
+      "motion": "text lines on the left with a small tally on the right that adds marks",
+      "tags": [
+        "word count",
+        "characters",
+        "count",
+        "length",
+        "stats",
+        "words"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "text-direction",
+      "title": "Text Direction",
+      "states": [
+        "ltr",
+        "rtl"
+      ],
+      "motion": "a pilcrow with an arrow beneath that flips from pointing right to pointing left",
+      "tags": [
+        "text direction",
+        "rtl",
+        "ltr",
+        "right to left",
+        "language",
+        "bidi"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "text-case",
+      "title": "Text Case",
+      "states": [
+        "lower",
+        "upper",
+        "title"
+      ],
+      "motion": "a lowercase a grows into a capital A and then into Aa",
+      "tags": [
+        "text case",
+        "uppercase",
+        "lowercase",
+        "capitalize",
+        "title case",
+        "caps"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "translate",
+      "title": "Translate",
+      "states": [
+        "original",
+        "translated"
+      ],
+      "motion": "a letter A and a script glyph swap places in two overlapping speech boxes",
+      "tags": [
+        "translate",
+        "language",
+        "localize",
+        "i18n",
+        "translation",
+        "multilingual"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "footnote",
+      "title": "Footnote",
+      "states": [
+        "hidden",
+        "shown"
+      ],
+      "motion": "a small number pops above a word and a short line appears at the bottom of the page",
+      "tags": [
+        "footnote",
+        "endnote",
+        "reference",
+        "note",
+        "citation",
+        "superscript"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "markdown",
+      "title": "Markdown",
+      "states": [
+        "edit",
+        "preview"
+      ],
+      "motion": "an M with a down arrow inside a rounded box; the glyph fades and formatted lines replace it",
+      "tags": [
+        "markdown",
+        "md",
+        "syntax",
+        "preview",
+        "writing",
+        "format"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "text-box",
+      "title": "Text Box",
+      "states": [
+        "empty",
+        "filled"
+      ],
+      "motion": "a dashed box with a T; the dashes go solid and text lines fill beside the T",
+      "tags": [
+        "text box",
+        "text frame",
+        "textbox",
+        "insert text",
+        "type tool",
+        "area"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "toc",
+      "title": "Table of Contents",
+      "states": [
+        "collapsed",
+        "expanded"
+      ],
+      "motion": "a single line expands into a list of lines with indents and small numbers",
+      "tags": [
+        "table of contents",
+        "toc",
+        "outline",
+        "chapters",
+        "index",
+        "navigation"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "vertical-align",
+      "title": "Vertical Align",
+      "states": [
+        "top",
+        "middle",
+        "bottom"
+      ],
+      "motion": "a text block inside a frame slides from the top to the middle to the bottom",
+      "tags": [
+        "vertical align",
+        "valign",
+        "top",
+        "middle",
+        "bottom",
+        "position"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "callout",
+      "title": "Callout",
+      "states": [
+        "idle",
+        "shown"
+      ],
+      "motion": "a box with an exclamation mark at its left slides in and its text lines draw",
+      "tags": [
+        "callout",
+        "admonition",
+        "note box",
+        "tip",
+        "warning box",
+        "info"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "drop-cap",
+      "title": "Drop Cap",
+      "states": [
+        "off",
+        "on"
+      ],
+      "motion": "the first letter of a paragraph grows large and drops down to span three lines",
+      "tags": [
+        "drop cap",
+        "initial",
+        "first letter",
+        "typography",
+        "editorial",
+        "magazine"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "page-break",
+      "title": "Page Break",
+      "states": [
+        "idle",
+        "inserted"
+      ],
+      "motion": "a dashed line splits a page outline and the lower half slides down",
+      "tags": [
+        "page break",
+        "break",
+        "new page",
+        "split",
+        "document",
+        "insert"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "track-changes",
+      "title": "Track Changes",
+      "states": [
+        "off",
+        "on"
+      ],
+      "motion": "a text line gets a strike through one word and a caret inserts a new word above",
+      "tags": [
+        "track changes",
+        "revisions",
+        "suggest",
+        "edit mode",
+        "review",
+        "markup"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "format-painter",
+      "title": "Format Painter",
+      "states": [
+        "idle",
+        "applied"
+      ],
+      "motion": "a paint roller rolls across a text line and the line thickens behind it",
+      "tags": [
+        "format painter",
+        "copy style",
+        "paint format",
+        "brush",
+        "style",
+        "apply"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "gutter",
+      "title": "Line Numbers",
+      "states": [
+        "hidden",
+        "shown"
+      ],
+      "motion": "a narrow gutter slides in at the left of text lines with 1 2 3 appearing",
+      "tags": [
+        "line numbers",
+        "gutter",
+        "lines",
+        "code",
+        "editor",
+        "numbering"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "truncate",
+      "title": "Truncate",
+      "states": [
+        "full",
+        "truncated"
+      ],
+      "motion": "a long text line shortens from the right and three dots appear at its end",
+      "tags": [
+        "truncate",
+        "ellipsis",
+        "shorten",
+        "overflow",
+        "clip",
+        "text"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "link-preview",
+      "title": "Link Preview",
+      "states": [
+        "collapsed",
+        "expanded"
+      ],
+      "motion": "a short underlined link line unfolds into a card with an image block and a title line",
+      "tags": [
+        "link preview",
+        "unfurl",
+        "embed",
+        "card",
+        "url",
+        "rich link"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "insert-text",
+      "title": "Insert Text",
+      "states": [
+        "idle",
+        "inserted"
+      ],
+      "motion": "a caret mark appears under a gap in a line and a short word pops into the gap",
+      "tags": [
+        "insert",
+        "caret",
+        "add text",
+        "proofreading",
+        "edit",
+        "insertion"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "typewriter",
+      "title": "Typewriter",
+      "states": [
+        "idle",
+        "typing"
+      ],
+      "motion": "keys on a typewriter strike up and down while the paper rises one line",
+      "tags": [
+        "typewriter",
+        "typing",
+        "write",
+        "vintage",
+        "author",
+        "keys"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "smart-quotes",
+      "title": "Smart Quotes",
+      "states": [
+        "straight",
+        "curly"
+      ],
+      "motion": "two straight tick marks curl into rounded typographic quote marks",
+      "tags": [
+        "smart quotes",
+        "curly quotes",
+        "typography",
+        "autoformat",
+        "quotes",
+        "punctuation"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "inline-code",
+      "title": "Inline Code",
+      "states": [
+        "off",
+        "on"
+      ],
+      "motion": "backticks slide in on both sides of a word and a soft box draws behind it",
+      "tags": [
+        "inline code",
+        "code",
+        "monospace",
+        "backtick",
+        "format",
+        "snippet"
+      ],
+      "tier": "paid"
+    }
+  ]
+}

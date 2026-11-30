@@ -9,7 +9,7 @@ const edge = (s, h) => poly([3, s], [12, s + h], [21, s]);
 export default registerMorpCon(defineMorpCon({
   name: 'layers',
   title: 'Layers',
-  category: 'editor',
+  category: 'creative',
   tier: 'paid',
   tags: ['layers', 'stack', 'levels', 'arrange', 'depth', 'expand', 'sheets', 'z-index'],
   states: ['stacked', 'expanded'],

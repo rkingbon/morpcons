@@ -21,7 +21,7 @@ for (let i = 0; i < 5; i++) {
 export default registerMorpCon(defineMorpCon({
   name: 'star',
   title: 'Star',
-  category: 'actions',
+  category: 'community',
   tier: 'free',
   tags: ['star', 'favorite', 'rate', 'rating', 'starred', 'bookmark', 'like'],
   states: ['idle', 'starred'],

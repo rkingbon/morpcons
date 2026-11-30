@@ -30,7 +30,7 @@ function at(s) {
 export default registerMorpCon(defineMorpCon({
   name: 'route',
   title: 'Route',
-  category: 'navigation',
+  category: 'maps',
   tier: 'paid',
   tags: ['route', 'directions', 'path', 'navigation', 'trip', 'journey', 'waypoints', 'navigating'],
   states: ['idle', 'navigating'],

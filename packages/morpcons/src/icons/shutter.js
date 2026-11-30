@@ -22,7 +22,7 @@ for (let i = 0; i < 6; i++) blades[`b${i}`] = { d: blade(i, 4.2), capture: { d: 
 export default registerMorpCon(defineMorpCon({
   name: 'shutter',
   title: 'Shutter',
-  category: 'media',
+  category: 'camera',
   tier: 'paid',
   tags: ['shutter', 'aperture', 'camera', 'capture', 'photo', 'snap', 'lens', 'screenshot'],
   states: ['idle', 'capture'],

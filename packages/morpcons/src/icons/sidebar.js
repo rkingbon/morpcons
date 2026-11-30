@@ -5,7 +5,7 @@ import { line, poly, rect } from '../shapes.js';
 export default registerMorpCon(defineMorpCon({
   name: 'sidebar',
   title: 'Sidebar',
-  category: 'navigation',
+  category: 'layout',
   tier: 'paid',
   tags: ['sidebar', 'panel', 'drawer', 'layout', 'collapse', 'expand'],
   states: ['open', 'closed'],

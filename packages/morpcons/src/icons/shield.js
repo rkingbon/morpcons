@@ -9,7 +9,7 @@ const check = poly([8.5, 12], [11, 14.5], [15.5, 10]);
 export default registerMorpCon(defineMorpCon({
   name: 'shield',
   title: 'Shield',
-  category: 'security',
+  category: 'privacy',
   tier: 'paid',
   tags: ['shield', 'security', 'protection', 'protected', 'safe', 'antivirus', 'guard', 'on', 'off'],
   states: ['off', 'on'],

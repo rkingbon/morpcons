@@ -1,0 +1,689 @@
+{
+  "category": "learning",
+  "icons": [
+    {
+      "name": "book",
+      "title": "Book",
+      "states": [
+        "closed",
+        "open"
+      ],
+      "motion": "the cover swings open and the pages fan out to both sides",
+      "tags": [
+        "book",
+        "read",
+        "reading",
+        "library",
+        "novel"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "graduation-cap",
+      "title": "Graduation Cap",
+      "states": [
+        "idle",
+        "tossed"
+      ],
+      "motion": "the mortarboard flies up with a spin and the tassel swings",
+      "tags": [
+        "graduation",
+        "cap",
+        "degree",
+        "graduate",
+        "education"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "notebook",
+      "title": "Notebook",
+      "states": [
+        "blank",
+        "written"
+      ],
+      "motion": "handwritten lines scribble across the spiral-bound page",
+      "tags": [
+        "notebook",
+        "notes",
+        "journal",
+        "spiral",
+        "write"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "quiz",
+      "title": "Quiz",
+      "states": [
+        "unanswered",
+        "correct",
+        "wrong"
+      ],
+      "motion": "the question mark on the card flips over to a check or an X",
+      "tags": [
+        "quiz",
+        "test",
+        "question",
+        "trivia",
+        "assessment"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "certificate",
+      "title": "Certificate",
+      "states": [
+        "idle",
+        "awarded"
+      ],
+      "motion": "a rosette seal stamps onto the certificate and its ribbons drop",
+      "tags": [
+        "certificate",
+        "diploma",
+        "credential",
+        "award",
+        "completion"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "backpack",
+      "title": "Backpack",
+      "states": [
+        "closed",
+        "open"
+      ],
+      "motion": "the top flap lifts and the strap swings",
+      "tags": [
+        "backpack",
+        "school bag",
+        "rucksack",
+        "student",
+        "bag"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "lesson",
+      "title": "Lesson",
+      "states": [
+        "locked",
+        "unlocked",
+        "complete"
+      ],
+      "motion": "the lock on the lesson card pops open, then morphs into a check",
+      "tags": [
+        "lesson",
+        "module",
+        "unit",
+        "course step",
+        "chapter"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "bookshelf",
+      "title": "Bookshelf",
+      "states": [
+        "sparse",
+        "full"
+      ],
+      "motion": "book spines slide onto the shelf and the last one leans",
+      "tags": [
+        "bookshelf",
+        "library",
+        "books",
+        "collection",
+        "reading list"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "chalkboard",
+      "title": "Chalkboard",
+      "states": [
+        "blank",
+        "written"
+      ],
+      "motion": "a formula line writes across the board on its stand",
+      "tags": [
+        "chalkboard",
+        "blackboard",
+        "whiteboard",
+        "class",
+        "teach"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "exam",
+      "title": "Exam",
+      "states": [
+        "ungraded",
+        "graded"
+      ],
+      "motion": "a circled grade mark draws onto the test paper corner",
+      "tags": [
+        "exam",
+        "test",
+        "grade",
+        "score",
+        "results"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "flashcard",
+      "title": "Flashcard",
+      "states": [
+        "front",
+        "back"
+      ],
+      "motion": "the card flips over on its vertical axis showing the other side",
+      "tags": [
+        "flashcard",
+        "memorize",
+        "study cards",
+        "vocabulary",
+        "revise"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "assignment",
+      "title": "Assignment",
+      "states": [
+        "assigned",
+        "submitted"
+      ],
+      "motion": "the clipboard page slides up into a tray and a check appears",
+      "tags": [
+        "assignment",
+        "homework",
+        "submit",
+        "task",
+        "coursework"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "course",
+      "title": "Course",
+      "states": [
+        "idle",
+        "enrolled"
+      ],
+      "motion": "a play triangle on the book cover pulses and a plus turns into a check",
+      "tags": [
+        "course",
+        "class",
+        "online course",
+        "training",
+        "enroll"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "language",
+      "title": "Language Learning",
+      "states": [
+        "source",
+        "target"
+      ],
+      "motion": "the letter A in the bubble flips and redraws as a different script glyph",
+      "tags": [
+        "language",
+        "learn language",
+        "translate",
+        "vocabulary",
+        "linguistics"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "pointer-stick",
+      "title": "Teacher Pointer",
+      "states": [
+        "idle",
+        "pointing"
+      ],
+      "motion": "the long pointer swings up to tap a dot on the board, which pulses",
+      "tags": [
+        "pointer",
+        "teacher",
+        "explain",
+        "board",
+        "lesson"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "ebook",
+      "title": "E-book",
+      "states": [
+        "idle",
+        "reading"
+      ],
+      "motion": "a page on the e-reader screen turns with a curled corner",
+      "tags": [
+        "ebook",
+        "e-reader",
+        "kindle",
+        "digital book",
+        "tablet"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "pencil-case",
+      "title": "Pencil Case",
+      "states": [
+        "closed",
+        "open"
+      ],
+      "motion": "the zipper runs along the pouch and a pencil tip pokes out",
+      "tags": [
+        "pencil case",
+        "stationery",
+        "pouch",
+        "school supplies",
+        "pens"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "highlighter",
+      "title": "Highlighter",
+      "states": [
+        "idle",
+        "highlighting"
+      ],
+      "motion": "the chisel tip glides over a text line, leaving a thick band",
+      "tags": [
+        "highlighter",
+        "highlight",
+        "mark",
+        "study",
+        "notes"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "mind-map",
+      "title": "Mind Map",
+      "states": [
+        "collapsed",
+        "expanded"
+      ],
+      "motion": "branches sprout from the centre bubble to four small nodes",
+      "tags": [
+        "mind map",
+        "brainstorm",
+        "ideas",
+        "concept map",
+        "diagram"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "learning-path",
+      "title": "Learning Path",
+      "states": [
+        "start",
+        "progress",
+        "done"
+      ],
+      "motion": "a winding path fills node by node and ends with a flag",
+      "tags": [
+        "learning path",
+        "curriculum",
+        "journey",
+        "roadmap",
+        "progress"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "hint",
+      "title": "Hint",
+      "states": [
+        "hidden",
+        "revealed"
+      ],
+      "motion": "a folded card corner peels back revealing a small bulb",
+      "tags": [
+        "hint",
+        "tip",
+        "clue",
+        "help",
+        "reveal"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "abc-blocks",
+      "title": "ABC Blocks",
+      "states": [
+        "scattered",
+        "stacked"
+      ],
+      "motion": "three letter blocks tumble into a neat stack",
+      "tags": [
+        "abc",
+        "blocks",
+        "kids",
+        "alphabet",
+        "preschool"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "lecture",
+      "title": "Lecture",
+      "states": [
+        "idle",
+        "presenting"
+      ],
+      "motion": "a figure beside the board raises a pointer and a line draws on the board",
+      "tags": [
+        "lecture",
+        "teacher",
+        "instructor",
+        "class",
+        "presentation"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "online-class",
+      "title": "Online Class",
+      "states": [
+        "idle",
+        "live"
+      ],
+      "motion": "a graduation cap drops onto the laptop screen and a live dot pulses",
+      "tags": [
+        "online class",
+        "e-learning",
+        "webinar",
+        "remote learning",
+        "virtual classroom"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "library-card",
+      "title": "Library Card",
+      "states": [
+        "idle",
+        "checked-out"
+      ],
+      "motion": "a book slides over the card and a date stamp lands",
+      "tags": [
+        "library card",
+        "borrow",
+        "check out",
+        "membership",
+        "library"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "reading-list",
+      "title": "Reading List",
+      "states": [
+        "idle",
+        "added"
+      ],
+      "motion": "a small book drops onto the list and a new row slides in",
+      "tags": [
+        "reading list",
+        "to read",
+        "books",
+        "queue",
+        "syllabus"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "school-bell",
+      "title": "School Bell",
+      "states": [
+        "idle",
+        "ringing"
+      ],
+      "motion": "the handbell tilts side to side and ring arcs pulse out",
+      "tags": [
+        "school bell",
+        "handbell",
+        "class start",
+        "recess",
+        "ring"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "locker",
+      "title": "Locker",
+      "states": [
+        "closed",
+        "open"
+      ],
+      "motion": "the tall locker door swings open on its hinge",
+      "tags": [
+        "locker",
+        "school",
+        "gym",
+        "storage",
+        "cubby"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "scholarship",
+      "title": "Scholarship",
+      "states": [
+        "idle",
+        "awarded"
+      ],
+      "motion": "a coin drops onto the graduation cap and a sparkle pops",
+      "tags": [
+        "scholarship",
+        "grant",
+        "tuition",
+        "funding",
+        "award"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "attendance",
+      "title": "Attendance",
+      "states": [
+        "absent",
+        "present"
+      ],
+      "motion": "a user head on the roll sheet gets a check beside it",
+      "tags": [
+        "attendance",
+        "roll call",
+        "present",
+        "register",
+        "check in"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "study",
+      "title": "Study",
+      "states": [
+        "idle",
+        "studying"
+      ],
+      "motion": "the desk lamp clicks on and a light cone falls over the open book",
+      "tags": [
+        "study",
+        "revise",
+        "homework",
+        "desk",
+        "focus"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "diary",
+      "title": "Diary",
+      "states": [
+        "locked",
+        "unlocked"
+      ],
+      "motion": "the strap clasp on the book pops open and the cover lifts",
+      "tags": [
+        "diary",
+        "journal",
+        "private",
+        "personal",
+        "log"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "answer-sheet",
+      "title": "Answer Sheet",
+      "states": [
+        "blank",
+        "filled"
+      ],
+      "motion": "bubbles on the sheet fill one per row",
+      "tags": [
+        "answer sheet",
+        "bubble sheet",
+        "multiple choice",
+        "exam",
+        "omr"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "timetable",
+      "title": "Class Timetable",
+      "states": [
+        "empty",
+        "filled"
+      ],
+      "motion": "the weekly grid cells fill with short subject bars",
+      "tags": [
+        "timetable",
+        "class schedule",
+        "periods",
+        "school week",
+        "planner"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "school-desk",
+      "title": "School Desk",
+      "states": [
+        "empty",
+        "occupied"
+      ],
+      "motion": "a book drops onto the desk top and the chair slides in",
+      "tags": [
+        "desk",
+        "classroom",
+        "seat",
+        "student",
+        "school"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "student",
+      "title": "Student",
+      "states": [
+        "idle",
+        "graduated"
+      ],
+      "motion": "a mortarboard drops onto the figure's head",
+      "tags": [
+        "student",
+        "learner",
+        "pupil",
+        "graduate",
+        "alumni"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "classroom",
+      "title": "Classroom",
+      "states": [
+        "empty",
+        "in-session"
+      ],
+      "motion": "rows of desks in front of the board get small heads one by one",
+      "tags": [
+        "classroom",
+        "class",
+        "school",
+        "lesson",
+        "room"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "homework",
+      "title": "Homework",
+      "states": [
+        "todo",
+        "done"
+      ],
+      "motion": "a pencil inside the house outline scribbles and a check appears",
+      "tags": [
+        "homework",
+        "assignment",
+        "study at home",
+        "task",
+        "school"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "difficulty",
+      "title": "Difficulty Level",
+      "states": [
+        "beginner",
+        "intermediate",
+        "advanced"
+      ],
+      "motion": "three rising bars beside a cap fill one more per level",
+      "tags": [
+        "difficulty",
+        "level",
+        "beginner",
+        "advanced",
+        "skill level"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "dictionary",
+      "title": "Dictionary",
+      "states": [
+        "closed",
+        "searching"
+      ],
+      "motion": "the thick book with an Aa label opens and a magnifier slides over a word",
+      "tags": [
+        "dictionary",
+        "definition",
+        "glossary",
+        "lookup",
+        "words"
+      ],
+      "tier": "paid"
+    }
+  ]
+}

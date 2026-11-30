@@ -10,7 +10,7 @@ const MID = 0.6; // running-state base scale of both sand piles (loop multiplies
 export default registerMorpCon(defineMorpCon({
   name: 'hourglass',
   title: 'Hourglass',
-  category: 'data',
+  category: 'time',
   tier: 'paid',
   tags: ['hourglass', 'wait', 'loading', 'time', 'pending', 'sand timer', 'running', 'busy'],
   states: ['idle', 'running'],

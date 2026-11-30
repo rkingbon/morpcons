@@ -1,0 +1,706 @@
+{
+  "category": "time",
+  "icons": [
+    {
+      "name": "stopwatch",
+      "title": "Stopwatch",
+      "states": [
+        "reset",
+        "running",
+        "paused"
+      ],
+      "motion": "the crown button presses, the hand sweeps around and freezes when paused",
+      "tags": [
+        "stopwatch",
+        "chronometer",
+        "lap",
+        "race",
+        "timing"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "calendar-range",
+      "title": "Date Range",
+      "states": [
+        "single",
+        "range"
+      ],
+      "motion": "one highlighted day stretches into a bar across several days",
+      "tags": [
+        "date range",
+        "period",
+        "from to",
+        "booking",
+        "span"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "calendar-view",
+      "title": "Calendar View",
+      "states": [
+        "day",
+        "week",
+        "month"
+      ],
+      "motion": "the grid inside the calendar splits from one block to a row of seven to a full month grid",
+      "tags": [
+        "calendar view",
+        "day",
+        "week",
+        "month",
+        "switch view"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "schedule",
+      "title": "Schedule",
+      "states": [
+        "now",
+        "later"
+      ],
+      "motion": "a clock badge slides onto the send arrow and its hand jumps forward",
+      "tags": [
+        "schedule",
+        "send later",
+        "plan",
+        "queue",
+        "post later"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "history",
+      "title": "History",
+      "states": [
+        "idle",
+        "rewinding"
+      ],
+      "motion": "an arrow circles counterclockwise around the clock and its hands spin backward",
+      "tags": [
+        "history",
+        "past",
+        "recent",
+        "log",
+        "activity"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "snooze",
+      "title": "Snooze",
+      "states": [
+        "ringing",
+        "snoozed"
+      ],
+      "motion": "the shaking alarm clock settles and small z letters float up",
+      "tags": [
+        "snooze",
+        "later",
+        "remind later",
+        "zzz",
+        "alarm"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "bedtime",
+      "title": "Bedtime",
+      "states": [
+        "awake",
+        "asleep"
+      ],
+      "motion": "a crescent moon slides over the clock face and stars twinkle",
+      "tags": [
+        "bedtime",
+        "sleep",
+        "night",
+        "wind down",
+        "sleep schedule"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "timezone",
+      "title": "Time Zone",
+      "states": [
+        "local",
+        "utc"
+      ],
+      "motion": "the globe behind the clock rotates and the clock hands jump",
+      "tags": [
+        "time zone",
+        "utc",
+        "world clock",
+        "gmt",
+        "local time"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "countdown",
+      "title": "Countdown",
+      "states": [
+        "three",
+        "two",
+        "one",
+        "zero"
+      ],
+      "motion": "the ring around the digit drains a third per step and the digit flips down",
+      "tags": [
+        "countdown",
+        "launch",
+        "count down",
+        "timer",
+        "start"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "deadline",
+      "title": "Deadline",
+      "states": [
+        "upcoming",
+        "overdue"
+      ],
+      "motion": "a flag on the clock edge waves, then the clock shakes as an exclamation appears",
+      "tags": [
+        "deadline",
+        "due date",
+        "overdue",
+        "late",
+        "cutoff"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "reminder",
+      "title": "Reminder",
+      "states": [
+        "off",
+        "set"
+      ],
+      "motion": "a string loop ties around a finger-shaped tab on the clock and tightens",
+      "tags": [
+        "reminder",
+        "remember",
+        "follow up",
+        "notify",
+        "nudge"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "recurring",
+      "title": "Recurring Event",
+      "states": [
+        "once",
+        "recurring"
+      ],
+      "motion": "a looping arrow draws around the calendar and keeps circling",
+      "tags": [
+        "recurring",
+        "repeat",
+        "weekly",
+        "series",
+        "routine"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "punch-clock",
+      "title": "Time Clock",
+      "states": [
+        "clocked-out",
+        "clocked-in"
+      ],
+      "motion": "a card drops into the slot of the time clock and the stamp punches",
+      "tags": [
+        "clock in",
+        "clock out",
+        "timesheet",
+        "attendance",
+        "shift"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "pomodoro",
+      "title": "Pomodoro",
+      "states": [
+        "focus",
+        "break"
+      ],
+      "motion": "the tomato timer's dial winds around and the leaf on top flips",
+      "tags": [
+        "pomodoro",
+        "focus",
+        "productivity",
+        "work timer",
+        "break"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "sundial",
+      "title": "Sundial",
+      "states": [
+        "morning",
+        "evening"
+      ],
+      "motion": "the gnomon's shadow swings across the dial plate",
+      "tags": [
+        "sundial",
+        "sun time",
+        "shadow",
+        "ancient",
+        "daylight"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "pocket-watch",
+      "title": "Pocket Watch",
+      "states": [
+        "closed",
+        "open"
+      ],
+      "motion": "the lid flips open on its hinge and the hands start ticking",
+      "tags": [
+        "pocket watch",
+        "vintage",
+        "antique",
+        "time",
+        "chain"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "agenda",
+      "title": "Agenda",
+      "states": [
+        "idle",
+        "next"
+      ],
+      "motion": "a marker slides down the timed list and the next row highlights",
+      "tags": [
+        "agenda",
+        "itinerary",
+        "plan",
+        "day plan",
+        "events"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "timeline",
+      "title": "Timeline",
+      "states": [
+        "idle",
+        "progressed"
+      ],
+      "motion": "dots on a horizontal line fill as a marker advances along it",
+      "tags": [
+        "timeline",
+        "chronology",
+        "roadmap",
+        "events",
+        "progress"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "milestone",
+      "title": "Milestone",
+      "states": [
+        "pending",
+        "reached"
+      ],
+      "motion": "a diamond on the track fills and a tiny flag pops on top",
+      "tags": [
+        "milestone",
+        "goal",
+        "checkpoint",
+        "phase",
+        "release"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "today",
+      "title": "Today",
+      "states": [
+        "idle",
+        "today"
+      ],
+      "motion": "the calendar grid shifts and a ring snaps around the current day",
+      "tags": [
+        "today",
+        "now",
+        "current date",
+        "jump to today",
+        "date"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "duration",
+      "title": "Duration",
+      "states": [
+        "short",
+        "long"
+      ],
+      "motion": "the shaded slice on the clock face sweeps wider",
+      "tags": [
+        "duration",
+        "length",
+        "time spent",
+        "elapsed",
+        "span"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "daylight-saving",
+      "title": "Daylight Saving",
+      "states": [
+        "standard",
+        "dst"
+      ],
+      "motion": "a sun peeks behind the clock and the hour hand jumps forward one hour",
+      "tags": [
+        "daylight saving",
+        "dst",
+        "clock change",
+        "summer time",
+        "spring forward"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "calendar-sync",
+      "title": "Calendar Sync",
+      "states": [
+        "idle",
+        "syncing"
+      ],
+      "motion": "two arrows chase each other around the calendar's corner badge",
+      "tags": [
+        "calendar sync",
+        "sync",
+        "connect calendar",
+        "integration",
+        "update"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "availability",
+      "title": "Availability",
+      "states": [
+        "free",
+        "busy"
+      ],
+      "motion": "blocks in the week strip fill solid, leaving gaps of free time",
+      "tags": [
+        "availability",
+        "free busy",
+        "open slots",
+        "schedule",
+        "booking"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "office-hours",
+      "title": "Office Hours",
+      "states": [
+        "closed",
+        "open"
+      ],
+      "motion": "a hanging sign under the clock flips over and the clock hands sweep to opening time",
+      "tags": [
+        "office hours",
+        "opening hours",
+        "business hours",
+        "open now",
+        "hours"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "time-picker",
+      "title": "Time Picker",
+      "states": [
+        "hour",
+        "minute"
+      ],
+      "motion": "the selector dot jumps from the hour ring to the minute ring as the hand swings",
+      "tags": [
+        "time picker",
+        "select time",
+        "input",
+        "hour",
+        "minute"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "calendar-remove",
+      "title": "Remove Event",
+      "states": [
+        "idle",
+        "removed"
+      ],
+      "motion": "an X draws over the calendar's highlighted day and the day empties",
+      "tags": [
+        "remove event",
+        "cancel",
+        "delete event",
+        "unschedule",
+        "calendar"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "overtime",
+      "title": "Overtime",
+      "states": [
+        "regular",
+        "overtime"
+      ],
+      "motion": "the clock hand passes twelve and a plus badge pops on with an extra arc filling",
+      "tags": [
+        "overtime",
+        "extra hours",
+        "late shift",
+        "timesheet",
+        "work hours"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "holiday",
+      "title": "Holiday",
+      "states": [
+        "workday",
+        "holiday"
+      ],
+      "motion": "a star badge bursts onto the calendar day with confetti dots",
+      "tags": [
+        "holiday",
+        "day off",
+        "public holiday",
+        "celebration",
+        "leave"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "screen-time",
+      "title": "Screen Time",
+      "states": [
+        "low",
+        "high"
+      ],
+      "motion": "an hourglass inside the phone drains and the bar beside it fills",
+      "tags": [
+        "screen time",
+        "usage",
+        "digital wellbeing",
+        "limit",
+        "phone"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "time-format",
+      "title": "12 / 24 Hour",
+      "states": [
+        "twelve-hour",
+        "twenty-four-hour"
+      ],
+      "motion": "the dial ring rotates and a second ring of ticks appears inside it",
+      "tags": [
+        "24 hour",
+        "12 hour",
+        "time format",
+        "am pm",
+        "clock setting"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "calendar-flip",
+      "title": "Tear-off Calendar",
+      "states": [
+        "idle",
+        "flipped"
+      ],
+      "motion": "the top day page lifts, flips over the binding and falls away",
+      "tags": [
+        "day",
+        "tear off",
+        "date",
+        "new day",
+        "daily"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "reschedule",
+      "title": "Reschedule",
+      "states": [
+        "original",
+        "moved"
+      ],
+      "motion": "an event block slides from one day to another along a curved arrow",
+      "tags": [
+        "reschedule",
+        "move event",
+        "postpone",
+        "change date",
+        "delay"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "rsvp",
+      "title": "RSVP",
+      "states": [
+        "pending",
+        "accepted"
+      ],
+      "motion": "the question mark on the invite card flips into a check",
+      "tags": [
+        "rsvp",
+        "invite",
+        "attend",
+        "accept",
+        "event"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "time-block",
+      "title": "Time Block",
+      "states": [
+        "empty",
+        "blocked"
+      ],
+      "motion": "a solid block drags down and fills a span of the day column",
+      "tags": [
+        "time blocking",
+        "focus time",
+        "block calendar",
+        "plan day",
+        "reserve"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "waitlist",
+      "title": "Waitlist",
+      "states": [
+        "waiting",
+        "admitted"
+      ],
+      "motion": "a row of dots shuffles forward and the front dot steps through a gate",
+      "tags": [
+        "waitlist",
+        "queue",
+        "waiting",
+        "line",
+        "position"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "expiry",
+      "title": "Expiry",
+      "states": [
+        "valid",
+        "expired"
+      ],
+      "motion": "the clock hand ticks to twelve and an X stamps over the tag",
+      "tags": [
+        "expiry",
+        "expired",
+        "expiration",
+        "valid until",
+        "lapsed"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "cuckoo-clock",
+      "title": "Cuckoo Clock",
+      "states": [
+        "idle",
+        "cuckoo"
+      ],
+      "motion": "the little door flaps open and a bird pops out and back in",
+      "tags": [
+        "cuckoo",
+        "clock",
+        "hourly",
+        "chime",
+        "vintage"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "pendulum-clock",
+      "title": "Pendulum Clock",
+      "states": [
+        "still",
+        "swinging"
+      ],
+      "motion": "the pendulum swings side to side under the tall clock face",
+      "tags": [
+        "pendulum",
+        "grandfather clock",
+        "tick tock",
+        "antique",
+        "time"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "flip-clock",
+      "title": "Flip Clock",
+      "states": [
+        "idle",
+        "flipping"
+      ],
+      "motion": "the top half of each digit card hinges down onto the new number",
+      "tags": [
+        "flip clock",
+        "digital",
+        "retro",
+        "split flap",
+        "time"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "birthday",
+      "title": "Birthday",
+      "states": [
+        "idle",
+        "celebrating"
+      ],
+      "motion": "a candle on the calendar lights and its flame flickers",
+      "tags": [
+        "birthday",
+        "anniversary",
+        "date",
+        "celebrate",
+        "event"
+      ],
+      "tier": "paid"
+    }
+  ]
+}

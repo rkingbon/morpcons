@@ -49,7 +49,7 @@ const up = { y: -3.5 };
 export default registerMorpCon(defineMorpCon({
   name: 'weather',
   title: 'Weather',
-  category: 'weather',
+  category: 'sky',
   tier: 'paid',
   tags: ['weather', 'forecast', 'sun', 'cloud', 'rain', 'storm', 'lightning', 'climate', 'sunny'],
   states: ['sunny', 'cloudy', 'rainy', 'stormy'],

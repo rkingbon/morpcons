@@ -5,7 +5,7 @@ import { poly } from '../shapes.js';
 export default registerMorpCon(defineMorpCon({
   name: 'chart-line',
   title: 'Line Chart',
-  category: 'data',
+  category: 'data-visuals',
   tier: 'paid',
   tags: ['chart', 'line chart', 'analytics', 'trend', 'graph', 'growth', 'decline', 'stats'],
   states: ['down', 'up'],

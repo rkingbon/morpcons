@@ -5,7 +5,7 @@ import { line, poly } from '../shapes.js';
 export default registerMorpCon(defineMorpCon({
   name: 'share',
   title: 'Share',
-  category: 'actions',
+  category: 'community',
   tier: 'free',
   tags: ['share', 'export', 'send', 'ios', 'social', 'shared', 'done'],
   states: ['idle', 'shared'],

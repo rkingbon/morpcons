@@ -5,7 +5,7 @@ import { line, rect } from '../shapes.js';
 export default registerMorpCon(defineMorpCon({
   name: 'mouse',
   title: 'Mouse Click',
-  category: 'devices',
+  category: 'hardware',
   tier: 'paid',
   tags: ['mouse', 'click', 'pointer', 'cursor', 'left click', 'input', 'computer', 'clicked'],
   states: ['idle', 'clicked'],

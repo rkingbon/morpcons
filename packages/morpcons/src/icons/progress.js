@@ -5,7 +5,7 @@ import { arc, circle, poly } from '../shapes.js';
 export default registerMorpCon(defineMorpCon({
   name: 'progress',
   title: 'Progress',
-  category: 'status',
+  category: 'alerts',
   tier: 'paid',
   tags: ['progress', 'ring', 'percent', 'steps', 'upload', 'complete', 'loading', 'meter'],
   states: ['start', 'third', 'two-thirds', 'complete'],

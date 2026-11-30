@@ -5,7 +5,7 @@ import { line, poly, rect } from '../shapes.js';
 export default registerMorpCon(defineMorpCon({
   name: 'panel-bottom',
   title: 'Bottom Panel',
-  category: 'navigation',
+  category: 'layout',
   tier: 'paid',
   tags: ['panel', 'bottom panel', 'terminal', 'console', 'drawer', 'layout', 'collapse', 'expand'],
   states: ['open', 'closed'],

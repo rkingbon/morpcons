@@ -7,7 +7,7 @@ const crown = (tip, side) => polygon([12, tip], [15.5, 10.5], [21, side], [19, 1
 export default registerMorpCon(defineMorpCon({
   name: 'crown',
   title: 'Crown',
-  category: 'social',
+  category: 'games',
   tier: 'paid',
   tags: ['crown', 'premium', 'king', 'vip', 'pro', 'royal', 'winner', 'upgrade'],
   states: ['idle', 'premium'],

@@ -1,0 +1,834 @@
+{
+  "category": "community",
+  "icons": [
+    {
+      "name": "follow",
+      "title": "Follow",
+      "states": [
+        "follow",
+        "following"
+      ],
+      "motion": "a plus inside a rounded pill rotates into a check as the pill fills",
+      "tags": [
+        "follow",
+        "following",
+        "subscribe",
+        "social",
+        "creator",
+        "connect"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "reaction-add",
+      "title": "Add Reaction",
+      "states": [
+        "idle",
+        "picking"
+      ],
+      "motion": "a small smiley gets a plus badge that blooms into a row of three mini faces",
+      "tags": [
+        "reaction",
+        "emoji reaction",
+        "react",
+        "add emoji",
+        "feedback",
+        "social"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "clap",
+      "title": "Clap",
+      "states": [
+        "idle",
+        "clapping"
+      ],
+      "motion": "two palms swing together and short burst lines flash at the meeting point",
+      "tags": [
+        "clap",
+        "applause",
+        "kudos",
+        "bravo",
+        "praise",
+        "cheer"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "badge",
+      "title": "Badge",
+      "states": [
+        "locked",
+        "earned"
+      ],
+      "motion": "a dashed shield badge fills with a star and a ribbon tail drops below",
+      "tags": [
+        "badge",
+        "achievement",
+        "earned",
+        "reward",
+        "gamification",
+        "profile"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "subscribe",
+      "title": "Subscribe",
+      "states": [
+        "idle",
+        "subscribed"
+      ],
+      "motion": "a play-button card gets a bell that rings once at its corner",
+      "tags": [
+        "subscribe",
+        "channel",
+        "youtube",
+        "notifications",
+        "follow",
+        "creator"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "hashtag",
+      "title": "Hashtag",
+      "states": [
+        "idle",
+        "trending"
+      ],
+      "motion": "the # sign tilts forward and a small up-arrow springs from its corner",
+      "tags": [
+        "hashtag",
+        "topic",
+        "tag",
+        "trending",
+        "social",
+        "keyword"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "kudos",
+      "title": "Kudos",
+      "states": [
+        "idle",
+        "sent"
+      ],
+      "motion": "a card with a star slides out and a small spark bursts above it",
+      "tags": [
+        "kudos",
+        "shoutout",
+        "recognition",
+        "appreciation",
+        "praise",
+        "team"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "poll",
+      "title": "Poll",
+      "states": [
+        "idle",
+        "voted"
+      ],
+      "motion": "three horizontal bars grow to new lengths and a check appears on the top one",
+      "tags": [
+        "poll",
+        "survey",
+        "vote",
+        "opinion",
+        "question",
+        "choices"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "review",
+      "title": "Review",
+      "states": [
+        "idle",
+        "written"
+      ],
+      "motion": "a speech bubble's lines draw in and a star pops on its corner",
+      "tags": [
+        "review",
+        "feedback",
+        "testimonial",
+        "rating",
+        "comment",
+        "opinion"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "friend-request",
+      "title": "Friend Request",
+      "states": [
+        "pending",
+        "accepted"
+      ],
+      "motion": "two heads with a dotted line between them connect with a solid line and a check",
+      "tags": [
+        "friend request",
+        "add friend",
+        "connect",
+        "accept",
+        "social",
+        "friends"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "forum",
+      "title": "Forum",
+      "states": [
+        "idle",
+        "new-post"
+      ],
+      "motion": "two stacked bubbles shift up and a new third bubble slides in below",
+      "tags": [
+        "forum",
+        "discussion",
+        "board",
+        "community",
+        "topics",
+        "threads"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "feed",
+      "title": "Feed",
+      "states": [
+        "idle",
+        "refreshed"
+      ],
+      "motion": "stacked post cards scroll up and a new card drops in on top",
+      "tags": [
+        "feed",
+        "timeline",
+        "posts",
+        "news feed",
+        "stream",
+        "social"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "story",
+      "title": "Story",
+      "states": [
+        "unseen",
+        "seen"
+      ],
+      "motion": "a dashed ring around an avatar spins and then dims to a thin solid ring",
+      "tags": [
+        "story",
+        "stories",
+        "status",
+        "avatar ring",
+        "instagram",
+        "ephemeral"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "promote",
+      "title": "Promote",
+      "states": [
+        "idle",
+        "boosted"
+      ],
+      "motion": "two chevrons inside a circle shoot upward and leave a short trail",
+      "tags": [
+        "boost",
+        "promote",
+        "amplify",
+        "sponsored",
+        "reach",
+        "growth"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "tip-jar",
+      "title": "Tip Jar",
+      "states": [
+        "idle",
+        "tipped"
+      ],
+      "motion": "a coin drops into a jar and the jar's level line rises",
+      "tags": [
+        "tip",
+        "tip jar",
+        "donation",
+        "support creator",
+        "coins",
+        "gratuity"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "quote-post",
+      "title": "Quote Post",
+      "states": [
+        "idle",
+        "quoted"
+      ],
+      "motion": "a small post card drops inside a larger bubble as a quote mark draws",
+      "tags": [
+        "quote post",
+        "quote tweet",
+        "share with comment",
+        "embed",
+        "repost",
+        "social"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "crowdfund",
+      "title": "Crowdfund",
+      "states": [
+        "funding",
+        "funded"
+      ],
+      "motion": "a progress bar under three small heads fills to the end and a star pops",
+      "tags": [
+        "crowdfunding",
+        "kickstarter",
+        "backers",
+        "funding goal",
+        "campaign",
+        "pledge"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "rsvp",
+      "title": "RSVP",
+      "states": [
+        "pending",
+        "going",
+        "declined"
+      ],
+      "motion": "a card with a question mark flips to a check, then to an x",
+      "tags": [
+        "rsvp",
+        "event",
+        "attend",
+        "going",
+        "invite",
+        "response"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "report-post",
+      "title": "Report Post",
+      "states": [
+        "idle",
+        "reported"
+      ],
+      "motion": "a small flag pops out of a speech bubble's corner",
+      "tags": [
+        "report",
+        "flag content",
+        "abuse",
+        "moderation",
+        "inappropriate",
+        "safety"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "gavel",
+      "title": "Moderation",
+      "states": [
+        "idle",
+        "struck"
+      ],
+      "motion": "a gavel swings down onto its block and a small impact line flashes",
+      "tags": [
+        "moderation",
+        "gavel",
+        "ruling",
+        "ban",
+        "judge",
+        "decision"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "rank",
+      "title": "Rank",
+      "states": [
+        "low",
+        "high"
+      ],
+      "motion": "chevron stripes stack upward from one to three",
+      "tags": [
+        "rank",
+        "level",
+        "rank up",
+        "military",
+        "progress",
+        "status"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "collection",
+      "title": "Collection",
+      "states": [
+        "idle",
+        "added"
+      ],
+      "motion": "a card slides into a stack of cards and a plus turns into a check",
+      "tags": [
+        "collection",
+        "save to board",
+        "saved",
+        "curate",
+        "pinboard",
+        "favorites"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "answer",
+      "title": "Accepted Answer",
+      "states": [
+        "idle",
+        "accepted"
+      ],
+      "motion": "a check draws inside a speech bubble and the bubble outline thickens",
+      "tags": [
+        "answer",
+        "accepted",
+        "solution",
+        "q&a",
+        "best answer",
+        "resolved"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "party-popper",
+      "title": "Party Popper",
+      "states": [
+        "idle",
+        "popped"
+      ],
+      "motion": "the cone tilts and confetti pieces burst out of its mouth",
+      "tags": [
+        "party",
+        "celebrate",
+        "confetti",
+        "congrats",
+        "tada",
+        "launch"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "remix",
+      "title": "Remix",
+      "states": [
+        "original",
+        "remixed"
+      ],
+      "motion": "two overlapping squares swap positions along a curved arrow",
+      "tags": [
+        "remix",
+        "duet",
+        "mashup",
+        "derivative",
+        "fork",
+        "creative"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "sticker",
+      "title": "Sticker",
+      "states": [
+        "idle",
+        "peeled"
+      ],
+      "motion": "the sticker's corner curls up and peels back from the surface",
+      "tags": [
+        "sticker",
+        "decal",
+        "reaction",
+        "chat",
+        "emoji sticker",
+        "label"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "heartbreak",
+      "title": "Heartbreak",
+      "states": [
+        "whole",
+        "broken"
+      ],
+      "motion": "a zigzag crack splits the heart and the halves tip apart",
+      "tags": [
+        "heartbreak",
+        "unlike",
+        "breakup",
+        "sad",
+        "broken heart",
+        "unfollow"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "thanks",
+      "title": "Thanks",
+      "states": [
+        "idle",
+        "thanked"
+      ],
+      "motion": "two palms press together and three small light lines appear above",
+      "tags": [
+        "thanks",
+        "thank you",
+        "gratitude",
+        "pray",
+        "please",
+        "appreciate"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "ok-hand",
+      "title": "OK Hand",
+      "states": [
+        "idle",
+        "ok"
+      ],
+      "motion": "the fingers curl so the thumb and index form a circle",
+      "tags": [
+        "ok",
+        "okay",
+        "perfect",
+        "good",
+        "approve",
+        "gesture"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "glance",
+      "title": "Glance",
+      "states": [
+        "idle",
+        "looking"
+      ],
+      "motion": "two round eyes slide their pupils to the side and back",
+      "tags": [
+        "eyes",
+        "looking",
+        "watching",
+        "glance",
+        "attention",
+        "reaction"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "swipe-card",
+      "title": "Swipe",
+      "states": [
+        "left",
+        "right"
+      ],
+      "motion": "a profile card tilts and slides off left with an x or right with a heart",
+      "tags": [
+        "swipe",
+        "dating",
+        "match",
+        "like",
+        "pass",
+        "tinder"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "match",
+      "title": "Match",
+      "states": [
+        "idle",
+        "matched"
+      ],
+      "motion": "two small hearts slide toward each other and overlap into one with a sparkle",
+      "tags": [
+        "match",
+        "dating",
+        "connection",
+        "pair",
+        "love",
+        "compatible"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "poke",
+      "title": "Poke",
+      "states": [
+        "idle",
+        "poked"
+      ],
+      "motion": "a pointing finger jabs forward and small motion lines pop at its tip",
+      "tags": [
+        "poke",
+        "nudge",
+        "ping",
+        "attention",
+        "hey",
+        "tap"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "milestone",
+      "title": "Milestone",
+      "states": [
+        "idle",
+        "reached"
+      ],
+      "motion": "a flag rises on a small hill and a burst flashes behind it",
+      "tags": [
+        "milestone",
+        "goal",
+        "achievement",
+        "anniversary",
+        "progress",
+        "reached"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "streak",
+      "title": "Streak",
+      "states": [
+        "broken",
+        "active"
+      ],
+      "motion": "a flame relights above a row of three ticked dots",
+      "tags": [
+        "streak",
+        "daily",
+        "habit",
+        "consecutive",
+        "keep going",
+        "fire"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "points",
+      "title": "Points",
+      "states": [
+        "idle",
+        "earned"
+      ],
+      "motion": "a coin with a star flips and a small plus floats up from it",
+      "tags": [
+        "points",
+        "xp",
+        "karma",
+        "reward",
+        "score",
+        "earn"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "viral",
+      "title": "Viral",
+      "states": [
+        "idle",
+        "spreading"
+      ],
+      "motion": "a central dot sends lines out to three dots, which each sprout more",
+      "tags": [
+        "viral",
+        "spread",
+        "reach",
+        "trending",
+        "share",
+        "network effect"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "guestbook",
+      "title": "Guestbook",
+      "states": [
+        "idle",
+        "signed"
+      ],
+      "motion": "an open book gets a pen that writes a signature line across a page",
+      "tags": [
+        "guestbook",
+        "sign",
+        "visitors",
+        "messages",
+        "wall",
+        "notes"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "bulletin-board",
+      "title": "Bulletin Board",
+      "states": [
+        "empty",
+        "posted"
+      ],
+      "motion": "a note drops onto a corkboard and a pin pushes in at its top",
+      "tags": [
+        "bulletin board",
+        "announcements",
+        "notice board",
+        "pinboard",
+        "community",
+        "news"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "laurel",
+      "title": "Laurel",
+      "states": [
+        "idle",
+        "awarded"
+      ],
+      "motion": "two laurel branches grow up from the bottom and curve around a center",
+      "tags": [
+        "laurel",
+        "award",
+        "winner",
+        "honor",
+        "featured",
+        "prize"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "care-reaction",
+      "title": "Care",
+      "states": [
+        "idle",
+        "caring"
+      ],
+      "motion": "a smiley face wraps both arms around a heart",
+      "tags": [
+        "care",
+        "hug",
+        "support",
+        "empathy",
+        "reaction",
+        "kind"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "petition",
+      "title": "Petition",
+      "states": [
+        "open",
+        "signed"
+      ],
+      "motion": "a scroll's signature lines fill one by one and a count tick rises",
+      "tags": [
+        "petition",
+        "sign",
+        "campaign",
+        "cause",
+        "signatures",
+        "activism"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "ballot-box",
+      "title": "Ballot Box",
+      "states": [
+        "empty",
+        "cast"
+      ],
+      "motion": "a folded ballot slides down into the slot on top of a box",
+      "tags": [
+        "ballot",
+        "election",
+        "vote",
+        "cast vote",
+        "democracy",
+        "poll"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "debate",
+      "title": "Debate",
+      "states": [
+        "idle",
+        "arguing"
+      ],
+      "motion": "two facing speech bubbles bump into each other and spark lines flash",
+      "tags": [
+        "debate",
+        "discussion",
+        "argue",
+        "opinions",
+        "versus",
+        "conversation"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "peace-sign",
+      "title": "Peace Sign",
+      "states": [
+        "idle",
+        "peace"
+      ],
+      "motion": "two fingers rise into a V while the others fold down",
+      "tags": [
+        "peace",
+        "victory",
+        "v sign",
+        "gesture",
+        "chill",
+        "hand"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "feedback",
+      "title": "Feedback",
+      "states": [
+        "idle",
+        "sent"
+      ],
+      "motion": "a speech bubble's face icon cycles from neutral to a smile and flies up",
+      "tags": [
+        "feedback",
+        "suggestion",
+        "opinion",
+        "survey",
+        "comments",
+        "voice of customer"
+      ],
+      "tier": "paid"
+    }
+  ]
+}

@@ -7,7 +7,7 @@ const O = [12, 11];
 export default registerMorpCon(defineMorpCon({
   name: 'eraser',
   title: 'Eraser',
-  category: 'editor',
+  category: 'creative',
   tier: 'paid',
   tags: ['eraser', 'erase', 'rubber', 'clear', 'remove', 'delete', 'clean', 'erasing'],
   states: ['idle', 'erasing'],

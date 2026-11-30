@@ -9,7 +9,7 @@ const DOWN = { rotate: 80, y: 0.5, x: 0 };
 export default registerMorpCon(defineMorpCon({
   name: 'hand-raise',
   title: 'Raise Hand',
-  category: 'social',
+  category: 'people',
   tier: 'paid',
   tags: ['hand', 'raise hand', 'wave', 'question', 'hello', 'raised', 'meeting', 'attention'],
   states: ['down', 'raised'],

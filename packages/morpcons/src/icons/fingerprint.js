@@ -11,7 +11,7 @@ const keys = ['core', 'r1'];
 export default registerMorpCon(defineMorpCon({
   name: 'fingerprint',
   title: 'Fingerprint',
-  category: 'security',
+  category: 'identity',
   tier: 'paid',
   tags: ['fingerprint', 'biometric', 'touch id', 'scan', 'identity', 'auth', 'verified', 'unlock'],
   states: ['idle', 'scanning', 'verified'],

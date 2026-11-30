@@ -9,7 +9,7 @@ const inner =
 export default registerMorpCon(defineMorpCon({
   name: 'flame',
   title: 'Flame',
-  category: 'social',
+  category: 'games',
   tier: 'paid',
   tags: ['flame', 'fire', 'hot', 'trending', 'streak', 'burning', 'lit', 'popular'],
   states: ['idle', 'burning'],

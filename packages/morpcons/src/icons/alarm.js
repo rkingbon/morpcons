@@ -10,7 +10,7 @@ const buzz = (t, ph) => ({ opacity: 0.5 + 0.5 * Math.sin(t / 90 + ph) });
 export default registerMorpCon(defineMorpCon({
   name: 'alarm',
   title: 'Alarm',
-  category: 'data',
+  category: 'time',
   tier: 'paid',
   tags: ['alarm', 'alarm clock', 'wake up', 'reminder', 'ringing', 'snooze', 'off', 'time'],
   states: ['off', 'ringing'],

@@ -7,7 +7,7 @@ const paper = polygon([5, 3], [19, 3], [19, 21], [16.667, 19.5], [14.333, 21], [
 export default registerMorpCon(defineMorpCon({
   name: 'receipt',
   title: 'Receipt',
-  category: 'commerce',
+  category: 'money',
   tier: 'paid',
   tags: ['receipt', 'invoice', 'bill', 'order', 'purchase', 'printed', 'total', 'transaction'],
   states: ['idle', 'printed'],

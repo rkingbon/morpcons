@@ -7,7 +7,7 @@ const arrow = 'M 12 13 L 12 7 M 9 10 L 12 7 L 15 10';
 export default registerMorpCon(defineMorpCon({
   name: 'screen-share',
   title: 'Screen Share',
-  category: 'devices',
+  category: 'messaging',
   tier: 'paid',
   tags: ['screen share', 'share screen', 'present', 'presentation', 'monitor', 'meeting', 'sharing', 'cast'],
   states: ['idle', 'sharing'],

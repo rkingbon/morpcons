@@ -15,7 +15,10 @@
     "build:site": "astro build",
     "check": "astro check",
     "test:e2e": "node scripts/e2e-license.mjs",
-    "demo:mock-polar": "node scripts/e2e-license.mjs --serve"
+    "demo:mock-polar": "node scripts/e2e-license.mjs --serve",
+    "version:set": "node scripts/set-version.mjs",
+    "release:check": "node scripts/check-release.mjs",
+    "release:npm": "npm publish -w morpcons"
   },
   "dependencies": {
     "@astrojs/node": "^11.1.14",

@@ -1,0 +1,289 @@
+# Existing MorpCons (name | category | title | states). New icons must not repeat these names or concepts.
+add | math | Add | idle/added
+ai-chat | ai | AI Chat | idle/thinking/done
+ai-send | ai | AI Send / Stop | send/stop
+airplane | vehicles | Airplane Mode | off/on
+alarm | time | Alarm | off/ringing
+alert | alerts | Alert | warning/resolved
+align | text | Text Align | left/center/right/justify
+archive | documents | Archive | idle/archived
+arrow | pointers | Arrow | left/up/right/down
+attach | documents | Attach | idle/attached
+bag | retail | Add to Bag | idle/added
+battery | hardware | Battery | empty/low/full/charging
+bell-badge | alerts | Notification Badge | idle/new
+bell | alerts | Notifications | on/off
+bluetooth | networks | Bluetooth | off/on
+bolt | ecology | Bolt | idle/charged
+bookmark | documents | Bookmark | idle/saved
+brain | ai | Brain | idle/thinking
+brightness | hardware | Brightness | low/high
+brush | creative | Brush | idle/painting
+bulb | ai | Light Bulb | off/on
+calendar | time | Add to Calendar | idle/added
+camera | camera | Camera | on/off
+captions | inclusive | Captions | off/on
+card | money | Card Payment | idle/processing/paid
+cart | retail | Add to Cart | empty/added
+cash | money | Cash | idle/paid
+cast | networks | Cast | idle/casting
+chart-bar | data-visuals | Bar Chart | low/high
+chart-line | data-visuals | Line Chart | down/up
+checkbox | layout | Checkbox | unchecked/checked/indeterminate
+chevron | pointers | Expand / Collapse | collapsed/expanded
+chevrons | pointers | Expand / Collapse All | collapsed/expanded
+clipboard | documents | Clipboard | idle/copied
+clock | time | Clock | idle/running
+cloud-download | networks | Cloud Download | idle/downloading/done
+cloud-upload | networks | Cloud Upload | idle/uploading/done
+cloud | networks | Cloud Sync | synced/syncing/offline
+code | developer | Code / Preview | code/preview
+columns | layout | Columns | one/two/three
+comment | messaging | Comment | idle/added
+compass | maps | Compass | idle/navigating
+contrast | inclusive | Contrast | light/dark/system
+copy | text | Copy | idle/done
+crop | creative | Crop | idle/cropping
+crown | games | Crown | idle/premium
+database | developer | Database | idle/syncing/synced
+density | layout | Density | comfortable/compact
+door | household | Door | closed/open
+download | pointers | Download | idle/loading/done
+drag | cursors | Drag Handle | idle/grabbing
+drop | creative | Drop | empty/full
+edit | text | Edit | idle/done
+equalizer | audio-video | Equalizer | paused/playing
+eraser | creative | Eraser | idle/erasing
+expand | layout | Expand / Collapse | collapsed/expanded
+external | pointers | External Link | idle/opened
+eye | privacy | Show / Hide | visible/hidden
+face-id | identity | Face ID | idle/scanning/verified
+fan | household | Fan | off/on
+file-add | documents | New File | idle/added
+film | audio-video | Film Reel | idle/playing
+filter | layout | Filter | idle/active
+fingerprint | identity | Fingerprint | idle/scanning/verified
+flag | alerts | Flag | idle/flagged
+flame | games | Flame | idle/burning
+flashlight | workshop | Flashlight | off/on
+flip | creative | Flip | normal/flipped
+folder | documents | Folder | closed/open
+forward | inbox | Forward | idle/sent
+fullscreen | layout | Fullscreen | off/on
+gift | retail | Gift | closed/open
+git | developer | Branch / Merge | branch/merged
+globe | maps | Globe | idle/translating
+hand-raise | people | Raise Hand | down/raised
+headphones | audio-video | Headphones | off/on
+heart | community | Like | idle/liked
+help | alerts | Help | question/close
+home | household | Home | idle/active
+hourglass | time | Hourglass | idle/running
+image | camera | Image | empty/loaded
+inbox | inbox | Inbox | empty/new
+indent | text | Indent / Outdent | in/out
+info | alerts | Info | info/close
+kebab | layout | More (Vertical) | more/close
+key | privacy | Key | idle/turned
+keyboard | hardware | Keyboard | visible/hidden
+laptop | hardware | Laptop | open/closed
+layers | creative | Layers | stacked/expanded
+leaf | ecology | Eco | off/eco
+link | text | Link | linked/unlinked
+list | text | Bullets / Checklist | bullets/checklist
+live | alerts | Live | idle/live
+location | maps | Location | idle/locating/located
+lock | privacy | Lock | locked/unlocked
+login | identity | Sign In / Out | signed-out/signed-in
+mail | inbox | Mail | closed/open
+map | maps | Map | folded/open
+megaphone | messaging | Megaphone | idle/announcing
+menu-back | layout | Menu / Back | menu/back
+menu-dots | layout | More | more/close
+menu | layout | Menu | menu/close
+message | messaging | Message | idle/typing/sent
+mic | audio-video | Microphone | on/off
+monitor | hardware | Monitor | off/on
+mouse | hardware | Mouse Click | idle/clicked
+music | audio-video | Music | paused/playing
+note | documents | Note | empty/written
+otp | identity | One-Time Code | empty/entering/done
+package | shipping | Package | closed/open
+panel-bottom | layout | Bottom Panel | open/closed
+panel-right | layout | Right Panel | open/closed
+phone | messaging | Phone | idle/ringing/ended
+pie | data-visuals | Pie Chart | closed/expanded
+pin | maps | Pin | unpinned/pinned
+pip | audio-video | Picture in Picture | off/on
+pipette | creative | Color Picker | idle/picked
+play-pause | audio-video | Play / Pause | play/pause
+play-stop | audio-video | Play / Stop | play/stop
+playlist-add | audio-video | Add to Playlist | idle/added
+plug | hardware | Plug | unplugged/plugged
+plus-minus | math | Plus / Minus | plus/minus
+power | hardware | Power | on/off
+presence | people | Presence | online/away/busy/offline
+print | hardware | Print | idle/printing/done
+progress | alerts | Progress | start/third/two-thirds/complete
+radio | layout | Radio | off/on
+rating | community | Rating | empty/half/full
+receipt | money | Receipt | idle/printed
+receipts | messaging | Read Receipts | sent/delivered/read
+record | audio-video | Record | idle/recording
+refresh | pointers | Sync | idle/syncing/synced
+regenerate | ai | Regenerate | idle/regenerating/done
+repeat | audio-video | Repeat | off/all/one
+replay | audio-video | Replay | playing/ended
+reply | inbox | Reply | reply/reply-all
+repost | community | Repost | idle/reposted
+robot | ai | Robot | idle/speaking
+rocket | vehicles | Rocket | idle/launched
+rotate-device | hardware | Rotate Device | portrait/landscape
+rotate | creative | Rotate | portrait/landscape
+route | maps | Route | idle/navigating
+rss | networks | RSS Feed | off/on
+save | documents | Save | idle/saving/saved
+scan-text | ai | Scan Text | idle/scanning/done
+scan | camera | Scan | idle/scanning/done
+screen-share | messaging | Screen Share | idle/sharing
+search | layout | Search | idle/active
+send | messaging | Send | idle/sent
+settings | workshop | Settings | idle/active
+share | community | Share | idle/shared
+shield | privacy | Shield | off/on
+shuffle | audio-video | Shuffle | off/on
+shutter | camera | Shutter | idle/capture
+sidebar | layout | Sidebar | open/closed
+signal | networks | Signal | none/low/medium/full
+sliders | workshop | Sliders | a/b
+smile | faces | Mood | neutral/happy/sad
+sort | layout | Sort | none/asc/desc
+sparkle | ai | AI Generate | idle/generating/done
+speaker | audio-video | Speaker | off/on
+speed | audio-video | Speed | slow/normal/fast
+star | community | Star | idle/starred
+status | alerts | Status | loading/success/error
+store | retail | Store | closed/open
+summarize | ai | Summarize | full/summary
+switch | layout | Switch | off/on
+tag | retail | Price Tag | idle/applied
+target | geometry | Target | idle/locked
+task | alerts | Task Status | todo/doing/done
+tasks | documents | Tasks | todo/done
+terminal | developer | Terminal | idle/running
+text-size | inclusive | Text Size | small/large
+theme | sky | Light / Dark | light/dark
+thermometer | sky | Thermometer | low/high
+thumbs | community | Thumbs Up | idle/liked
+ticket | trips | Ticket | idle/used
+timer | time | Timer | idle/running/done
+trash | documents | Delete | idle/deleted
+trend | data-visuals | Trend | up/down
+trophy | games | Trophy | idle/won
+truck | shipping | Delivery | idle/delivering/delivered
+umbrella | sky | Umbrella | closed/open
+undo | text | Undo / Redo | undo/redo
+upload | pointers | Upload | idle/uploading/done
+user-add | people | Add User | idle/added
+verified | identity | Verified | idle/verified
+video | camera | Video Call | on/off
+view | layout | Grid / List | grid/list
+voice | ai | Voice | idle/listening
+volume-levels | audio-video | Volume Levels | muted/low/high
+volume | audio-video | Volume | on/muted
+vote | community | Vote | none/up/down
+wallet | money | Wallet | closed/open
+wand | ai | Magic Wand | idle/casting
+wave | people | Wave | idle/waving
+weather | sky | Weather | sunny/cloudy/rainy/stormy
+wifi | networks | Wi-Fi | off/connecting/on
+wind | sky | Wind | calm/windy
+zoom | layout | Zoom In / Out | in/out
+apple-core | unique:nature | Apple to Core | apple/bitten/core
+balloon-pop | unique:lifestyle | Balloon to Pop | balloon/popped
+battery-bolt | unique:tech | Battery to Bolt | empty/charging/full
+beach-sunset | unique:travel | Day to Sunset | day/sunset
+bee-flower | unique:nature | Bee to Flower | flying/landed
+boat-anchor | unique:travel | Boat to Anchor | sailing/anchored
+book-bird | unique:lifestyle | Book to Bird | book/bird
+bottle-message | unique:communication | Message in a Bottle | bottle/scroll
+box-truck | unique:commerce | Box to Truck | packed/shipping
+brackets-rocket | unique:tech | Code to Rocket | code/deploy
+brain-bulb | unique:work | Brain to Bulb | thinking/idea
+briefcase-palm | unique:work | Briefcase to Palm | work/vacation
+brush-rainbow | unique:lifestyle | Brush to Rainbow | brush/rainbow
+bubble-idea | unique:communication | Chat to Idea | chat/idea
+bud-flower | unique:nature | Bud to Flower | bud/bloom
+bug-check | unique:tech | Bug to Check | bug/fixed
+bulb-rocket | unique:work | Bulb to Rocket | idea/launch
+cactus-bloom | unique:nature | Cactus to Bloom | cactus/bloom
+cake-candles | unique:lifestyle | Cake Candles Blown | lit/blown
+camera-photo | unique:lifestyle | Camera to Photo | camera/photo
+card-receipt | unique:commerce | Card to Receipt | card/paid
+cart-bag | unique:commerce | Cart to Bag | cart/bag
+caterpillar-butterfly | unique:nature | Caterpillar to Butterfly | caterpillar/cocoon/butterfly
+chart-arrow | unique:work | Chart to Arrow | bars/growth
+checklist-trophy | unique:work | Checklist to Trophy | tasks/won
+chip-brain | unique:tech | Chip to Brain | chip/ai
+clock-moon | unique:work | Clock to Moon | day/night
+cloud-rain | unique:weather | Cloud to Rain | cloud/raining
+cloud-storm | unique:weather | Cloud to Storm | cloud/storm
+coffee-bolt | unique:work | Coffee to Bolt | coffee/energized
+coin-piggy | unique:commerce | Coin to Piggy Bank | coin/saved
+coin-stack | unique:commerce | Coin to Stack | coin/stack
+compass-map | unique:travel | Compass to Map | compass/map
+controller-trophy | unique:lifestyle | Controller to Trophy | playing/won
+cursor-hand | unique:tech | Arrow to Pointer | arrow/pointer
+database-cloud | unique:tech | Database to Cloud | local/cloud
+dice-roll | unique:lifestyle | Dice Roll | one/three/six
+draft-publish | unique:work | Draft to Publish | draft/published
+egg-chick | unique:nature | Egg to Chick | egg/cracked/chick
+envelope-plane | unique:communication | Envelope to Paper Plane | envelope/plane
+files-zip | unique:tech | Files to Zip | files/zipped
+fingerprint-unlock | unique:tech | Fingerprint to Unlock | scan/unlocked
+floppy-cloud | unique:tech | Floppy to Cloud | saved/synced
+gift-open | unique:commerce | Gift Open | wrapped/opened
+glass-cheers | unique:lifestyle | Glass to Cheers | glass/cheers
+hourglass-check | unique:work | Hourglass to Check | waiting/done
+ice-cream-melt | unique:lifestyle | Ice Cream Melt | scoop/melted
+ice-water | unique:weather | Ice to Water | ice/melting/drop
+kernel-popcorn | unique:lifestyle | Kernel to Popcorn | kernel/popped
+key-house | unique:travel | Key to Home | key/home
+leaf-fall | unique:nature | Leaf to Fallen | summer/autumn/fallen
+letter-heart | unique:communication | Letter to Heart | sealed/open/heart
+mailbox-letter | unique:communication | Mailbox to Delivered | empty/delivered
+megaphone-shout | unique:communication | Megaphone to Announcement | quiet/announce
+mic-wave | unique:communication | Mic to Sound Wave | mic/speaking
+moon-phases | unique:weather | New Moon to Full Moon | new/crescent/half/full
+mountain-summit | unique:travel | Climb to Summit | climb/summit
+nest-bird | unique:nature | Nest to Bird | empty/landed
+page-crumple | unique:communication | Page to Crumpled Ball | page/crumpled
+passport-stamp | unique:travel | Passport to Stamp | passport/stamped
+pen-signature | unique:communication | Pen to Signature | pen/signed
+phone-chat | unique:communication | Phone to Chat | phone/chat
+phone-laptop | unique:tech | Phone to Laptop | phone/tablet/laptop
+pin-flag | unique:travel | Pin to Flag | pin/flag
+pizza-slice | unique:lifestyle | Pizza Slice | whole/sliced
+plug-socket | unique:tech | Plug to Socket | unplugged/connected
+puzzle-join | unique:work | Puzzle to Joined | apart/joined
+rain-rainbow | unique:weather | Rain to Rainbow | rain/rainbow
+road-car | unique:travel | Road to Car | road/driving
+rock-diamond | unique:commerce | Rock to Diamond | rock/diamond
+rocket-moon | unique:travel | Rocket to Moon | launch/landed
+satellite-signal | unique:communication | Satellite Dish to Signal | dish/signal
+seed-tree | unique:nature | Seed to Tree | seed/sprout/tree
+snail-shell | unique:nature | Snail to Shell | out/hidden
+snowflake-drop | unique:weather | Snowflake to Drop | snow/drop
+snowman-puddle | unique:weather | Snowman to Puddle | snowman/melting/puddle
+store-open | unique:commerce | Store Open | closed/open
+suitcase-plane | unique:travel | Suitcase to Plane | packed/flying
+sun-cloud | unique:weather | Sun to Cloud | sunny/cloudy
+sunrise | unique:weather | Night to Day | night/dawn/day
+tadpole-frog | unique:nature | Tadpole to Frog | tadpole/frog
+tag-sale | unique:commerce | Tag to Sale | tag/sale
+target-hit | unique:work | Target to Hit | aim/hit
+tent-campfire | unique:travel | Tent to Campfire | tent/campfire
+ticket-check | unique:commerce | Ticket Scanned | ticket/scanned
+wallet-open | unique:commerce | Wallet Open | closed/open
+water-steam | unique:weather | Water to Steam | water/boiling/steam
+wind-tornado | unique:weather | Wind to Tornado | breeze/tornado

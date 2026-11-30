@@ -5,7 +5,7 @@ import { circle, line, poly } from '../shapes.js';
 export default registerMorpCon(defineMorpCon({
   name: 'timer',
   title: 'Timer',
-  category: 'data',
+  category: 'time',
   tier: 'paid',
   tags: ['timer', 'stopwatch', 'countdown', 'time', 'running', 'done', 'duration', 'lap'],
   states: ['idle', 'running', 'done'],

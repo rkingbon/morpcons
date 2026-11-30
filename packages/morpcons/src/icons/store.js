@@ -17,7 +17,7 @@ function awning(y, b) {
 export default registerMorpCon(defineMorpCon({
   name: 'store',
   title: 'Store',
-  category: 'commerce',
+  category: 'retail',
   tier: 'paid',
   tags: ['store', 'shop', 'storefront', 'market', 'business', 'open', 'closed', 'retail'],
   states: ['closed', 'open'],

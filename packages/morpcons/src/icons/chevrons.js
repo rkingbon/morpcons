@@ -5,7 +5,7 @@ import { poly } from '../shapes.js';
 export default registerMorpCon(defineMorpCon({
   name: 'chevrons',
   title: 'Expand / Collapse All',
-  category: 'navigation',
+  category: 'pointers',
   tier: 'paid',
   tags: ['chevrons', 'double chevron', 'expand', 'collapse', 'accordion', 'show more', 'show less'],
   states: ['collapsed', 'expanded'],

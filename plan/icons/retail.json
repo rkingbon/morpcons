@@ -1,0 +1,722 @@
+{
+  "category": "retail",
+  "icons": [
+    {
+      "name": "barcode",
+      "title": "Barcode",
+      "states": [
+        "idle",
+        "scanned"
+      ],
+      "motion": "a scan line sweeps across the vertical bars and the bars flash once",
+      "tags": [
+        "barcode",
+        "scan",
+        "upc",
+        "product",
+        "sku"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "qr-code",
+      "title": "QR Code",
+      "states": [
+        "idle",
+        "scanned"
+      ],
+      "motion": "corner brackets close in on the three finder squares and the centre fills",
+      "tags": [
+        "qr",
+        "code",
+        "scan",
+        "link",
+        "mobile"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "discount",
+      "title": "Discount",
+      "states": [
+        "idle",
+        "applied"
+      ],
+      "motion": "a percent sign spins into a scalloped badge that pops in size",
+      "tags": [
+        "discount",
+        "percent off",
+        "sale",
+        "promo",
+        "deal"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "coupon",
+      "title": "Coupon",
+      "states": [
+        "idle",
+        "clipped"
+      ],
+      "motion": "scissors run along the dashed edge and the coupon drops free",
+      "tags": [
+        "coupon",
+        "voucher",
+        "promo code",
+        "clip",
+        "offer"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "checkout",
+      "title": "Checkout",
+      "states": [
+        "idle",
+        "processing",
+        "done"
+      ],
+      "motion": "a card slides into the cart, a ring spins over it, then a check draws in",
+      "tags": [
+        "checkout",
+        "pay",
+        "purchase",
+        "order",
+        "complete"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "wishlist",
+      "title": "Wishlist",
+      "states": [
+        "idle",
+        "added"
+      ],
+      "motion": "a heart drops onto the list and the top line ticks",
+      "tags": [
+        "wishlist",
+        "favorites",
+        "save for later",
+        "want",
+        "list"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "basket",
+      "title": "Basket",
+      "states": [
+        "empty",
+        "full"
+      ],
+      "motion": "items bounce into the woven basket and the handle sways",
+      "tags": [
+        "basket",
+        "shopping",
+        "grocery",
+        "items",
+        "cart"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "shopping-list",
+      "title": "Shopping List",
+      "states": [
+        "idle",
+        "checked"
+      ],
+      "motion": "the items on the note are struck through one by one",
+      "tags": [
+        "shopping list",
+        "grocery list",
+        "to buy",
+        "checklist",
+        "errands"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "price-drop",
+      "title": "Price Drop",
+      "states": [
+        "idle",
+        "dropped"
+      ],
+      "motion": "the price tag slides down along a falling arrow and bounces",
+      "tags": [
+        "price drop",
+        "cheaper",
+        "reduced",
+        "markdown",
+        "deal"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "sale-sign",
+      "title": "Sale Sign",
+      "states": [
+        "idle",
+        "on-sale"
+      ],
+      "motion": "a hanging sign swings on its strings and the board flips to its percent side",
+      "tags": [
+        "sale",
+        "sign",
+        "clearance",
+        "promotion",
+        "shop"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "pos-terminal",
+      "title": "Card Terminal",
+      "states": [
+        "idle",
+        "approved"
+      ],
+      "motion": "a card dips into the handheld terminal and its screen draws a check",
+      "tags": [
+        "pos",
+        "terminal",
+        "card reader",
+        "point of sale",
+        "payment"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "cash-register",
+      "title": "Cash Register",
+      "states": [
+        "closed",
+        "open"
+      ],
+      "motion": "the drawer slides out with a bounce and the display flips up",
+      "tags": [
+        "cash register",
+        "till",
+        "checkout",
+        "cashier",
+        "sale"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "stamp-card",
+      "title": "Loyalty Card",
+      "states": [
+        "empty",
+        "full"
+      ],
+      "motion": "stamp circles fill one after another across the card",
+      "tags": [
+        "loyalty",
+        "stamp card",
+        "rewards",
+        "punch card",
+        "points"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "hanger",
+      "title": "Hanger",
+      "states": [
+        "empty",
+        "hanging"
+      ],
+      "motion": "a shirt shape drops onto the hanger, which swings on its hook",
+      "tags": [
+        "hanger",
+        "clothes",
+        "wardrobe",
+        "fashion",
+        "apparel"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "t-shirt",
+      "title": "T-Shirt",
+      "states": [
+        "folded",
+        "unfolded"
+      ],
+      "motion": "the sleeves fold out and the body drops to full length",
+      "tags": [
+        "t-shirt",
+        "shirt",
+        "clothing",
+        "apparel",
+        "tee"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "handbag",
+      "title": "Handbag",
+      "states": [
+        "closed",
+        "open"
+      ],
+      "motion": "the clasp flips open and the flap lifts while the handle sways",
+      "tags": [
+        "handbag",
+        "purse",
+        "accessories",
+        "fashion",
+        "clutch"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "dress",
+      "title": "Dress",
+      "states": [
+        "idle",
+        "twirl"
+      ],
+      "motion": "the skirt flares outward and sways back",
+      "tags": [
+        "dress",
+        "clothing",
+        "fashion",
+        "womenswear",
+        "apparel"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "size",
+      "title": "Size",
+      "states": [
+        "small",
+        "medium",
+        "large"
+      ],
+      "motion": "a shirt outline scales up step by step while a size bar fills beneath",
+      "tags": [
+        "size",
+        "fit",
+        "size guide",
+        "small medium large",
+        "measurements"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "product-compare",
+      "title": "Compare Products",
+      "states": [
+        "idle",
+        "comparing"
+      ],
+      "motion": "two product cards slide side by side and a scale between them tips",
+      "tags": [
+        "compare",
+        "versus",
+        "products",
+        "side by side",
+        "specs"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "shelf",
+      "title": "Shelf Stock",
+      "states": [
+        "empty",
+        "half",
+        "stocked"
+      ],
+      "motion": "boxes slide onto the shelf boards from the side until both rows are full",
+      "tags": [
+        "stock",
+        "in stock",
+        "out of stock",
+        "shelf",
+        "availability"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "preorder",
+      "title": "Pre-order",
+      "states": [
+        "idle",
+        "reserved"
+      ],
+      "motion": "a clock badge pops onto the bag and its hand ticks forward",
+      "tags": [
+        "preorder",
+        "reserve",
+        "coming soon",
+        "backorder",
+        "launch"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "flash-sale",
+      "title": "Flash Sale",
+      "states": [
+        "idle",
+        "active"
+      ],
+      "motion": "a lightning bolt strikes the tag, which shakes",
+      "tags": [
+        "flash sale",
+        "limited time",
+        "deal",
+        "lightning",
+        "hurry"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "bundle",
+      "title": "Bundle",
+      "states": [
+        "separate",
+        "bundled"
+      ],
+      "motion": "three items slide together and a ribbon band wraps around them",
+      "tags": [
+        "bundle",
+        "pack",
+        "combo",
+        "set",
+        "multi-buy"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "gift-card",
+      "title": "Gift Card",
+      "states": [
+        "idle",
+        "redeemed"
+      ],
+      "motion": "the bow on the card unties and a check slides in under it",
+      "tags": [
+        "gift card",
+        "voucher",
+        "store credit",
+        "redeem",
+        "present"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "mannequin",
+      "title": "Mannequin",
+      "states": [
+        "bare",
+        "dressed"
+      ],
+      "motion": "a garment outline drops over the torso form on its stand",
+      "tags": [
+        "mannequin",
+        "fashion",
+        "display",
+        "outfit",
+        "boutique"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "vending-machine",
+      "title": "Vending Machine",
+      "states": [
+        "idle",
+        "dispensing"
+      ],
+      "motion": "a coil turns and an item drops into the bottom tray",
+      "tags": [
+        "vending",
+        "machine",
+        "snacks",
+        "kiosk",
+        "automatic"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "produce-scale",
+      "title": "Produce Scale",
+      "states": [
+        "empty",
+        "weighed"
+      ],
+      "motion": "an item lands in the pan, the pan dips and the dial needle swings",
+      "tags": [
+        "scale",
+        "weigh",
+        "grocery",
+        "produce",
+        "kilograms"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "auction",
+      "title": "Auction",
+      "states": [
+        "idle",
+        "sold"
+      ],
+      "motion": "the gavel swings down onto the block with a small impact burst",
+      "tags": [
+        "auction",
+        "bid",
+        "gavel",
+        "sold",
+        "marketplace"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "ring-gem",
+      "title": "Jewelry",
+      "states": [
+        "idle",
+        "sparkling"
+      ],
+      "motion": "the gem on the ring glints and three sparkle lines flash around it",
+      "tags": [
+        "jewelry",
+        "ring",
+        "diamond",
+        "engagement",
+        "luxury"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "bogo",
+      "title": "Buy One Get One",
+      "states": [
+        "one",
+        "two"
+      ],
+      "motion": "a second item pops out from behind the first with a plus sign",
+      "tags": [
+        "bogo",
+        "buy one get one",
+        "free item",
+        "offer",
+        "2 for 1"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "price-alert",
+      "title": "Price Alert",
+      "states": [
+        "off",
+        "on"
+      ],
+      "motion": "a small bell on the price tag swings and rings",
+      "tags": [
+        "price alert",
+        "watch price",
+        "notify",
+        "deal alert",
+        "tracker"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "kiosk",
+      "title": "Self-Service Kiosk",
+      "states": [
+        "idle",
+        "active"
+      ],
+      "motion": "the kiosk screen lights up and a finger dot taps it",
+      "tags": [
+        "kiosk",
+        "self checkout",
+        "touchscreen",
+        "ordering",
+        "terminal"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "online-store",
+      "title": "Online Store",
+      "states": [
+        "closed",
+        "open"
+      ],
+      "motion": "a striped awning unrolls over a laptop screen",
+      "tags": [
+        "online store",
+        "ecommerce",
+        "web shop",
+        "storefront",
+        "sell online"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "perfume",
+      "title": "Perfume",
+      "states": [
+        "idle",
+        "spraying"
+      ],
+      "motion": "the bottle nozzle presses and a mist of dots puffs out",
+      "tags": [
+        "perfume",
+        "fragrance",
+        "beauty",
+        "cosmetics",
+        "scent"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "lipstick",
+      "title": "Lipstick",
+      "states": [
+        "closed",
+        "open"
+      ],
+      "motion": "the cap lifts off and the angled bullet twists up",
+      "tags": [
+        "lipstick",
+        "makeup",
+        "beauty",
+        "cosmetics",
+        "lip"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "security-tag",
+      "title": "Security Tag",
+      "states": [
+        "attached",
+        "removed"
+      ],
+      "motion": "the round anti-theft tag unclips and its pin slides out of the fabric",
+      "tags": [
+        "security tag",
+        "anti-theft",
+        "eas",
+        "store security",
+        "tag"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "fitting-room",
+      "title": "Fitting Room",
+      "states": [
+        "open",
+        "occupied"
+      ],
+      "motion": "the curtain slides across its rail and closes",
+      "tags": [
+        "fitting room",
+        "changing room",
+        "try on",
+        "booth",
+        "clothes"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "quantity",
+      "title": "Quantity",
+      "states": [
+        "decrease",
+        "increase"
+      ],
+      "motion": "the number between minus and plus buttons rolls up or down as one button presses",
+      "tags": [
+        "quantity",
+        "stepper",
+        "amount",
+        "count",
+        "add more"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "buy-again",
+      "title": "Buy Again",
+      "states": [
+        "idle",
+        "reordered"
+      ],
+      "motion": "a circular arrow spins around a bag and a plus pops in the centre",
+      "tags": [
+        "buy again",
+        "reorder",
+        "repeat order",
+        "replenish",
+        "frequently bought"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "catalog",
+      "title": "Catalog",
+      "states": [
+        "closed",
+        "open"
+      ],
+      "motion": "the brochure opens, revealing a grid of product squares on its pages",
+      "tags": [
+        "catalog",
+        "brochure",
+        "products",
+        "collection",
+        "browse"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "sunglasses",
+      "title": "Sunglasses",
+      "states": [
+        "folded",
+        "on"
+      ],
+      "motion": "the temples unfold and a glare line slides across the lenses",
+      "tags": [
+        "sunglasses",
+        "eyewear",
+        "accessories",
+        "shades",
+        "fashion"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "rental",
+      "title": "Rental",
+      "states": [
+        "available",
+        "rented"
+      ],
+      "motion": "a key on the tag swings and the tag flips to show a clock",
+      "tags": [
+        "rent",
+        "rental",
+        "hire",
+        "lease",
+        "borrow"
+      ],
+      "tier": "paid"
+    }
+  ]
+}

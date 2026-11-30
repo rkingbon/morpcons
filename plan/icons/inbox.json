@@ -1,0 +1,726 @@
+{
+  "category": "inbox",
+  "icons": [
+    {
+      "name": "outbox",
+      "title": "Outbox",
+      "states": [
+        "empty",
+        "sending"
+      ],
+      "motion": "an envelope rises out of a tray with an up-arrow and slips off the top",
+      "tags": [
+        "outbox",
+        "sending",
+        "queue",
+        "outgoing",
+        "mail",
+        "tray"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "compose",
+      "title": "Compose",
+      "states": [
+        "idle",
+        "writing"
+      ],
+      "motion": "a pen swings over an envelope and draws a short line",
+      "tags": [
+        "compose",
+        "new email",
+        "write",
+        "draft",
+        "mail",
+        "new message"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "drafts",
+      "title": "Drafts",
+      "states": [
+        "empty",
+        "saved"
+      ],
+      "motion": "a page with a pencil slides into a tray and the pencil clicks down",
+      "tags": [
+        "drafts",
+        "draft",
+        "unsent",
+        "saved",
+        "mail",
+        "folder"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "spam",
+      "title": "Spam",
+      "states": [
+        "idle",
+        "flagged"
+      ],
+      "motion": "an envelope gets a warning octagon that pops onto its flap",
+      "tags": [
+        "spam",
+        "junk",
+        "unwanted",
+        "mail",
+        "filter",
+        "report"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "mail-unread",
+      "title": "Unread Mail",
+      "states": [
+        "read",
+        "unread"
+      ],
+      "motion": "the open flap folds shut and a dot badge pops on the corner",
+      "tags": [
+        "unread",
+        "mark unread",
+        "new mail",
+        "email",
+        "badge",
+        "notification"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "newsletter",
+      "title": "Newsletter",
+      "states": [
+        "unsubscribed",
+        "subscribed"
+      ],
+      "motion": "a news page slides into an envelope and a check pops on the flap",
+      "tags": [
+        "newsletter",
+        "subscribe",
+        "email list",
+        "digest",
+        "news",
+        "updates"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "postage-stamp",
+      "title": "Postage Stamp",
+      "states": [
+        "idle",
+        "stamped"
+      ],
+      "motion": "a perforated stamp lands on a corner and a wavy postmark draws over it",
+      "tags": [
+        "stamp",
+        "postage",
+        "post",
+        "letter",
+        "mail",
+        "postal"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "postcard",
+      "title": "Postcard",
+      "states": [
+        "front",
+        "back"
+      ],
+      "motion": "the card flips over to show an address side with lines and a stamp box",
+      "tags": [
+        "postcard",
+        "greeting",
+        "travel",
+        "mail",
+        "post",
+        "card"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "wax-seal",
+      "title": "Wax Seal",
+      "states": [
+        "sealed",
+        "broken"
+      ],
+      "motion": "the round seal on the envelope cracks in two as the flap lifts",
+      "tags": [
+        "wax seal",
+        "sealed",
+        "letter",
+        "official",
+        "invitation",
+        "envelope"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "mail-rules",
+      "title": "Mail Rules",
+      "states": [
+        "idle",
+        "sorted"
+      ],
+      "motion": "incoming envelopes split along two arrow paths into separate trays",
+      "tags": [
+        "mail rules",
+        "filters",
+        "sort",
+        "automation",
+        "route",
+        "inbox rules"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "mail-important",
+      "title": "Important",
+      "states": [
+        "normal",
+        "important"
+      ],
+      "motion": "a chevron marker beside the envelope fills in",
+      "tags": [
+        "important",
+        "priority",
+        "urgent",
+        "email",
+        "marker",
+        "flag"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "mail-snooze",
+      "title": "Snooze Email",
+      "states": [
+        "idle",
+        "snoozed"
+      ],
+      "motion": "a small clock drops onto the envelope and a z floats up",
+      "tags": [
+        "snooze",
+        "remind later",
+        "defer",
+        "email",
+        "later",
+        "clock"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "auto-reply",
+      "title": "Auto Reply",
+      "states": [
+        "off",
+        "on"
+      ],
+      "motion": "a circular arrow wraps around the envelope and closes",
+      "tags": [
+        "auto reply",
+        "out of office",
+        "vacation responder",
+        "away",
+        "automatic",
+        "email"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "cc-bcc",
+      "title": "CC / BCC",
+      "states": [
+        "to",
+        "cc",
+        "bcc"
+      ],
+      "motion": "the label beside a recipient line changes from a single person to two to a dashed second person",
+      "tags": [
+        "cc",
+        "bcc",
+        "carbon copy",
+        "recipients",
+        "email",
+        "fields"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "mail-bounce",
+      "title": "Bounced Email",
+      "states": [
+        "sent",
+        "bounced"
+      ],
+      "motion": "an envelope flies right, hits a wall line and springs back with an x",
+      "tags": [
+        "bounce",
+        "undeliverable",
+        "failed delivery",
+        "returned",
+        "email",
+        "error"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "mail-encrypted",
+      "title": "Encrypted Email",
+      "states": [
+        "plain",
+        "encrypted"
+      ],
+      "motion": "a lock drops onto the envelope's flap and the flap seals",
+      "tags": [
+        "encrypted email",
+        "secure mail",
+        "pgp",
+        "s/mime",
+        "private",
+        "lock"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "inbox-zero",
+      "title": "Inbox Zero",
+      "states": [
+        "idle",
+        "cleared"
+      ],
+      "motion": "the tray's last envelope slides out and a check appears inside",
+      "tags": [
+        "inbox zero",
+        "all done",
+        "empty inbox",
+        "caught up",
+        "clean",
+        "done"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "mail-bulk",
+      "title": "Bulk Email",
+      "states": [
+        "idle",
+        "sending"
+      ],
+      "motion": "three stacked envelopes fan out and fly off one after another",
+      "tags": [
+        "bulk email",
+        "mass email",
+        "blast",
+        "campaign",
+        "marketing",
+        "send all"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "mail-template",
+      "title": "Email Template",
+      "states": [
+        "blank",
+        "filled"
+      ],
+      "motion": "an envelope's inner page fills with a header block and lines",
+      "tags": [
+        "email template",
+        "layout",
+        "design",
+        "reusable",
+        "marketing",
+        "newsletter"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "mail-move",
+      "title": "Move Email",
+      "states": [
+        "idle",
+        "moved"
+      ],
+      "motion": "an envelope tilts and drops into an open folder below",
+      "tags": [
+        "move email",
+        "move to folder",
+        "file",
+        "organize",
+        "folder",
+        "archive"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "sender-trust",
+      "title": "Trusted Sender",
+      "states": [
+        "trusted",
+        "blocked"
+      ],
+      "motion": "the badge on an envelope flips from a check shield to a slashed circle",
+      "tags": [
+        "trusted sender",
+        "safe sender",
+        "block sender",
+        "allow",
+        "whitelist",
+        "email"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "mail-sync",
+      "title": "Sync Mail",
+      "states": [
+        "idle",
+        "syncing"
+      ],
+      "motion": "two circular arrows around the envelope spin once",
+      "tags": [
+        "sync mail",
+        "fetch",
+        "refresh",
+        "check mail",
+        "imap",
+        "update"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "mailing-list",
+      "title": "Mailing List",
+      "states": [
+        "idle",
+        "added"
+      ],
+      "motion": "a person slides into a stack of envelopes and a plus becomes a check",
+      "tags": [
+        "mailing list",
+        "subscribers",
+        "list",
+        "audience",
+        "email list",
+        "group"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "promotions",
+      "title": "Promotions",
+      "states": [
+        "idle",
+        "new"
+      ],
+      "motion": "a tag shape inside the envelope swings and a dot pops on it",
+      "tags": [
+        "promotions",
+        "offers",
+        "deals",
+        "marketing",
+        "promo",
+        "tab"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "reading-pane",
+      "title": "Reading Pane",
+      "states": [
+        "off",
+        "on"
+      ],
+      "motion": "a split line slides in and a column of text lines fills the right side",
+      "tags": [
+        "reading pane",
+        "preview",
+        "split view",
+        "layout",
+        "mail view",
+        "panel"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "letter",
+      "title": "Letter",
+      "states": [
+        "folded",
+        "unfolded"
+      ],
+      "motion": "a tri-folded sheet opens out into a full page of lines",
+      "tags": [
+        "letter",
+        "paper",
+        "correspondence",
+        "mail",
+        "note",
+        "document"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "undo-send",
+      "title": "Undo Send",
+      "states": [
+        "sent",
+        "recalled"
+      ],
+      "motion": "a departing envelope reverses along a curved arrow back into place",
+      "tags": [
+        "undo send",
+        "recall",
+        "unsend",
+        "cancel",
+        "email",
+        "mistake"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "mail-quota",
+      "title": "Mailbox Storage",
+      "states": [
+        "low",
+        "full"
+      ],
+      "motion": "a bar under the envelope fills to the end and turns into a warning tip",
+      "tags": [
+        "storage",
+        "quota",
+        "mailbox full",
+        "space",
+        "limit",
+        "email"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "mail-tracking",
+      "title": "Open Tracking",
+      "states": [
+        "off",
+        "on"
+      ],
+      "motion": "a small eye opens on the envelope's flap",
+      "tags": [
+        "open tracking",
+        "read tracking",
+        "email analytics",
+        "pixel",
+        "opens",
+        "sales"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "greeting-card",
+      "title": "Greeting Card",
+      "states": [
+        "closed",
+        "open"
+      ],
+      "motion": "the folded card opens to reveal a small heart inside",
+      "tags": [
+        "greeting card",
+        "card",
+        "birthday",
+        "holiday",
+        "ecard",
+        "wishes"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "digest",
+      "title": "Digest",
+      "states": [
+        "idle",
+        "compiled"
+      ],
+      "motion": "three short lines slide together into a single stacked summary card",
+      "tags": [
+        "digest",
+        "summary",
+        "daily digest",
+        "weekly",
+        "roundup",
+        "recap"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "mail-slot",
+      "title": "Mail Slot",
+      "states": [
+        "idle",
+        "delivered"
+      ],
+      "motion": "the door slot's flap swings open and a letter slides through",
+      "tags": [
+        "mail slot",
+        "letterbox",
+        "door",
+        "delivery",
+        "post",
+        "letter"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "mail-merge",
+      "title": "Mail Merge",
+      "states": [
+        "template",
+        "merged"
+      ],
+      "motion": "a template page and a list collapse into three personalized envelopes",
+      "tags": [
+        "mail merge",
+        "personalize",
+        "bulk",
+        "template",
+        "variables",
+        "campaign"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "mail-search",
+      "title": "Search Mail",
+      "states": [
+        "idle",
+        "searching"
+      ],
+      "motion": "a magnifier swings over the envelope and stops with a pulse",
+      "tags": [
+        "search mail",
+        "find email",
+        "inbox search",
+        "lookup",
+        "email",
+        "filter"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "mail-label",
+      "title": "Label Email",
+      "states": [
+        "idle",
+        "labeled"
+      ],
+      "motion": "a small tag slides onto the envelope's corner",
+      "tags": [
+        "label",
+        "tag",
+        "categorize",
+        "organize",
+        "gmail",
+        "email"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "mail-done",
+      "title": "Mark Done",
+      "states": [
+        "idle",
+        "done"
+      ],
+      "motion": "a check draws across the envelope and it slides down",
+      "tags": [
+        "done",
+        "mark done",
+        "complete",
+        "processed",
+        "email",
+        "archive"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "mail-thread",
+      "title": "Email Thread",
+      "states": [
+        "collapsed",
+        "expanded"
+      ],
+      "motion": "a single envelope fans out into a stack of three",
+      "tags": [
+        "thread",
+        "conversation",
+        "email chain",
+        "replies",
+        "expand",
+        "collapse"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "mail-mute",
+      "title": "Mute Thread",
+      "states": [
+        "unmuted",
+        "muted"
+      ],
+      "motion": "a slashed bell drops onto the envelope's corner",
+      "tags": [
+        "mute thread",
+        "ignore",
+        "silence",
+        "email",
+        "conversation",
+        "quiet"
+      ],
+      "tier": "paid"
+    },
+    {
+      "name": "mail-attachment",
+      "title": "Email Attachment",
+      "states": [
+        "idle",
+        "attached"
+      ],
+      "motion": "a paperclip slides down and clips onto the envelope's top edge",
+      "tags": [
+        "attachment",
+        "email attachment",
+        "paperclip",
+        "file",
+        "attach",
+        "mail"
+      ],
+      "tier": "free"
+    },
+    {
+      "name": "mail-star",
+      "title": "Starred Email",
+      "states": [
+        "idle",
+        "starred"
+      ],
+      "motion": "a star on the envelope's corner pops and fills",
+      "tags": [
+        "starred",
+        "star",
+        "favorite",
+        "important",
+        "email",
+        "flagged"
+      ],
+      "tier": "paid"
+    }
+  ]
+}

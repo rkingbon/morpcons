@@ -17,7 +17,7 @@ const SM = [18.5, 20];
 export default registerMorpCon(defineMorpCon({
   name: 'text-size',
   title: 'Text Size',
-  category: 'theme',
+  category: 'inclusive',
   tier: 'paid',
   tags: ['text size', 'font size', 'typography', 'zoom', 'scale', 'accessibility', 'small', 'large'],
   states: ['small', 'large'],

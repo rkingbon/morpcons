@@ -9,7 +9,7 @@ const sheet = ([a, b, c, d], hi, lo, h) =>
 export default registerMorpCon(defineMorpCon({
   name: 'map',
   title: 'Map',
-  category: 'navigation',
+  category: 'maps',
   tier: 'paid',
   tags: ['map', 'folded map', 'directions', 'atlas', 'travel', 'unfold', 'open', 'explore'],
   states: ['folded', 'open'],

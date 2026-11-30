@@ -7,7 +7,7 @@ const slash = line(3.5, 3.5, 20.5, 20.5);
 export default registerMorpCon(defineMorpCon({
   name: 'bell',
   title: 'Notifications',
-  category: 'toggles',
+  category: 'alerts',
   tier: 'paid',
   tags: ['bell', 'notification', 'alert', 'mute', 'alarm', 'reminder'],
   states: ['on', 'off'],
