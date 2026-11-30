@@ -7,16 +7,18 @@ import { icons } from '../packages/morpcons/src/icons/index.js';
 import { loaders } from '../packages/morpcons/src/loaders/index.js';
 import { effects } from '../packages/morpcons/src/effects/index.js';
 import { unique } from '../packages/morpcons/src/unique/index.js';
+import { social } from '../packages/morpcons/src/social/index.js';
 import { itemMeta, parseName, registryIndex, registryItem, rewriteImports, usage } from '../src/lib/registry-core.js';
 import { skillMarkdown } from '../src/lib/skill.js';
 import { createClient, parseArgs, registryUrl, safeTarget, search, UsageError } from '../packages/morpcons/bin/cli.js';
 import { createMcpHandler } from '../packages/morpcons/bin/mcp.js';
 
 const root = resolve(import.meta.dirname, '..');
-const dirs = { icon: 'icons', unique: 'unique', loader: 'loaders', effect: 'effects' };
+const dirs = { icon: 'icons', unique: 'unique', social: 'social', loader: 'loaders', effect: 'effects' };
 const all = [
   ...icons.map((d) => ['icon', d]),
   ...unique.map((d) => ['unique', d]),
+  ...social.map((d) => ['social', d]),
   ...loaders.map((d) => ['loader', d]),
   ...effects.map((d) => ['effect', d]),
 ];
@@ -26,7 +28,7 @@ const metas = all.map(([k, d]) => itemMeta(k, d, src(k, d.name)));
 
 /* ---------- registry ---------- */
 test('registry: every item builds, names are unique and round-trip', () => {
-  const total = icons.length + unique.length + loaders.length + effects.length;
+  const total = icons.length + unique.length + social.length + loaders.length + effects.length;
   assert.equal(items.length, total);
   assert.equal(new Set(items.map((i) => i.name)).size, total);
   for (const [i, it] of items.entries()) {
@@ -35,7 +37,7 @@ test('registry: every item builds, names are unique and round-trip', () => {
     assert.deepEqual(parseName(it.name), { kind: kind === 'unique' ? 'icon' : kind, name: def.name }, `${it.name} parses back`);
     assert.equal(it.files.length, 1);
     assert.deepEqual(it.dependencies, ['morpcons']);
-    assert.match(it.files[0].path, /^lib\/morpcons\/(icons|unique|loaders|effects)\/[a-z0-9-]+\.js$/);
+    assert.match(it.files[0].path, /^lib\/morpcons\/(icons|unique|social|loaders|effects)\/[a-z0-9-]+\.js$/);
     assert.equal(it.meta.tier, def.tier === 'free' ? 'free' : 'pro');
     assert.ok(it.description, `${it.name} description`);
   }

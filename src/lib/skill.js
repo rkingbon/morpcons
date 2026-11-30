@@ -13,6 +13,7 @@ const pro = (it) => (it.tier === 'pro' ? ' (Pro)' : '');
 export function skillMarkdown(items, { site = '', version = '' } = {}) {
   const icons = items.filter((i) => i.kind === 'icon');
   const uniques = items.filter((i) => i.kind === 'unique');
+  const social = items.filter((i) => i.kind === 'social');
   const loaders = items.filter((i) => i.kind === 'loader');
   const effects = items.filter((i) => i.kind === 'effect');
   const L = [];
@@ -73,6 +74,14 @@ export function skillMarkdown(items, { site = '', version = '' } = {}) {
     }
   }
   L.push('');
+  if (social.length) {
+    L.push('## Social media icons');
+    L.push('');
+    L.push('Import from `morpcons/social/<name>` and use `strokeWidth={0}` in React, `:stroke-width="0"` in Vue or `stroke-width="0"` in HTML to preserve the filled logo shape.');
+    L.push('');
+    for (const it of social) L.push(`- \`${it.id}\`: ${it.states.join(', ')} (registry: \`${it.name}\`)`);
+    L.push('');
+  }
   L.push('## Loaders');
   L.push('');
   L.push('```jsx');

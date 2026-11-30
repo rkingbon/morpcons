@@ -13,12 +13,12 @@ const PROTOCOL = '2025-06-18';
 const TOOLS = [
   {
     name: 'search_morpcons',
-    description: 'Search MorpCons animated icons, unique icons (objects that transform into other objects, like egg → chick), loaders and text effects by name, title, category or tag. Returns names, states and tiers. Use before writing code so you only use names that exist.',
+    description: 'Search MorpCons animated icons, unique icons (objects that transform into other objects, like egg → chick), social media icons, loaders and text effects by name, title, category or tag. Returns names, states and tiers. Use before writing code so you only use names that exist.',
     inputSchema: {
       type: 'object',
       properties: {
         query: { type: 'string', description: 'Words to match, e.g. "copy", "menu close", "spinner", "counter". Empty lists everything.' },
-        kind: { type: 'string', enum: ['icon', 'unique', 'loader', 'effect'], description: 'Only this kind of item.' },
+        kind: { type: 'string', enum: ['icon', 'unique', 'social', 'loader', 'effect'], description: 'Only this kind of item.' },
         tier: { type: 'string', enum: ['free', 'pro'], description: 'Only free or only Pro items.' },
         limit: { type: 'number', description: 'Maximum results (default 25).' },
       },
@@ -30,7 +30,7 @@ const TOOLS = [
     inputSchema: {
       type: 'object',
       properties: {
-        name: { type: 'string', description: 'Registry name: an icon or unique icon ("copy", "egg-chick"), "loader-<name>" or "effect-<name>".' },
+        name: { type: 'string', description: 'Registry name: an icon or unique icon ("copy", "egg-chick"), "social-<name>", "loader-<name>" or "effect-<name>".' },
         includeSource: { type: 'boolean', description: 'Include the item\'s source file (default false).' },
       },
       required: ['name'],
@@ -38,16 +38,17 @@ const TOOLS = [
   },
 ];
 
-const dirOf = { icon: 'icons', unique: 'unique', loader: 'loaders', effect: 'effects' };
+const dirOf = { icon: 'icons', unique: 'unique', social: 'social', loader: 'loaders', effect: 'effects' };
 
 export function usageFor(m) {
   const mod = `morpcons/${dirOf[m.kind]}/${m.id}`;
-  if (m.kind === 'icon' || m.kind === 'unique') {
+  const social = m.kind === 'social';
+  if (m.kind === 'icon' || m.kind === 'unique' || social) {
     const [a, b = a] = m.states || ['idle'];
     return [
-      `React:\nimport { MorpCon } from 'morpcons/react';\nimport '${mod}';\n<MorpCon name="${m.id}" state={on ? '${b}' : '${a}'} />`,
-      `Vue:\nimport { MorpCon } from 'morpcons/vue';\nimport '${mod}';\n<MorpCon name="${m.id}" :state="on ? '${b}' : '${a}'" />`,
-      `HTML:\n<script type="module">import 'morpcons'; import '${mod}';</script>\n<morp-con name="${m.id}" state="${a}"></morp-con>`,
+      `React:\nimport { MorpCon } from 'morpcons/react';\nimport '${mod}';\n<MorpCon name="${m.id}" state={on ? '${b}' : '${a}'}${social ? ' strokeWidth={0}' : ''} />`,
+      `Vue:\nimport { MorpCon } from 'morpcons/vue';\nimport '${mod}';\n<MorpCon name="${m.id}" :state="on ? '${b}' : '${a}'"${social ? ' :stroke-width="0"' : ''} />`,
+      `HTML:\n<script type="module">import 'morpcons'; import '${mod}';</script>\n<morp-con name="${m.id}" state="${a}"${social ? ' stroke-width="0"' : ''}></morp-con>`,
     ].join('\n\n');
   }
   if (m.kind === 'loader') {

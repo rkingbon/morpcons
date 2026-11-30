@@ -3,10 +3,11 @@ import { fileURLToPath } from 'node:url';
 import { rolldown } from 'rolldown';
 import { icons } from 'morpcons/icons';
 import { unique } from 'morpcons/unique';
+import { social } from 'morpcons/social';
 import { loaders } from 'morpcons/loaders';
 import { effects } from 'morpcons/effects';
 
-const packs = { icons, unique, loaders, effects };
+const packs = { icons, unique, social, loaders, effects };
 const paidId = 'virtual:morpcons-paid';
 const freePrefix = 'virtual:morpcons-free/';
 
@@ -33,7 +34,8 @@ export function siteCatalog() {
       }
       if (id !== '\0' + paidId) return;
       if (!options?.ssr) this.error('Paid catalog bundles are server-only.');
-      paidBundles ??= Promise.all(Object.entries(packs).map(async ([pack, definitions]) => {
+      const paidPacks = Object.entries(packs).filter(([, items]) => items.some(({ tier }) => tier === 'paid'));
+      paidBundles ??= Promise.all(paidPacks.map(async ([pack, definitions]) => {
         const entry = 'morpcons-paid-entry';
         const modules = definitions.filter((definition) => definition.tier === 'paid').map(({ name }) =>
           fileURLToPath(new URL(`../packages/morpcons/src/${pack}/${name}.js`, import.meta.url)));

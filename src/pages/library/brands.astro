@@ -1,0 +1,15 @@
+---
+import IconLibrary from '../../components/IconLibrary.astro';
+import { social } from 'morpcons/social';
+
+export const prerender = false;
+Astro.response.headers.set('Cache-Control', 'private, no-store');
+---
+<IconLibrary
+  pack="brands"
+  list={social}
+  catLabels={{ social: 'Social media' }}
+  title="Brands"
+  description={`Browse ${social.length} free animated brand icons, including Instagram, Discord and YouTube.`}
+  noun="brand icons"
+/>

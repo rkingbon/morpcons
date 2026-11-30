@@ -6,16 +6,18 @@ import { icons } from 'morpcons/icons';
 import { loaders } from 'morpcons/loaders';
 import { effects } from 'morpcons/effects';
 import { unique } from 'morpcons/unique';
+import { social } from 'morpcons/social';
 import { itemMeta, parseName, registryItem } from './registry-core.js';
 
 const raw = {
   icon: import.meta.glob('/packages/morpcons/src/icons/*.js', { query: '?raw', import: 'default', eager: true }) as Record<string, string>,
   unique: import.meta.glob('/packages/morpcons/src/unique/*.js', { query: '?raw', import: 'default', eager: true }) as Record<string, string>,
+  social: import.meta.glob('/packages/morpcons/src/social/*.js', { query: '?raw', import: 'default', eager: true }) as Record<string, string>,
   loader: import.meta.glob('/packages/morpcons/src/loaders/*.js', { query: '?raw', import: 'default', eager: true }) as Record<string, string>,
   effect: import.meta.glob('/packages/morpcons/src/effects/*.js', { query: '?raw', import: 'default', eager: true }) as Record<string, string>,
 };
-const dirs = { icon: 'icons', unique: 'unique', loader: 'loaders', effect: 'effects' } as const;
-const defs = { icon: icons, unique, loader: loaders, effect: effects } as const;
+const dirs = { icon: 'icons', unique: 'unique', social: 'social', loader: 'loaders', effect: 'effects' } as const;
+const defs = { icon: icons, unique, social, loader: loaders, effect: effects } as const;
 type Kind = keyof typeof defs;
 
 export const source = (kind: Kind, name: string) => raw[kind][`/packages/morpcons/src/${dirs[kind]}/${name}.js`];

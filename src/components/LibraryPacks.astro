@@ -2,15 +2,17 @@
 /** Pack switcher at the top of the library sidebar. */
 import { icons } from 'morpcons/icons';
 import { unique } from 'morpcons/unique';
+import { social } from 'morpcons/social';
 import { loaders } from 'morpcons/loaders';
 import { effects } from 'morpcons/effects';
-interface Props { current: 'icons' | 'unique' | 'loaders' | 'effects'; unlocked: boolean }
+interface Props { current: 'icons' | 'unique' | 'brands' | 'loaders' | 'effects'; unlocked: boolean }
 const { current, unlocked } = Astro.props;
 const visibleCount = (items: readonly { tier: string }[]) =>
   unlocked ? items.length : items.filter(({ tier }) => tier === 'free').length;
 const packs = [
   { id: 'icons', href: '/library', label: 'Icons', count: visibleCount(icons) },
   { id: 'unique', href: '/library/unique', label: 'Unique icons', count: visibleCount(unique) },
+  { id: 'brands', href: '/library/brands', label: 'Brands', count: visibleCount(social) },
   { id: 'loaders', href: '/library/loaders', label: 'Loaders', count: visibleCount(loaders) },
   { id: 'effects', href: '/library/effects', label: 'Text effects', count: visibleCount(effects) },
 ];

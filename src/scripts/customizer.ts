@@ -47,7 +47,7 @@ export function initCustomizer(root: HTMLElement, onChange: (c: Custom) => void)
   const panel = root.querySelector<HTMLElement>('.cz-panel')!;
   const colorInput = root.querySelector<HTMLInputElement>('[data-cz-color]')!;
   const hex = root.querySelector<HTMLInputElement>('[data-cz-hex]')!;
-  const ns = root.querySelector<HTMLButtonElement>('[data-cz-ns]')!;
+  const ns = root.querySelector<HTMLButtonElement>('[data-cz-ns]');
   const ranges = [...root.querySelectorAll<HTMLInputElement>('[data-cz-range]')];
   const outs = Object.fromEntries([...root.querySelectorAll<HTMLOutputElement>('[data-cz-out]')].map((o) => [o.dataset.czOut!, o]));
 
@@ -60,7 +60,7 @@ export function initCustomizer(root: HTMLElement, onChange: (c: Custom) => void)
     root.style.setProperty('--cz-color', state.color ?? 'var(--ink)');
     if (document.activeElement !== hex) hex.value = state.color ?? '';
     if (state.color) colorInput.value = state.color;
-    ns.setAttribute('aria-checked', String(state.nonScaling));
+    ns?.setAttribute('aria-checked', String(state.nonScaling));
     for (const r of ranges) {
       const key = r.dataset.czRange as 'stroke' | 'size' | 'speed';
       r.value = String(state[key]);
@@ -100,7 +100,7 @@ export function initCustomizer(root: HTMLElement, onChange: (c: Custom) => void)
     if (HEX.test(v)) { state = { ...state, color: normHex(v) }; commit(); }
   });
   hex.addEventListener('blur', () => { hex.value = state.color ?? ''; });
-  ns.addEventListener('click', () => {
+  ns?.addEventListener('click', () => {
     state = { ...state, nonScaling: !state.nonScaling };
     commit();
   });

@@ -1,6 +1,6 @@
 ---
 /**
- * Icon library shared by /library (200 icons) and /library/unique (the Unique pack):
+ * Shared icon library:
  * filter sidebar, searchable grid, and a side drawer per icon with live states,
  * install code and SVG copy. The client script loads only this pack's icons.
  */
@@ -16,7 +16,7 @@ import LibraryUpsell from './LibraryUpsell.astro';
 import Customizer from './Customizer.astro';
 
 interface Props {
-  pack: 'icons' | 'unique';
+  pack: 'icons' | 'unique' | 'brands';
   list: readonly MorpConDefinition[];
   catLabels: Record<string, string>;
   title: string;
@@ -24,7 +24,7 @@ interface Props {
   /** Plural noun used in search, counts and the hint ("icons", "unique icons"). */
   noun: string;
   /** Text under the "Full set" heading. */
-  fullsetText: string;
+  fullsetText?: string;
 }
 const { pack, list, catLabels, title, description, noun, fullsetText } = Astro.props;
 const unlocked = await canViewPro(Astro);
@@ -35,6 +35,7 @@ const sorted = [...icons].sort((a, b) => rank(a.category) - rank(b.category) || 
 const cats = [...new Set(sorted.map((i) => i.category))].map((c) => ({ id: c, label: catLabels[c] ?? c, count: icons.filter((i) => i.category === c).length }));
 const free = icons.filter((i) => i.tier === 'free').length;
 const pro = list.filter((definition) => definition.tier === 'paid').length;
+const defaultStroke = pack === 'brands' ? 0 : customizerDefaults.stroke;
 const two = icons.filter((i) => i.states.length === 2).length;
 const multi = icons.length - two;
 ---
@@ -69,7 +70,7 @@ const multi = icons.length - two;
           <label for="q" class="sr-only">Search {noun}</label>
           <input id="q" type="search" placeholder={`Search ${icons.length} ${noun}`} autocomplete="off" spellcheck="false" />
         </div>
-        <Customizer storageKey="mc-custom-icons" />
+        <Customizer storageKey="mc-custom-icons" stroke={pack !== 'brands'} />
         <button class="key-btn" type="button" data-open-license>
           <span class="when-locked">I have a key</span><span class="when-unlocked"><Fragment set:html={ui('unlock')} />Unlocked</span>
         </button>
@@ -79,7 +80,7 @@ const multi = icons.length - two;
         {sorted.map((i) => (
           <li data-name={i.name} data-tier={i.tier} data-cat={i.category} data-n={i.states.length > 2 ? '3' : '2'} data-q={[i.name, i.title, i.category, ...i.tags, ...i.states].join(' ').toLowerCase()}>
             <button class="cell" type="button" aria-label={`${i.title}${i.tier === 'paid' ? ' (Pro)' : ''}: open details`}>
-              <span class="ic" set:html={toSVG(i, { size: customizerDefaults.size, strokeWidth: customizerDefaults.stroke })} />
+              <span class="ic" set:html={toSVG(i, { size: customizerDefaults.size, strokeWidth: defaultStroke })} />
               {i.tier === 'paid' && <span class="pro-dot" aria-hidden="true" title="Pro" />}
               <span class="cell-name">{i.title}</span>
             </button>
@@ -92,7 +93,7 @@ const multi = icons.length - two;
         <button class="btn btn-sm" type="button" id="clear">Clear search and filters</button>
       </div>
 
-      {!unlocked && <LibraryUpsell {pack} count={pro} title={`${pro} Pro ${noun} in the full set`} description={fullsetText} />}
+      {!unlocked && pack !== 'brands' && pro > 0 && fullsetText && <LibraryUpsell {pack} count={pro} title={`${pro} Pro ${noun} in the full set`} description={fullsetText} />}
     </div>
   </div>
 
@@ -163,9 +164,15 @@ const multi = icons.length - two;
   const $ = <T extends HTMLElement = HTMLElement>(id: string) => document.getElementById(id) as T;
 
   const library = $('lib');
-  const pack = library.dataset.pack === 'unique' ? 'unique' : 'icons';
-  const freeCatalog = pack === 'unique' ? import('virtual:morpcons-free/unique') : import('virtual:morpcons-free/icons');
-  Promise.all([freeCatalog, loadProCatalog(library, pack, registerMorpCon)]).then(main);
+  const catalogs = {
+    icons: () => import('virtual:morpcons-free/icons'),
+    unique: () => import('virtual:morpcons-free/unique'),
+    brands: () => import('virtual:morpcons-free/social'),
+  };
+  const pack = library.dataset.pack as keyof typeof catalogs;
+  const freeCatalog = catalogs[pack]();
+  const proCatalog = pack === 'brands' ? undefined : loadProCatalog(library, pack, registerMorpCon);
+  Promise.all([freeCatalog, proCatalog]).then(main);
 
   function main() {
   const lib = $('lib');
@@ -199,9 +206,9 @@ const multi = icons.length - two;
     cell.addEventListener('click', () => openDrawer(def.name));
   }
   function applyCustom(c: Custom) {
-    custom = c;
+    custom = pack === 'brands' ? { ...c, stroke: 0, nonScaling: false } : c;
     size = c.size;
-    stroke = effectiveStroke(c);
+    stroke = effectiveStroke(custom);
     lib.style.setProperty('--icon', `${size}px`);
     if (c.color) lib.style.setProperty('--icon-color', c.color);
     else lib.style.removeProperty('--icon-color');
@@ -331,15 +338,16 @@ const multi = icons.length - two;
   function snippet(def: Def, state: string): string {
     const [a, b] = def.states;
     const n = def.name;
+    const modulePack = pack === 'brands' ? 'social' : pack;
     const multi = def.states.length > 2;
     const extra = (l: 'react' | 'vue' | 'html') => snippetProps(custom, l);
     const reactState = multi ? `{status} /* ${def.states.map((s) => `'${s}'`).join(' | ')} */` : `{active ? '${b}' : '${a}'}`;
     const vueState = multi ? `"status"` : `"active ? '${b}' : '${a}'"`;
     if (lang === 'vue')
-      return `<script setup>\nimport { MorpCon } from 'morpcons/vue';\nimport 'morpcons/${pack}/${n}';\n</` + `script>\n\n<template>\n  <MorpCon name="${n}" :state=${vueState}${extra('vue')} />\n</template>`;
+      return `<script setup>\nimport { MorpCon } from 'morpcons/vue';\nimport 'morpcons/${modulePack}/${n}';\n</` + `script>\n\n<template>\n  <MorpCon name="${n}" :state=${vueState}${extra('vue')} />\n</template>`;
     if (lang === 'html')
-      return `<script type="module">\n  import 'morpcons';\n  import 'morpcons/${pack}/${n}';\n</` + `script>\n\n<morp-con name="${n}" state="${state}"${extra('html')}></morp-con>`;
-    return `import { MorpCon } from 'morpcons/react';\nimport 'morpcons/${pack}/${n}';\n\n<MorpCon name="${n}" state=${reactState}${extra('react')} />`;
+      return `<script type="module">\n  import 'morpcons';\n  import 'morpcons/${modulePack}/${n}';\n</` + `script>\n\n<morp-con name="${n}" state="${state}"${extra('html')}></morp-con>`;
+    return `import { MorpCon } from 'morpcons/react';\nimport 'morpcons/${modulePack}/${n}';\n\n<MorpCon name="${n}" state=${reactState}${extra('react')} />`;
   }
 
   function renderCode() {

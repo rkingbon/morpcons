@@ -10,8 +10,10 @@ interface Props {
   storageKey: string;
   /** Show the speed slider (loaders). */
   speed?: boolean;
+  /** Show stroke controls for outlined art. */
+  stroke?: boolean;
 }
-const { storageKey, speed = false } = Astro.props;
+const { storageKey, speed = false, stroke = true } = Astro.props;
 const { size: defaultSize, stroke: defaultStroke } = customizerDefaults;
 const reset = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12a8 8 0 1 1-2.4-5.7"/><path d="M20 4v4.5h-4.5"/></svg>';
 const chev = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>';
@@ -51,10 +53,10 @@ const chev = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-
       </div>
     </div>
 
-    <div class="cz-field">
+    {stroke && <div class="cz-field">
       <div class="cz-row"><label for="cz-stroke">Stroke width</label><output for="cz-stroke" data-cz-out="stroke">{defaultStroke}px</output></div>
       <input id="cz-stroke" type="range" min="0.5" max="3" step="0.25" value={defaultStroke} data-cz-range="stroke" />
-    </div>
+    </div>}
 
     <div class="cz-field">
       <div class="cz-row"><label for="cz-size">Size</label><output for="cz-size" data-cz-out="size">{defaultSize}px</output></div>
@@ -68,11 +70,13 @@ const chev = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-
       </div>
     )}
 
-    <div class="cz-field cz-row">
-      <span id="cz-ns-label">Non-scaling stroke</span>
-      <button type="button" class="cz-switch" role="switch" aria-checked="false" aria-labelledby="cz-ns-label" aria-describedby="cz-ns-help" data-cz-ns><span></span></button>
-    </div>
-    <p class="cz-help" id="cz-ns-help">Keeps the stroke the same number of pixels at every size.</p>
+    {stroke && <>
+      <div class="cz-field cz-row">
+        <span id="cz-ns-label">Non-scaling stroke</span>
+        <button type="button" class="cz-switch" role="switch" aria-checked="false" aria-labelledby="cz-ns-label" aria-describedby="cz-ns-help" data-cz-ns><span></span></button>
+      </div>
+      <p class="cz-help" id="cz-ns-help">Keeps the stroke the same number of pixels at every size.</p>
+    </>}
   </div>
 </div>
 

@@ -19,9 +19,9 @@ export const DEFAULT_REGISTRY = '';
 export const HELP = `MorpCons CLI
 
 Usage
-  npx morpcons add <name…>       Copy icons, unique icons, loaders (loader-<name>) or effects (effect-<name>)
+  npx morpcons add <name…>       Copy icons, unique icons, social icons (social-<name>), loaders (loader-<name>) or effects (effect-<name>)
                                  into your project as source files
-  npx morpcons list [icons|unique|loaders|effects] [--free|--pro]
+  npx morpcons list [icons|unique|social|loaders|effects] [--free|--pro]
   npx morpcons search <words…>   Find items by name, title or tag
   npx morpcons skill             Install the agent skill to .claude/skills/morpcons/SKILL.md
   npx morpcons mcp               Run the MCP server (stdio) for coding agents
@@ -112,7 +112,7 @@ export function search(items, query, { kind, tier } = {}) {
 /** Resolve a registry file path inside `dir`, refusing anything that would escape it. */
 export function safeTarget(dir, filePath) {
   const rel = String(filePath).replace(/^lib\/morpcons\//, '');
-  if (!/^(icons|unique|loaders|effects)\/[a-z0-9-]+\.js$/.test(rel)) throw new Error(`Refusing unexpected file path "${filePath}".`);
+  if (!/^(icons|unique|social|loaders|effects)\/[a-z0-9-]+\.js$/.test(rel)) throw new Error(`Refusing unexpected file path "${filePath}".`);
   const root = resolve(dir);
   const out = resolve(root, rel);
   if (!out.startsWith(root + sep)) throw new Error(`Refusing path outside ${dir}.`);
@@ -148,11 +148,11 @@ export async function main(argv = process.argv.slice(2), env = process.env, cwd 
 
     if (cmd === 'list' || cmd === 'search') {
       const items = await client.index();
-      const kinds = { icons: 'icon', unique: 'unique', loaders: 'loader', effects: 'effect', icon: 'icon', loader: 'loader', effect: 'effect' };
+      const kinds = { icons: 'icon', unique: 'unique', social: 'social', loaders: 'loader', effects: 'effect', icon: 'icon', loader: 'loader', effect: 'effect' };
       let kind;
       let query = args.join(' ');
       if (cmd === 'list') {
-        if (args[0] && !kinds[args[0]]) throw new UsageError(`Unknown kind "${args[0]}". Use icons, unique, loaders or effects.`);
+        if (args[0] && !kinds[args[0]]) throw new UsageError(`Unknown kind "${args[0]}". Use icons, unique, social, loaders or effects.`);
         kind = kinds[args[0]];
         query = '';
       } else if (!query) throw new UsageError('Usage: morpcons search <words…>');

@@ -11,6 +11,7 @@
     "./src/text-element.js",
     "./src/icons/*.js",
     "./src/unique/*.js",
+    "./src/social/*.js",
     "./src/loaders/*.js",
     "./src/effects/*.js"
   ],
@@ -55,6 +56,14 @@
     "./unique/*": {
       "types": "./types/icon.d.ts",
       "default": "./src/unique/*.js"
+    },
+    "./social": {
+      "types": "./types/social.d.ts",
+      "default": "./src/social/index.js"
+    },
+    "./social/*": {
+      "types": "./types/icon.d.ts",
+      "default": "./src/social/*.js"
     },
     "./loader": {
       "types": "./types/loader.d.ts",
