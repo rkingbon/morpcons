@@ -1,6 +1,6 @@
 # MorpCons
 
-**Icons that morph between states.** 200 animated icons, plus bonus packs of 60 loaders and 15 text effects, for React, Vue and plain HTML on one dependency-free core. This repo holds the `morpcons` package and the Astro site that sells it: homepage, live library, docs and Polar license-key unlock.
+**Icons that morph between states.** 200 animated icons, plus bonus packs of 88 unique icons (objects that transform into other objects), 60 loaders and 15 text effects, for React, Vue and plain HTML on one dependency-free core. This repo holds the `morpcons` package and the Astro site that sells it: homepage, live library, docs and Polar license-key unlock.
 
 ```jsx
 import { MorpCon } from 'morpcons/react';
@@ -12,6 +12,7 @@ import 'morpcons/icons/copy';
 | Pack | Total | Free | Use it as |
 | --- | --- | --- | --- |
 | Icons | 200 | 40 | `<MorpCon>`, `<morp-con>`, `createMorpCon()` |
+| Unique icons | 88 | 10 | Same as icons, imported from `morpcons/unique/<name>` |
 | Loaders | 60 | 10 | `<MorpLoader>`, `<morp-loader>`, `createLoader()` |
 | Text effects | 15 | 3 | `<MorpText>`, `<morp-text>`, `createTextEffect()` |
 
@@ -29,6 +30,7 @@ packages/morpcons/             The distributable package (npm workspace)
   src/text-element.js          <morp-text> web component
   src/react.js, src/vue.js     React / Vue wrappers (MorpCon, MorpLoader, MorpText)
   src/icons/*.js               200 icons   (+ generated index.js)
+  src/unique/*.js              88 unique icons (+ generated index.js); built with blob() from shapes.js
   src/loaders/*.js             60 loaders  (+ generated index.js)
   src/effects/*.js             15 effects  (+ generated index.js)
   bin/                         `npx morpcons` CLI (add, list, search, skill) and MCP server (mcp)
@@ -36,6 +38,7 @@ packages/morpcons/             The distributable package (npm workspace)
 src/                           The Astro site
   pages/index.astro            Homepage
   pages/library.astro          Icon library (customizer, detail drawer, copy code/SVG)
+  pages/library/unique.astro   Unique icon library (shares components/IconLibrary.astro)
   pages/library/loaders.astro  Loader library
   pages/library/effects.astro  Text effect library
   pages/docs/                  Docs (Markdown in src/content/docs)
@@ -72,12 +75,13 @@ node scripts/gen-icon-index.mjs                      # after adding/removing an 
 node scripts/icon-sheet.mjs copy check bell          # chosen icons, every state
 node scripts/icon-sheet.mjs --all --grid             # all icons, compact grid
 node scripts/icon-sheet.mjs --category media         # one category
+node scripts/icon-sheet.mjs --pack unique --all --grid   # the unique pack
 node scripts/loader-sheet.mjs --all --grid           # all loaders, still frame + 4 phases
 ```
 
 ## Adding to a pack
 
-1. Add a file to `packages/morpcons/src/icons/`, `loaders/` or `effects/` (copy a nearby one).
+1. Add a file to `packages/morpcons/src/icons/`, `unique/`, `loaders/` or `effects/` (copy a nearby one; for unique icons start from `unique/egg-chick.js`).
 2. Run `node scripts/gen-icon-index.mjs`.
 3. Run `npm test`. The icon engine rejects bad timing (delay + span > 1, unknown parts, invalid transition keys), and the tests check metadata, loop seams and that effects always show the real value.
 4. Render a sheet and look at it before shipping.

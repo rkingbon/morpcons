@@ -10,6 +10,7 @@
     "./src/loader-element.js",
     "./src/text-element.js",
     "./src/icons/*.js",
+    "./src/unique/*.js",
     "./src/loaders/*.js",
     "./src/effects/*.js"
   ],
@@ -43,6 +44,14 @@
     "./icons/*": {
       "types": "./types/icon.d.ts",
       "default": "./src/icons/*.js"
+    },
+    "./unique": {
+      "types": "./types/unique.d.ts",
+      "default": "./src/unique/index.js"
+    },
+    "./unique/*": {
+      "types": "./types/icon.d.ts",
+      "default": "./src/unique/*.js"
     },
     "./loader": {
       "types": "./types/loader.d.ts",
@@ -101,7 +110,8 @@
     "spinners",
     "text effects",
     "counter",
-    "odometer"
+    "odometer",
+    "animated illustrations"
   ],
   "bin": {
     "morpcons": "./bin/morpcons.js"

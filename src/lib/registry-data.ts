@@ -5,15 +5,17 @@
 import { icons } from 'morpcons/icons';
 import { loaders } from 'morpcons/loaders';
 import { effects } from 'morpcons/effects';
+import { unique } from 'morpcons/unique';
 import { itemMeta, parseName, registryItem } from './registry-core.js';
 
 const raw = {
   icon: import.meta.glob('/packages/morpcons/src/icons/*.js', { query: '?raw', import: 'default', eager: true }) as Record<string, string>,
+  unique: import.meta.glob('/packages/morpcons/src/unique/*.js', { query: '?raw', import: 'default', eager: true }) as Record<string, string>,
   loader: import.meta.glob('/packages/morpcons/src/loaders/*.js', { query: '?raw', import: 'default', eager: true }) as Record<string, string>,
   effect: import.meta.glob('/packages/morpcons/src/effects/*.js', { query: '?raw', import: 'default', eager: true }) as Record<string, string>,
 };
-const dirs = { icon: 'icons', loader: 'loaders', effect: 'effects' } as const;
-const defs = { icon: icons, loader: loaders, effect: effects } as const;
+const dirs = { icon: 'icons', unique: 'unique', loader: 'loaders', effect: 'effects' } as const;
+const defs = { icon: icons, unique, loader: loaders, effect: effects } as const;
 type Kind = keyof typeof defs;
 
 export const source = (kind: Kind, name: string) => raw[kind][`/packages/morpcons/src/${dirs[kind]}/${name}.js`];
@@ -22,10 +24,14 @@ export const source = (kind: Kind, name: string) => raw[kind][`/packages/morpcon
 export function findItem(full: string) {
   const parsed = parseName(full);
   if (!parsed) return null;
-  const def = (defs[parsed.kind as Kind] as readonly any[]).find((d) => d.name === parsed.name);
-  const src = def && source(parsed.kind as Kind, def.name);
-  if (!def || !src) return null;
-  return { kind: parsed.kind as Kind, def, src, free: def.tier === 'free' };
+  // Unprefixed names are regular icons or, failing that, unique icons.
+  const kinds: Kind[] = parsed.kind === 'icon' ? ['icon', 'unique'] : [parsed.kind as Kind];
+  for (const kind of kinds) {
+    const def = (defs[kind] as readonly any[]).find((d) => d.name === parsed.name);
+    const src = def && source(kind, def.name);
+    if (def && src) return { kind, def, src, free: def.tier === 'free' };
+  }
+  return null;
 }
 
 export const buildItem = (it: NonNullable<ReturnType<typeof findItem>>) => registryItem(it.kind, it.def, it.src);

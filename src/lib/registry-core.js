@@ -2,13 +2,15 @@
  * Registry items in the shadcn/ui format (https://ui.shadcn.com/schema/registry-item.json).
  * Pure functions: the server route, the agent skill and the tests all build on these.
  *
- * Names: icons use their own name (`copy`), loaders `loader-<name>`, effects `effect-<name>`.
- * Files land in `lib/morpcons/<icons|loaders|effects>/<name>.js` and import the engine from
+ * Names: icons and unique icons use their own name (`copy`, `egg-chick`; the two sets never share a
+ * name), loaders `loader-<name>`, effects `effect-<name>`.
+ * Files land in `lib/morpcons/<icons|unique|loaders|effects>/<name>.js` and import the engine from
  * the `morpcons` package, so a copied item registers into the same engine as the components.
  */
 
 export const KINDS = {
   icon: { dir: 'icons', prefix: '' },
+  unique: { dir: 'unique', prefix: '' },
   loader: { dir: 'loaders', prefix: 'loader-' },
   effect: { dir: 'effects', prefix: 'effect-' },
 };
@@ -39,7 +41,7 @@ export function describe(source) {
 export const registryName = (kind, name) => KINDS[kind].prefix + name;
 export const filePath = (kind, name) => `lib/morpcons/${KINDS[kind].dir}/${name}.js`;
 
-/** Parse a registry name back into { kind, name }. Icons have no prefix. */
+/** Parse a registry name back into { kind, name }. Unprefixed names are `icon` (callers also check the unique pack). */
 export function parseName(full) {
   if (!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(full)) return null;
   for (const kind of ['loader', 'effect']) {
@@ -61,7 +63,7 @@ export function itemMeta(kind, def, source = '') {
     tier: def.tier === 'free' ? 'free' : 'pro',
     tags: def.tags ?? [],
   };
-  if (kind === 'icon') meta.states = def.states;
+  if (kind === 'icon' || kind === 'unique') meta.states = def.states;
   if (kind === 'effect') meta.samples = (def.samples ?? []).map(String);
   return meta;
 }
@@ -69,7 +71,7 @@ export function itemMeta(kind, def, source = '') {
 /** Usage snippet for docs, the skill and the MCP server. */
 export function usage(meta, { from = 'package' } = {}) {
   const mod = from === 'package' ? `morpcons/${KINDS[meta.kind].dir}/${meta.id}` : `@/${filePath(meta.kind, meta.id).replace(/\.js$/, '')}`;
-  if (meta.kind === 'icon') {
+  if (meta.kind === 'icon' || meta.kind === 'unique') {
     const s = meta.states ?? ['idle'];
     const state = s.length > 1 ? `{on ? '${s[1]}' : '${s[0]}'}` : `"${s[0]}"`;
     return `import { MorpCon } from 'morpcons/react';\nimport '${mod}';\n\n<MorpCon name="${meta.id}" state=${state} />`;

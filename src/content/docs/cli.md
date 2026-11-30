@@ -33,11 +33,12 @@ The copied files import the engine from the `morpcons` package, so keep it insta
 
 ## Names
 
-Icons use their own name. Loaders and text effects have a prefix:
+Icons and unique icons use their own name. Loaders and text effects have a prefix:
 
 | Kind | Name | Example |
 | --- | --- | --- |
 | Icon | `<name>` | `copy` |
+| Unique icon | `<name>` | `egg-chick` |
 | Loader | `loader-<name>` | `loader-ring` |
 | Text effect | `effect-<name>` | `effect-roll` |
 
@@ -46,7 +47,7 @@ Icons use their own name. Loaders and text effects have a prefix:
 | Command | What it does |
 | --- | --- |
 | `npx morpcons add <name…>` | Copy items into your project |
-| `npx morpcons list [icons\|loaders\|effects]` | List items. Add `--free` or `--pro` to filter |
+| `npx morpcons list [icons\|unique\|loaders\|effects]` | List items. Add `--free` or `--pro` to filter |
 | `npx morpcons search <words…>` | Find items by name, title, category or tag |
 | `npx morpcons skill` | Install the [agent skill](/docs/skill) |
 | `npx morpcons mcp` | Run the [MCP server](/docs/mcp) |

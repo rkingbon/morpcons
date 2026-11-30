@@ -10,6 +10,7 @@ import { icons } from 'morpcons/icons';
 import { toSVG, loaderSVG, formatValue } from 'morpcons';
 import { loaders } from 'morpcons/loaders';
 import { effects } from 'morpcons/effects';
+import { unique } from 'morpcons/unique';
 import { icon as ui } from '../lib/icons';
 import { site } from '../lib/site';
 
@@ -21,6 +22,10 @@ const complete = icons.length >= target;
 const fxPick = ['roll', 'scramble', 'ticker', 'typewriter', 'flip', 'shimmer']
   .map((n) => effects.find((e) => e.name === n))
   .filter((e): e is (typeof effects)[number] => !!e);
+// The free unique icons (they tell the best stories), in a deliberate order.
+const uniquePick = ['egg-chick', 'seed-tree', 'envelope-plane', 'bulb-rocket', 'coin-piggy', 'ice-water', 'rain-rainbow', 'gift-open', 'battery-bolt', 'dice-roll']
+  .map((n) => unique.find((u) => u.name === n))
+  .filter((u): u is (typeof unique)[number] => !!u);
 // One loader per category first, then the rest, for the loaders strip.
 const loaderPick = ['ring', 'dots-bounce', 'bars-wave', 'ripple', 'square-morph', 'orbit', 'ticks', 'dots-typing', 'infinity', 'radar', 'moon-phase', 'blocks']
   .map((n) => loaders.find((l) => l.name === n))
@@ -74,7 +79,7 @@ const features = [
 ];
 
 const faqs = [
-  { q: 'What is the difference between Free and Pro?', a: `${free} icons are free for any project, including commercial ones. The full collection is a one-time purchase: ${complete ? `all ${icons.length} icons` : `${icons.length} icons today, growing to ${target} at v1.0`}, plus ${loaders.length} loaders and ${effects.length} text effects.` },
+  { q: 'What is the difference between Free and Pro?', a: `${free} icons are free for any project, including commercial ones. The full collection is a one-time purchase: ${complete ? `all ${icons.length} icons` : `${icons.length} icons today, growing to ${target} at v1.0`}, plus ${unique.length} unique icons, ${loaders.length} loaders and ${effects.length} text effects.` },
   { q: 'Can I use them in client work?', a: 'Yes. Both the free icons and the paid license cover commercial projects and client work, in unlimited end products. You cannot resell the icons as an icon set. See the license page for details.' },
   { q: 'Do I get new icons when they are added?', a: 'Yes. A purchase includes every icon and pack added to the collection later. Update the package, or add new items with the CLI and your license key.' },
   { q: 'Do I need React?', a: 'No. There are components for React and Vue, a <morp-con> web component that works in plain HTML, Astro, Svelte or anything else, and a plain JavaScript API.' },
@@ -177,12 +182,35 @@ const faqs = [
     </div>
   </section>
 
+  <!-- UNIQUE -->
+  {uniquePick.length > 0 && (
+    <section class="section">
+      <div class="wrap">
+        <div class="head row-head">
+          <div>
+            <h2>Plus {unique.length} unique icons.</h2>
+            <p>Icons that become something else: an egg hatches, a seed grows into a tree, an envelope folds into a paper plane.</p>
+          </div>
+          <a class="btn" href="/library/unique">Browse unique icons <Fragment set:html={ui('arrow')} /></a>
+        </div>
+        <div class="uq" id="uq">
+          {uniquePick.map((u) => (
+            <a class="uq-tile" href={`/library/unique?icon=${u.name}`} data-uq={u.name}>
+              <span class="uq-ic" set:html={toSVG(u, { size: 44 })} />
+              <span class="uq-name">{u.title}{u.tier === 'free' && <span class="w-free fx-free">Free</span>}</span>
+            </a>
+          ))}
+        </div>
+      </div>
+    </section>
+  )}
+
   <!-- LOADERS -->
   <section class="section">
     <div class="wrap">
       <div class="head row-head">
         <div>
-          <h2>Plus {loaders.length} loaders.</h2>
+          <h2>{loaders.length} loaders.</h2>
           <p>Spinners, dots, bars, pulses, shapes and orbits on the same grid and stroke as the icons. They pause when they scroll out of view.</p>
         </div>
         <a class="btn" href="/library/loaders">Browse loaders <Fragment set:html={ui('arrow')} /></a>
@@ -274,7 +302,8 @@ const faqs = [
           <p class="price">$0</p>
           <p class="blurb">For trying MorpCons and for small projects.</p>
           <ul>
-            <li><Fragment set:html={ui('check')} />{free} icons, {loaders.filter((l) => l.tier === 'free').length} loaders, {effects.filter((e) => e.tier === 'free').length} text effects</li>
+            <li><Fragment set:html={ui('check')} />{free} icons, {unique.filter((u) => u.tier === 'free').length} unique icons</li>
+            <li><Fragment set:html={ui('check')} />{loaders.filter((l) => l.tier === 'free').length} loaders, {effects.filter((e) => e.tier === 'free').length} text effects</li>
             <li><Fragment set:html={ui('check')} />React, Vue, web component and JS</li>
             <li><Fragment set:html={ui('check')} />Commercial use</li>
           </ul>
@@ -286,6 +315,7 @@ const faqs = [
           <p class="blurb">{site.plans.personal.blurb}</p>
           <ul>
             <li><Fragment set:html={ui('check')} />{complete ? `All ${icons.length} icons` : `All ${icons.length} icons, ${target} at v1.0`}</li>
+            <li><Fragment set:html={ui('check')} />All {unique.length} unique icons</li>
             <li><Fragment set:html={ui('check')} />All {loaders.length} loaders and {effects.length} text effects</li>
             <li><Fragment set:html={ui('check')} />Every future update</li>
             <li><Fragment set:html={ui('check')} />Client work, unlimited projects</li>
@@ -509,6 +539,36 @@ const faqs = [
   });
 </script>
 
+<script>
+  // Unique icons: load the pack when the section is near, then let each tile play its story on a loop.
+  import { createMorpCon } from 'morpcons';
+  const uq = document.getElementById('uq');
+  if (uq) {
+    const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
+    let started = false;
+    let visible = false;
+    const start = async () => {
+      started = true;
+      await import('morpcons/unique');
+      const tiles = [...uq.querySelectorAll<HTMLElement>('[data-uq]')].map((t) =>
+        createMorpCon(t.querySelector<HTMLElement>('.uq-ic')!, { name: t.dataset.uq!, size: 44 }),
+      );
+      if (reduced) return;
+      let tick = 0;
+      setInterval(() => {
+        if (!visible || document.hidden) return;
+        // Advance a couple of tiles at a time so the grid feels alive without strobing.
+        tiles.forEach((c, i) => { if ((i + tick) % 3 === 0) c.next(); });
+        tick++;
+      }, 900);
+    };
+    new IntersectionObserver(([e]) => {
+      visible = e.isIntersecting;
+      if (visible && !started) start();
+    }, { rootMargin: '200px' }).observe(uq);
+    uq.querySelectorAll<HTMLElement>('[data-uq]').forEach((t) => t.addEventListener('mouseenter', () => !started && start()));
+  }
+</script>
 <style>
   .muted { color: var(--faint); }
 
@@ -544,6 +604,15 @@ const faqs = [
   .pill-btn:hover { border-color: var(--line-strong); }
   .pill-btn span:first-child { display: inline-flex; }
   .demo-hint { text-align: center; font-size: 13px; color: var(--faint); }
+
+  /* unique */
+  .uq { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 10px; }
+  .uq-tile { display: grid; justify-items: center; gap: 14px; padding: 28px 12px 16px; border-radius: 18px; background: var(--paper-2); color: var(--ink); text-decoration: none; border: 1px solid transparent; transition: border-color .15s; }
+  .uq-tile:hover { border-color: var(--line-strong); }
+  .uq-ic { display: grid; place-items: center; width: 44px; height: 44px; }
+  .uq-ic :global(svg) { width: 44px; height: 44px; }
+  .uq-name { display: flex; align-items: center; gap: 6px; font-size: 13px; color: var(--muted); text-align: center; }
+  @media (max-width: 760px) { .uq { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 
   /* sections */
   .section { padding: clamp(56px, 8vw, 104px) 0; border-bottom: 1px solid var(--line); }

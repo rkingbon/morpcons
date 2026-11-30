@@ -6,15 +6,17 @@ import { join, resolve } from 'node:path';
 import { icons } from '../packages/morpcons/src/icons/index.js';
 import { loaders } from '../packages/morpcons/src/loaders/index.js';
 import { effects } from '../packages/morpcons/src/effects/index.js';
+import { unique } from '../packages/morpcons/src/unique/index.js';
 import { itemMeta, parseName, registryIndex, registryItem, rewriteImports, usage } from '../src/lib/registry-core.js';
 import { skillMarkdown } from '../src/lib/skill.js';
 import { createClient, parseArgs, registryUrl, safeTarget, search, UsageError } from '../packages/morpcons/bin/cli.js';
 import { createMcpHandler } from '../packages/morpcons/bin/mcp.js';
 
 const root = resolve(import.meta.dirname, '..');
-const dirs = { icon: 'icons', loader: 'loaders', effect: 'effects' };
+const dirs = { icon: 'icons', unique: 'unique', loader: 'loaders', effect: 'effects' };
 const all = [
   ...icons.map((d) => ['icon', d]),
+  ...unique.map((d) => ['unique', d]),
   ...loaders.map((d) => ['loader', d]),
   ...effects.map((d) => ['effect', d]),
 ];
@@ -24,14 +26,16 @@ const metas = all.map(([k, d]) => itemMeta(k, d, src(k, d.name)));
 
 /* ---------- registry ---------- */
 test('registry: every item builds, names are unique and round-trip', () => {
-  assert.equal(items.length, 275);
-  assert.equal(new Set(items.map((i) => i.name)).size, 275);
+  const total = icons.length + unique.length + loaders.length + effects.length;
+  assert.equal(items.length, total);
+  assert.equal(new Set(items.map((i) => i.name)).size, total);
   for (const [i, it] of items.entries()) {
     const [kind, def] = all[i];
-    assert.deepEqual(parseName(it.name), { kind, name: def.name }, `${it.name} parses back`);
+    // Unique icons share the unprefixed namespace with icons; the server checks both packs.
+    assert.deepEqual(parseName(it.name), { kind: kind === 'unique' ? 'icon' : kind, name: def.name }, `${it.name} parses back`);
     assert.equal(it.files.length, 1);
     assert.deepEqual(it.dependencies, ['morpcons']);
-    assert.match(it.files[0].path, /^lib\/morpcons\/(icons|loaders|effects)\/[a-z0-9-]+\.js$/);
+    assert.match(it.files[0].path, /^lib\/morpcons\/(icons|unique|loaders|effects)\/[a-z0-9-]+\.js$/);
     assert.equal(it.meta.tier, def.tier === 'free' ? 'free' : 'pro');
     assert.ok(it.description, `${it.name} description`);
   }
@@ -54,7 +58,7 @@ test('registry: sources import only from published morpcons entry points', () =>
 test('registry: rewritten files run against the package and register their item', () => {
   const dir = join(root, 'tmp', 'registry-run');
   rmSync(dir, { recursive: true, force: true });
-  const pick = ['copy', 'loader-ring', 'effect-roll', 'ai-chat'].map((n) => items.find((i) => i.name === n));
+  const pick = ['copy', 'loader-ring', 'effect-roll', 'ai-chat', 'egg-chick'].map((n) => items.find((i) => i.name === n));
   for (const it of pick) {
     const out = join(dir, it.files[0].path);
     mkdirSync(resolve(out, '..'), { recursive: true });
@@ -63,18 +67,18 @@ test('registry: rewritten files run against the package and register their item'
   const script = `
     const base = ${JSON.stringify('file:///' + dir.replace(/\\/g, '/') + '/lib/morpcons/')};
     await import(base + 'icons/copy.js'); await import(base + 'icons/ai-chat.js');
-    await import(base + 'loaders/ring.js'); await import(base + 'effects/roll.js');
+    await import(base + 'loaders/ring.js'); await import(base + 'effects/roll.js'); await import(base + 'unique/egg-chick.js');
     const m = await import('morpcons');
-    console.log(JSON.stringify([!!m.getMorpCon('copy'), !!m.getMorpCon('ai-chat'), !!m.getLoader('ring'), !!m.getTextEffect('roll')]));`;
+    console.log(JSON.stringify([!!m.getMorpCon('copy'), !!m.getMorpCon('ai-chat'), !!m.getLoader('ring'), !!m.getTextEffect('roll'), !!m.getMorpCon('egg-chick')]));`;
   const r = spawnSync(process.execPath, ['--input-type=module', '-e', script], { cwd: root, encoding: 'utf8' });
   assert.equal(r.status, 0, r.stderr);
-  assert.equal(r.stdout.trim(), '[true,true,true,true]');
+  assert.equal(r.stdout.trim(), '[true,true,true,true,true]');
   rmSync(dir, { recursive: true, force: true });
 });
 
 test('registry: index has metadata only, never source', () => {
   const idx = registryIndex(metas, 'https://example.com');
-  assert.equal(idx.items.length, 275);
+  assert.equal(idx.items.length, items.length);
   assert.ok(!JSON.stringify(idx).includes('defineMorpCon'));
   const copy = idx.items.find((i) => i.name === 'copy');
   assert.deepEqual(copy.meta.states, ['idle', 'done']);
@@ -109,6 +113,7 @@ test('cli: argument parsing and registry URL rules', () => {
 test('cli: files from the registry cannot escape the target folder', () => {
   const dir = resolve('proj', 'lib');
   assert.equal(safeTarget(dir, 'lib/morpcons/icons/copy.js'), join(dir, 'icons', 'copy.js'));
+  assert.equal(safeTarget(dir, 'lib/morpcons/unique/egg-chick.js'), join(dir, 'unique', 'egg-chick.js'));
   for (const bad of ['lib/morpcons/../../etc/x.js', '../x.js', 'lib/morpcons/icons/x.sh', '/abs/icons/x.js', 'lib/morpcons/other/x.js']) {
     assert.throws(() => safeTarget(dir, bad), /Refusing/, bad);
   }

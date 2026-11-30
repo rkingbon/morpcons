@@ -1,0 +1,29 @@
+---
+/** The Unique pack: icons that transform into a different object (egg → chick). */
+import IconLibrary from '../../components/IconLibrary.astro';
+import { icons } from 'morpcons/icons';
+import { loaders } from 'morpcons/loaders';
+import { effects } from 'morpcons/effects';
+import { unique } from 'morpcons/unique';
+
+const catLabels: Record<string, string> = {
+  nature: 'Nature',
+  weather: 'Weather',
+  communication: 'Communication',
+  work: 'Work',
+  commerce: 'Commerce',
+  tech: 'Tech',
+  lifestyle: 'Lifestyle',
+  travel: 'Travel',
+};
+const free = unique.filter((i) => i.tier === 'free').length;
+---
+<IconLibrary
+  pack="unique"
+  list={unique}
+  catLabels={catLabels}
+  title="Unique icons"
+  description={`${unique.length} unique MorpCons that transform into something else: egg to chick, seed to tree, envelope to paper plane. ${free} are free.`}
+  noun="unique icons"
+  fullsetText={`Every unique icon's install code and source, plus all ${icons.length} icons, ${loaders.length} loaders and ${effects.length} text effects. One payment covers everything added later.`}
+/>

@@ -75,3 +75,84 @@ export function sparkle(cx, cy, R, r) {
 
 /** Point on a circle (helper for radial layouts). */
 export const polar = pt;
+
+/* ---------- freeform outlines for identity morphs (egg → chick, seed → tree) ---------- */
+
+/**
+ * A smooth or cornered curve through points `[x, y]` or `[x, y, k]`, drawn as one cubic
+ * segment per edge. `k` is the point's smoothness: 1 = round (Catmull-Rom), 0 = sharp corner,
+ * anything between = softened corner. Default k comes from `smooth`.
+ *
+ * The structure depends only on the point count (and `closed`), so **any two blobs with the
+ * same number of points morph into each other**, whatever they look like. Use `resample` to
+ * give two outlines the same count and `align` to line up their starting points.
+ *
+ *   blob(ellipsePts(12, 12, 7, 9, 12))                 // egg-ish oval, 12 segments
+ *   blob([[4, 20, 0], [12, 4, 0], [20, 20, 0]])        // sharp triangle, 3 segments
+ *   blob(pts, { closed: false })                       // open curve (a stroke, not an outline)
+ */
+export function blob(pts, { closed = true, smooth = 1, tension = 1 } = {}) {
+  const n = pts.length;
+  if (n < 2) throw new Error('blob() needs at least 2 points');
+  const P = (i) => (closed ? pts[((i % n) + n) % n] : pts[Math.max(0, Math.min(n - 1, i))]);
+  const K = (p) => (p.length > 2 ? p[2] : smooth) * tension / 6;
+  const segs = closed ? n : n - 1;
+  let d = `M ${f(pts[0][0])} ${f(pts[0][1])}`;
+  for (let i = 0; i < segs; i++) {
+    const p0 = P(i - 1), p1 = P(i), p2 = P(i + 1), p3 = P(i + 2);
+    const k1 = K(p1), k2 = K(p2);
+    d += ` C ${f(p1[0] + (p2[0] - p0[0]) * k1)} ${f(p1[1] + (p2[1] - p0[1]) * k1)} ${f(p2[0] - (p3[0] - p1[0]) * k2)} ${f(p2[1] - (p3[1] - p1[1]) * k2)} ${f(p2[0])} ${f(p2[1])}`;
+  }
+  return closed ? d + ' Z' : d;
+}
+
+/** `n` points around an ellipse, starting at `start` degrees (−90 = top), clockwise. */
+export function ellipsePts(cx, cy, rx, ry = rx, n = 12, start = -90) {
+  return Array.from({ length: n }, (_, i) => {
+    const a = rad(start + (i * 360) / n);
+    return [cx + rx * Math.cos(a), cy + ry * Math.sin(a)];
+  });
+}
+
+/**
+ * Add points along the longest edges until there are `n`, keeping every original point
+ * (and its smoothness). New points take the smoothness of the edge's corners only if both
+ * are smooth, so straight edges stay straight.
+ */
+export function resample(pts, n, closed = true) {
+  const out = pts.map((p) => p.slice());
+  while (out.length < n) {
+    let best = 0, len = -1;
+    const edges = closed ? out.length : out.length - 1;
+    for (let i = 0; i < edges; i++) {
+      const a = out[i], b = out[(i + 1) % out.length];
+      const l = Math.hypot(b[0] - a[0], b[1] - a[1]);
+      if (l > len) { len = l; best = i; }
+    }
+    const a = out[best], b = out[(best + 1) % out.length];
+    const k = Math.min(a.length > 2 ? a[2] : 1, b.length > 2 ? b[2] : 1);
+    out.splice(best + 1, 0, [(a[0] + b[0]) / 2, (a[1] + b[1]) / 2, k]);
+  }
+  return out;
+}
+
+/**
+ * Rotate a closed outline's starting point (and optionally reverse it) so it lines up with
+ * `target` point by point. Morphs then slide each point a short way instead of twisting.
+ */
+export function align(pts, target) {
+  const n = pts.length;
+  if (n !== target.length) throw new Error(`align(): ${n} points vs ${target.length}`);
+  let best = pts, score = Infinity;
+  for (const seq of [pts, pts.slice().reverse()]) {
+    for (let s = 0; s < n; s++) {
+      let d = 0;
+      for (let i = 0; i < n; i++) {
+        const p = seq[(i + s) % n], q = target[i];
+        d += (p[0] - q[0]) ** 2 + (p[1] - q[1]) ** 2;
+      }
+      if (d < score) { score = d; best = seq.slice(s).concat(seq.slice(0, s)); }
+    }
+  }
+  return best;
+}

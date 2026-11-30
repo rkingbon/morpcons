@@ -62,6 +62,7 @@ import '@/lib/morpcons/icons/copy';
 | Kind | Registry name | Example |
 | --- | --- | --- |
 | Icon | `<name>` | `@morpcons/copy` |
+| Unique icon | `<name>` | `@morpcons/egg-chick` |
 | Loader | `loader-<name>` | `@morpcons/loader-ring` |
 | Text effect | `effect-<name>` | `@morpcons/effect-roll` |
 

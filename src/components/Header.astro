@@ -2,6 +2,8 @@
 import Logo from './Logo.astro';
 import BuyButton from './BuyButton.astro';
 import { icon } from '../lib/icons';
+import { toSVG } from 'morpcons';
+import 'morpcons/icons/theme';
 interface Props { active?: string; license?: boolean }
 const { active, license } = Astro.props;
 const nav = [
@@ -23,12 +25,34 @@ const nav = [
         </button>
       )}
       <button class="btn btn-icon btn-ghost theme-btn" type="button" data-theme-toggle aria-label="Toggle dark mode">
-        <Fragment set:html={icon('moon', 'i-moon')} /><Fragment set:html={icon('sun', 'i-sun')} />
+        <span class="theme-ic" data-theme-icon>
+          <Fragment set:html={toSVG('theme', { state: 'dark', size: 18 }).replace('<svg', '<svg class="i-moon"')} />
+          <Fragment set:html={toSVG('theme', { state: 'light', size: 18 }).replace('<svg', '<svg class="i-sun"')} />
+        </span>
       </button>
       <span class="buy"><BuyButton size="sm" label="Buy" /></span>
     </div>
   </div>
 </header>
+<script>
+  // The toggle shows where a click takes you (sun in dark mode, moon in light mode). Both frames are
+  // server-rendered so the right one shows before this runs; then a live MorpCon morphs between them.
+  import { createMorpCon } from 'morpcons';
+  import 'morpcons/icons/theme';
+
+  const isDark = () => {
+    const t = document.documentElement.dataset.theme;
+    return t ? t === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches;
+  };
+  const target = () => (isDark() ? 'light' : 'dark');
+  document.querySelectorAll<HTMLElement>('[data-theme-icon]').forEach((el) => {
+    const ic = createMorpCon(el, { name: 'theme', state: target(), size: 18, strokeWidth: 2 });
+    el.classList.add('live');
+    const sync = () => ic.setState(target());
+    document.addEventListener('mg-site-theme', sync);
+    matchMedia('(prefers-color-scheme: dark)').addEventListener('change', sync);
+  });
+</script>
 <style>
   .site-header {
     position: sticky; top: 0; z-index: 50; height: var(--header-h);
@@ -43,6 +67,8 @@ const nav = [
   .site-actions { margin-left: auto; display: flex; align-items: center; gap: 6px; }
   .license-pill { color: var(--ok); display: none; }
   :global(html[data-license='unlocked']) .license-pill { display: inline-flex; }
+  .theme-ic { display: grid; place-items: center; width: 18px; height: 18px; }
+  .theme-ic :global(svg) { width: 18px; height: 18px; }
   .theme-btn :global(.i-sun) { display: none; }
   :global(html[data-theme='dark']) .theme-btn :global(.i-sun) { display: block; }
   :global(html[data-theme='dark']) .theme-btn :global(.i-moon) { display: none; }

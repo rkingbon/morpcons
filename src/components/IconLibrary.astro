@@ -1,0 +1,401 @@
+---
+/**
+ * Icon library shared by /library (200 icons) and /library/unique (the Unique pack):
+ * filter sidebar, searchable grid, and a side drawer per icon with live states,
+ * install code and SVG copy. The client script loads only this pack's icons.
+ */
+import Layout from '../layouts/Layout.astro';
+import BuyButton from './BuyButton.astro';
+import { toSVG, type MorpConDefinition } from 'morpcons';
+import { icon as ui } from '../lib/icons';
+import '../styles/library.css';
+import LibraryPacks from './LibraryPacks.astro';
+import Customizer from './Customizer.astro';
+
+interface Props {
+  pack: 'icons' | 'unique';
+  list: readonly MorpConDefinition[];
+  catLabels: Record<string, string>;
+  title: string;
+  description: string;
+  /** Plural noun used in search, counts and the hint ("icons", "unique icons"). */
+  noun: string;
+  /** Text under the "Full set" heading. */
+  fullsetText: string;
+}
+const { pack, list: icons, catLabels, title, description, noun, fullsetText } = Astro.props;
+const order = Object.keys(catLabels);
+const rank = (c: string) => (order.includes(c) ? order.indexOf(c) : order.length);
+const sorted = [...icons].sort((a, b) => rank(a.category) - rank(b.category) || a.title.localeCompare(b.title));
+const cats = [...new Set(sorted.map((i) => i.category))].map((c) => ({ id: c, label: catLabels[c] ?? c, count: icons.filter((i) => i.category === c).length }));
+const free = icons.filter((i) => i.tier === 'free').length;
+const pro = icons.length - free;
+const two = icons.filter((i) => i.states.length === 2).length;
+const multi = icons.length - two;
+---
+<Layout title={title} description={description} active="library" license bodyClass="lib-page">
+  <h1 class="sr-only">{title}</h1>
+  <div class="lib" id="lib" data-pack={pack} data-noun={noun}>
+    <aside class="side" aria-label="Filters">
+      <LibraryPacks current={pack} />
+      <div class="f-group" role="group" aria-labelledby="f-tier">
+        <h2 id="f-tier">Tier</h2>
+        <button type="button" class="f" data-filter="tier" data-value="all" aria-pressed="true">All<span class="n">{icons.length}</span></button>
+        <button type="button" class="f" data-filter="tier" data-value="free" aria-pressed="false">Free<span class="n">{free}</span></button>
+        <button type="button" class="f" data-filter="tier" data-value="paid" aria-pressed="false">Pro<span class="n">{pro}</span></button>
+      </div>
+      <div class="f-group" role="group" aria-labelledby="f-cat">
+        <h2 id="f-cat">Category</h2>
+        <button type="button" class="f" data-filter="cat" data-value="all" aria-pressed="true">All<span class="n">{icons.length}</span></button>
+        {cats.map((c) => <button type="button" class="f" data-filter="cat" data-value={c.id} aria-pressed="false">{c.label}<span class="n">{c.count}</span></button>)}
+      </div>
+      <div class="f-group" role="group" aria-labelledby="f-states">
+        <h2 id="f-states">States</h2>
+        <button type="button" class="f" data-filter="n" data-value="all" aria-pressed="true">Any<span class="n">{icons.length}</span></button>
+        <button type="button" class="f" data-filter="n" data-value="2" aria-pressed="false">Two states<span class="n">{two}</span></button>
+        <button type="button" class="f" data-filter="n" data-value="3" aria-pressed="false">Three or more<span class="n">{multi}</span></button>
+      </div>
+    </aside>
+
+    <div class="main">
+      <div class="bar">
+        <div class="search">
+          <Fragment set:html={ui('search')} />
+          <label for="q" class="sr-only">Search {noun}</label>
+          <input id="q" type="search" placeholder={`Search ${icons.length} ${noun}`} autocomplete="off" spellcheck="false" />
+        </div>
+        <Customizer />
+        <button class="key-btn" type="button" data-open-license>
+          <span class="when-locked">I have a key</span><span class="when-unlocked"><Fragment set:html={ui('unlock')} />Unlocked</span>
+        </button>
+      </div>
+
+      <ul class="grid" id="grid" role="list">
+        {sorted.map((i) => (
+          <li data-name={i.name} data-tier={i.tier} data-cat={i.category} data-n={i.states.length > 2 ? '3' : '2'} data-q={[i.name, i.title, i.category, ...i.tags, ...i.states].join(' ').toLowerCase()}>
+            <button class="cell" type="button" aria-label={`${i.title}${i.tier === 'paid' ? ' (Pro)' : ''}: open details`}>
+              <span class="ic" set:html={toSVG(i, { size: 32 })} />
+              {i.tier === 'paid' && <span class="pro-dot" aria-hidden="true" title="Pro" />}
+              <span class="cell-name">{i.title}</span>
+            </button>
+          </li>
+        ))}
+      </ul>
+
+      <div class="empty" id="empty" hidden>
+        <p>No {noun} match <strong id="empty-q"></strong>.</p>
+        <button class="btn btn-sm" type="button" id="clear">Clear search and filters</button>
+      </div>
+
+      <section class="fullset" aria-labelledby="fullset-title">
+        <div class="ghosts" aria-hidden="true">
+          {sorted.slice(0, 120).map((i, n) => <span set:html={toSVG(i, { size: 22, state: i.states[n % i.states.length] })} />)}
+        </div>
+        <div class="card">
+          <span class="pill"><Fragment set:html={ui('lock')} />Full set</span>
+          <h2 id="fullset-title">{pro} Pro {noun} in the full set</h2>
+          <p>{fullsetText}</p>
+          <div class="card-actions">
+            <BuyButton variant="primary" />
+            <a class="btn" href="/docs">Read the docs <Fragment set:html={ui('arrow')} /></a>
+          </div>
+          <button class="btn btn-ghost btn-sm" type="button" data-open-license>I have a key</button>
+        </div>
+      </section>
+    </div>
+  </div>
+
+  <div class="hint" id="hint" aria-hidden="true">
+    <span>Hover to preview, click to open</span><span class="hint-n" id="hint-n">{icons.length} {noun}</span>
+  </div>
+  <p class="sr-only" id="live" aria-live="polite"></p>
+
+  <aside class="drawer" id="drawer" role="dialog" aria-modal="false" aria-labelledby="d-title" hidden>
+    <div class="d-head">
+      <div>
+        <h2 id="d-title" tabindex="-1"></h2>
+        <p class="d-meta"><span id="d-cat"></span><span class="badge" id="d-tier"></span></p>
+      </div>
+      <button class="btn btn-icon btn-ghost" type="button" id="d-close" aria-label="Close details"><Fragment set:html={ui('x')} /></button>
+    </div>
+
+    <div class="d-stage">
+      <button class="d-icon" type="button" id="d-icon" aria-label="Show next state"></button>
+    </div>
+    <div class="d-states" id="d-states" role="group" aria-label="States"></div>
+    <div class="d-row">
+      <button class="btn btn-sm" type="button" id="d-play" aria-pressed="false">
+        <Fragment set:html={ui('play', 'i-play')} /><Fragment set:html={ui('pause', 'i-pause')} /><span>Play states</span>
+      </button>
+      <span class="d-hint">or click the icon</span>
+    </div>
+
+    <div class="d-code">
+      <div class="tabs" role="tablist" aria-label="Framework">
+        <button type="button" role="tab" data-lang="react" aria-selected="true">React</button>
+        <button type="button" role="tab" data-lang="vue" aria-selected="false">Vue</button>
+        <button type="button" role="tab" data-lang="html" aria-selected="false">HTML</button>
+      </div>
+      <div class="unlocked-only">
+        <div class="code">
+          <div class="code-head"><span id="d-file">React</span><button class="copy-btn" type="button" data-copy="block" aria-label="Copy code"><Fragment set:html={ui('copy')} /><span>Copy</span></button></div>
+          <pre><code id="d-code"></code></pre>
+        </div>
+        <button class="btn btn-sm d-svg" type="button" id="d-svg"><Fragment set:html={ui('copy')} />Copy SVG of this state</button>
+      </div>
+      <div class="locked">
+        <span class="lock-ic"><Fragment set:html={ui('lock')} /></span>
+        <div>
+          <strong>Pro icon</strong>
+          <p>Install code and source for Pro icons unlock with a license key from your purchase.</p>
+          <div class="locked-actions">
+            <BuyButton size="sm" variant="primary" />
+            <button class="btn btn-sm" type="button" data-open-license>I have a key</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="d-tags" id="d-tags"></div>
+    <a class="d-docs" href="/docs/states">How states work <Fragment set:html={ui('arrow')} /></a>
+  </aside>
+</Layout>
+
+<script>
+  import { createMorpCon, getMorpCon, toSVG } from 'morpcons';
+  import { copyText, initCopyButtons, toast } from '../scripts/ui';
+  import { effectiveStroke, initCustomizer, snippetProps, type Custom } from '../scripts/customizer';
+
+  type Ctrl = ReturnType<typeof createMorpCon>;
+  type Def = NonNullable<ReturnType<typeof getMorpCon>>;
+  const $ = <T extends HTMLElement = HTMLElement>(id: string) => document.getElementById(id) as T;
+
+  // Register only this page's pack, then wire everything up.
+  const pack = document.getElementById('lib')!.dataset.pack === 'unique' ? 'unique' : 'icons';
+  (pack === 'unique' ? import('morpcons/unique') : import('morpcons/icons')).then(main);
+
+  function main() {
+  const lib = $('lib');
+  const noun = lib.dataset.noun || 'icons';
+  const grid = $('grid');
+  const items = [...grid.querySelectorAll<HTMLLIElement>('li')];
+  const input = $<HTMLInputElement>('q');
+  let custom: Custom;
+  let size = 32;
+  let stroke = 2;
+  const ctrls = new Map<string, Ctrl>();
+
+  /* ---------- grid: static SVGs, live icon created on first hover/focus ---------- */
+  const live = (li: HTMLLIElement) => {
+    const name = li.dataset.name!;
+    let c = ctrls.get(name);
+    if (!c) {
+      c = createMorpCon(li.querySelector<HTMLElement>('.ic')!, { icon: name, size, strokeWidth: stroke });
+      ctrls.set(name, c);
+    }
+    return c;
+  };
+  for (const li of items) {
+    const def = getMorpCon(li.dataset.name!)!;
+    const cell = li.querySelector<HTMLButtonElement>('.cell')!;
+    const on = () => live(li).setState(def.states[1]);
+    const off = () => ctrls.get(def.name)?.setState(def.states[0]);
+    cell.addEventListener('mouseenter', on);
+    cell.addEventListener('mouseleave', off);
+    cell.addEventListener('focus', on);
+    cell.addEventListener('blur', off);
+    cell.addEventListener('click', () => openDrawer(def.name));
+  }
+  lib.style.setProperty('--icon', `${size}px`);
+
+  function applyCustom(c: Custom) {
+    custom = c;
+    size = c.size;
+    stroke = effectiveStroke(c);
+    lib.style.setProperty('--icon', `${size}px`);
+    if (c.color) lib.style.setProperty('--icon-color', c.color);
+    else lib.style.removeProperty('--icon-color');
+    dIcon.style.color = c.color ?? '';
+    for (const li of items) {
+      const ctrl = ctrls.get(li.dataset.name!);
+      if (ctrl) ctrl.update({ size, strokeWidth: stroke });
+      else li.querySelector('.ic')!.innerHTML = toSVG(li.dataset.name!, { size, strokeWidth: stroke });
+    }
+    dctrl?.update({ strokeWidth: stroke });
+    renderCode();
+  }
+
+  /* ---------- filters + search ---------- */
+  const filters: Record<string, string> = { tier: 'all', cat: 'all', n: 'all' };
+  document.querySelectorAll<HTMLButtonElement>('.f').forEach((b) => {
+    b.addEventListener('click', () => {
+      filters[b.dataset.filter!] = b.dataset.value!;
+      document.querySelectorAll<HTMLButtonElement>(`.f[data-filter="${b.dataset.filter}"]`).forEach((o) => o.setAttribute('aria-pressed', String(o === b)));
+      apply();
+    });
+  });
+  input.addEventListener('input', apply);
+  $('clear').addEventListener('click', () => {
+    input.value = '';
+    document.querySelectorAll<HTMLButtonElement>('.f[data-value="all"]').forEach((b) => b.click());
+    input.focus();
+  });
+  document.addEventListener('keydown', (e) => {
+    if (e.key === '/' && !['INPUT', 'TEXTAREA', 'SELECT'].includes(document.activeElement?.tagName || '')) {
+      e.preventDefault();
+      input.focus();
+    }
+  });
+
+  function apply() {
+    const terms = input.value.trim().toLowerCase().split(/\s+/).filter(Boolean);
+    let shown = 0;
+    for (const li of items) {
+      const d = li.dataset;
+      const ok =
+        (filters.tier === 'all' || d.tier === filters.tier) &&
+        (filters.cat === 'all' || d.cat === filters.cat) &&
+        (filters.n === 'all' || d.n === filters.n) &&
+        terms.every((t) => d.q!.includes(t));
+      li.hidden = !ok;
+      if (ok) shown++;
+    }
+    const label = shown === 1 ? `1 ${noun.replace(/s$/, '')}` : `${shown} ${noun}`;
+    $('hint-n').textContent = label;
+    $('live').textContent = label;
+    $('empty').hidden = shown > 0;
+    $('empty-q').textContent = input.value.trim() ? `“${input.value.trim()}”` : 'these filters';
+  }
+
+  /* ---------- drawer ---------- */
+  const drawer = $('drawer');
+  const dIcon = $<HTMLButtonElement>('d-icon');
+  const dStates = $('d-states');
+  const dPlay = $<HTMLButtonElement>('d-play');
+  const dCode = $('d-code');
+  let dctrl: Ctrl | null = null;
+  let cur: Def | null = null;
+  let lang = 'react';
+  let playTimer = 0;
+  let returnTo: HTMLElement | null = null;
+
+  const catName = (c: string) => document.querySelector(`.f[data-value="${c}"]`)?.firstChild?.textContent ?? c;
+
+  function openDrawer(name: string, { updateUrl = true } = {}) {
+    const def = getMorpCon(name);
+    if (!def) return;
+    returnTo = grid.querySelector<HTMLElement>(`li[data-name="${name}"] .cell`);
+    cur = def;
+    stopPlay();
+    drawer.dataset.tier = def.tier;
+    $('d-title').textContent = def.title;
+    $('d-cat').textContent = catName(def.category);
+    const tier = $('d-tier');
+    tier.textContent = def.tier === 'free' ? 'Free' : 'Pro';
+    tier.className = def.tier === 'free' ? 'badge badge-free' : 'badge';
+
+    dctrl?.destroy();
+    dIcon.innerHTML = '';
+    dctrl = createMorpCon(dIcon, { icon: def, size: 96, strokeWidth: stroke, trigger: 'click', onChange: () => syncState() });
+
+    dStates.innerHTML = '';
+    def.states.forEach((s) => {
+      const b = document.createElement('button');
+      b.type = 'button';
+      b.className = 'chip';
+      b.textContent = s;
+      b.dataset.state = s;
+      b.addEventListener('click', () => { stopPlay(); dctrl?.setState(s); });
+      dStates.appendChild(b);
+    });
+    $('d-tags').innerHTML = def.tags.map((t) => `<span>${t.replace(/[<>&"]/g, '')}</span>`).join('');
+    syncState();
+
+    grid.querySelectorAll('.cell[aria-current]').forEach((c) => c.removeAttribute('aria-current'));
+    returnTo?.setAttribute('aria-current', 'true');
+    const wasOpen = !drawer.hidden;
+    drawer.hidden = false;
+    document.body.classList.add('drawer-open');
+    requestAnimationFrame(() => drawer.classList.add('open'));
+    if (!wasOpen) $('d-title').focus({ preventScroll: true });
+    if (updateUrl) history.replaceState(null, '', `?icon=${encodeURIComponent(name)}`);
+  }
+
+  function closeDrawer() {
+    stopPlay();
+    drawer.classList.remove('open');
+    document.body.classList.remove('drawer-open');
+    grid.querySelectorAll('.cell[aria-current]').forEach((c) => c.removeAttribute('aria-current'));
+    setTimeout(() => { if (!drawer.classList.contains('open')) drawer.hidden = true; }, 220);
+    history.replaceState(null, '', location.pathname);
+    returnTo?.focus({ preventScroll: true });
+  }
+
+  function syncState() {
+    if (!dctrl) return;
+    dStates.querySelectorAll<HTMLButtonElement>('.chip').forEach((c) => c.setAttribute('aria-pressed', String(c.dataset.state === dctrl!.state)));
+    renderCode();
+  }
+
+  function snippet(def: Def, state: string): string {
+    const [a, b] = def.states;
+    const n = def.name;
+    const multi = def.states.length > 2;
+    const extra = (l: 'react' | 'vue' | 'html') => snippetProps(custom, l);
+    const reactState = multi ? `{status} /* ${def.states.map((s) => `'${s}'`).join(' | ')} */` : `{active ? '${b}' : '${a}'}`;
+    const vueState = multi ? `"status"` : `"active ? '${b}' : '${a}'"`;
+    if (lang === 'vue')
+      return `<script setup>\nimport { MorpCon } from 'morpcons/vue';\nimport 'morpcons/${pack}/${n}';\n</` + `script>\n\n<template>\n  <MorpCon name="${n}" :state=${vueState}${extra('vue')} />\n</template>`;
+    if (lang === 'html')
+      return `<script type="module">\n  import 'morpcons';\n  import 'morpcons/${pack}/${n}';\n</` + `script>\n\n<morp-con name="${n}" state="${state}"${extra('html')}></morp-con>`;
+    return `import { MorpCon } from 'morpcons/react';\nimport 'morpcons/${pack}/${n}';\n\n<MorpCon name="${n}" state=${reactState}${extra('react')} />`;
+  }
+
+  function renderCode() {
+    if (!cur || !dctrl) return;
+    dCode.textContent = snippet(cur, dctrl.state);
+    $('d-file').textContent = lang === 'react' ? 'React' : lang === 'vue' ? 'Vue' : 'HTML';
+  }
+
+  document.querySelectorAll<HTMLButtonElement>('.tabs [role=tab]').forEach((t) => {
+    t.addEventListener('click', () => {
+      lang = t.dataset.lang!;
+      document.querySelectorAll('.tabs [role=tab]').forEach((o) => o.setAttribute('aria-selected', String(o === t)));
+      renderCode();
+    });
+  });
+
+  function stopPlay() {
+    clearInterval(playTimer);
+    playTimer = 0;
+    dPlay.setAttribute('aria-pressed', 'false');
+    dPlay.querySelector('span')!.textContent = 'Play states';
+  }
+  dPlay.addEventListener('click', () => {
+    if (playTimer) return stopPlay();
+    dctrl?.next();
+    playTimer = window.setInterval(() => dctrl?.next(), 1300);
+    dPlay.setAttribute('aria-pressed', 'true');
+    dPlay.querySelector('span')!.textContent = 'Pause';
+  });
+
+  $('d-svg').addEventListener('click', async () => {
+    if (!cur || !dctrl) return;
+    const ok = await copyText(toSVG(cur, { state: dctrl.state, size, strokeWidth: stroke, color: custom.color ?? undefined }));
+    toast(ok ? `SVG for ${cur.title} (${dctrl.state}) has been copied.` : 'Copy failed. Your browser blocked clipboard access.', ok ? 'ok' : 'err');
+  });
+
+  $('d-close').addEventListener('click', closeDrawer);
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && !drawer.hidden && !document.querySelector('dialog[open]')) closeDrawer();
+  });
+
+  initCopyButtons(drawer);
+  const cz = initCustomizer(document.querySelector<HTMLElement>('[data-cz]')!, { storageKey: 'mc-custom-icons', onChange: applyCustom });
+  applyCustom(cz.get());
+  const tierParam = new URLSearchParams(location.search).get('tier');
+  if (tierParam) document.querySelector<HTMLButtonElement>(`.f[data-filter="tier"][data-value="${tierParam === 'free' ? 'free' : tierParam === 'pro' ? 'paid' : 'all'}"]`)?.click();
+  const initial = new URLSearchParams(location.search).get('icon');
+  if (initial && getMorpCon(initial)) openDrawer(initial, { updateUrl: false });
+  }
+</script>

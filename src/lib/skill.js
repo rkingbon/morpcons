@@ -12,6 +12,7 @@ const pro = (it) => (it.tier === 'pro' ? ' (Pro)' : '');
 
 export function skillMarkdown(items, { site = '', version = '' } = {}) {
   const icons = items.filter((i) => i.kind === 'icon');
+  const uniques = items.filter((i) => i.kind === 'unique');
   const loaders = items.filter((i) => i.kind === 'loader');
   const effects = items.filter((i) => i.kind === 'effect');
   const L = [];
@@ -22,7 +23,7 @@ export function skillMarkdown(items, { site = '', version = '' } = {}) {
   L.push('');
   L.push(`# MorpCons${version ? ` ${version}` : ''}`);
   L.push('');
-  L.push(`MorpCons are SVG icons that morph between named states instead of swapping. Set the state; the icon animates. There are ${icons.length} icons, ${loaders.length} loaders and ${effects.length} text effects.${site ? ` Docs: ${site}/docs` : ''}`);
+  L.push(`MorpCons are SVG icons that morph between named states instead of swapping. Set the state; the icon animates. There are ${icons.length} icons, ${uniques.length} unique icons (objects that transform into other objects), ${loaders.length} loaders and ${effects.length} text effects.${site ? ` Docs: ${site}/docs` : ''}`);
   L.push('');
   L.push('## Rules');
   L.push('');
@@ -51,6 +52,25 @@ export function skillMarkdown(items, { site = '', version = '' } = {}) {
     L.push(`### ${cat}`);
     L.push('');
     for (const it of list) L.push(`- \`${it.id}\`: ${(it.states ?? []).join(', ')}${pro(it)}`);
+  }
+  if (uniques.length) {
+    L.push('');
+    L.push('## Unique icons');
+    L.push('');
+    L.push("Unique icons transform into a different object (egg → chick, envelope → paper plane). Use them for moments worth celebrating: success screens, onboarding, empty states, launches. They work exactly like icons; import them from `morpcons/unique/<name>`:");
+    L.push('');
+    L.push('```jsx');
+    L.push("import { MorpCon } from 'morpcons/react';");
+    L.push("import 'morpcons/unique/egg-chick';");
+    L.push('');
+    L.push("<MorpCon name=\"egg-chick\" state={hatched ? 'chick' : 'egg'} />");
+    L.push('```');
+    for (const [cat, list] of byCategory(uniques)) {
+      L.push('');
+      L.push(`### ${cat}`);
+      L.push('');
+      for (const it of list) L.push(`- \`${it.id}\`: ${(it.states ?? []).join(', ')}${pro(it)}`);
+    }
   }
   L.push('');
   L.push('## Loaders');

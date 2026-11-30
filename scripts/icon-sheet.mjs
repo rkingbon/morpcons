@@ -5,6 +5,7 @@
  *   node scripts/icon-sheet.mjs copy menu heart        # specific icons
  *   node scripts/icon-sheet.mjs --all                  # every icon file
  *   node scripts/icon-sheet.mjs --out tmp/sheets/x.png copy
+ *   node scripts/icon-sheet.mjs --pack unique --all     # the Unique pack (src/unique)
  *
  * For each icon the sheet shows: every state (static, 48px), every state at
  * 20px (legibility), then each transition in the cycle (and back) as frames.
@@ -12,13 +13,17 @@
  * padding. Problems (bad paths, NaN, not landing on the target) are printed
  * and make the script exit with code 1.
  */
-import { readdirSync, mkdirSync } from 'node:fs';
+import { existsSync, readdirSync, mkdirSync } from 'node:fs';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { dirname, join, resolve } from 'node:path';
 import sharp from 'sharp';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
-const iconDir = join(root, 'packages/morpcons/src/icons');
+// --pack unique reads packages/morpcons/src/unique instead of src/icons.
+const packArg = process.argv.indexOf('--pack');
+const pack = packArg > 0 ? process.argv[packArg + 1] : 'icons';
+const iconDir = join(root, 'packages/morpcons/src', pack);
+const fileFor = (name) => [iconDir, join(root, 'packages/morpcons/src/icons'), join(root, 'packages/morpcons/src/unique')].map((d) => join(d, `${name}.js`)).find((p) => existsSync(p)) ?? join(iconDir, `${name}.js`);
 const core = await import(pathToFileURL(join(root, 'packages/morpcons/src/core.js')).href);
 const { createMorpCon, toSVG } = core;
 
@@ -29,6 +34,7 @@ let gridMode = false;
 const names = [];
 for (let i = 0; i < args.length; i++) {
   if (args[i] === '--out') out = args[++i];
+  else if (args[i] === '--pack') i++;
   else if (args[i] === '--grid') gridMode = true;
   else if (args[i] === '--category') {
     const cat = args[++i];
@@ -92,7 +98,7 @@ const rows = []; // { title, cells: [{ svg, label }] }
 for (const name of names) {
   let def;
   try {
-    def = (await import(pathToFileURL(join(iconDir, `${name}.js`)).href)).default;
+    def = (await import(pathToFileURL(fileFor(name)).href)).default;
   } catch (err) {
     problems.push(`${name}: ${err.message}`);
     continue;

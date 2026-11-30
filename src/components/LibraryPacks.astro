@@ -1,12 +1,14 @@
 ---
 /** Pack switcher at the top of the library sidebar. */
 import { icons } from 'morpcons/icons';
+import { unique } from 'morpcons/unique';
 import { loaders } from 'morpcons/loaders';
 import { effects } from 'morpcons/effects';
-interface Props { current: 'icons' | 'loaders' | 'effects' }
+interface Props { current: 'icons' | 'unique' | 'loaders' | 'effects' }
 const { current } = Astro.props;
 const packs = [
   { id: 'icons', href: '/library', label: 'Icons', count: icons.length },
+  { id: 'unique', href: '/library/unique', label: 'Unique icons', count: unique.length },
   { id: 'loaders', href: '/library/loaders', label: 'Loaders', count: loaders.length },
   { id: 'effects', href: '/library/effects', label: 'Text effects', count: effects.length },
 ];
