@@ -76,9 +76,10 @@ const features = [
 const faqs = [
   { q: 'What is the difference between Free and Pro?', a: `${free} icons are free for any project, including commercial ones. The full collection is a one-time purchase: ${complete ? `all ${icons.length} icons` : `${icons.length} icons today, growing to ${target} at v1.0`}, plus ${loaders.length} loaders and ${effects.length} text effects.` },
   { q: 'Can I use them in client work?', a: 'Yes. Both the free icons and the paid license cover commercial projects and client work, in unlimited end products. You cannot resell the icons as an icon set. See the license page for details.' },
-  { q: 'Do I get new icons when they are added?', a: 'Yes. A purchase includes every icon and pack added to the collection later. Download the latest ZIP with your license key.' },
+  { q: 'Do I get new icons when they are added?', a: 'Yes. A purchase includes every icon and pack added to the collection later. Update the package, or add new items with the CLI and your license key.' },
   { q: 'Do I need React?', a: 'No. There are components for React and Vue, a <morp-con> web component that works in plain HTML, Astro, Svelte or anything else, and a plain JavaScript API.' },
-  { q: 'Is it on npm?', a: 'No. You install the morpcons package folder from the release ZIP as a local dependency, the same way in npm, pnpm, Yarn or Bun.' },
+  { q: 'Is it on npm?', a: 'Yes. Run npm install morpcons (or pnpm, Yarn, Bun). One package holds the engine, the React and Vue components, the web components and every item. Free items are free to use; Pro items need a license. You can also copy items into your project as source with the MorpCons CLI or the shadcn registry.' },
+  { q: 'Does it work with AI coding agents?', a: 'Yes. Install the MorpCons agent skill (npx morpcons skill) or add the MCP server (npx morpcons mcp), and agents like Claude Code, Cursor and VS Code look up real icon names and states instead of guessing.' },
   { q: 'How do I get my license key?', a: 'After checkout, Polar emails your receipt with a link to your customer portal. Your license key is listed there under the purchase.' },
 ];
 ---
@@ -109,7 +110,7 @@ const faqs = [
           <div class="bar-track" aria-hidden="true"><span id="d-progress"></span></div>
 
           <div class="row">
-            <code class="cmd">npm install ./morpcons</code>
+            <code class="cmd">npm install morpcons</code>
             <button class="ib" type="button" id="d-copy" aria-label="Copy command" set:html={toSVG(get('copy'), { size: 20 })} />
           </div>
 
@@ -387,7 +388,7 @@ const faqs = [
   const copyIc = mount(copyBtn, 'copy', 20);
   let copyTimer = 0;
   copyBtn.addEventListener('click', async () => {
-    await copyText('npm install ./morpcons');
+    await copyText('npm install morpcons');
     copyIc.setState('done');
     copyBtn.setAttribute('aria-label', 'Copied');
     clearTimeout(copyTimer);

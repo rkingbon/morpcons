@@ -1,11 +1,11 @@
 ---
-title: Unlock the full collection
-description: Use your Polar license key to unlock paid downloads and install code in the Library.
-group: About
-order: 50
+title: License keys
+description: Find your key, unlock the Library, and use the key with the CLI, the shadcn registry and the MCP server.
+group: Tools
+order: 74
 ---
 
-The full collection is a one-time purchase through Polar. Your purchase includes a **license key**. Enter it in the Library to unlock the paid icons' install code, single-icon source downloads, and the full package ZIP.
+The full collection is a one-time purchase through Polar. Your purchase includes a **license key**. Enter it in the Library to unlock Pro install code and downloads, or give it to the [CLI](/docs/cli), the [shadcn registry](/docs/shadcn) or the [MCP server](/docs/mcp) to install Pro items as source.
 
 ## 1. Find your key
 
@@ -22,6 +22,18 @@ The same purchase also lists the full ZIP as a **downloadable file**, so you can
 3. The site checks the key with Polar on the server. If it is valid for MorpCons, the dialog shows **Full Library unlocked**, and every paid icon page shows its install code and downloads.
 
 You can reopen the dialog at any time (the **Unlocked** button in the header) to see the license status, use a different key, or **Lock Library** on that browser.
+
+## 3. Use the key in tools
+
+The CLI, the shadcn registry and the MCP server all read the key from one environment variable, `MORPCONS_LICENSE_KEY`. Put it in a file that isn't committed, such as `.env.local`:
+
+```bash
+MORPCONS_LICENSE_KEY=your-license-key
+```
+
+- In CI, store it as a secret and expose it as `MORPCONS_LICENSE_KEY` to the job.
+- The tools send the key only in an `Authorization: Bearer` header to this site, over HTTPS. They never print it or write it to disk.
+- Free items never need a key.
 
 ## What each message means
 

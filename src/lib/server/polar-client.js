@@ -165,7 +165,7 @@ export const STATE_MESSAGES = {
   expired: 'This key has expired. Visit your Polar customer portal to renew or contact support.',
   revoked: 'This key has been revoked (for example after a refund). Contact support if this is unexpected.',
   disabled: 'This key has been disabled. Contact support to re-enable it.',
-  wrong_product: 'This key is valid, but for a different product. Use the key from your MotiveGrids purchase.',
+  wrong_product: 'This key is valid, but for a different product. Use the key from your MorpCons purchase.',
   invalid_format: "That doesn't look like a license key. Paste the full key from your Polar customer portal.",
   rate_limited: 'Too many attempts. Please wait a few minutes and try again.',
   unavailable: "We couldn't reach the license server. Please try again shortly.",

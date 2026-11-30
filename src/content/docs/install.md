@@ -7,15 +7,15 @@ order: 2
 
 ## Add the package
 
-MorpCons isn't published to npm. Each release ZIP contains a `morpcons` package folder: unzip it into your project and install it as a local dependency.
+MorpCons is on [npm](https://www.npmjs.com/package/morpcons):
 
 ```bash
-npm install ./morpcons
+npm install morpcons
 ```
 
-pnpm, Yarn and Bun work the same way (`pnpm add ./morpcons`). The free ZIP contains the free icons. The full ZIP from your purchase contains every icon.
+pnpm, Yarn and Bun work the same way (`pnpm add morpcons`). One package holds the engine, the React and Vue components, the web components, and every icon, loader and text effect. It has no dependencies.
 
-> Release ZIPs ship with v1.0. During the preview, the package lives in this site's repository under `packages/morpcons`.
+Free items are free for any project. Pro items need a [license](/#pricing). To keep items as editable source files in your repo instead, use the [CLI](/docs/cli) or the [shadcn registry](/docs/shadcn).
 
 ## Import an icon
 

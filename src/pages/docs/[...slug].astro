@@ -14,6 +14,9 @@ export async function getStaticPaths() {
 }
 const { entry } = Astro.props;
 const { Content, headings } = await render(entry);
+// Docs write this site as https://morpcons.example; show the real URL (PUBLIC_SITE_URL / astro `site`).
+const origin = Astro.site?.origin ?? Astro.url.origin;
+const html = entry.rendered?.html?.replaceAll('https://morpcons.example', origin);
 
 const strip = ['menu', 'play-pause', 'copy', 'heart', 'theme', 'eye', 'bell', 'download', 'send', 'status']
   .map((n) => icons.find((i) => i.name === n)!)
@@ -44,7 +47,7 @@ const list = [...icons].sort((a, b) => a.name.localeCompare(b.name));
     </div>
   )}
 
-  <Content />
+  {html ? <Fragment set:html={html} /> : <Content />}
 
   {entry.id === 'icons' && (
     <table class="icon-table">

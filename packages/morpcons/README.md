@@ -10,3 +10,5 @@ import 'morpcons/icons/copy';
 ```
 
 Preview release 0.3: 200 icons, 60 loaders (`MorpLoader`, `<morp-loader>`) and 15 text effects (`MorpText`, `<morp-text>`). See the docs site for the full API.
+
+Tools: `npx morpcons add <name>` copies items into your project as source, `npx morpcons mcp` runs an MCP server for coding agents, and `npx morpcons skill` installs the agent skill.

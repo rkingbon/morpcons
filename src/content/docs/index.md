@@ -13,7 +13,7 @@ You set the state, the icon does the motion:
 <MorpCon name="copy" state={copied ? 'done' : 'idle'} />
 ```
 
-> **Preview release (0.3).** All 200 icons, 60 [loaders](/docs/loaders) and 15 [text effects](/docs/effects) are done. Release downloads come next. Everything in these docs works today.
+> **Preview release (0.3), on [npm](https://www.npmjs.com/package/morpcons).** All 200 icons, 60 [loaders](/docs/loaders) and 15 [text effects](/docs/effects) are done. Install with `npm install morpcons`, or use the [CLI](/docs/cli), [shadcn registry](/docs/shadcn), [MCP server](/docs/mcp) and [agent skill](/docs/skill).
 
 ## Packages
 

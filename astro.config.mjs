@@ -4,10 +4,12 @@ import node from '@astrojs/node';
 import react from '@astrojs/react';
 import vue from '@astrojs/vue';
 
+const SITE = process.env.PUBLIC_SITE_URL || 'http://localhost:4321';
+
 // Pages are prerendered (static). Only the license/download API routes opt out with
 // `export const prerender = false` and run on the Node server built by @astrojs/node.
 export default defineConfig({
-  site: process.env.PUBLIC_SITE_URL || 'http://localhost:4321',
+  site: SITE,
   output: 'static',
   adapter: node({ mode: 'standalone' }),
   integrations: [react(), vue()],

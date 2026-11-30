@@ -15,7 +15,7 @@ import 'morpcons/icons/copy';
 | Loaders | 60 | 10 | `<MorpLoader>`, `<morp-loader>`, `createLoader()` |
 | Text effects | 15 | 3 | `<MorpText>`, `<morp-text>`, `createTextEffect()` |
 
-Current version: **0.3.0** (preview).
+Current version: **0.3.0** (preview), published on npm as [`morpcons`](https://www.npmjs.com/package/morpcons).
 
 ## Repository layout
 
@@ -31,6 +31,7 @@ packages/morpcons/             The distributable package (npm workspace)
   src/icons/*.js               200 icons   (+ generated index.js)
   src/loaders/*.js             60 loaders  (+ generated index.js)
   src/effects/*.js             15 effects  (+ generated index.js)
+  bin/                         `npx morpcons` CLI (add, list, search, skill) and MCP server (mcp)
   types/                       TypeScript declarations
 src/                           The Astro site
   pages/index.astro            Homepage
@@ -39,6 +40,9 @@ src/                           The Astro site
   pages/library/effects.astro  Text effect library
   pages/docs/                  Docs (Markdown in src/content/docs)
   pages/api/                   Server routes: license unlock/status/lock, gated full download
+  pages/r/                     shadcn registry: /r/index.json (static) and /r/<name>.json (Pro needs a key)
+  pages/skill.md.ts            Agent skill, generated from the catalog
+  lib/registry-core.js         Registry item builder shared by the routes, skill and tests
   lib/server/                  Polar client, signed sessions, rate limiting (server only)
   components/Customizer.astro  Color / stroke / size / speed customizer (scripts/customizer.ts)
 scripts/
@@ -46,7 +50,7 @@ scripts/
   icon-sheet.mjs               Renders icon state sheets to PNG for review
   loader-sheet.mjs             Renders loader phase sheets; flags loop seams and jumps
   e2e-license.mjs              End-to-end license test against the built server + mock Polar
-tests/                         Unit tests: icons, loaders, effects, license logic
+tests/                         Unit tests: icons, loaders, effects, license logic, registry/CLI/MCP
 ```
 
 ## Commands
@@ -91,6 +95,17 @@ Copy `.env.example` to `.env`. With no Polar values the site runs in **demo mode
 | `PUBLIC_POLAR_CHECKOUT_*_URL`, `PUBLIC_POLAR_PORTAL_URL`, `PUBLIC_PRICE_*`, `PUBLIC_TEAM_SEATS`, `PUBLIC_SITE_URL` | build | Checkout links, prices and site URL shown on the site |
 
 Full setup (products, benefits, checkout links, sandbox, production, hosting) is in [`src/content/docs/polar-setup.md`](src/content/docs/polar-setup.md), served at `/docs/polar-setup`.
+
+## Tools
+
+| Tool | Docs | Pro items |
+| --- | --- | --- |
+| CLI: `npx morpcons add copy loader-ring effect-roll` | `/docs/cli` | `MORPCONS_LICENSE_KEY` |
+| shadcn registry: `/r/<name>.json` | `/docs/shadcn` | `Authorization: Bearer <key>` |
+| MCP server: `npx morpcons mcp` | `/docs/mcp` | `MORPCONS_LICENSE_KEY` (for source) |
+| Agent skill: `/skill.md`, `npx morpcons skill` | `/docs/skill` | — |
+
+Pro registry requests are checked with Polar on the server. Validated keys are cached by SHA-256 hash for 10 minutes, and unknown keys count against the unlock rate limit. Set `DEFAULT_REGISTRY` in `packages/morpcons/bin/cli.js` to the production URL before publishing. Until then the CLI needs `MORPCONS_REGISTRY` or `--registry`.
 
 ## How unlocking works
 

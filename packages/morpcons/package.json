@@ -73,6 +73,7 @@
   "files": [
     "src",
     "types",
+    "bin",
     "README.md",
     "LICENSE.md"
   ],
@@ -101,5 +102,11 @@
     "text effects",
     "counter",
     "odometer"
-  ]
+  ],
+  "bin": {
+    "morpcons": "./bin/morpcons.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
 }
