@@ -77,6 +77,7 @@ tests/                         Unit tests: icons, unique, loaders, effects, lice
 | `npm run version:set <x.y.z\|patch\|minor\|major>` | Set the package version everywhere |
 | `npm run release:check` | Run the pre-publish checklist without publishing |
 | `npm run release:npm` | Publish `morpcons` to npm (runs the checklist first) |
+| `npm run release:polar` | Build the private ZIP and add it to the shared Polar File Downloads benefit |
 
 Review tools (these write PNGs, so put the output in `tmp/`, which is gitignored):
 
@@ -182,7 +183,7 @@ Done: the engine, 200 icons, 88 unique icons, 60 loaders, 15 text effects, the l
 
 Still to do:
 - Publish a new version with the unique pack and the CLI (see [Publishing to npm](#publishing-to-npm)), after setting `DEFAULT_REGISTRY`.
-- A release script that builds the free ZIP (`public/downloads/morpcons-free-<version>.zip`, linked from the site) and the full ZIP (into `MG_PRIVATE_DIR`). Until it exists, the free download link is a 404 and the full download returns `missing_release`.
+- A release script for the free ZIP (`public/downloads/morpcons-free-<version>.zip`, linked from the site). The link returns 404 until that ZIP is deployed.
 - A gating check that scans `dist/client` for private ZIPs and secrets.
 - Polish pass on the weaker unique icons (bee-flower, plug-socket, book-bird, wallet-open, kernel-popcorn).
 - Final QA.

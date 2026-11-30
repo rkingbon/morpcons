@@ -18,7 +18,8 @@
     "demo:mock-polar": "node scripts/e2e-license.mjs --serve",
     "version:set": "node scripts/set-version.mjs",
     "release:check": "node scripts/check-release.mjs",
-    "release:npm": "npm publish -w morpcons"
+    "release:npm": "npm publish -w morpcons",
+    "release:polar": "node scripts/release-polar.mjs"
   },
   "dependencies": {
     "@astrojs/node": "^11.1.14",

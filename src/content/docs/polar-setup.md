@@ -35,8 +35,8 @@ Create these once and attach them to **both** products:
    - Activation limit: off (this site doesn't use activations).
    - Copy the **benefit id** into `POLAR_BENEFIT_ID`.
 2. **File downloads benefit**, for example *MorpCons full package*.
-   - Upload `release/private/morpcons-full-0.3.0.zip` (built by `npm run release`).
-   - Re-upload it when you publish an update.
+   - Create it with an initial ZIP in Polar, then copy its ID into `POLAR_DOWNLOAD_BENEFIT_ID`.
+   - Use the release command below to add subsequent versions to this benefit.
 
 Because both products share the same license-key benefit, one `POLAR_BENEFIT_ID` covers Personal and Team. A key from any **other** benefit (another product you sell) gets the "valid, but for a different product" message.
 
@@ -77,6 +77,17 @@ node -e "console.log(require('crypto').randomBytes(32).toString('hex'))"
 
 `PUBLIC_*` values are baked into pages at **build time**, so rebuild after changing them. Server values are read at **runtime**.
 
+### Publish an update to Polar
+
+Create a separate Organization Access Token with `files:read`, `files:write`, `benefits:read`, and `benefits:write`. Save it as `POLAR_RELEASE_ACCESS_TOKEN` in your local `.env` or as a CI secret. Set `POLAR_DOWNLOAD_BENEFIT_ID` to the File Downloads benefit attached to both products. The command uses `POLAR_SERVER` and `POLAR_ORGANIZATION_ID` to select the target.
+
+```bash
+npm run release:polar -- --dry-run
+npm run release:polar
+```
+
+The dry run checks that the current package can be packed without changing local release files or calling Polar. The release command uploads the versioned ZIP, adds it to the existing benefit, and saves the archive in `release/private/`. Earlier versions stay available in the customer portal. Run `npm run version:set patch` before publishing changed contents under a new version.
+
 ## 6. Test in the sandbox
 
 1. Set the sandbox values, then run `npm run build && npm start`.
@@ -94,7 +105,7 @@ Repeat steps 1–4 in the production dashboard (<https://polar.sh>), set `POLAR_
 The marketing pages, Library and docs are static, but license validation and gated downloads **need a server**. The project uses `@astrojs/node` in standalone mode:
 
 ```bash
-npm run build      # builds the release ZIPs, then the site
+npm run build      # builds the site
 npm start          # node ./dist/server/entry.mjs (PORT / HOST env vars supported)
 ```
 
