@@ -10,6 +10,7 @@ import Customizer from '../../components/Customizer.astro';
 import { loaders } from 'morpcons/loaders';
 import { loaderSVG } from 'morpcons';
 import { icon as ui } from '../../lib/icons';
+import { customizerDefaults } from '../../scripts/customizer';
 import '../../styles/library.css';
 
 const catLabels: Record<string, string> = {
@@ -29,7 +30,7 @@ const pro = loaders.length - free;
 ---
 <Layout title="Loaders" description={`${loaders.length} looping loaders in the MorpCons style: spinners, dots, bars, pulses, shapes and orbits. ${free} are free.`} active="library" license bodyClass="lib-page">
   <h1 class="sr-only">Loaders</h1>
-  <div class="lib" id="lib">
+  <div class="lib" id="lib" style={{ '--icon': `${customizerDefaults.size}px` }}>
     <aside class="side" aria-label="Filters">
       <LibraryPacks current="loaders" />
       <div class="f-group" role="group" aria-labelledby="f-tier">
@@ -52,7 +53,7 @@ const pro = loaders.length - free;
           <label for="q" class="sr-only">Search loaders</label>
           <input id="q" type="search" placeholder={`Search ${loaders.length} loaders`} autocomplete="off" spellcheck="false" />
         </div>
-        <Customizer speed />
+        <Customizer storageKey="mc-custom-loaders" speed />
         <button class="key-btn" type="button" data-open-license>
           <span class="when-locked">I have a key</span><span class="when-unlocked"><Fragment set:html={ui('unlock')} />Unlocked</span>
         </button>
@@ -62,7 +63,7 @@ const pro = loaders.length - free;
         {sorted.map((l) => (
           <li data-name={l.name} data-tier={l.tier} data-cat={l.category} data-q={[l.name, l.title, l.category, ...l.tags].join(' ').toLowerCase()}>
             <button class="cell" type="button" aria-label={`${l.title}${l.tier === 'paid' ? ' (Pro)' : ''}: open details`}>
-              <span class="ic" set:html={loaderSVG(l, { size: 32 })} />
+              <span class="ic" set:html={loaderSVG(l, { size: customizerDefaults.size, strokeWidth: customizerDefaults.stroke })} />
               {l.tier === 'paid' && <span class="pro-dot" aria-hidden="true" title="Pro" />}
               <span class="cell-name">{l.title}</span>
             </button>
@@ -135,7 +136,7 @@ const pro = loaders.length - free;
   import { createLoader, getLoader } from 'morpcons';
   import 'morpcons/loaders';
   import { initCopyButtons } from '../../scripts/ui';
-  import { effectiveStroke, initCustomizer, snippetProps, type Custom } from '../../scripts/customizer';
+  import { customizerDefaults, effectiveStroke, initCustomizer, snippetProps, type Custom } from '../../scripts/customizer';
 
   type Ctrl = ReturnType<typeof createLoader>;
   type Def = NonNullable<ReturnType<typeof getLoader>>;
@@ -146,9 +147,7 @@ const pro = loaders.length - free;
   const items = [...grid.querySelectorAll<HTMLLIElement>('li')];
   const input = $<HTMLInputElement>('q');
   let custom: Custom;
-  let size = 32;
-  let speed = 1;
-  let stroke = 2;
+  let { size, speed, stroke } = customizerDefaults;
 
   /* ---------- grid: every loader runs (offscreen ones pause automatically) ---------- */
   const ctrls = new Map<string, Ctrl>();
@@ -298,7 +297,7 @@ const pro = loaders.length - free;
     if (e.key === 'Escape' && !drawer.hidden && !document.querySelector('dialog[open]')) closeDrawer();
   });
   initCopyButtons(drawer);
-  const cz = initCustomizer(document.querySelector<HTMLElement>('[data-cz]')!, { storageKey: 'mc-custom-loaders', onChange: applyCustom });
+  const cz = initCustomizer(document.querySelector<HTMLElement>('[data-cz]')!, applyCustom);
   applyCustom(cz.get());
   const params = new URLSearchParams(location.search);
   const tierParam = params.get('tier');

@@ -4,6 +4,14 @@
  */
 export type Custom = { color: string | null; stroke: number; size: number; nonScaling: boolean; speed: number };
 
+export const customizerDefaults: Readonly<Custom> = {
+  color: null,
+  stroke: 1.5,
+  size: 24,
+  nonScaling: false,
+  speed: 1,
+};
+
 const round = (n: number) => Math.round(n * 1000) / 1000;
 
 /** Stroke width in 24-grid units. With non-scaling stroke, the pixel width stays `stroke` at any size. */
@@ -27,12 +35,12 @@ const normHex = (v: string) => {
   return `#${h}`;
 };
 
-export function initCustomizer(root: HTMLElement, opts: { storageKey: string; onChange: (c: Custom) => void }) {
-  const defaults: Custom = { color: null, stroke: 2, size: Number(root.dataset.defaultSize) || 32, nonScaling: false, speed: 1 };
-  let state: Custom = { ...defaults };
+export function initCustomizer(root: HTMLElement, onChange: (c: Custom) => void) {
+  const storageKey = root.dataset.storageKey!;
+  let state: Custom = { ...customizerDefaults };
   try {
-    const saved = JSON.parse(localStorage.getItem(opts.storageKey) || 'null');
-    if (saved && typeof saved === 'object') state = { ...defaults, ...saved };
+    const saved = JSON.parse(localStorage.getItem(storageKey) || 'null');
+    if (saved && typeof saved === 'object') state = { ...customizerDefaults, ...saved };
   } catch {}
 
   const toggle = root.querySelector<HTMLButtonElement>('[data-cz-toggle]')!;
@@ -66,12 +74,12 @@ export function initCustomizer(root: HTMLElement, opts: { storageKey: string; on
   let queued = false;
   function commit() {
     render();
-    try { localStorage.setItem(opts.storageKey, JSON.stringify(state)); } catch {}
+    try { localStorage.setItem(storageKey, JSON.stringify(state)); } catch {}
     if (queued) return;
     queued = true;
     requestAnimationFrame(() => {
       queued = false;
-      opts.onChange({ ...state });
+      onChange({ ...state });
     });
   }
 
@@ -97,7 +105,7 @@ export function initCustomizer(root: HTMLElement, opts: { storageKey: string; on
     commit();
   });
   root.querySelector('[data-cz-reset]')!.addEventListener('click', () => {
-    state = { ...defaults };
+    state = { ...customizerDefaults };
     commit();
   });
 

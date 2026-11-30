@@ -1,6 +1,6 @@
 /* Library pages (icons + loaders): sidebar, grid, drawer. */
 body.lib-page { --drawer-w: 380px; }
-  .lib { --icon: 32px; width: 100%; max-width: var(--wrap); margin: 0 auto; padding: 28px var(--gutter) 80px; display: grid; grid-template-columns: 210px minmax(0, 1fr); gap: 36px; align-items: start; }
+  .lib { width: 100%; max-width: var(--wrap); margin: 0 auto; padding: 28px var(--gutter) 80px; display: grid; grid-template-columns: 210px minmax(0, 1fr); gap: 36px; align-items: start; }
 
   /* sidebar */
   .side { position: sticky; top: calc(var(--header-h) + 28px); display: grid; gap: 28px; max-height: calc(100vh - var(--header-h) - 48px); overflow-y: auto; padding: 2px; }
@@ -48,7 +48,7 @@ body.lib-page { --drawer-w: 380px; }
   .fullset { position: relative; margin-top: 40px; border-radius: 24px; background: var(--paper-2); overflow: hidden; min-height: 400px; display: grid; place-items: center; padding: 40px 20px; }
   .ghosts { position: absolute; inset: 0; display: grid; grid-template-columns: repeat(auto-fill, 60px); justify-content: center; align-content: start; gap: 4px; padding: 20px; color: var(--ink); opacity: .16; pointer-events: none; -webkit-mask-image: radial-gradient(ellipse at center, transparent 18%, #000 70%); mask-image: radial-gradient(ellipse at center, transparent 18%, #000 70%); }
   .ghosts span { display: grid; place-items: center; height: 60px; }
-  .card { position: relative; max-width: 460px; text-align: center; display: grid; justify-items: center; gap: 14px; }
+  .card { position: relative; max-width: 500px; text-align: center; display: grid; justify-items: center; gap: 14px; }
   .pill { display: inline-flex; align-items: center; gap: 6px; padding: 6px 12px; border-radius: 999px; background: var(--panel); font-size: 13px; font-weight: 500; box-shadow: var(--shadow); }
   .pill svg { width: 14px; height: 14px; }
   .card h2 { font-size: 19px; letter-spacing: -0.02em; }

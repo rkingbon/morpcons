@@ -4,16 +4,31 @@
  * optional speed, and non-scaling stroke. Wire it up with initCustomizer()
  * from src/scripts/customizer.ts.
  */
+import { customizerDefaults } from '../scripts/customizer';
+
 interface Props {
+  storageKey: string;
   /** Show the speed slider (loaders). */
   speed?: boolean;
-  defaultSize?: number;
 }
-const { speed = false, defaultSize = 32 } = Astro.props;
+const { storageKey, speed = false } = Astro.props;
+const { size: defaultSize, stroke: defaultStroke } = customizerDefaults;
 const reset = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12a8 8 0 1 1-2.4-5.7"/><path d="M20 4v4.5h-4.5"/></svg>';
 const chev = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>';
 ---
-<div class="cz" data-cz data-default-size={defaultSize}>
+<div class="cz" data-cz data-storage-key={storageKey}>
+  <script is:inline>
+    {
+      // This runs before the grid below is parsed.
+      const customizer = document.currentScript.parentElement;
+      try {
+        const saved = JSON.parse(localStorage.getItem(customizer.dataset.storageKey));
+        if (Number.isFinite(saved?.size) && saved.size > 0) {
+          customizer.closest('.lib')?.style.setProperty('--icon', `${saved.size}px`);
+        }
+      } catch {}
+    }
+  </script>
   <button type="button" class="cz-btn" aria-expanded="false" aria-controls="cz-panel" data-cz-toggle>
     <span class="cz-dot" data-cz-dot aria-hidden="true"></span>
     <span>Customize</span>
@@ -37,8 +52,8 @@ const chev = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-
     </div>
 
     <div class="cz-field">
-      <div class="cz-row"><label for="cz-stroke">Stroke width</label><output for="cz-stroke" data-cz-out="stroke">2px</output></div>
-      <input id="cz-stroke" type="range" min="0.5" max="3" step="0.25" value="2" data-cz-range="stroke" />
+      <div class="cz-row"><label for="cz-stroke">Stroke width</label><output for="cz-stroke" data-cz-out="stroke">{defaultStroke}px</output></div>
+      <input id="cz-stroke" type="range" min="0.5" max="3" step="0.25" value={defaultStroke} data-cz-range="stroke" />
     </div>
 
     <div class="cz-field">

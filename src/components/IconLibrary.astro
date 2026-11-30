@@ -8,6 +8,7 @@ import Layout from '../layouts/Layout.astro';
 import BuyButton from './BuyButton.astro';
 import { toSVG, type MorpConDefinition } from 'morpcons';
 import { icon as ui } from '../lib/icons';
+import { customizerDefaults } from '../scripts/customizer';
 import '../styles/library.css';
 import LibraryPacks from './LibraryPacks.astro';
 import Customizer from './Customizer.astro';
@@ -35,7 +36,7 @@ const multi = icons.length - two;
 ---
 <Layout title={title} description={description} active="library" license bodyClass="lib-page">
   <h1 class="sr-only">{title}</h1>
-  <div class="lib" id="lib" data-pack={pack} data-noun={noun}>
+  <div class="lib" id="lib" data-pack={pack} data-noun={noun} style={{ '--icon': `${customizerDefaults.size}px` }}>
     <aside class="side" aria-label="Filters">
       <LibraryPacks current={pack} />
       <div class="f-group" role="group" aria-labelledby="f-tier">
@@ -64,7 +65,7 @@ const multi = icons.length - two;
           <label for="q" class="sr-only">Search {noun}</label>
           <input id="q" type="search" placeholder={`Search ${icons.length} ${noun}`} autocomplete="off" spellcheck="false" />
         </div>
-        <Customizer />
+        <Customizer storageKey="mc-custom-icons" />
         <button class="key-btn" type="button" data-open-license>
           <span class="when-locked">I have a key</span><span class="when-unlocked"><Fragment set:html={ui('unlock')} />Unlocked</span>
         </button>
@@ -74,7 +75,7 @@ const multi = icons.length - two;
         {sorted.map((i) => (
           <li data-name={i.name} data-tier={i.tier} data-cat={i.category} data-n={i.states.length > 2 ? '3' : '2'} data-q={[i.name, i.title, i.category, ...i.tags, ...i.states].join(' ').toLowerCase()}>
             <button class="cell" type="button" aria-label={`${i.title}${i.tier === 'paid' ? ' (Pro)' : ''}: open details`}>
-              <span class="ic" set:html={toSVG(i, { size: 32 })} />
+              <span class="ic" set:html={toSVG(i, { size: customizerDefaults.size, strokeWidth: customizerDefaults.stroke })} />
               {i.tier === 'paid' && <span class="pro-dot" aria-hidden="true" title="Pro" />}
               <span class="cell-name">{i.title}</span>
             </button>
@@ -164,7 +165,7 @@ const multi = icons.length - two;
 <script>
   import { createMorpCon, getMorpCon, toSVG } from 'morpcons';
   import { copyText, initCopyButtons, toast } from '../scripts/ui';
-  import { effectiveStroke, initCustomizer, snippetProps, type Custom } from '../scripts/customizer';
+  import { customizerDefaults, effectiveStroke, initCustomizer, snippetProps, type Custom } from '../scripts/customizer';
 
   type Ctrl = ReturnType<typeof createMorpCon>;
   type Def = NonNullable<ReturnType<typeof getMorpCon>>;
@@ -181,8 +182,7 @@ const multi = icons.length - two;
   const items = [...grid.querySelectorAll<HTMLLIElement>('li')];
   const input = $<HTMLInputElement>('q');
   let custom: Custom;
-  let size = 32;
-  let stroke = 2;
+  let { size, stroke } = customizerDefaults;
   const ctrls = new Map<string, Ctrl>();
 
   /* ---------- grid: static SVGs, live icon created on first hover/focus ---------- */
@@ -206,8 +206,6 @@ const multi = icons.length - two;
     cell.addEventListener('blur', off);
     cell.addEventListener('click', () => openDrawer(def.name));
   }
-  lib.style.setProperty('--icon', `${size}px`);
-
   function applyCustom(c: Custom) {
     custom = c;
     size = c.size;
@@ -391,7 +389,7 @@ const multi = icons.length - two;
   });
 
   initCopyButtons(drawer);
-  const cz = initCustomizer(document.querySelector<HTMLElement>('[data-cz]')!, { storageKey: 'mc-custom-icons', onChange: applyCustom });
+  const cz = initCustomizer(document.querySelector<HTMLElement>('[data-cz]')!, applyCustom);
   applyCustom(cz.get());
   const tierParam = new URLSearchParams(location.search).get('tier');
   if (tierParam) document.querySelector<HTMLButtonElement>(`.f[data-filter="tier"][data-value="${tierParam === 'free' ? 'free' : tierParam === 'pro' ? 'paid' : 'all'}"]`)?.click();
