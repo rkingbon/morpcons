@@ -3,17 +3,28 @@ import { defineConfig, envField } from 'astro/config';
 import node from '@astrojs/node';
 import react from '@astrojs/react';
 import vue from '@astrojs/vue';
+import { privateCatalogPaths, siteCatalog } from './scripts/site-catalog.mjs';
 
 const SITE = process.env.PUBLIC_SITE_URL || 'http://localhost:4321';
+const siteHostname = new URL(SITE).hostname;
+const allowedHostnames = siteHostname === 'localhost' ? ['localhost', '127.0.0.1'] : [siteHostname];
 
-// Pages are prerendered (static). Only the license/download API routes opt out with
-// `export const prerender = false` and run on the Node server built by @astrojs/node.
+// Public pages are prerendered. The Library and protected APIs run on the Node server.
 export default defineConfig({
   site: SITE,
   output: 'static',
   adapter: node({ mode: 'standalone' }),
   integrations: [react(), vue()],
-  security: { checkOrigin: true },
+  vite: {
+    plugins: [siteCatalog()],
+    server: {
+      fs: {
+        deny: ['.env', '.env.*', '*.{crt,pem}', '**/.git/**', '**/src/lib/server/**',
+          '**/src/lib/registry-data.ts', '**/release/private/**', ...privateCatalogPaths],
+      },
+    },
+  },
+  security: { checkOrigin: true, allowedDomains: allowedHostnames.map((hostname) => ({ hostname })) },
   markdown: { shikiConfig: { theme: 'github-dark-default' } },
   env: {
     schema: {

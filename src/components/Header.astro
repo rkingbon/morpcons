@@ -3,6 +3,7 @@ import Logo from './Logo.astro';
 import BuyButton from './BuyButton.astro';
 import { icon } from '../lib/icons';
 import { toSVG } from 'morpcons';
+import { icons } from 'morpcons/icons';
 import 'morpcons/icons/theme';
 interface Props { active?: string; license?: boolean }
 const { active, license } = Astro.props;
@@ -10,6 +11,7 @@ const nav = [
   { id: 'library', href: '/library', label: 'Library' },
   { id: 'docs', href: '/docs', label: 'Docs' },
   { id: 'pricing', href: '/#pricing', label: 'Pricing' },
+  { id: 'icons', href: '/icons', label: `See All ${icons.length} Icons` },
 ];
 ---
 <header class="site-header">
@@ -61,7 +63,7 @@ const nav = [
   }
   .site-bar { height: 100%; display: flex; align-items: center; gap: 24px; }
   .site-nav { display: flex; gap: 4px; margin-left: 8px; }
-  .site-nav a { padding: 6px 10px; border-radius: 6px; text-decoration: none; font-size: 14px; color: var(--muted); font-weight: 500; }
+  .site-nav a { padding: 6px 10px; border-radius: 6px; text-decoration: none; font-size: 14px; color: var(--muted); font-weight: 500; white-space: nowrap; }
   .site-nav a:hover { color: var(--ink); }
   .site-nav a[aria-current='page'] { color: var(--ink); background: var(--paper-2); }
   .site-actions { margin-left: auto; display: flex; align-items: center; gap: 6px; }
@@ -76,10 +78,11 @@ const nav = [
     :global(html:not([data-theme='light'])) .theme-btn :global(.i-sun) { display: block; }
     :global(html:not([data-theme='light'])) .theme-btn :global(.i-moon) { display: none; }
   }
-  @media (max-width: 560px) {
-    .site-bar { gap: 10px; }
-    .site-nav { margin-left: 0; gap: 0; }
+  @media (max-width: 640px) {
+    :global(:root) { --header-h: 94px; }
+    .site-bar { display: grid; grid-template-columns: minmax(0, 1fr) auto; grid-template-rows: 52px 40px; gap: 0; }
+    .site-nav { grid-column: 1 / -1; grid-row: 2; margin-left: 0; gap: 2px; overflow-x: auto; scrollbar-width: none; }
+    .site-actions { grid-column: 2; grid-row: 1; }
     .site-nav a { padding: 6px 7px; font-size: 13.5px; }
-    :global(.site-header .logo > span) { display: none; }
   }
 </style>

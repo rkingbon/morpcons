@@ -6,28 +6,35 @@
 import Layout from '../../layouts/Layout.astro';
 import BuyButton from '../../components/BuyButton.astro';
 import LibraryPacks from '../../components/LibraryPacks.astro';
-import { effects } from 'morpcons/effects';
+import LibraryUpsell from '../../components/LibraryUpsell.astro';
+import { canViewPro } from '../../lib/server/library';
+import { effects as allItems } from 'morpcons/effects';
 import { formatValue } from 'morpcons';
 import { icon as ui } from '../../lib/icons';
 import '../../styles/library.css';
+
+export const prerender = false;
+Astro.response.headers.set('Cache-Control', 'private, no-store');
+const unlocked = await canViewPro(Astro);
+const effects = unlocked ? allItems : allItems.filter((item) => item.tier === 'free');
 
 const catLabels: Record<string, string> = { numbers: 'Numbers', text: 'Text' };
 const sorted = [...effects].sort((a, b) => (a.category === b.category ? a.title.localeCompare(b.title) : a.category === 'numbers' ? -1 : 1));
 const cats = ['numbers', 'text'].map((c) => ({ id: c, label: catLabels[c], count: effects.filter((e) => e.category === c).length }));
 const free = effects.filter((e) => e.tier === 'free').length;
-const pro = effects.length - free;
+const pro = allItems.filter((item) => item.tier === 'paid').length;
 ---
 <Layout title="Text effects" description={`${effects.length} text and number effects: odometers, counters, split-flap, scramble, typewriter and more. ${free} are free.`} active="library" license bodyClass="lib-page">
   <h1 class="sr-only">Text and number effects</h1>
-  <div class="lib" id="lib">
+  <div class="lib" id="lib" data-license-catalog={unlocked ? 'unlocked' : 'locked'}>
     <aside class="side" aria-label="Filters">
-      <LibraryPacks current="effects" />
-      <div class="f-group" role="group" aria-labelledby="f-tier">
+      <LibraryPacks current="effects" {unlocked} />
+      {unlocked && <div class="f-group" role="group" aria-labelledby="f-tier">
         <h2 id="f-tier">Tier</h2>
         <button type="button" class="f" data-filter="tier" data-value="all" aria-pressed="true">All<span class="n">{effects.length}</span></button>
         <button type="button" class="f" data-filter="tier" data-value="free" aria-pressed="false">Free<span class="n">{free}</span></button>
         <button type="button" class="f" data-filter="tier" data-value="paid" aria-pressed="false">Pro<span class="n">{pro}</span></button>
-      </div>
+      </div>}
       <div class="f-group" role="group" aria-labelledby="f-cat">
         <h2 id="f-cat">Category</h2>
         <button type="button" class="f" data-filter="cat" data-value="all" aria-pressed="true">All<span class="n">{effects.length}</span></button>
@@ -62,6 +69,7 @@ const pro = effects.length - free;
         <p>No effects match <strong id="empty-q"></strong>.</p>
         <button class="btn btn-sm" type="button" id="clear">Clear search and filters</button>
       </div>
+      {!unlocked && <LibraryUpsell pack="effects" count={pro} title={`${pro} Pro text effects in the full set`} description="Unlock every pack with one purchase." />}
     </div>
   </div>
 
@@ -118,13 +126,17 @@ const pro = effects.length - free;
 </Layout>
 
 <script>
-  import { createTextEffect, getTextEffect } from 'morpcons';
-  import 'morpcons/effects';
+  import { createTextEffect, getTextEffect, registerTextEffect } from 'morpcons';
+  import 'virtual:morpcons-free/effects';
+  import { loadProCatalog } from '../../scripts/library';
   import { initCopyButtons } from '../../scripts/ui';
 
   type Ctrl = ReturnType<typeof createTextEffect>;
   type Def = NonNullable<ReturnType<typeof getTextEffect>>;
   const $ = <T extends HTMLElement = HTMLElement>(id: string) => document.getElementById(id) as T;
+  loadProCatalog($('lib'), 'effects', registerTextEffect).then(main);
+
+  function main() {
   const grid = $('grid');
   const items = [...grid.querySelectorAll<HTMLLIElement>('li')];
   const input = $<HTMLInputElement>('q');
@@ -288,6 +300,7 @@ const pro = effects.length - free;
   if (tierParam) document.querySelector<HTMLButtonElement>(`.f[data-filter="tier"][data-value="${tierParam === 'free' ? 'free' : tierParam === 'pro' ? 'paid' : 'all'}"]`)?.click();
   const initial = params.get('effect');
   if (initial && getTextEffect(initial)) openDrawer(initial, { updateUrl: false });
+  }
 </script>
 
 <style>

@@ -9,8 +9,10 @@ import BuyButton from './BuyButton.astro';
 import { toSVG, type MorpConDefinition } from 'morpcons';
 import { icon as ui } from '../lib/icons';
 import { customizerDefaults } from '../scripts/customizer';
+import { canViewPro } from '../lib/server/library';
 import '../styles/library.css';
 import LibraryPacks from './LibraryPacks.astro';
+import LibraryUpsell from './LibraryUpsell.astro';
 import Customizer from './Customizer.astro';
 
 interface Props {
@@ -24,27 +26,29 @@ interface Props {
   /** Text under the "Full set" heading. */
   fullsetText: string;
 }
-const { pack, list: icons, catLabels, title, description, noun, fullsetText } = Astro.props;
+const { pack, list, catLabels, title, description, noun, fullsetText } = Astro.props;
+const unlocked = await canViewPro(Astro);
+const icons = unlocked ? list : list.filter((definition) => definition.tier === 'free');
 const order = Object.keys(catLabels);
 const rank = (c: string) => (order.includes(c) ? order.indexOf(c) : order.length);
 const sorted = [...icons].sort((a, b) => rank(a.category) - rank(b.category) || a.title.localeCompare(b.title));
 const cats = [...new Set(sorted.map((i) => i.category))].map((c) => ({ id: c, label: catLabels[c] ?? c, count: icons.filter((i) => i.category === c).length }));
 const free = icons.filter((i) => i.tier === 'free').length;
-const pro = icons.length - free;
+const pro = list.filter((definition) => definition.tier === 'paid').length;
 const two = icons.filter((i) => i.states.length === 2).length;
 const multi = icons.length - two;
 ---
 <Layout title={title} description={description} active="library" license bodyClass="lib-page">
   <h1 class="sr-only">{title}</h1>
-  <div class="lib" id="lib" data-pack={pack} data-noun={noun} style={{ '--icon': `${customizerDefaults.size}px` }}>
+  <div class="lib" id="lib" data-pack={pack} data-noun={noun} data-license-catalog={unlocked ? 'unlocked' : 'locked'} style={{ '--icon': `${customizerDefaults.size}px` }}>
     <aside class="side" aria-label="Filters">
-      <LibraryPacks current={pack} />
-      <div class="f-group" role="group" aria-labelledby="f-tier">
+      <LibraryPacks current={pack} {unlocked} />
+      {unlocked && <div class="f-group" role="group" aria-labelledby="f-tier">
         <h2 id="f-tier">Tier</h2>
         <button type="button" class="f" data-filter="tier" data-value="all" aria-pressed="true">All<span class="n">{icons.length}</span></button>
         <button type="button" class="f" data-filter="tier" data-value="free" aria-pressed="false">Free<span class="n">{free}</span></button>
         <button type="button" class="f" data-filter="tier" data-value="paid" aria-pressed="false">Pro<span class="n">{pro}</span></button>
-      </div>
+      </div>}
       <div class="f-group" role="group" aria-labelledby="f-cat">
         <h2 id="f-cat">Category</h2>
         <button type="button" class="f" data-filter="cat" data-value="all" aria-pressed="true">All<span class="n">{icons.length}</span></button>
@@ -88,21 +92,7 @@ const multi = icons.length - two;
         <button class="btn btn-sm" type="button" id="clear">Clear search and filters</button>
       </div>
 
-      <section class="fullset" aria-labelledby="fullset-title">
-        <div class="ghosts" aria-hidden="true">
-          {sorted.slice(0, 120).map((i, n) => <span set:html={toSVG(i, { size: 22, state: i.states[n % i.states.length] })} />)}
-        </div>
-        <div class="card">
-          <span class="pill"><Fragment set:html={ui('lock')} />Full set</span>
-          <h2 id="fullset-title">{pro} Pro {noun} in the full set</h2>
-          <p>{fullsetText}</p>
-          <div class="card-actions">
-            <BuyButton variant="primary" />
-            <a class="btn" href="/docs">Read the docs <Fragment set:html={ui('arrow')} /></a>
-          </div>
-          <button class="btn btn-ghost btn-sm" type="button" data-open-license>I have a key</button>
-        </div>
-      </section>
+      {!unlocked && <LibraryUpsell {pack} count={pro} title={`${pro} Pro ${noun} in the full set`} description={fullsetText} />}
     </div>
   </div>
 
@@ -163,17 +153,19 @@ const multi = icons.length - two;
 </Layout>
 
 <script>
-  import { createMorpCon, getMorpCon, toSVG } from 'morpcons';
+  import { createMorpCon, getMorpCon, registerMorpCon, toSVG } from 'morpcons';
   import { copyText, initCopyButtons, toast } from '../scripts/ui';
   import { customizerDefaults, effectiveStroke, initCustomizer, snippetProps, type Custom } from '../scripts/customizer';
+  import { loadProCatalog } from '../scripts/library';
 
   type Ctrl = ReturnType<typeof createMorpCon>;
   type Def = NonNullable<ReturnType<typeof getMorpCon>>;
   const $ = <T extends HTMLElement = HTMLElement>(id: string) => document.getElementById(id) as T;
 
-  // Register only this page's pack, then wire everything up.
-  const pack = document.getElementById('lib')!.dataset.pack === 'unique' ? 'unique' : 'icons';
-  (pack === 'unique' ? import('morpcons/unique') : import('morpcons/icons')).then(main);
+  const library = $('lib');
+  const pack = library.dataset.pack === 'unique' ? 'unique' : 'icons';
+  const freeCatalog = pack === 'unique' ? import('virtual:morpcons-free/unique') : import('virtual:morpcons-free/icons');
+  Promise.all([freeCatalog, loadProCatalog(library, pack, registerMorpCon)]).then(main);
 
   function main() {
   const lib = $('lib');
@@ -280,6 +272,7 @@ const multi = icons.length - two;
   const catName = (c: string) => document.querySelector(`.f[data-value="${c}"]`)?.firstChild?.textContent ?? c;
 
   function openDrawer(name: string, { updateUrl = true } = {}) {
+    if (!items.some((item) => item.dataset.name === name)) return;
     const def = getMorpCon(name);
     if (!def) return;
     returnTo = grid.querySelector<HTMLElement>(`li[data-name="${name}"] .cell`);
@@ -394,6 +387,6 @@ const multi = icons.length - two;
   const tierParam = new URLSearchParams(location.search).get('tier');
   if (tierParam) document.querySelector<HTMLButtonElement>(`.f[data-filter="tier"][data-value="${tierParam === 'free' ? 'free' : tierParam === 'pro' ? 'paid' : 'all'}"]`)?.click();
   const initial = new URLSearchParams(location.search).get('icon');
-  if (initial && getMorpCon(initial)) openDrawer(initial, { updateUrl: false });
+  if (initial) openDrawer(initial, { updateUrl: false });
   }
 </script>

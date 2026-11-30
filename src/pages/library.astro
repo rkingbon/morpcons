@@ -7,6 +7,9 @@ import { effects } from 'morpcons/effects';
 import { unique } from 'morpcons/unique';
 import { categoryLabels } from '../lib/categories.js';
 
+export const prerender = false;
+Astro.response.headers.set('Cache-Control', 'private, no-store');
+
 // The 45-category taxonomy (src/lib/categories.js), in display order.
 const catLabels: Record<string, string> = categoryLabels;
 const free = icons.filter((i) => i.tier === 'free').length;

@@ -19,22 +19,18 @@ const free = icons.filter((i) => i.tier === 'free').length;
 const target = 200;
 const compare = ['menu', 'play-pause', 'theme', 'copy'].map(get);
 const complete = icons.length >= target;
-const fxPick = ['roll', 'scramble', 'ticker', 'typewriter', 'flip', 'shimmer']
-  .map((n) => effects.find((e) => e.name === n))
-  .filter((e): e is (typeof effects)[number] => !!e);
+const fxPick = effects.filter((effect) => effect.tier === 'free');
 // The free unique icons (they tell the best stories), in a deliberate order.
 const uniquePick = ['egg-chick', 'seed-tree', 'envelope-plane', 'bulb-rocket', 'coin-piggy', 'ice-water', 'rain-rainbow', 'gift-open', 'battery-bolt', 'dice-roll']
-  .map((n) => unique.find((u) => u.name === n))
+  .map((n) => unique.find((u) => u.name === n && u.tier === 'free'))
   .filter((u): u is (typeof unique)[number] => !!u);
-// One loader per category first, then the rest, for the loaders strip.
-const loaderPick = ['ring', 'dots-bounce', 'bars-wave', 'ripple', 'square-morph', 'orbit', 'ticks', 'dots-typing', 'infinity', 'radar', 'moon-phase', 'blocks']
-  .map((n) => loaders.find((l) => l.name === n))
-  .filter((l): l is (typeof loaders)[number] => !!l);
+// Free loaders for the public demo strip.
+const loaderPick = loaders.filter((loader) => loader.tier === 'free');
 // Up to 40 icons for the wall, taken round-robin across categories so every kind shows up.
 const byCat = new Map<string, typeof icons>();
-for (const i of [...icons].sort((a, b) => a.title.localeCompare(b.title))) byCat.set(i.category, [...(byCat.get(i.category) ?? []), i]);
+for (const i of icons.filter((icon) => icon.tier === 'free').sort((a, b) => a.title.localeCompare(b.title))) byCat.set(i.category, [...(byCat.get(i.category) ?? []), i]);
 const wall: typeof icons = [];
-for (let r = 0; wall.length < Math.min(40, icons.length); r++) for (const list of byCat.values()) if (list[r] && wall.length < 40) wall.push(list[r]);
+for (let r = 0; wall.length < Math.min(40, free); r++) for (const list of byCat.values()) if (list[r] && wall.length < 40) wall.push(list[r]);
 
 const code = {
   react: `import { MorpCon } from 'morpcons/react';
@@ -70,11 +66,11 @@ const playing = ref(false);
 };
 
 const features = [
-  { icon: 'refresh', title: 'Interruptible', body: 'Change state mid-animation and the icon turns around from where it is. Rapid clicks never jump or glitch.' },
-  { icon: 'download', title: 'Working states', body: 'Loading, syncing and generating states keep moving until you leave them, then resolve into a check.' },
+  { icon: 'settings', title: 'Interruptible', body: 'Change state mid-animation and the icon turns around from where it is. Rapid clicks never jump or glitch.' },
+  { icon: 'upload', title: 'Working states', body: 'Loading, syncing and generating states keep moving until you leave them, then resolve into a check.' },
   { icon: 'eye', title: 'Reduced motion', body: 'With reduced motion turned on, icons change instantly and loops stand still. No extra code.' },
-  { icon: 'sidebar', title: 'Server-rendered', body: 'The first paint is a static SVG from the server, so nothing pops in or shifts when JavaScript loads.' },
-  { icon: 'sparkle', title: 'Small', body: 'About 5 KB gzipped for the engine, and under 1 KB per icon. Import only the icons you use.' },
+  { icon: 'view', title: 'Server-rendered', body: 'The first paint is a static SVG from the server, so nothing pops in or shifts when JavaScript loads.' },
+  { icon: 'star', title: 'Small', body: 'About 5 KB gzipped for the engine, and under 1 KB per icon. Import only the icons you use.' },
   { icon: 'add', title: 'Any framework', body: 'React, Vue, a web component for everything else, and plain JavaScript. TypeScript types included.' },
 ];
 
@@ -110,7 +106,7 @@ const faqs = [
             <div class="track"><strong>Night Drive</strong><span>Demo track</span></div>
             <button class="ib" type="button" id="d-like" aria-label="Like" aria-pressed="false" set:html={toSVG(get('heart'), { size: 22 })} />
             <button class="ib play" type="button" id="d-play" aria-label="Play" set:html={toSVG(get('play-pause'), { size: 22 })} />
-            <button class="ib" type="button" id="d-vol" aria-label="Mute" set:html={toSVG(get('volume'), { size: 22 })} />
+            <button class="ib" type="button" id="d-vol" aria-label="Mute" set:html={toSVG(get('radio'), { size: 22, state: 'on' })} />
           </div>
           <div class="bar-track" aria-hidden="true"><span id="d-progress"></span></div>
 
@@ -120,11 +116,11 @@ const faqs = [
           </div>
 
           <div class="row split">
-            <button class="pill-btn" type="button" id="d-export">
-              <span id="d-export-ic" set:html={toSVG(get('download'), { size: 18 })} /><span id="d-export-label">Export</span>
+            <button class="pill-btn" type="button" id="d-upload">
+              <span id="d-upload-ic" set:html={toSVG(get('upload'), { size: 18 })} /><span id="d-upload-label">Upload</span>
             </button>
             <button class="pill-btn" type="button" id="d-bell" aria-pressed="false">
-              <span id="d-bell-ic" set:html={toSVG(get('bell'), { size: 18, state: 'off' })} /><span id="d-bell-label">Notify me</span>
+              <span id="d-bell-ic" set:html={toSVG(get('switch'), { size: 18, state: 'off' })} /><span id="d-bell-label">Notify me</span>
             </button>
           </div>
 
@@ -169,7 +165,7 @@ const faqs = [
           <h2>{complete ? `${icons.length} icons. Every one morphs.` : `${icons.length} icons today. ${target} at v1.0.`}</h2>
           <p>Navigation, actions, media, commerce, devices, AI and more. Hover any icon to see it move.</p>
         </div>
-        <a class="btn" href="/library">See all {icons.length} icons <Fragment set:html={ui('arrow')} /></a>
+        <a class="btn" href="/library">Browse the icon library <Fragment set:html={ui('arrow')} /></a>
       </div>
       <div class="wall" id="wall">
         {wall.map((i) => (
@@ -356,7 +352,7 @@ const faqs = [
   <!-- FINAL CTA -->
   <section class="final">
     <div class="wrap final-inner">
-      <span class="final-ic" data-morp="sparkle" data-trigger="hover" data-size="40" set:html={toSVG(get('sparkle'), { size: 40 })} />
+      <span class="final-ic" data-morp="star" data-trigger="hover" data-size="40" set:html={toSVG(get('star'), { size: 40 })} />
       <h2>Give your interface some motion.</h2>
       <div class="cta">
         <a class="btn btn-primary btn-lg" href="/library">Browse the library <Fragment set:html={ui('arrow')} /></a>
@@ -368,9 +364,9 @@ const faqs = [
 
 <script>
   import { createLoader, createMorpCon, getMorpCon, toSVG } from 'morpcons';
-  import 'morpcons/icons';
-  import 'morpcons/loaders';
-  import 'morpcons/effects';
+  import 'virtual:morpcons-free/icons';
+  import 'virtual:morpcons-free/loaders';
+  import 'virtual:morpcons-free/effects';
   import { createTextEffect, getTextEffect } from 'morpcons';
   import { copyText, toast } from '../scripts/ui';
   import { initMorps } from '../scripts/morp-decor';
@@ -407,10 +403,10 @@ const faqs = [
   });
 
   const vol = $<HTMLButtonElement>('d-vol');
-  const volIc = mount(vol, 'volume', 22);
+  const volIc = mount(vol, 'radio', 22, { state: 'on' });
   vol.addEventListener('click', () => {
-    const muted = volIc.state !== 'muted';
-    volIc.setState(muted ? 'muted' : 'on');
+    const muted = volIc.state !== 'off';
+    volIc.setState(muted ? 'off' : 'on');
     vol.setAttribute('aria-label', muted ? 'Unmute' : 'Mute');
   });
 
@@ -425,22 +421,22 @@ const faqs = [
     copyTimer = window.setTimeout(() => { copyIc.setState('idle'); copyBtn.setAttribute('aria-label', 'Copy command'); }, 1600);
   });
 
-  const exportBtn = $<HTMLButtonElement>('d-export');
-  const exportIc = mount($('d-export-ic'), 'download', 18);
-  const exportLabel = $('d-export-label');
-  exportBtn.addEventListener('click', () => {
-    if (exportIc.state !== 'idle') return;
-    exportIc.setState('loading');
-    exportLabel.textContent = 'Exporting…';
+  const uploadBtn = $<HTMLButtonElement>('d-upload');
+  const uploadIc = mount($('d-upload-ic'), 'upload', 18);
+  const uploadLabel = $('d-upload-label');
+  uploadBtn.addEventListener('click', () => {
+    if (uploadIc.state !== 'idle') return;
+    uploadIc.setState('uploading');
+    uploadLabel.textContent = 'Uploading…';
     setTimeout(() => {
-      exportIc.setState('done');
-      exportLabel.textContent = 'Exported';
-      setTimeout(() => { exportIc.setState('idle'); exportLabel.textContent = 'Export'; }, 1800);
+      uploadIc.setState('done');
+      uploadLabel.textContent = 'Uploaded';
+      setTimeout(() => { uploadIc.setState('idle'); uploadLabel.textContent = 'Upload'; }, 1800);
     }, 1600);
   });
 
   const bell = $<HTMLButtonElement>('d-bell');
-  const bellIc = mount($('d-bell-ic'), 'bell', 18, { state: 'off' });
+  const bellIc = mount($('d-bell-ic'), 'switch', 18, { state: 'off' });
   bell.addEventListener('click', () => {
     const on = bellIc.state !== 'on';
     bellIc.setState(on ? 'on' : 'off');
@@ -549,7 +545,7 @@ const faqs = [
     let visible = false;
     const start = async () => {
       started = true;
-      await import('morpcons/unique');
+      await import('virtual:morpcons-free/unique');
       const tiles = [...uq.querySelectorAll<HTMLElement>('[data-uq]')].map((t) =>
         createMorpCon(t.querySelector<HTMLElement>('.uq-ic')!, { name: t.dataset.uq!, size: 44 }),
       );

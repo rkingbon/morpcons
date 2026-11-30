@@ -6,12 +6,19 @@
 import Layout from '../../layouts/Layout.astro';
 import BuyButton from '../../components/BuyButton.astro';
 import LibraryPacks from '../../components/LibraryPacks.astro';
+import LibraryUpsell from '../../components/LibraryUpsell.astro';
+import { canViewPro } from '../../lib/server/library';
 import Customizer from '../../components/Customizer.astro';
-import { loaders } from 'morpcons/loaders';
+import { loaders as allItems } from 'morpcons/loaders';
 import { loaderSVG } from 'morpcons';
 import { icon as ui } from '../../lib/icons';
 import { customizerDefaults } from '../../scripts/customizer';
 import '../../styles/library.css';
+
+export const prerender = false;
+Astro.response.headers.set('Cache-Control', 'private, no-store');
+const unlocked = await canViewPro(Astro);
+const loaders = unlocked ? allItems : allItems.filter((item) => item.tier === 'free');
 
 const catLabels: Record<string, string> = {
   spinners: 'Spinners',
@@ -26,19 +33,19 @@ const rank = (c: string) => (order.includes(c) ? order.indexOf(c) : order.length
 const sorted = [...loaders].sort((a, b) => rank(a.category) - rank(b.category) || a.title.localeCompare(b.title));
 const cats = [...new Set(sorted.map((l) => l.category))].map((c) => ({ id: c, label: catLabels[c] ?? c, count: loaders.filter((l) => l.category === c).length }));
 const free = loaders.filter((l) => l.tier === 'free').length;
-const pro = loaders.length - free;
+const pro = allItems.filter((item) => item.tier === 'paid').length;
 ---
 <Layout title="Loaders" description={`${loaders.length} looping loaders in the MorpCons style: spinners, dots, bars, pulses, shapes and orbits. ${free} are free.`} active="library" license bodyClass="lib-page">
   <h1 class="sr-only">Loaders</h1>
-  <div class="lib" id="lib" style={{ '--icon': `${customizerDefaults.size}px` }}>
+  <div class="lib" id="lib" data-license-catalog={unlocked ? 'unlocked' : 'locked'} style={{ '--icon': `${customizerDefaults.size}px` }}>
     <aside class="side" aria-label="Filters">
-      <LibraryPacks current="loaders" />
-      <div class="f-group" role="group" aria-labelledby="f-tier">
+      <LibraryPacks current="loaders" {unlocked} />
+      {unlocked && <div class="f-group" role="group" aria-labelledby="f-tier">
         <h2 id="f-tier">Tier</h2>
         <button type="button" class="f" data-filter="tier" data-value="all" aria-pressed="true">All<span class="n">{loaders.length}</span></button>
         <button type="button" class="f" data-filter="tier" data-value="free" aria-pressed="false">Free<span class="n">{free}</span></button>
         <button type="button" class="f" data-filter="tier" data-value="paid" aria-pressed="false">Pro<span class="n">{pro}</span></button>
-      </div>
+      </div>}
       <div class="f-group" role="group" aria-labelledby="f-cat">
         <h2 id="f-cat">Category</h2>
         <button type="button" class="f" data-filter="cat" data-value="all" aria-pressed="true">All<span class="n">{loaders.length}</span></button>
@@ -75,6 +82,7 @@ const pro = loaders.length - free;
         <p>No loaders match <strong id="empty-q"></strong>.</p>
         <button class="btn btn-sm" type="button" id="clear">Clear search and filters</button>
       </div>
+      {!unlocked && <LibraryUpsell pack="loaders" count={pro} title={`${pro} Pro loaders in the full set`} description="Unlock every pack with one purchase." />}
     </div>
   </div>
 
@@ -133,8 +141,9 @@ const pro = loaders.length - free;
 </Layout>
 
 <script>
-  import { createLoader, getLoader } from 'morpcons';
-  import 'morpcons/loaders';
+  import { createLoader, getLoader, registerLoader } from 'morpcons';
+  import 'virtual:morpcons-free/loaders';
+  import { loadProCatalog } from '../../scripts/library';
   import { initCopyButtons } from '../../scripts/ui';
   import { customizerDefaults, effectiveStroke, initCustomizer, snippetProps, type Custom } from '../../scripts/customizer';
 
@@ -143,6 +152,9 @@ const pro = loaders.length - free;
   const $ = <T extends HTMLElement = HTMLElement>(id: string) => document.getElementById(id) as T;
 
   const lib = $('lib');
+  loadProCatalog($('lib'), 'loaders', registerLoader).then(main);
+
+  function main() {
   const grid = $('grid');
   const items = [...grid.querySelectorAll<HTMLLIElement>('li')];
   const input = $<HTMLInputElement>('q');
@@ -304,6 +316,7 @@ const pro = loaders.length - free;
   if (tierParam) document.querySelector<HTMLButtonElement>(`.f[data-filter="tier"][data-value="${tierParam === 'free' ? 'free' : tierParam === 'pro' ? 'paid' : 'all'}"]`)?.click();
   const initial = params.get('loader');
   if (initial && getLoader(initial)) openDrawer(initial, { updateUrl: false });
+  }
 </script>
 
 <style>

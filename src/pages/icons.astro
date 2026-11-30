@@ -1,0 +1,322 @@
+---
+import { icons } from 'morpcons/icons';
+import Layout from '../layouts/Layout.astro';
+import BuyButton from '../components/BuyButton.astro';
+import { categories } from '../lib/categories';
+import { iconPreviewSize } from '../lib/icon-catalog';
+import { icon as ui } from '../lib/icons';
+import { canViewPro } from '../lib/server/library';
+
+export const prerender = false;
+Astro.response.headers.set('Cache-Control', 'private, no-store');
+const unlocked = await canViewPro(Astro);
+const byCategory = categories.map(({ id, label }) => ({
+  id,
+  label,
+  entries: icons.filter((icon) => icon.category === id)
+    .sort((a, b) => a.title.localeCompare(b.title)),
+})).filter(({ entries }) => entries.length > 0);
+---
+<Layout title="Icons" description={`Browse all ${icons.length} MorpCons icons by category and preview their states.`} active="icons" license>
+  <div class="wrap icon-catalog" id="icon-catalog" data-license-catalog={unlocked ? 'unlocked' : 'locked'}>
+    <header class="catalog-heading">
+      <h1>Icon <span class="serif">catalog</span></h1>
+      <p>Find an icon by name or category, then explore its states.</p>
+      <div class="catalog-search">
+        <Fragment set:html={ui('search')} />
+        <label class="sr-only" for="icon-query">Search icons</label>
+        <input type="search" id="icon-query" class="input" placeholder={`Search ${icons.length} icons`} autocomplete="off" />
+      </div>
+    </header>
+
+    <div class="catalog-content">
+      <nav class="category-nav" aria-label="Icon categories">
+        <h2>Categories</h2>
+        <ul>
+          {byCategory.map(({ id, label, entries }) => (
+            <li data-category-link={id}><a href={`#category-${id}`}>{label}<span>{entries.length}</span></a></li>
+          ))}
+        </ul>
+      </nav>
+      <div class="catalog-groups">
+        <p id="icon-total" class="catalog-total" role="status">{icons.length} icons</p>
+        {byCategory.map(({ id, label, entries }) => (
+          <section id={`category-${id}`} class="catalog-group" data-icon-group={id} aria-labelledby={`category-title-${id}`}>
+            <h2 id={`category-title-${id}`}>{label}</h2>
+            <ul class="icon-badges">
+              {entries.map((icon) => (
+                <li>
+                  <button type="button" class="icon-badge" aria-haspopup="dialog"
+                    data-icon-name={icon.name} data-title={icon.title} data-category={label} data-tier={icon.tier}
+                    data-states={JSON.stringify(icon.states)} data-search={[icon.name, icon.title, label, ...icon.tags, ...icon.states].join(' ').toLowerCase()}>
+                    {icon.title}
+                  </button>
+                </li>
+              ))}
+            </ul>
+          </section>
+        ))}
+        <p id="icon-empty" class="notice" hidden>No icons match your search.</p>
+      </div>
+    </div>
+  </div>
+
+  <dialog class="modal icon-dialog" id="icon-detail" aria-labelledby="detail-title">
+    <div class="modal-body detail-body">
+      <header class="modal-head detail-head">
+        <div>
+          <p class="detail-category" id="detail-category"></p>
+          <h2 id="detail-title"></h2>
+        </div>
+        <button type="button" class="btn btn-icon btn-ghost" id="detail-close" aria-label="Close icon details">
+          <Fragment set:html={ui('x')} />
+        </button>
+      </header>
+      <div class="detail-preview" id="detail-preview" style={{ '--preview-size': `${iconPreviewSize}px` }}>
+        <div class="preview-row" id="detail-states" role="group" aria-label="Icon previews"></div>
+        <span class="preview-vector" id="detail-vector" aria-hidden="true" hidden></span>
+      </div>
+      <dl class="detail-facts">
+        <div><dt>ViewBox</dt><dd>24 × 24</dd></div>
+        <div><dt>License</dt><dd><span class="badge" id="detail-tier"></span> <a href="/license">Terms</a></dd></div>
+      </dl>
+      <div class="detail-install">
+        <div class="detail-install-label"><h3>Add to a project</h3><a href="/docs/cli">CLI docs</a></div>
+        <div class="detail-command">
+          <code id="detail-command"></code>
+          <button type="button" class="btn btn-sm" id="detail-copy-command">Copy command</button>
+        </div>
+        <p id="detail-cli-note" hidden>Pro installation requires your license key.</p>
+      </div>
+      <footer class="detail-actions">
+        <div id="detail-locked">
+          <p>Unlock the original SVG and live animation with a license key.</p>
+          <div class="detail-buttons">
+            <BuyButton size="sm" variant="primary" />
+            <button type="button" class="btn btn-sm" data-open-license>I have a key</button>
+          </div>
+        </div>
+        <button type="button" class="btn btn-primary" id="detail-copy-svg" hidden>
+          <Fragment set:html={ui('copy')} />Copy SVG
+        </button>
+      </footer>
+    </div>
+  </dialog>
+</Layout>
+
+<script>
+  import { createMorpCon, getMorpCon, registerMorpCon, toSVG } from 'morpcons/core';
+  import { iconPreviewSize, iconPreviewUrl } from '../lib/icon-catalog';
+  import { loadProCatalog } from '../scripts/library';
+  import { copyText, toast } from '../scripts/ui';
+
+  const $ = <T extends HTMLElement = HTMLElement>(id: string) => document.getElementById(id) as T;
+  const catalog = $('icon-catalog');
+  const search = $<HTMLInputElement>('icon-query');
+  const groups = [...catalog.querySelectorAll<HTMLElement>('[data-icon-group]')];
+  const categoryLinks = new Map([...catalog.querySelectorAll<HTMLElement>('[data-category-link]')]
+    .map((link) => [link.dataset.categoryLink, link]));
+  const badges = new Map([...catalog.querySelectorAll<HTMLButtonElement>('[data-icon-name]')]
+    .map((button) => [button.dataset.iconName, button]));
+
+  search.addEventListener('input', () => {
+    const terms = search.value.trim().toLowerCase().split(/\s+/).filter(Boolean);
+    let total = 0;
+    for (const group of groups) {
+      let count = 0;
+      for (const button of group.querySelectorAll<HTMLButtonElement>('[data-icon-name]')) {
+        const visible = terms.every((term) => button.dataset.search!.includes(term));
+        button.parentElement!.hidden = !visible;
+        if (visible) count++;
+      }
+      group.hidden = count === 0;
+      const link = categoryLinks.get(group.dataset.iconGroup)!;
+      link.hidden = count === 0;
+      link.querySelector('span')!.textContent = String(count);
+      total += count;
+    }
+    $('icon-total').textContent = `${total} ${total === 1 ? 'icon' : 'icons'}`;
+    $('icon-empty').hidden = total > 0;
+    catalog.classList.toggle('no-results', total === 0);
+  });
+
+  const dialog = $<HTMLDialogElement>('icon-detail');
+  const preview = $('detail-preview');
+  const vector = $('detail-vector');
+  const states = $('detail-states');
+  const svgCopy = $<HTMLButtonElement>('detail-copy-svg');
+  let controller: ReturnType<typeof createMorpCon> | undefined;
+  let current: { name: string; states: string[]; frame: number } | undefined;
+  let definitions: Promise<boolean> | undefined;
+
+  function setFrame(index: number) {
+    if (!current) return;
+    current.frame = index;
+    const choices = states.querySelectorAll('button');
+    choices.forEach((button, position) => button.setAttribute('aria-pressed', String(position === index)));
+    if (!controller) return;
+    choices[index].append(vector);
+    controller.setState(current.states[index]);
+  }
+
+  function setIconUrl(name?: string) {
+    const url = new URL(location.href);
+    if (name) url.searchParams.set('icon', name);
+    else url.searchParams.delete('icon');
+    history.replaceState(null, '', url);
+  }
+
+  async function openDetails(button: HTMLButtonElement) {
+    const { iconName, title, category, tier, states: stateList } = button.dataset;
+    if (!iconName || !stateList) return;
+    const item = { name: iconName, states: JSON.parse(stateList) as string[], frame: 0 };
+    current = item;
+    controller?.destroy();
+    controller = undefined;
+    vector.hidden = true;
+    svgCopy.hidden = true;
+    $('detail-locked').hidden = false;
+    $('detail-title').textContent = title ?? '';
+    $('detail-category').textContent = category ?? '';
+    const badge = $('detail-tier');
+    badge.textContent = tier === 'free' ? 'Free' : 'Pro';
+    badge.className = tier === 'free' ? 'badge badge-free' : 'badge badge-paid';
+    $('detail-command').textContent = `npx morpcons add ${iconName}`;
+    $('detail-cli-note').hidden = tier !== 'paid';
+    preview.style.setProperty('--state-art', `url("${iconPreviewUrl(iconName)}")`);
+    preview.style.setProperty('--state-count', String(item.states.length));
+    states.replaceChildren(...item.states.map((state, index) => {
+      const choice = document.createElement('button');
+      choice.type = 'button';
+      choice.className = 'state-choice';
+      choice.dataset.frame = String(index);
+      const label = state.replaceAll('-', ' ');
+      choice.setAttribute('aria-label', label);
+      choice.title = label;
+      const thumb = document.createElement('span');
+      thumb.className = 'state-thumb';
+      thumb.setAttribute('aria-hidden', 'true');
+      thumb.style.setProperty('--frame-index', String(index));
+      choice.append(thumb);
+      choice.addEventListener('click', () => setFrame(index));
+      return choice;
+    }));
+    setFrame(0);
+    if (!dialog.open) dialog.showModal();
+    setIconUrl(iconName);
+
+    if (catalog.dataset.licenseCatalog !== 'unlocked') return;
+    definitions ??= Promise.all([
+      import('virtual:morpcons-free/icons'),
+      loadProCatalog(catalog, 'icons', registerMorpCon),
+    ]).then(([, loaded]) => loaded).catch(() => false);
+    if (!(await definitions) || current !== item || !dialog.open) return;
+    const definition = getMorpCon(iconName);
+    if (!definition) return;
+    controller = createMorpCon(vector, { icon: definition, size: iconPreviewSize, state: item.states[item.frame] });
+    vector.hidden = false;
+    setFrame(item.frame);
+    svgCopy.hidden = false;
+    $('detail-locked').hidden = true;
+  }
+
+  for (const button of badges.values()) button.addEventListener('click', () => void openDetails(button));
+  $('detail-close').addEventListener('click', () => dialog.close());
+  dialog.addEventListener('click', (event) => { if (event.target === dialog) dialog.close(); });
+  dialog.addEventListener('close', () => {
+    controller?.destroy();
+    controller = undefined;
+    current = undefined;
+    setIconUrl();
+  });
+  $('detail-copy-command').addEventListener('click', async () => {
+    const copied = await copyText($('detail-command').textContent ?? '');
+    toast(copied ? 'Command copied.' : 'Could not copy the command.', copied ? 'ok' : 'err');
+  });
+  svgCopy.addEventListener('click', async () => {
+    if (!current || !controller) return;
+    const copied = await copyText(toSVG(controller.icon, { state: controller.state }));
+    toast(copied ? 'SVG copied.' : 'Could not copy the SVG.', copied ? 'ok' : 'err');
+  });
+
+  const initial = badges.get(new URLSearchParams(location.search).get('icon') ?? '');
+  if (initial) void openDetails(initial);
+</script>
+
+<style>
+  .icon-catalog { padding-block: clamp(32px, 6vw, 72px) 80px; }
+  .catalog-heading { border-bottom: 1px solid var(--line); padding-bottom: 32px; }
+  .catalog-heading h1 { font-size: clamp(42px, 7vw, 76px); letter-spacing: -.05em; }
+  .catalog-heading p { color: var(--muted); margin-top: 12px; }
+  .catalog-search { position: relative; margin-top: 22px; max-width: 450px; }
+  .catalog-search > :global(svg) { position: absolute; inset: 50% auto auto 13px; width: 17px; transform: translateY(-50%); color: var(--muted); pointer-events: none; }
+  .catalog-search .input { width: 100%; min-height: 44px; padding-left: 39px; }
+  .catalog-content { display: grid; grid-template-columns: 198px minmax(0, 1fr); gap: clamp(24px, 5vw, 62px); margin-top: 26px; }
+  .category-nav { align-self: start; position: sticky; top: calc(var(--header-h) + 18px); max-height: calc(100dvh - var(--header-h) - 36px); overflow-y: auto; scrollbar-width: thin; }
+  .category-nav h2 { padding: 4px 8px 10px; color: var(--muted); font-size: 13px; }
+  .category-nav ul, .icon-badges { list-style: none; margin: 0; padding: 0; }
+  .category-nav a { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 6px 8px; border-radius: 8px; font-size: 13px; text-decoration: none; }
+  .category-nav a:hover, .category-nav a:focus-visible { background: var(--paper-2); }
+  .category-nav span, .catalog-total { color: var(--muted); font: 12px var(--font-mono); }
+  .no-results .category-nav { visibility: hidden; }
+  .catalog-total { margin-bottom: 20px; }
+  .catalog-group + .catalog-group { margin-top: 26px; }
+  .catalog-group h2 { font-size: clamp(19px, 3vw, 24px); margin-bottom: 12px; }
+  .icon-badges { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 174px), 1fr)); gap: 8px; }
+  .icon-badge {
+    display: flex; align-items: center;
+    width: 100%; min-height: 49px; padding: 8px 11px; border: 1px solid var(--line); border-radius: 11px;
+    background: var(--panel); color: var(--ink); font: 500 13px/1.25 var(--font-sans); text-align: left; cursor: pointer;
+  }
+  .icon-badge:hover { border-color: var(--line-strong); background: var(--paper-2); }
+  dialog.icon-dialog { width: min(640px, calc(100% - 28px)); }
+  .detail-body { padding: clamp(16px, 4vw, 26px); gap: 18px; }
+  .detail-head h2 { margin-top: 6px; font-size: clamp(25px, 5vw, 36px); }
+  .detail-category { color: var(--muted); font-size: 13px; }
+  .detail-preview {
+    min-width: 0; border: 1px solid var(--line); border-radius: 14px;
+    background-color: var(--paper-2);
+    background-image: radial-gradient(var(--line-strong) 1px, transparent 1px);
+    background-size: 14px 14px;
+  }
+  .preview-row {
+    display: flex; align-items: center; justify-content: safe center; gap: 8px;
+    min-height: clamp(156px, 32vw, 208px); padding: 14px; overflow-x: auto; scrollbar-width: thin;
+  }
+  .preview-vector, .detail-preview :global(.state-thumb) {
+    display: grid; place-items: center; width: var(--preview-size); height: var(--preview-size);
+  }
+  .detail-preview :global(.state-thumb) {
+    background: currentColor;
+    mask: var(--state-art) calc(-1 * var(--frame-index) * var(--preview-size)) 0 / calc(var(--state-count) * var(--preview-size)) auto no-repeat;
+  }
+  .preview-vector :global(svg) { width: 100%; height: 100%; }
+  .detail-preview :global(.state-choice) {
+    display: grid; place-items: center; flex: 0 0 clamp(62px, 17vw, 86px); aspect-ratio: 1;
+    padding: 0; border: 1px solid var(--line); border-radius: 11px; background: var(--panel); color: var(--ink); cursor: pointer;
+  }
+  .detail-preview :global(.state-choice:hover) { border-color: var(--line-strong); }
+  .detail-preview :global(.state-choice[aria-pressed='true']) { border-color: var(--signal); background: color-mix(in srgb, var(--signal) 9%, var(--panel)); }
+  .detail-preview :global(.state-choice:has(#detail-vector:not([hidden])) .state-thumb) { display: none; }
+  .detail-facts { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin: 0; }
+  .detail-facts dt { color: var(--muted); font-size: 12px; }
+  .detail-facts dd { display: flex; align-items: center; gap: 8px; margin: 4px 0 0; font-size: 13px; }
+  .detail-install { padding: 14px; border-radius: 12px; background: var(--paper-2); }
+  .detail-install h3 { font-size: 14px; letter-spacing: 0; }
+  .detail-install-label, .detail-command { display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; }
+  .detail-install-label a { font-size: 12px; color: var(--muted); }
+  .detail-command { margin-top: 8px; }
+  .detail-command code { overflow-wrap: anywhere; font-size: 12px; }
+  .detail-install p, .detail-actions p { color: var(--muted); font-size: 13px; margin-top: 8px; }
+  .detail-actions p { margin-top: 0; }
+  .detail-buttons { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 9px; }
+  .icon-catalog [hidden], .icon-dialog [hidden] { display: none; }
+  @media (max-width: 760px) {
+    .catalog-content { grid-template-columns: minmax(0, 1fr); gap: 18px; }
+    .category-nav { position: static; max-height: none; overflow: auto; }
+    .category-nav h2 { padding-left: 0; }
+    .category-nav ul { display: flex; gap: 5px; }
+    .category-nav a { white-space: nowrap; border: 1px solid var(--line); }
+    .no-results .category-nav { display: none; }
+  }
+</style>

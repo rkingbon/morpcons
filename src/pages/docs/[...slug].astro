@@ -18,9 +18,9 @@ const { Content, headings } = await render(entry);
 const origin = Astro.site?.origin ?? Astro.url.origin;
 const html = entry.rendered?.html?.replaceAll('https://morpcons.example', origin);
 
-const strip = ['menu', 'play-pause', 'copy', 'heart', 'theme', 'eye', 'bell', 'download', 'send', 'status']
+const strip = ['menu', 'play-pause', 'copy', 'heart', 'theme', 'eye', 'mail', 'upload', 'share', 'checkbox']
   .map((n) => icons.find((i) => i.name === n)!)
-  .filter(Boolean);
+  .filter((icon) => icon?.tier === 'free');
 const freeLoaders = loaders.filter((l) => l.tier === 'free');
 const list = [...icons].sort((a, b) => a.name.localeCompare(b.name));
 ---
@@ -55,7 +55,7 @@ const list = [...icons].sort((a, b) => a.name.localeCompare(b.name));
       <tbody>
         {list.map((i) => (
           <tr>
-            <td><span class="row-i" data-morp={i.name} data-size="22" data-morp-hover="tr" set:html={toSVG(i, { size: 22 })} /></td>
+            <td>{i.tier === 'free' && <span class="row-i" data-morp={i.name} data-size="22" data-morp-hover="tr" set:html={toSVG(i, { size: 22 })} />}</td>
             <td><a href={`/library?icon=${i.name}`}><code>{i.name}</code></a></td>
             <td>{i.states.join(' → ')}</td>
             <td>{i.tier === 'free' ? 'Free' : 'Pro'}</td>
@@ -85,7 +85,7 @@ const list = [...icons].sort((a, b) => a.name.localeCompare(b.name));
 </DocsLayout>
 <script>
   import { createLoader } from 'morpcons';
-  import 'morpcons/loaders';
+  import 'virtual:morpcons-free/loaders';
   document.querySelectorAll<HTMLElement>('[data-loader-name]').forEach((el) => createLoader(el, { name: el.dataset.loaderName!, size: 26 }));
 </script>
 

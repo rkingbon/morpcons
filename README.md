@@ -175,7 +175,8 @@ Pro registry requests are checked with Polar on the server. Validated keys are c
 - Key attempts and downloads are rate limited.
 - The full ZIP is streamed by `/api/download/full` only after a fresh entitlement check, from `MG_PRIVATE_DIR`. It is never a public static file.
 - Polar secrets stay on the server. Only the `PUBLIC_*` values reach the client.
-- There is no license check inside the distributed code. The site previews paid items, so their definitions ship in the site bundle; what's gated is the install code, the license, the registry and the full download.
+- Public interactive demos use free artwork. The Full set cards use PNG thumbnails of Pro samples. The Library checks the session with Polar before serving Pro catalog pages or their animation modules and marks those responses private.
+- The distributed npm package includes the Pro definitions and has no runtime license check.
 
 ## Status
 

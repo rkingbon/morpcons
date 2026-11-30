@@ -10,6 +10,7 @@
  */
 import { spawn } from 'node:child_process';
 import { createServer } from 'node:http';
+import { readdir, readFile } from 'node:fs/promises';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import assert from 'node:assert/strict';
@@ -21,6 +22,12 @@ const OTHER = '33333333-3333-4333-8333-333333333333';
 const MOCK_PORT = 4801;
 const APP_PORT = 4802;
 const BASE = `http://127.0.0.1:${APP_PORT}`;
+const libraryPacks = [
+  { pack: 'icons', path: '/library', free: 40, paid: 160, example: 'refresh' },
+  { pack: 'unique', path: '/library/unique', free: 10, paid: 78, example: 'apple-core' },
+  { pack: 'loaders', path: '/library/loaders', free: 10, paid: 50, example: 'bars-pulse' },
+  { pack: 'effects', path: '/library/effects', free: 3, paid: 12, example: 'typewriter' },
+];
 
 const keys = {
   'MG-VALID-KEY-0001': { id: '44444444-4444-4444-8444-444444444444', benefit: BENEFIT, status: 'granted' },
@@ -119,6 +126,57 @@ try {
     assert.equal((await fetch(`${BASE}/api/download/full`)).status, 403);
   });
 
+  await step('anonymous Library pages render only free tiles and their purchase card', async () => {
+    for (const { pack, path, free, example } of libraryPacks) {
+      const response = await fetch(BASE + path);
+      assert.equal(response.status, 200);
+      assert.equal(response.headers.get('cache-control'), 'private, no-store');
+      const html = await response.text();
+      assert.match(html, /data-license-catalog="locked"/);
+      assert.match(html, /class="fullset"/);
+      assert.equal([...html.matchAll(/<li\b[^>]*data-tier="free"/g)].length, free, pack);
+      assert.doesNotMatch(html, /<li\b[^>]*data-tier="paid"/);
+      assert.ok(!html.includes(`data-name="${example}"`));
+      assert.equal((await fetch(`${BASE}/api/library/${pack}.js`)).status, 403);
+    }
+  });
+
+  await step('public browser assets contain no Pro Sync transition code', async () => {
+    const assets = join(root, 'dist/client/_astro');
+    for (const file of await readdir(assets)) {
+      if (file.endsWith('.js')) assert.doesNotMatch(await readFile(join(assets, file), 'utf8'), /syncing>synced/, file);
+    }
+  });
+
+  await step('the public Full set backgrounds use PNGs without inline SVG artwork', async () => {
+    for (const { pack, path } of libraryPacks) {
+      const html = await (await fetch(BASE + path)).text();
+      const background = html.match(/<div class="ghosts"[\s\S]*?<\/div>/)?.[0] ?? '';
+      const assetPath = `/library-art/${pack}.png`;
+      assert.ok(background.includes(assetPath));
+      assert.doesNotMatch(background, /<svg\b/);
+      const png = await fetch(BASE + assetPath);
+      assert.equal(png.status, 200);
+      assert.equal(png.headers.get('content-type'), 'image/png');
+      assert.equal(Buffer.from(await png.arrayBuffer()).subarray(0, 8).toString('hex'), '89504e470d0a1a0a');
+    }
+  });
+
+  await step('the Icons catalog lists text-only badges and serves raster modal previews', async () => {
+    const response = await fetch(BASE + '/icons?icon=refresh');
+    assert.equal(response.status, 200);
+    assert.equal(response.headers.get('cache-control'), 'private, no-store');
+    const html = await response.text();
+    assert.match(html, /See All 200 Icons/);
+    assert.match(html, /data-license-catalog="locked"/);
+    assert.equal([...html.matchAll(/data-icon-name="/g)].length, 200);
+    const proBadge = html.match(/<button\b[^>]*data-icon-name="refresh"[\s\S]*?<\/button>/)?.[0] ?? '';
+    assert.match(proBadge, />\s*Sync\s*<\/button>$/);
+    const asset = await fetch(BASE + '/icon-art/states/refresh.png');
+    assert.equal(asset.headers.get('content-type'), 'image/png');
+    assert.equal(Buffer.from(await asset.arrayBuffer()).subarray(0, 8).toString('hex'), '89504e470d0a1a0a');
+  });
+
   for (const [key, code] of [['nope', 'invalid_format'], ['MG-UNKNOWN-KEY-9', 'not_found'], ['MG-OTHER-PRODUCT-1', 'wrong_product'],
     ['MG-REVOKED-KEY-01', 'revoked'], ['MG-DISABLED-KEY-1', 'disabled'], ['MG-EXPIRED-KEY-01', 'expired']]) {
     await step(`unlock rejects ${code}`, async () => {
@@ -137,7 +195,7 @@ try {
 
   let cookie = '';
   await step('valid key unlocks; HttpOnly cookie holds no raw key; response has no key', async () => {
-    const r = await unlock('MG-VALID-KEY-0001');
+    const r = await unlock('MG-VALID-KEY-0001', freshIp(), { Origin: BASE, 'Sec-Fetch-Site': 'same-origin' });
     const text = await r.text();
     assert.equal(r.status, 200, text);
     assert.equal(text.includes('MG-VALID-KEY-0001'), false);
@@ -154,6 +212,28 @@ try {
     assert.equal(s.unlocked, true);
     assert.equal(s.license.displayKey, '****-0001');
     assert.equal(s.license.customerEmail, 'bu•••@example.com');
+  });
+
+  await step('an active license reveals Pro tiles and serves their original definitions privately', async () => {
+    const headers = { Cookie: cookie };
+    for (const { pack, path, paid, example } of libraryPacks) {
+      const page = await fetch(BASE + path, { headers });
+      assert.equal(page.headers.get('cache-control'), 'private, no-store');
+      const html = await page.text();
+      assert.match(html, /data-license-catalog="unlocked"/);
+      assert.equal([...html.matchAll(/<li\b[^>]*data-tier="paid"/g)].length, paid, pack);
+      assert.ok(html.includes(`data-name="${example}"`));
+      const before = polarCalls;
+      const response = await fetch(`${BASE}/api/library/${pack}.js`, { headers });
+      assert.equal(response.status, 200);
+      assert.equal(response.headers.get('cache-control'), 'private, no-store');
+      assert.ok(polarCalls > before);
+      const source = Buffer.from(await response.text()).toString('base64');
+      const { default: definitions } = await import(`data:text/javascript;base64,${source}`);
+      assert.equal(definitions.length, paid);
+      assert.ok(definitions.every(({ tier }) => tier === 'paid'));
+      assert.ok(definitions.some(({ name }) => name === example));
+    }
   });
 
   await step('full ZIP: entitlement passes with the session (fresh Polar check each time)', async () => {
@@ -178,12 +258,15 @@ try {
     const r = await fetch(`${BASE}/api/download/full`, { headers: { Cookie: cookie } });
     assert.equal(r.status, 403);
     assert.equal((await r.json()).code, 'revoked');
+    assert.equal((await fetch(`${BASE}/api/library/icons.js`, { headers: { Cookie: cookie } })).status, 403);
     assert.match(r.headers.get('set-cookie') || '', /mg_license=;|Max-Age=0|Expires=Thu, 01 Jan 1970/i);
     byId['44444444-4444-4444-8444-444444444444'].status = 'granted';
   });
 
   await step('lock clears the session cookie', async () => {
-    const r = await fetch(`${BASE}/api/license/lock`, { method: 'POST', headers: { Cookie: cookie } });
+    const r = await fetch(`${BASE}/api/license/lock`, {
+      method: 'POST', headers: { Cookie: cookie, Origin: BASE, 'Sec-Fetch-Site': 'same-origin' },
+    });
     assert.equal(r.status, 200);
     assert.match(r.headers.get('set-cookie') || '', /mg_license=;|Max-Age=0|Expires=Thu, 01 Jan 1970/i);
   });

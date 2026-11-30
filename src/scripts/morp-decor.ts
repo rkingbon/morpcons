@@ -8,7 +8,7 @@
  * Elements are usually server-rendered with toSVG() inside, so nothing shifts when this runs.
  */
 import { createMorpCon, getMorpCon } from 'morpcons';
-import 'morpcons/icons';
+import 'virtual:morpcons-free/icons';
 
 export function initMorps(root: ParentNode = document) {
   root.querySelectorAll<HTMLElement>('[data-morp]').forEach((el) => {

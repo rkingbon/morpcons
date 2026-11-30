@@ -46,8 +46,15 @@ body.lib-page { --drawer-w: 380px; }
 
   /* full set */
   .fullset { position: relative; margin-top: 40px; border-radius: 24px; background: var(--paper-2); overflow: hidden; min-height: 400px; display: grid; place-items: center; padding: 40px 20px; }
-  .ghosts { position: absolute; inset: 0; display: grid; grid-template-columns: repeat(auto-fill, 60px); justify-content: center; align-content: start; gap: 4px; padding: 20px; color: var(--ink); opacity: .16; pointer-events: none; -webkit-mask-image: radial-gradient(ellipse at center, transparent 18%, #000 70%); mask-image: radial-gradient(ellipse at center, transparent 18%, #000 70%); }
+  .ghosts { position: absolute; inset: 0; display: grid; grid-template-columns: repeat(auto-fill, max(60px, calc(var(--ghost-tile-width) + 8px))); justify-content: center; align-content: start; gap: 4px; padding: 20px; color: var(--ink); opacity: .16; pointer-events: none; -webkit-mask-image: radial-gradient(ellipse at center, transparent 18%, #000 70%); mask-image: radial-gradient(ellipse at center, transparent 18%, #000 70%); }
   .ghosts span { display: grid; place-items: center; height: 60px; }
+  .ghosts span::before {
+    content: '';
+    width: var(--ghost-tile-width);
+    height: var(--ghost-tile-height);
+    background: currentColor;
+    mask: var(--ghost-art) var(--ghost-x) var(--ghost-y) / var(--ghost-atlas-width) auto no-repeat;
+  }
   .card { position: relative; max-width: 500px; text-align: center; display: grid; justify-items: center; gap: 14px; }
   .pill { display: inline-flex; align-items: center; gap: 6px; padding: 6px 12px; border-radius: 999px; background: var(--panel); font-size: 13px; font-weight: 500; box-shadow: var(--shadow); }
   .pill svg { width: 14px; height: 14px; }

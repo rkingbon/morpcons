@@ -4,13 +4,15 @@ import { icons } from 'morpcons/icons';
 import { unique } from 'morpcons/unique';
 import { loaders } from 'morpcons/loaders';
 import { effects } from 'morpcons/effects';
-interface Props { current: 'icons' | 'unique' | 'loaders' | 'effects' }
-const { current } = Astro.props;
+interface Props { current: 'icons' | 'unique' | 'loaders' | 'effects'; unlocked: boolean }
+const { current, unlocked } = Astro.props;
+const visibleCount = (items: readonly { tier: string }[]) =>
+  unlocked ? items.length : items.filter(({ tier }) => tier === 'free').length;
 const packs = [
-  { id: 'icons', href: '/library', label: 'Icons', count: icons.length },
-  { id: 'unique', href: '/library/unique', label: 'Unique icons', count: unique.length },
-  { id: 'loaders', href: '/library/loaders', label: 'Loaders', count: loaders.length },
-  { id: 'effects', href: '/library/effects', label: 'Text effects', count: effects.length },
+  { id: 'icons', href: '/library', label: 'Icons', count: visibleCount(icons) },
+  { id: 'unique', href: '/library/unique', label: 'Unique icons', count: visibleCount(unique) },
+  { id: 'loaders', href: '/library/loaders', label: 'Loaders', count: visibleCount(loaders) },
+  { id: 'effects', href: '/library/effects', label: 'Text effects', count: visibleCount(effects) },
 ];
 ---
 <nav class="f-group" aria-labelledby="f-pack">

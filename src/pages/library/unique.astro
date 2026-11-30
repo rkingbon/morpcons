@@ -6,6 +6,9 @@ import { loaders } from 'morpcons/loaders';
 import { effects } from 'morpcons/effects';
 import { unique } from 'morpcons/unique';
 
+export const prerender = false;
+Astro.response.headers.set('Cache-Control', 'private, no-store');
+
 const catLabels: Record<string, string> = {
   nature: 'Nature',
   weather: 'Weather',

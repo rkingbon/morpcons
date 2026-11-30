@@ -5,7 +5,7 @@ group: Tools
 order: 74
 ---
 
-The full collection is a one-time purchase through Polar. Your purchase includes a **license key**. Enter it in the Library to unlock Pro install code and downloads, or give it to the [CLI](/docs/cli), the [shadcn registry](/docs/shadcn) or the [MCP server](/docs/mcp) to install Pro items as source.
+The full collection is a one-time purchase through Polar. Your purchase includes a **license key**. Enter it in the Library to see and animate Pro items, copy their install code, and access paid downloads. You can also use the key with the [CLI](/docs/cli), the [shadcn registry](/docs/shadcn) or the [MCP server](/docs/mcp) to install Pro items as source.
 
 ## 1. Find your key
 

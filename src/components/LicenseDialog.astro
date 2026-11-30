@@ -22,7 +22,7 @@ const portal = site.portalUrl;
       <div class="notice warn"><Fragment set:html={icon('alert')} />
         <div>
           <strong>License unlock isn't available here yet.</strong>
-          <p style="margin-top:4px">This deployment isn't connected to Polar, so paid icons can be previewed but not downloaded. Free icons are fully available.</p>
+          <p style="margin-top:4px">Free items are available. Pro items require a verified license key.</p>
         </div>
       </div>
       <p class="hint">Site owner? Follow <a href="/docs/polar-setup">Polar setup</a> to enable server-side key validation.</p>
@@ -179,6 +179,10 @@ const portal = site.portalUrl;
     if (res.ok) {
       input.value = '';
       forceForm = false;
+      if (document.querySelector('[data-license-catalog="locked"]')) {
+        location.reload();
+        return;
+      }
       toast('License verified — the full Library is unlocked.', 'ok');
       render(current());
     } else {
@@ -196,11 +200,19 @@ const portal = site.portalUrl;
   dialog.querySelector('[data-lock]')!.addEventListener('click', async () => {
     const ok = await confirmModal({
       title: 'Lock the Library?',
-      body: 'Paid downloads and install code will be hidden on this browser until you enter a license key again. Your purchase is not affected.',
+      body: 'Pro items and paid downloads will be hidden on this browser until you enter a license key again.',
       confirm: 'Lock Library',
     });
     if (!ok) return;
-    await lock();
+    const result = await lock();
+    if (result.unlocked) {
+      toast('The Library is still unlocked. Try again.', 'err');
+      return;
+    }
+    if (document.querySelector('[data-license-catalog="unlocked"]')) {
+      location.reload();
+      return;
+    }
     toast('Library has been locked on this browser.', 'ok');
     dialog.close();
   });

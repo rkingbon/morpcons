@@ -10,7 +10,7 @@ interface Props {
   description?: string;
   /** Load license status and include the license dialog. */
   license?: boolean;
-  active?: 'home' | 'library' | 'docs' | 'pricing';
+  active?: 'home' | 'library' | 'icons' | 'docs' | 'pricing';
   bodyClass?: string;
 }
 const { title, description = 'MorpCons — icons that morph between states. React, Vue and web components.', license = false, active, bodyClass } = Astro.props;

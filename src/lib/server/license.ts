@@ -75,11 +75,11 @@ export function startSession(ctx: APIContext, license: { id: string; displayKey:
   ctx.cookies.set(COOKIE_NAME, token, cookieOptions(isSecure(ctx)) as AstroCookieSetOptions);
 }
 
-export function endSession(ctx: APIContext) {
+export function endSession(ctx: Pick<APIContext, 'cookies'>) {
   ctx.cookies.delete(COOKIE_NAME, { path: '/' });
 }
 
-export function readSession(ctx: APIContext) {
+export function readSession(ctx: Pick<APIContext, 'cookies'>) {
   if (!licensingEnabled) return null;
   return readSessionToken(ctx.cookies.get(COOKIE_NAME)?.value, SESSION_SECRET!);
 }
@@ -92,7 +92,7 @@ const STATUS_TTL = 5 * 60 * 1000;
  * Resolve the visitor's entitlement from their session cookie.
  * `fresh: true` always asks Polar (used for paid downloads and source).
  */
-export async function entitlement(ctx: APIContext, { fresh = false } = {}) {
+export async function entitlement(ctx: Pick<APIContext, 'cookies'>, { fresh = false } = {}) {
   const session = readSession(ctx);
   if (!session) return { unlocked: false as const, state: null, session: null };
   const cached = statusCache.get(session.kid);
