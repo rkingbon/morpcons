@@ -236,20 +236,20 @@
       "tier": "paid"
     },
     {
-      "name": "focus-ring",
-      "title": "Focus Ring",
+      "name": "reading-guide",
+      "title": "Reading Guide",
       "states": [
-        "hidden",
-        "visible"
+        "off",
+        "on"
       ],
-      "motion": "a dashed outline draws around the button shape and pulses once",
+      "motion": "a highlight bar slides down over the text lines and dims the rest",
       "tags": [
+        "reading",
+        "guide",
+        "ruler",
+        "dyslexia",
         "focus",
-        "keyboard",
-        "focus ring",
-        "outline",
-        "navigation",
-        "tab"
+        "accessibility"
       ],
       "tier": "free"
     },

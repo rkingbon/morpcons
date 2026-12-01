@@ -634,34 +634,36 @@
       "tier": "paid"
     },
     {
-      "name": "robot-arm",
-      "title": "Robot Arm",
+      "name": "glue-gun",
+      "title": "Glue Gun",
       "states": [
         "idle",
-        "gripping"
+        "dispensing"
       ],
-      "motion": "the arm bends and the gripper closes",
+      "motion": "the trigger squeezes and a glue drop grows from the nozzle",
       "tags": [
-        "robot",
-        "arm",
-        "industrial",
-        "automation"
+        "glue",
+        "glue gun",
+        "craft",
+        "diy",
+        "hot glue"
       ],
       "tier": "paid"
     },
     {
-      "name": "3d-printer",
-      "title": "3D Printer",
+      "name": "heat-gun",
+      "title": "Heat Gun",
       "states": [
-        "idle",
-        "printing"
+        "off",
+        "on"
       ],
-      "motion": "the nozzle moves and layers stack",
+      "motion": "heat waves ripple out of the nozzle and the body tilts slightly",
       "tags": [
-        "3d",
-        "printer",
-        "print",
-        "maker"
+        "heat gun",
+        "hot air",
+        "diy",
+        "strip paint",
+        "tool"
       ],
       "tier": "paid"
     },

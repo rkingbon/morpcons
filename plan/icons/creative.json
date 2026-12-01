@@ -582,18 +582,19 @@
       "tier": "paid"
     },
     {
-      "name": "sticker",
-      "title": "Sticker",
+      "name": "gradient-tool",
+      "title": "Gradient Tool",
       "states": [
-        "idle",
-        "peeled"
+        "linear",
+        "radial"
       ],
-      "motion": "the corner peels up",
+      "motion": "the straight gradient bar sweeps around into concentric rings",
       "tags": [
-        "sticker",
-        "decal",
-        "peel",
-        "label"
+        "gradient",
+        "fill",
+        "color",
+        "blend",
+        "design"
       ],
       "tier": "paid"
     },

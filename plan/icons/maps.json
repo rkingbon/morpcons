@@ -36,19 +36,20 @@
       "tier": "free"
     },
     {
-      "name": "cluster",
-      "title": "Cluster",
+      "name": "pin-cluster",
+      "title": "Pin Cluster",
       "states": [
         "collapsed",
         "expanded"
       ],
-      "motion": "a numbered bubble splits apart into three pins that spread out",
+      "motion": "a count bubble bursts and three pins spread out to their positions",
       "tags": [
-        "cluster",
         "pins",
-        "group",
+        "cluster",
         "markers",
-        "map"
+        "map",
+        "group",
+        "locations"
       ],
       "tier": "paid"
     },

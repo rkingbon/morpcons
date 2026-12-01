@@ -532,19 +532,20 @@
       "tier": "paid"
     },
     {
-      "name": "kiosk",
-      "title": "Self-Service Kiosk",
+      "name": "market-stall",
+      "title": "Market Stall",
       "states": [
-        "idle",
-        "active"
+        "closed",
+        "open"
       ],
-      "motion": "the kiosk screen lights up and a finger dot taps it",
+      "motion": "the striped awning rolls down and goods pop onto the counter",
       "tags": [
-        "kiosk",
-        "self checkout",
-        "touchscreen",
-        "ordering",
-        "terminal"
+        "stall",
+        "market",
+        "booth",
+        "vendor",
+        "fair",
+        "shop"
       ],
       "tier": "paid"
     },

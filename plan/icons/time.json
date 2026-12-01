@@ -176,19 +176,19 @@
       "tier": "paid"
     },
     {
-      "name": "reminder",
-      "title": "Reminder",
+      "name": "week-view",
+      "title": "Week View",
       "states": [
-        "off",
-        "set"
+        "week",
+        "day"
       ],
-      "motion": "a string loop ties around a finger-shaped tab on the clock and tightens",
+      "motion": "seven narrow columns merge into one wide day column",
       "tags": [
-        "reminder",
-        "remember",
-        "follow up",
-        "notify",
-        "nudge"
+        "week",
+        "calendar",
+        "view",
+        "schedule",
+        "planner"
       ],
       "tier": "free"
     },
@@ -295,36 +295,37 @@
       "tier": "paid"
     },
     {
-      "name": "timeline",
-      "title": "Timeline",
+      "name": "time-zone",
+      "title": "Time Zone",
       "states": [
-        "idle",
-        "progressed"
+        "home",
+        "away"
       ],
-      "motion": "dots on a horizontal line fill as a marker advances along it",
+      "motion": "the clock hands jump ahead as a band slides across the globe",
       "tags": [
-        "timeline",
-        "chronology",
-        "roadmap",
-        "events",
-        "progress"
+        "time zone",
+        "utc",
+        "world clock",
+        "travel",
+        "offset"
       ],
       "tier": "paid"
     },
     {
-      "name": "milestone",
-      "title": "Milestone",
+      "name": "lunch-break",
+      "title": "Lunch Break",
       "states": [
-        "pending",
-        "reached"
+        "working",
+        "break"
       ],
-      "motion": "a diamond on the track fills and a tiny flag pops on top",
+      "motion": "the clock face slides aside and a fork and knife cross in",
       "tags": [
-        "milestone",
-        "goal",
-        "checkpoint",
-        "phase",
-        "release"
+        "lunch",
+        "break",
+        "pause",
+        "away",
+        "meal",
+        "schedule"
       ],
       "tier": "paid"
     },
@@ -567,19 +568,19 @@
       "tier": "paid"
     },
     {
-      "name": "rsvp",
-      "title": "RSVP",
+      "name": "shift-schedule",
+      "title": "Shift Schedule",
       "states": [
-        "pending",
-        "accepted"
+        "day",
+        "night"
       ],
-      "motion": "the question mark on the invite card flips into a check",
+      "motion": "the sun on the roster sinks and a moon rises into its slot",
       "tags": [
-        "rsvp",
-        "invite",
-        "attend",
-        "accept",
-        "event"
+        "shift",
+        "roster",
+        "rota",
+        "schedule",
+        "work hours"
       ],
       "tier": "paid"
     },
@@ -601,19 +602,19 @@
       "tier": "paid"
     },
     {
-      "name": "waitlist",
-      "title": "Waitlist",
+      "name": "calendar-slot",
+      "title": "Calendar Slot",
       "states": [
-        "waiting",
-        "admitted"
+        "open",
+        "booked"
       ],
-      "motion": "a row of dots shuffles forward and the front dot steps through a gate",
+      "motion": "an empty slot in the grid fills and a check stamps on it",
       "tags": [
-        "waitlist",
-        "queue",
-        "waiting",
-        "line",
-        "position"
+        "slot",
+        "booking",
+        "appointment",
+        "availability",
+        "calendar"
       ],
       "tier": "paid"
     },

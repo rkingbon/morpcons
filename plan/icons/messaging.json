@@ -363,20 +363,19 @@
       "tier": "paid"
     },
     {
-      "name": "pager",
-      "title": "Pager",
+      "name": "chat-thread",
+      "title": "Chat Thread",
       "states": [
-        "idle",
-        "beeping"
+        "collapsed",
+        "expanded"
       ],
-      "motion": "the small screen lights up with a line of dots and the body buzzes",
+      "motion": "a single bubble unstacks into three replies indented under it",
       "tags": [
-        "pager",
-        "beeper",
-        "alert",
-        "on call",
-        "hospital",
-        "notification"
+        "thread",
+        "replies",
+        "chat",
+        "conversation",
+        "discussion"
       ],
       "tier": "paid"
     },

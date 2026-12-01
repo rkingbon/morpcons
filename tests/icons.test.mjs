@@ -62,11 +62,12 @@ const badValue = (host) => {
 };
 
 /* ---------- catalog ---------- */
-test('v1 catalog: 200 unique icons, all registered, 40 free', () => {
-  assert.equal(icons.length, 200);
-  assert.equal(new Set(icons.map((i) => i.name)).size, 200);
-  assert.equal(listMorpCons().length, 200);
-  assert.equal(icons.filter((i) => i.tier === 'free').length, 40);
+test('catalog: at least 200 icons, names unique, all registered, about 20% free', () => {
+  assert.ok(icons.length >= 200, `${icons.length} icons`);
+  assert.equal(new Set(icons.map((i) => i.name)).size, icons.length);
+  assert.equal(listMorpCons().length, icons.length);
+  const share = icons.filter((i) => i.tier === 'free').length / icons.length;
+  assert.ok(share >= 0.15 && share <= 0.25, `free share ${Math.round(share * 100)}%`);
   for (const i of icons) assert.equal(getMorpCon(i.name), i);
 });
 

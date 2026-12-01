@@ -241,20 +241,19 @@
       "tier": "paid"
     },
     {
-      "name": "arrow-circle",
-      "title": "Arrow Circle",
+      "name": "scroll-to-top",
+      "title": "Scroll to Top",
       "states": [
-        "right",
-        "left"
+        "idle",
+        "scrolling"
       ],
-      "motion": "an arrow inside a circle swings around and points the other way",
+      "motion": "the up arrow shoots up through the bar and lands at the top edge with a hop",
       "tags": [
-        "arrow circle",
-        "next",
-        "previous",
-        "button",
-        "go",
-        "cta"
+        "scroll",
+        "top",
+        "back to top",
+        "up",
+        "page"
       ],
       "tier": "free"
     },

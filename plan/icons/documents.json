@@ -325,19 +325,20 @@
       "tier": "free"
     },
     {
-      "name": "scroll",
-      "title": "Scroll",
+      "name": "parchment",
+      "title": "Parchment",
       "states": [
         "rolled",
         "unrolled"
       ],
-      "motion": "the parchment rolls open downward revealing text lines",
+      "motion": "the rolled sheet unfurls downward and text lines draw in",
       "tags": [
-        "scroll",
         "parchment",
-        "decree",
-        "terms",
-        "ancient"
+        "scroll",
+        "document",
+        "old",
+        "letter",
+        "charter"
       ],
       "tier": "paid"
     },

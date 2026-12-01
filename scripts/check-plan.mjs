@@ -29,6 +29,8 @@ const concept = (name) => name.split('-').map(singular).sort().join('-');
 
 const owner = new Map(); // name -> where
 const concepts = new Map(); // normalised -> name
+// Planned entries whose icon now exists in the same category count as drawn (progress), not duplicates.
+const drawn = new Map(icons.map((i) => [i.name, i.category]));
 for (const i of icons) { owner.set(i.name, `existing icon (${i.category})`); concepts.set(concept(i.name), i.name); }
 for (const u of unique) { owner.set(u.name, 'unique pack'); concepts.set(concept(u.name), u.name); }
 
@@ -37,6 +39,7 @@ const files = existsSync(dir) ? readdirSync(dir).filter((f) => f.endsWith('.json
 const counts = {};
 let total = 0;
 let free = 0;
+let done = 0;
 
 for (const f of files) {
   const id = f.replace(/\.json$/, '');
@@ -65,6 +68,7 @@ for (const f of files) {
     if (!Array.isArray(it.tags) || it.tags.length < 4) err(`${at}: needs at least 4 tags`);
     if (!['free', 'paid'].includes(it.tier)) err(`${at}: tier must be "free" or "paid"`);
     if (it.tier === 'free') { counts[id].free++; free++; }
+    if (drawn.get(it.name) === id) { done++; counts[id].done = (counts[id].done ?? 0) + 1; continue; }
     if (owner.has(it.name)) err(`${at}: name already used by ${owner.get(it.name)}`);
     else owner.set(it.name, id);
     const c = concept(it.name ?? '');
@@ -97,8 +101,8 @@ if (files.length && missing.length) err(`No plan file for: ${missing.join(', ')}
 if (files.length && total < TOTAL) err(`Total ${total} new icons (need ${TOTAL}+)`);
 
 if (process.argv.includes('--summary') || !errors.length) {
-  for (const c of categories) if (counts[c.id]) console.log(`${c.label.padEnd(24)} ${String(counts[c.id].n).padStart(3)}  (${counts[c.id].free} free)`);
-  console.log(`\n${total} new icons in ${files.length} categories, ${free} free (${total ? Math.round((free / total) * 100) : 0}%).`);
+  for (const c of categories) if (counts[c.id]) console.log(`${c.label.padEnd(24)} ${String(counts[c.id].n).padStart(3)}  (${counts[c.id].free} free)${counts[c.id].done ? `  ${counts[c.id].done} drawn` : ''}`);
+  console.log(`\n${total} new icons in ${files.length} categories, ${free} free (${total ? Math.round((free / total) * 100) : 0}%). Drawn so far: ${done} of ${total}.`);
 }
 if (warnings.length) console.log(`\n${warnings.length} near-duplicate name${warnings.length === 1 ? '' : 's'} to check by eye:\n  ${warnings.join('\n  ')}`);
 if (errors.length) {

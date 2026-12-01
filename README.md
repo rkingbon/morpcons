@@ -59,6 +59,7 @@ scripts/
   loader-sheet.mjs             Renders loader phase sheets; flags loop seams and jumps
   set-version.mjs              Sets the version in every place it lives
   check-release.mjs            Pre-publish checklist (runs automatically before npm publish)
+  check-plan.mjs               Validates the icon master plan in plan/
   e2e-license.mjs              End-to-end license test against the built server + mock Polar
 tests/                         Unit tests: icons, unique, loaders, effects, license, registry/CLI/MCP
 ```
@@ -77,6 +78,7 @@ tests/                         Unit tests: icons, unique, loaders, effects, lice
 | `npm run version:set <x.y.z\|patch\|minor\|major>` | Set the package version everywhere |
 | `npm run release:check` | Run the pre-publish checklist without publishing |
 | `npm run release:npm` | Publish `morpcons` to npm (runs the checklist first) |
+| `npm run plan:check` | Validate the 2,018-icon master plan in `plan/` |
 | `npm run release:polar` | Build the private ZIP and add it to the shared Polar File Downloads benefit |
 
 Review tools (these write PNGs, so put the output in `tmp/`, which is gitignored):
@@ -182,7 +184,10 @@ Pro registry requests are checked with Polar on the server. Validated keys are c
 
 Done: the engine, 200 icons, 88 unique icons, 60 loaders, 15 text effects, the library, docs, homepage, customizer, CLI, MCP server, agent skill and shadcn registry.
 
+Planned: **2,018 more icons** (404 free) across 45 categories, listed with states and motion in [`plan/`](plan/README.md). The category taxonomy is in `src/lib/categories.js`; the existing 200 icons already use it.
+
 Still to do:
+- Draw the planned icons in waves (see `plan/README.md`).
 - Publish a new version with the unique pack and the CLI (see [Publishing to npm](#publishing-to-npm)), after setting `DEFAULT_REGISTRY`.
 - A release script for the free ZIP (`public/downloads/morpcons-free-<version>.zip`, linked from the site). The link returns 404 until that ZIP is deployed.
 - A gating check that scans `dist/client` for private ZIPs and secrets.

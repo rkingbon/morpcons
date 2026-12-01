@@ -242,18 +242,19 @@
       "tier": "paid"
     },
     {
-      "name": "postcard",
-      "title": "Postcard",
+      "name": "snow-globe",
+      "title": "Snow Globe",
       "states": [
-        "blank",
-        "written"
+        "still",
+        "shaken"
       ],
-      "motion": "lines write in on the left and a stamp lands on the corner",
+      "motion": "the globe tilts and snow flakes swirl up around the tiny house",
       "tags": [
-        "postcard",
-        "mail",
-        "greetings",
-        "souvenir"
+        "snow globe",
+        "souvenir",
+        "gift",
+        "winter",
+        "keepsake"
       ],
       "tier": "paid"
     },
@@ -497,17 +498,18 @@
       "tier": "paid"
     },
     {
-      "name": "carousel",
-      "title": "Carousel",
+      "name": "merry-go-round",
+      "title": "Merry-Go-Round",
       "states": [
-        "idle",
+        "stopped",
         "spinning"
       ],
-      "motion": "horses bob up and down as the canopy turns",
+      "motion": "the roof turns and the horses bob up and down",
       "tags": [
         "carousel",
         "merry-go-round",
         "fair",
+        "amusement",
         "ride"
       ],
       "tier": "paid"
@@ -632,19 +634,19 @@
       "tier": "paid"
     },
     {
-      "name": "lifebuoy",
-      "title": "Lifebuoy",
+      "name": "hiking-trail-sign",
+      "title": "Trail Sign",
       "states": [
-        "idle",
-        "thrown"
+        "closed",
+        "open"
       ],
-      "motion": "the ring spins out on its rope and settles on a wave",
+      "motion": "the signpost arms swing out to point in two directions",
       "tags": [
-        "lifebuoy",
-        "life",
-        "ring",
-        "rescue",
-        "safety"
+        "signpost",
+        "trail",
+        "direction",
+        "hike",
+        "sightseeing"
       ],
       "tier": "paid"
     },
@@ -767,19 +769,20 @@
       "tier": "paid"
     },
     {
-      "name": "snow-globe",
-      "title": "Snow Globe",
+      "name": "travel-adapter",
+      "title": "Travel Adapter",
       "states": [
-        "still",
-        "shaken"
+        "unplugged",
+        "plugged"
       ],
-      "motion": "the globe tilts and flakes swirl inside before settling",
+      "motion": "the plug prongs slide into the adapter and a small spark flashes",
       "tags": [
-        "snow",
-        "globe",
-        "souvenir",
-        "gift",
-        "winter"
+        "adapter",
+        "plug",
+        "travel",
+        "power",
+        "socket",
+        "abroad"
       ],
       "tier": "paid"
     }
