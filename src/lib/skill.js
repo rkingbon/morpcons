@@ -28,7 +28,8 @@ export function skillMarkdown(items, { site = '', version = '' } = {}) {
   L.push('');
   L.push('## Rules');
   L.push('');
-  L.push('- Install with `npm install morpcons`. Import each item you use once (side-effect import), then refer to it by name.');
+  L.push('- Install with `npm install morpcons` (it contains the free items). Import each item you use once (side-effect import), then refer to it by name.');
+  L.push('- Pro items are not in the npm package: copy them in with `MORPCONS_LICENSE_KEY=… npx morpcons add <name>` and import the copied file (e.g. `@/lib/morpcons/icons/<name>`).');
   L.push('- Drive icons with the `state` prop using the state names listed below. Never animate them yourself.');
   L.push('- Icons, loaders and effects inherit `currentColor` and font styles; style them like text.');
   L.push('- A MorpCon is decorative by default. When it is the only content of a button, put `aria-label` on the button.');

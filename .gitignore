@@ -27,3 +27,6 @@ pnpm-debug.log*
 release/
 public/downloads/
 tmp/
+
+# free-only npm build (scripts/build-npm.mjs)
+dist-npm/

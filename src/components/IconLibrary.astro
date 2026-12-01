@@ -165,6 +165,7 @@ const multi = icons.length - two;
 <script>
   import { createMorpCon, getMorpCon, registerMorpCon, toSVG } from 'morpcons';
   import { copyText, initCopyButtons, toast } from '../scripts/ui';
+  import { proSnippet } from '../scripts/pro-snippet';
   import { customizerDefaults, effectiveStroke, initCustomizer, snippetProps, type Custom } from '../scripts/customizer';
   import { loadProCatalog } from '../scripts/library';
 
@@ -366,7 +367,9 @@ const multi = icons.length - two;
 
   function renderCode() {
     if (!cur || !dctrl) return;
-    dCode.textContent = snippet(cur, dctrl.state);
+    const code = snippet(cur, dctrl.state);
+    const modulePack = pack === 'brands' ? 'social' : pack;
+    dCode.textContent = cur.tier === 'free' ? code : proSnippet(code, { dir: modulePack, name: cur.name, registryName: cur.name, lang: lang === 'react' ? 'react' : 'html' });
     $('d-file').textContent = lang === 'react' ? 'React' : lang === 'vue' ? 'Vue' : 'HTML';
   }
 

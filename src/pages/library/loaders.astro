@@ -145,6 +145,7 @@ const pro = allItems.filter((item) => item.tier === 'paid').length;
   import 'virtual:morpcons-free/loaders';
   import { loadProCatalog } from '../../scripts/library';
   import { initCopyButtons } from '../../scripts/ui';
+  import { proSnippet } from '../../scripts/pro-snippet';
   import { customizerDefaults, effectiveStroke, initCustomizer, snippetProps, type Custom } from '../../scripts/customizer';
 
   type Ctrl = ReturnType<typeof createLoader>;
@@ -293,7 +294,8 @@ const pro = allItems.filter((item) => item.tier === 'paid').length;
   }
   function renderCode() {
     if (!cur) return;
-    $('d-code').textContent = snippet(cur);
+    const code = snippet(cur);
+    $('d-code').textContent = cur.tier === 'free' ? code : proSnippet(code, { dir: 'loaders', name: cur.name, registryName: `loader-${cur.name}`, lang: lang === 'react' ? 'react' : 'html' });
     $('d-file').textContent = lang === 'react' ? 'React' : lang === 'vue' ? 'Vue' : 'HTML';
   }
   document.querySelectorAll<HTMLButtonElement>('.tabs [role=tab]').forEach((t) => {

@@ -130,6 +130,7 @@ const pro = allItems.filter((item) => item.tier === 'paid').length;
   import 'virtual:morpcons-free/effects';
   import { loadProCatalog } from '../../scripts/library';
   import { initCopyButtons } from '../../scripts/ui';
+  import { proSnippet } from '../../scripts/pro-snippet';
 
   type Ctrl = ReturnType<typeof createTextEffect>;
   type Def = NonNullable<ReturnType<typeof getTextEffect>>;
@@ -275,7 +276,8 @@ const pro = allItems.filter((item) => item.tier === 'paid').length;
   }
   function renderCode() {
     if (!cur) return;
-    $('d-code').textContent = snippet(cur);
+    const code = snippet(cur);
+    $('d-code').textContent = cur.tier === 'free' ? code : proSnippet(code, { dir: 'effects', name: cur.name, registryName: `effect-${cur.name}`, lang: lang === 'react' ? 'react' : 'html' });
     $('d-file').textContent = lang === 'react' ? 'React' : lang === 'vue' ? 'Vue' : 'HTML';
   }
   document.querySelectorAll<HTMLButtonElement>('.tabs [role=tab]').forEach((t) => {

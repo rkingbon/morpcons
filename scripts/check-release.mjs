@@ -1,7 +1,8 @@
 #!/usr/bin/env node
 /**
- * Pre-publish checklist for the `morpcons` npm package. Runs automatically before
- * `npm publish` (prepublishOnly) and on demand with `npm run release:check`.
+ * Pre-publish checklist for the `morpcons` npm package. `npm run release:npm` runs it, then
+ * builds the free-only package (scripts/build-npm.mjs) and publishes dist-npm/.
+ * Also runs on demand with `npm run release:check`.
  * Any failed check stops the publish.
  *
  *   1. Versions agree: package.json, core.js VERSION and the site's dependency.
@@ -69,7 +70,7 @@ const packs = { icons: await load('icons'), unique: await load('unique'), social
 const counts = Object.entries(packs).map(([k, list]) => `${k} ${list.length} (${list.filter((i) => i.tier === 'free').length} free)`);
 console.log(`\n  Ships: ${counts.join(', ')}`);
 const pro = Object.values(packs).flat().filter((i) => i.tier !== 'free').length;
-if (pro) console.log(`  Note: the package includes ${pro} Pro items' source. Anyone who installs it can use them; the license terms govern Pro use.`);
+console.log(`  The npm package gets only the free items; ${pro} Pro items ship as stubs (no source) and install with a license key.`);
 
 if (problems.length) {
   console.log(`\n✗ ${problems.length} problem${problems.length === 1 ? '' : 's'}. Fix ${problems.length === 1 ? 'it' : 'them'} before publishing.\n`);

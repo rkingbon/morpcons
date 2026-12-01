@@ -128,7 +128,7 @@ git tag v0.4.0
 git push && git push --tags
 ```
 
-**What the checklist checks** (`scripts/check-release.mjs`, also run by npm's `prepublishOnly` hook, so even a plain `npm publish` can't skip it):
+**What the checklist checks** (`scripts/check-release.mjs`; `release:npm` runs it, then builds and publishes the free-only package. A plain `npm publish` is refused because the workspace package is `private`):
 
 | Check | If it fails |
 | --- | --- |
@@ -143,7 +143,7 @@ It also prints what will ship (free and Pro counts per pack). To see the exact f
 **Things to know:**
 - A published version can't be changed. Fix mistakes by publishing a new patch version.
 - You can unpublish a version only within 72 hours of publishing it. After that, use `npm deprecate morpcons@<version> "reason"`.
-- The package currently includes **every** item's source, Pro ones too, so anyone who installs it can use them; the license terms govern Pro use. To make Pro items available only with a key, publish a free-only package and deliver Pro items through the CLI and registry instead.
+- `release:npm` publishes a **free-only** build (`scripts/build-npm.mjs` → `dist-npm/`): Pro items are replaced by stubs that throw a helpful error, and the build fails if any Pro source slips in. Pro items reach customers only through the license-checked CLI and registry. The workspace package is `private`, so a plain `npm publish` can't ship Pro source by accident.
 - Deploy the site with the same version so the docs, registry and skill match the package.
 
 ## Configuration

@@ -1,4 +1,5 @@
 import { test } from 'node:test';
+import { readdirSync, readFileSync } from 'node:fs';
 import assert from 'node:assert/strict';
 import { icons } from '../packages/morpcons/src/icons/index.js';
 import { createMorpCon, defineMorpCon, getMorpCon, listMorpCons, toSVG } from '../packages/morpcons/src/core.js';
@@ -62,13 +63,26 @@ const badValue = (host) => {
 };
 
 /* ---------- catalog ---------- */
-test('catalog: at least 200 icons, names unique, all registered, about 20% free', () => {
+test('catalog: at least 200 icons, names unique, all registered', () => {
   assert.ok(icons.length >= 200, `${icons.length} icons`);
   assert.equal(new Set(icons.map((i) => i.name)).size, icons.length);
   assert.equal(listMorpCons().length, icons.length);
-  const share = icons.filter((i) => i.tier === 'free').length / icons.length;
-  assert.ok(share >= 0.15 && share <= 0.25, `free share ${Math.round(share * 100)}%`);
   for (const i of icons) assert.equal(getMorpCon(i.name), i);
+});
+
+test('icons drawn from the plan keep their planned category, states and tier', () => {
+  // The overall ~20% free share is enforced on the whole plan by `npm run plan:check`;
+  // while the plan is only partly drawn, the drawn share can differ.
+  const dir = new URL('../plan/icons/', import.meta.url);
+  const planned = new Map();
+  for (const f of readdirSync(dir)) for (const e of JSON.parse(readFileSync(new URL(f, dir), 'utf8')).icons) planned.set(e.name, { ...e, category: f.replace(/\.json$/, '') });
+  for (const i of icons) {
+    const p = planned.get(i.name);
+    if (!p) continue; // one of the original 200
+    assert.equal(i.category, p.category, `${i.name}: category`);
+    assert.equal(i.tier, p.tier, `${i.name}: tier`);
+    assert.deepEqual([...i.states], p.states, `${i.name}: states`);
+  }
 });
 
 test('every icon has complete metadata', () => {

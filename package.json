@@ -18,9 +18,10 @@
     "demo:mock-polar": "node scripts/e2e-license.mjs --serve",
     "version:set": "node scripts/set-version.mjs",
     "release:check": "node scripts/check-release.mjs",
-    "release:npm": "npm publish -w morpcons",
+    "release:npm": "node scripts/check-release.mjs && node scripts/build-npm.mjs && npm publish ./dist-npm",
     "release:polar": "node scripts/release-polar.mjs",
-    "plan:check": "node scripts/check-plan.mjs --summary"
+    "plan:check": "node scripts/check-plan.mjs --summary",
+    "build:npm": "node scripts/build-npm.mjs"
   },
   "dependencies": {
     "@astrojs/node": "^11.1.14",
@@ -30,7 +31,7 @@
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "vue": "^3.5.46",
-    "morpcons": "0.3.0"
+    "morpcons": "0.4.0"
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.12",

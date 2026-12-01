@@ -1,6 +1,7 @@
 {
   "name": "morpcons",
-  "version": "0.3.0",
+  "version": "0.4.0",
+  "private": true,
   "description": "Icons that morph between states.",
   "type": "module",
   "license": "SEE LICENSE IN LICENSE.md",
@@ -17,9 +18,6 @@
   ],
   "main": "./src/index.js",
   "types": "./types/index.d.ts",
-  "scripts": {
-    "prepublishOnly": "node ../../scripts/check-release.mjs"
-  },
   "exports": {
     ".": {
       "types": "./types/index.d.ts",
