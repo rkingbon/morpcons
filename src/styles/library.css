@@ -95,7 +95,14 @@ body.lib-page { --drawer-w: 380px; }
   .tabs button[aria-selected='true'] { background: var(--panel); color: var(--ink); box-shadow: var(--shadow); }
   .unlocked-only { display: grid; gap: 10px; }
   .unlocked-only pre { margin: 0; padding: 14px 16px; font-size: 12.5px; line-height: 1.6; overflow-x: auto; white-space: pre-wrap; word-break: break-word; }
-  .d-svg { justify-self: start; }
+  .d-export { position: relative; justify-self: start; }
+  .d-export-chevron { transition: transform .15s; }
+  .d-export [aria-expanded='true'] .d-export-chevron { transform: rotate(180deg); }
+  .d-export-options { position: absolute; z-index: 1; inset: calc(100% + 6px) auto auto 0; display: grid; gap: 2px; min-width: 164px; padding: 4px; background: var(--paper-2); border: 1px solid var(--line); border-radius: 10px; box-shadow: var(--shadow-lg); }
+  .d-export-options[hidden] { display: none; }
+  .d-export-options button { display: flex; align-items: center; gap: 8px; padding: 7px 8px; border: 0; border-radius: 6px; background: transparent; color: var(--ink); font: 500 13px var(--font-sans); text-align: left; cursor: pointer; }
+  .d-export-options button:hover, .d-export-options button:focus-visible { background: var(--panel); }
+  .d-export-options .i { width: 14px; height: 14px; }
   .locked { display: none; gap: 12px; padding: 16px; border-radius: 14px; background: var(--paper-2); font-size: 14px; }
   .locked p { color: var(--muted); margin-top: 4px; }
   .lock-ic { display: grid; place-items: center; width: 32px; height: 32px; border-radius: 10px; background: var(--panel); flex: none; }

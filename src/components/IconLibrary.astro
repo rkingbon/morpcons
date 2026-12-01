@@ -2,7 +2,7 @@
 /**
  * Shared icon library:
  * filter sidebar, searchable grid, and a side drawer per icon with live states,
- * install code and SVG copy. The client script loads only this pack's icons.
+ * install code and image export. The client script loads only this pack's icons.
  */
 import Layout from '../layouts/Layout.astro';
 import BuyButton from './BuyButton.astro';
@@ -133,7 +133,16 @@ const multi = icons.length - two;
           <div class="code-head"><span id="d-file">React</span><button class="copy-btn" type="button" data-copy="block" aria-label="Copy code"><Fragment set:html={ui('copy')} /><span>Copy</span></button></div>
           <pre><code id="d-code"></code></pre>
         </div>
-        <button class="btn btn-sm d-svg" type="button" id="d-svg"><Fragment set:html={ui('copy')} />Copy SVG of this state</button>
+        <div class="d-export" id="d-export">
+          <button class="btn btn-sm" type="button" id="d-export-toggle" aria-expanded="false" aria-controls="d-export-options">
+            <Fragment set:html={ui('download')} />Export<Fragment set:html={ui('chevron-down', 'd-export-chevron')} />
+          </button>
+          <div class="d-export-options" id="d-export-options" role="group" aria-label="Export current state" hidden>
+            <button type="button" id="d-download-svg"><Fragment set:html={ui('download')} />Download SVG</button>
+            <button type="button" id="d-download-png"><Fragment set:html={ui('download')} />Download PNG</button>
+            <button type="button" id="d-copy-svg"><Fragment set:html={ui('copy')} />Copy SVG</button>
+          </div>
+        </div>
       </div>
       <div class="locked">
         <span class="lock-ic"><Fragment set:html={ui('lock')} /></span>
@@ -270,6 +279,9 @@ const multi = icons.length - two;
   const dStates = $('d-states');
   const dPlay = $<HTMLButtonElement>('d-play');
   const dCode = $('d-code');
+  const exportMenu = $('d-export');
+  const exportToggle = $<HTMLButtonElement>('d-export-toggle');
+  const exportOptions = $('d-export-options');
   let dctrl: Ctrl | null = null;
   let cur: Def | null = null;
   let lang = 'react';
@@ -285,6 +297,7 @@ const multi = icons.length - two;
     returnTo = grid.querySelector<HTMLElement>(`li[data-name="${name}"] .cell`);
     cur = def;
     stopPlay();
+    setExportOpen(false);
     drawer.dataset.tier = def.tier;
     $('d-title').textContent = def.title;
     $('d-cat').textContent = catName(def.category);
@@ -321,6 +334,7 @@ const multi = icons.length - two;
 
   function closeDrawer() {
     stopPlay();
+    setExportOpen(false);
     drawer.classList.remove('open');
     document.body.classList.remove('drawer-open');
     grid.querySelectorAll('.cell[aria-current]').forEach((c) => c.removeAttribute('aria-current'));
@@ -378,15 +392,82 @@ const multi = icons.length - two;
     dPlay.querySelector('span')!.textContent = 'Pause';
   });
 
-  $('d-svg').addEventListener('click', async () => {
-    if (!cur || !dctrl) return;
-    const ok = await copyText(toSVG(cur, { state: dctrl.state, size, strokeWidth: stroke, color: custom.color ?? undefined }));
-    toast(ok ? `SVG for ${cur.title} (${dctrl.state}) has been copied.` : 'Copy failed. Your browser blocked clipboard access.', ok ? 'ok' : 'err');
+  function setExportOpen(open: boolean) {
+    exportOptions.hidden = !open;
+    exportToggle.setAttribute('aria-expanded', String(open));
+  }
+
+  exportToggle.addEventListener('click', () => setExportOpen(exportOptions.hasAttribute('hidden')));
+  document.addEventListener('click', (e) => {
+    if (e.target instanceof Node && !exportMenu.contains(e.target)) setExportOpen(false);
   });
+
+  function downloadImage(blob: Blob, filename: string) {
+    const url = URL.createObjectURL(blob);
+    const link = document.createElement('a');
+    link.href = url;
+    link.download = filename;
+    document.body.append(link);
+    link.click();
+    link.remove();
+    setTimeout(() => URL.revokeObjectURL(url), 30_000);
+  }
+
+  async function renderPng(svg: Blob, pixels: number) {
+    const url = URL.createObjectURL(svg);
+    try {
+      const image = new Image();
+      image.src = url;
+      await image.decode();
+      const canvas = document.createElement('canvas');
+      canvas.width = canvas.height = pixels;
+      const context = canvas.getContext('2d');
+      if (!context) throw new Error('Canvas is unavailable');
+      context.drawImage(image, 0, 0, pixels, pixels);
+      return await new Promise<Blob>((resolve, reject) => {
+        canvas.toBlob((blob) => {
+          if (blob) resolve(blob);
+          else reject(new Error('PNG encoding failed'));
+        }, 'image/png');
+      });
+    } finally {
+      URL.revokeObjectURL(url);
+    }
+  }
+
+  async function exportIcon(action: 'svg' | 'png' | 'copy') {
+    if (!cur || !dctrl) return;
+    const { name, title } = cur;
+    const { state } = dctrl;
+    setExportOpen(false);
+    exportToggle.focus();
+    const pixels = action === 'png' ? size * 4 : size;
+    const color = custom.color ?? (action === 'png' ? getComputedStyle(dIcon).color : undefined);
+    try {
+      const svg = toSVG(cur, { state, size: pixels, strokeWidth: stroke, color });
+      if (action === 'copy') {
+        const ok = await copyText(svg);
+        toast(ok ? `SVG for ${title} (${state}) has been copied.` : 'Copy failed. Your browser blocked clipboard access.', ok ? 'ok' : 'err');
+        return;
+      }
+      const source = new Blob([svg], { type: 'image/svg+xml;charset=utf-8' });
+      const file = action === 'png' ? await renderPng(source, pixels) : source;
+      downloadImage(file, `${name}-${state}.${action}`);
+    } catch {
+      toast(action === 'copy' ? 'Could not copy the SVG.' : `Could not download the ${action.toUpperCase()}.`, 'err');
+    }
+  }
+  $('d-download-svg').addEventListener('click', () => exportIcon('svg'));
+  $('d-download-png').addEventListener('click', () => exportIcon('png'));
+  $('d-copy-svg').addEventListener('click', () => exportIcon('copy'));
 
   $('d-close').addEventListener('click', closeDrawer);
   document.addEventListener('keydown', (e) => {
-    if (e.key === 'Escape' && !drawer.hidden && !document.querySelector('dialog[open]')) closeDrawer();
+    if (e.key !== 'Escape' || drawer.hidden || document.querySelector('dialog[open]')) return;
+    if (!exportOptions.hidden) {
+      setExportOpen(false);
+      exportToggle.focus();
+    } else closeDrawer();
   });
 
   initCopyButtons(drawer);
