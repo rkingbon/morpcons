@@ -1,13 +1,11 @@
-/** @mc-source  Gluten Free: off ↔ on — a slash draws across the badge, cutting a clean gap through the wheat ear. */
+/** @mc-source  Gluten Free: off ↔ on — a slash draws across the wheat ear, cutting a clean gap through it. */
 import { defineMorpCon, registerMorpCon } from '../core.js';
-import { circle, line } from '../shapes.js';
+import { line } from '../shapes.js';
 
-const slash = line(5.5, 5.5, 18.5, 18.5);
+const slash = line(3.5, 3.5, 20.5, 20.5);
 const cut = { mask: 'gap' };
-// wheat ear: V-shaped grain pairs angled up from the stem
-const vee = (y) => `M 9.4 ${y - 1.4} L 12 ${y + 1} L 14.6 ${y - 1.4}`;
-// The ear is turned 45° so it lies across the slash: the slash only cuts the stem, never the grains.
-const TILT = { rotate: 45, origin: [12, 12] };
+// A large wheat ear: stem plus three V grain pairs, then a masked slash in the eye-off style.
+const vee = (y) => `M 7.6 ${y - 2} L 12 ${y + 1.4} L 16.4 ${y - 2}`;
 
 export default registerMorpCon(defineMorpCon({
   name: 'gluten-free',
@@ -18,10 +16,9 @@ export default registerMorpCon(defineMorpCon({
   states: ['off', 'on'],
   duration: 480,
   parts: {
-    badge: { d: circle(12, 12, 9), ...cut },
-    gap: { role: 'mask', d: slash, maskWidth: 3, draw: 0, on: { draw: 1 } },
-    stem: { d: line(12, 19, 12, 4.6), ...TILT, ...cut },
-    grains: { d: [6.4, 9, 11.6].map(vee).join(' '), ...TILT, ...cut },
+    gap: { role: 'mask', d: slash, maskWidth: 2.6, draw: 0, on: { draw: 1 } },
+    stem: { d: line(12, 21, 12, 3), ...cut },
+    grains: { d: [6.6, 10.8, 15].map(vee).join(' '), ...cut },
     slash: { d: slash, draw: 0, on: { draw: 1 } },
   },
   timing: { slash: { ease: 'out' }, gap: { ease: 'out' } },
