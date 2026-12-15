@@ -34,6 +34,6 @@ export default registerMorpCon(defineMorpCon({
   },
   transitions: {
     'shipped>delivered': { track: { span: 0.6 }, marker: { span: 0.7, ease: 'outBack' }, s3: { delay: 0.45, span: 0.55, ease: 'outBack', pop: 0.25 } },
-    'delivered>placed': { track: { span: 0.7 }, marker: { span: 0.8, ease: 'inOut' }, s1: { span: 0.6 }, s2: { span: 0.6 }, s3: { span: 0.6 } },
+    'delivered>placed': { track: { span: 0.7 }, marker: { span: 0.8, ease: 'inOut' }, s1: { delay: 0.3, span: 0.6 }, s2: { delay: 0.3, span: 0.6 }, s3: { delay: 0.3, span: 0.6 } },
   },
 }));
