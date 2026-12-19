@@ -525,7 +525,7 @@
       "tier": "paid"
     },
     {
-      "name": "social-graph",
+      "name": "people-graph",
       "title": "Social Graph",
       "states": [
         "idle",

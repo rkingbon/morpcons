@@ -1,8 +1,8 @@
-/** @mc-source  Sundial: morning ↔ evening — the sun arcs over the dial while the gnomon's shadow swings across the plate, shortest at noon. */
+/** @mc-source  Sundial: morning ↔ evening — the sun crosses the sky while, on the round dial seen from above, the gnomon's shadow swings to the other side. */
 import { defineMorpCon, registerMorpCon } from '../core.js';
-import { blob, circle, ellipsePts, line, poly, polar, polygon } from '../shapes.js';
+import { circle, line, polygon } from '../shapes.js';
 
-const O = [12, 13];
+const O = [12, 14];
 
 export default registerMorpCon(defineMorpCon({
   name: 'sundial',
@@ -13,15 +13,13 @@ export default registerMorpCon(defineMorpCon({
   states: ['morning', 'evening'],
   duration: 760,
   parts: {
-    plate: { d: blob(ellipsePts(12, 13, 9, 3.6, 12)) },
-    column: { d: poly([10.5, 16.6], [10.5, 21], [13.5, 21], [13.5, 16.6]) },
-    base: { d: line(7, 21, 17, 21) },
-    gnomon: { d: polygon([12, 13], [12, 6.5], [15.5, 13]) },
-    shadow: { d: line(12, 13.6, 17.5, 14.6), evening: { d: line(12, 13.6, 6.5, 14.6) } },
-    sun: { d: circle(...polar(12, 13, 10, -140), 1.6), origin: O, evening: { rotate: 100 } },
+    dial: { d: circle(12, 14, 7.8) },
+    shadow: { d: line(12, 14, 12, 19.5), opacity: 0.45, origin: O, rotate: -60, evening: { rotate: 60 } },
+    gnomon: { d: polygon([12, 14], [12, 8], [15.5, 14]) },
+    sun: { d: circle(4, 4.5, 1.8), fill: 1, evening: { d: circle(20, 4.5, 1.8) } },
   },
   timing: {
-    sun: { span: 1, ease: 'inOut' },
     shadow: { span: 1, ease: 'inOut' },
+    sun: { span: 1, ease: 'inOut', hop: 1.5 },
   },
 }));

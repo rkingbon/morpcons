@@ -1,9 +1,9 @@
-/** @mc-source  Cuckoo Clock: idle ↔ cuckoo — the little door under the roof flaps open and the bird pops out, bobbing as it calls. */
+/** @mc-source  Cuckoo Clock: idle ↔ cuckoo — the little door under the roof swings open and the bird pops out, bobbing as it calls. */
 import { defineMorpCon, registerMorpCon } from '../core.js';
-import { circle, line, poly, polygon, rect } from '../shapes.js';
+import { circle, poly, polygon, rect } from '../shapes.js';
 
-const D = [12, 11.3];
-const bird = { origin: D, opacity: 0, scale: 0.2, cuckoo: { opacity: 1, scale: 1 } };
+const D = [12, 9.6];
+const bird = { origin: D, opacity: 0, scale: 0.3, cuckoo: { opacity: 1, scale: 1 } };
 
 export default registerMorpCon(defineMorpCon({
   name: 'cuckoo-clock',
@@ -14,14 +14,14 @@ export default registerMorpCon(defineMorpCon({
   states: ['idle', 'cuckoo'],
   duration: 600,
   parts: {
-    roof: { d: poly([2.5, 9], [12, 2.5], [21.5, 9]) },
-    body: { d: rect(5, 8, 14, 13, 1.5) },
-    hole: { d: rect(10.5, 9.8, 3, 3, 0.5) },
-    door: { d: rect(10.5, 9.8, 3, 3, 0.5), cuckoo: { d: rect(8.5, 10.1, 1.6, 2.4, 0.5) } },
-    face: { d: circle(12, 16.8, 2.8) },
-    hand: { d: poly([12, 15.2], [12, 16.8], [13.3, 17.6]) },
-    head: { d: circle(12, 11.3, 1.3), fill: 1, ...bird },
-    beak: { d: polygon([13.2, 10.7], [16.6, 11.3], [13.2, 11.9]), fill: 1, ...bird },
+    roof: { d: poly([2.5, 11], [12, 2.5], [21.5, 11]) },
+    walls: { d: poly([5.5, 9.5], [5.5, 21], [18.5, 21], [18.5, 9.5]) },
+    hole: { d: rect(10, 7.6, 4, 4, 0.6) },
+    door: { d: rect(10, 7.6, 4, 4, 0.6), cuckoo: { d: rect(7.4, 7.9, 1.2, 3.4, 0.5) } },
+    face: { d: circle(12, 16, 2.8) },
+    hand: { d: poly([12, 14.6], [12, 16], [13.2, 16.8]) },
+    head: { d: circle(12, 9.6, 1.6), fill: 1, ...bird },
+    beak: { d: polygon([13.2, 8.9], [16.8, 9.6], [13.2, 10.3]), fill: 1, ...bird },
   },
   loops: {
     cuckoo: (t) => {

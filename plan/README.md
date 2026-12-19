@@ -1,6 +1,6 @@
 # Icon master plan
 
-The concepts, states and motion for **2018 new MorpCons** (404 free) across the 45 categories in [`src/lib/categories.js`](../src/lib/categories.js). This is a plan only: none of these icons is drawn yet. Each entry becomes one file in `packages/morpcons/src/icons/` when it's drawn.
+The concepts, states and motion for **2017 new MorpCons** (404 free) across the 45 categories in [`src/lib/categories.js`](../src/lib/categories.js). This is a plan only: none of these icons is drawn yet. Each entry becomes one file in `packages/morpcons/src/icons/` when it's drawn.
 
 - `icons/<category>.json`: one file per category. Each entry has `name`, `title`, `states`, `motion` (what moves), `tags` and `tier`.
 - `existing.txt`: the 288 icons that already exist (200 icons and 88 unique icons). The plan never repeats them.
@@ -60,7 +60,7 @@ The icons get drawn in waves: about 10 agents at a time, 25 icons each, roughly 
 | Fitness & sport | `fitness` | 46 | 9 | dumbbell, barbell, kettlebell, runner, … |
 | Energy & ecology | `ecology` | 46 | 9 | recycle, solar-panel, wind-turbine, ev-charger, … |
 | Text editing | `text` | 42 | 9 | bold, italic, underline, strikethrough, … |
-| Dates & time | `time` | 41 | 9 | stopwatch, calendar-range, calendar-view, schedule, … |
+| Dates & time | `time` | 40 | 9 | stopwatch, calendar-range, calendar-view, schedule, … |
 | Workshop & utilities | `workshop` | 46 | 9 | wrench, hammer, screwdriver, toolbox, … |
 | Vehicles | `vehicles` | 48 | 10 | car, bus, train, tram, … |
 | Trips & leisure | `trips` | 46 | 9 | luggage, passport, boarding-pass, hotel, … |

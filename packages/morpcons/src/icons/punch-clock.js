@@ -1,8 +1,10 @@
-/** @mc-source  Time Clock: clocked-out ↔ clocked-in — the time card drops into the slot, the machine punches and its clock hand jumps. */
+/** @mc-source  Time Clock: clocked-out ↔ clocked-in — the time card slides up into the slot under the clock face, the machine punches and the minute hand jumps. */
 import { defineMorpCon, registerMorpCon } from '../core.js';
 import { circle, line, rect } from '../shapes.js';
 
-const C = [12, 15.75];
+const C = [12, 9];
+const BOX = rect(3, 2, 18, 14, 4);
+const card = (y) => rect(12.5, y, 6.5, 9, 1.2);
 
 export default registerMorpCon(defineMorpCon({
   name: 'punch-clock',
@@ -13,22 +15,23 @@ export default registerMorpCon(defineMorpCon({
   states: ['clocked-out', 'clocked-in'],
   duration: 680,
   parts: {
-    m: { role: 'mask', d: rect(5, 10, 14, 11.5, 2.5), fill: 1, maskWidth: 2.4 },
-    card: { d: rect(8, 1.5, 8, 11, 1), mask: 'm', 'clocked-in': { d: rect(8, 6.5, 8, 11, 1) } },
-    l1: { d: line(10, 4, 14, 4), mask: 'm', 'clocked-in': { d: line(10, 9, 14, 9) } },
-    l2: { d: line(10, 6.8, 12.5, 6.8), mask: 'm', 'clocked-in': { d: line(10, 11.8, 12.5, 11.8) } },
-    body: { d: rect(5, 10, 14, 11.5, 2.5), origin: [12, 21.5] },
-    face: { d: circle(12, 15.75, 3), origin: [12, 21.5] },
-    hand: { d: line(12, 15.75, 12, 14), origin: C, rotate: -60, 'clocked-in': { rotate: 60 } },
+    m: { role: 'mask', d: BOX, fill: 1, maskWidth: 1.3 },
+    card: { d: card(13), mask: 'm', 'clocked-in': { d: card(10.5) } },
+    mark: { d: line(14.6, 19.5, 16.9, 19.5), mask: 'm', 'clocked-in': { d: line(14.6, 17, 16.9, 17) } },
+    body: { d: BOX, origin: [12, 16] },
+    face: { d: circle(12, 9, 4.5), origin: [12, 16] },
+    hour: { d: line(12, 9, 10.7, 8), origin: [12, 16] },
+    minute: { d: line(12, 9, 12, 6.6), origin: C, rotate: 0, 'clocked-in': { rotate: 90 } },
   },
   timing: {
     card: { span: 0.5, ease: 'in' },
-    l1: { span: 0.5, ease: 'in' },
-    l2: { span: 0.5, ease: 'in' },
-    hand: { delay: 0.5, span: 0.5, ease: 'outBack' },
+    mark: { span: 0.5, ease: 'in' },
+    minute: { delay: 0.5, span: 0.5, ease: 'outBack' },
   },
   transitions: {
-    'clocked-out>clocked-in': { body: { delay: 0.45, span: 0.4, pop: -0.08 }, face: { delay: 0.45, span: 0.4, pop: -0.08 } },
-    'clocked-in>clocked-out': { card: { span: 0.6, ease: 'outBack' }, l1: { span: 0.6, ease: 'outBack' }, l2: { span: 0.6, ease: 'outBack' }, hand: { delay: 0.1, span: 0.6 } },
+    'clocked-out>clocked-in': {
+      body: { delay: 0.45, span: 0.4, pop: -0.05 }, face: { delay: 0.45, span: 0.4, pop: -0.05 }, hour: { delay: 0.45, span: 0.4, pop: -0.05 },
+    },
+    'clocked-in>clocked-out': { card: { span: 0.6, ease: 'outBack' }, mark: { span: 0.6, ease: 'outBack' }, minute: { delay: 0.1, span: 0.6 } },
   },
 }));

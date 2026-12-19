@@ -1,27 +1,27 @@
-/** @mc-source  Polyhedron: wire ↔ solid — the icosahedron's hidden back edges fade out as its front face fills in to a solid gem. */
+/** @mc-source  Polyhedron: wire ↔ solid — the d20's front triangle face fills in solid with a small pop while the faint back edges fade away. */
 import { defineMorpCon, registerMorpCon } from '../core.js';
 import { line, polar, polygon } from '../shapes.js';
 
-const C = [12, 12];
-const H = Array.from({ length: 6 }, (_, i) => polar(...C, 9.6, -90 + i * 60));
-const T = [-90, 30, 150].map((a) => polar(...C, 4.6, a));
-const B = [90, 210, 330].map((a) => polar(...C, 4.6, a));
-// front triangle vertex i touches hexagon vertices 2i-1, 2i, 2i+1
-const spokes = [];
-T.forEach((p, i) => [-1, 0, 1].forEach((k) => spokes.push([p, H[(2 * i + k + 6) % 6]])));
-const back = { opacity: 0.3, solid: { opacity: 0 } };
+const C = [12, 12.5];
+const H = Array.from({ length: 6 }, (_, i) => polar(...C, 9.5, -90 + i * 60));
+const T = [-90, 30, 150].map((a) => polar(...C, 5.2, a));
 
 const parts = {
   hull: { d: polygon(...H) },
   face: { d: polygon(...T), origin: C, fill: 0, solid: { fill: 1 } },
-  backTri: { d: polygon(...B), ...back },
 };
-const timing = {
-  face: { delay: 0.3, span: 0.7, ease: 'out', pop: 0.08 },
-  backTri: { span: 0.5, ease: 'inOut' },
-};
-spokes.forEach(([a, b], i) => {
-  parts[`s${i}`] = { d: line(...a, ...b) };
+const timing = { face: { delay: 0.2, span: 0.8, ease: 'out', pop: 0.1 } };
+// each front vertex joins the hull vertex straight out from it
+T.forEach((p, i) => {
+  parts[`s${i}`] = { d: line(...p, ...H[2 * i]) };
+});
+// faint back edges: the remaining hull vertices to the front triangle's sides
+[1, 3, 5].forEach((h, i) => {
+  const a = T[i];
+  const b = T[(i + 1) % 3];
+  const m = [(a[0] + b[0]) / 2, (a[1] + b[1]) / 2];
+  parts[`k${i}`] = { d: line(...H[h], ...m), opacity: 0.35, solid: { opacity: 0 } };
+  timing[`k${i}`] = { span: 0.5 };
 });
 
 export default registerMorpCon(defineMorpCon({
@@ -31,10 +31,10 @@ export default registerMorpCon(defineMorpCon({
   tier: 'paid',
   tags: ['polyhedron', 'icosahedron', 'faces', '3d', 'gem'],
   states: ['wire', 'solid'],
-  duration: 640,
+  duration: 600,
   parts,
   timing,
   transitions: {
-    'solid>wire': { face: { delay: 0, span: 0.5 }, backTri: { delay: 0.25, span: 0.6 } },
+    'solid>wire': { face: { delay: 0, span: 0.5 }, k0: { delay: 0.3, span: 0.6 }, k1: { delay: 0.3, span: 0.6 }, k2: { delay: 0.3, span: 0.6 } },
   },
 }));

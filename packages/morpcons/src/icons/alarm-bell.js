@@ -1,10 +1,10 @@
-/** @mc-source  Alarm Bell: idle ↔ ringing — the striker under the round gong hammers back and forth against its rim and shake lines buzz on both sides. */
+/** @mc-source  Alarm Bell: idle ↔ ringing — the side hammer rattles against the dome bell's rim, the dome shakes and ring lines buzz out on the far side. */
 import { defineMorpCon, registerMorpCon } from '../core.js';
-import { arc, circle, line } from '../shapes.js';
+import { circle, line } from '../shapes.js';
 
-const C = [12, 9.5];
-const P = [12, 22];
-const shake = (a0, a1) => ({ d: arc(C[0], C[1], 9.6, a0, a1), draw: 0, opacity: 0, ringing: { draw: 1, opacity: 1 } });
+const B = [11, 9];
+const P = [20.5, 21];
+const ring = (x1, y1, x2, y2) => ({ d: line(x1, y1, x2, y2), draw: 0, opacity: 0, ringing: { draw: 1, opacity: 1 } });
 
 export default registerMorpCon(defineMorpCon({
   name: 'alarm-bell',
@@ -15,25 +15,26 @@ export default registerMorpCon(defineMorpCon({
   states: ['idle', 'ringing'],
   duration: 600,
   parts: {
-    inner: { d: circle(C[0], C[1], 2.6), origin: C },
-    gong: { d: circle(C[0], C[1], 7), origin: C },
-    arm: { d: line(12, 21.5, 12, 19.6), origin: P },
-    ball: { d: circle(12, 18.6, 0.9), fill: 1, origin: P },
-    waveL: shake(155, 205),
-    waveR: shake(-25, 25),
+    dome: { d: 'M 4 17 C 4 10 7 6 11 6 C 15 6 18 10 18 17', origin: B },
+    rim: { d: line(2.5, 17, 19.5, 17), origin: B },
+    knob: { d: circle(11, 4, 1.4), fill: 1, origin: B },
+    arm: { d: line(20.5, 21, 20.5, 14.1), origin: P },
+    ball: { d: circle(20.5, 13, 1.1), fill: 1, origin: P },
+    w1: ring(2.5, 8.5, 1.8, 12.5),
+    w2: ring(5.5, 3.2, 3.8, 4.8),
   },
   loops: {
     ringing: (t) => {
-      const s = Math.sin(t / 55);
-      const r = { rotate: 22 * s };
-      const b = { rotate: -3 * s };
-      const buzz = (ph) => ({ opacity: 0.45 + 0.55 * Math.abs(Math.sin(t / 120 + ph)) });
-      return { arm: r, ball: r, gong: b, inner: b, waveL: buzz(0), waveR: buzz(Math.PI / 2) };
+      const s = Math.sin(t / 45);
+      const h = { rotate: -12 * Math.max(0, s) };
+      const d = { rotate: 3 * Math.sin(t / 45 + 1) };
+      const buzz = (ph) => ({ opacity: 0.45 + 0.55 * Math.abs(Math.sin(t / 110 + ph)) });
+      return { arm: h, ball: h, dome: d, rim: d, knob: d, w1: buzz(0), w2: buzz(Math.PI / 2) };
     },
   },
   timing: {
-    waveL: { delay: 0.25, span: 0.6, ease: 'out' },
-    waveR: { delay: 0.25, span: 0.6, ease: 'out' },
+    w1: { delay: 0.25, span: 0.6, ease: 'out' },
+    w2: { delay: 0.25, span: 0.6, ease: 'out' },
   },
-  transitions: { 'idle>ringing': { arm: { wiggle: 22 }, ball: { wiggle: 22 } } },
+  transitions: { 'idle>ringing': { arm: { wiggle: 12 }, ball: { wiggle: 12 }, dome: { wiggle: 4 }, rim: { wiggle: 4 }, knob: { wiggle: 4 } } },
 }));

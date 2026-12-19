@@ -1,9 +1,8 @@
-/** @mc-source  Format Painter: idle ↔ applied — an paint roller rolls along the text line and the line thickens into the copied style behind it. */
+/** @mc-source  Format Painter: idle ↔ applied — the format-painter roller dips and glides right, painting a bold stroke of the copied style beneath it. */
 import { defineMorpCon, registerMorpCon } from '../core.js';
-import { line, poly, polygon, rect } from '../shapes.js';
+import { line, rect } from '../shapes.js';
 
-const roll = { x: 0, applied: { x: 8 } };
-const coat = (x) => polygon([3, 17.8], [x, 17.8], [x, 20.2], [3, 20.2]);
+const roll = (d) => ({ d, applied: { x: 4, y: 1 } });
 
 export default registerMorpCon(defineMorpCon({
   name: 'format-painter',
@@ -14,14 +13,13 @@ export default registerMorpCon(defineMorpCon({
   states: ['idle', 'applied'],
   duration: 700,
   parts: {
-    text: { d: line(3, 19, 21, 19) },
-    coat: { d: coat(3.2), fill: 1, applied: { d: coat(20) } },
-    drum: { d: rect(4, 11.5, 8, 4.5, 2.25), ...roll },
-    arm: { d: poly([8, 11.5], [8, 9], [6.5, 7]), ...roll },
-    grip: { d: line(6.5, 7, 4.2, 3), ...roll },
+    head: roll(rect(3, 3, 11, 4.5, 1.5)),
+    arm: roll('M 14 5.25 L 17 5.25 L 17 9.5 L 8.5 9.5 L 8.5 12'),
+    handle: roll(rect(7, 12, 3, 5, 1)),
+    stroke: { d: line(3.5, 20.5, 20.5, 20.5), draw: 0.0, opacity: 0, applied: { draw: 1, opacity: 1 } },
   },
   timing: {
-    drum: { ease: 'inOut' }, arm: { ease: 'inOut' }, grip: { ease: 'inOut' },
-    coat: { delay: 0.12, span: 0.88, ease: 'inOut' },
+    head: { ease: 'inOut' }, arm: { ease: 'inOut' }, handle: { ease: 'inOut' },
+    stroke: { delay: 0.1, span: 0.9, ease: 'inOut' },
   },
 }));

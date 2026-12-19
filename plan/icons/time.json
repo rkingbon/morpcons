@@ -295,23 +295,6 @@
       "tier": "paid"
     },
     {
-      "name": "time-zone",
-      "title": "Time Zone",
-      "states": [
-        "home",
-        "away"
-      ],
-      "motion": "the clock hands jump ahead as a band slides across the globe",
-      "tags": [
-        "time zone",
-        "utc",
-        "world clock",
-        "travel",
-        "offset"
-      ],
-      "tier": "paid"
-    },
-    {
       "name": "lunch-break",
       "title": "Lunch Break",
       "states": [
