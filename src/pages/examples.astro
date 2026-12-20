@@ -1,0 +1,705 @@
+---
+/**
+ * Examples: small, working UI patterns that show where morphing icons earn their place.
+ * Every icon is server-rendered in its first state, then a live MorpCon takes over on the client.
+ */
+import Layout from '../layouts/Layout.astro';
+import { toSVG } from 'morpcons';
+import 'morpcons/icons';
+import Uses from '../components/ExampleIcons.astro';
+
+/** Server-rendered frame of an icon, so nothing pops in when the script loads. */
+const svg = (name: string, state?: string, size = 20) => toSVG(name, { state, size });
+
+const files = [
+  { name: 'brand-guidelines.pdf', size: '4.2 MB' },
+  { name: 'icon-set.zip', size: '18.6 MB' },
+  { name: 'launch-video.mp4', size: '62.1 MB' },
+];
+const people = [
+  { name: 'Ada Reyes', role: 'Design' },
+  { name: 'Marco Lim', role: 'Engineering' },
+  { name: 'Jun Park', role: 'Support' },
+  { name: 'Bea Santos', role: 'Marketing' },
+];
+
+/** The icons each example uses, linked to their library pages. */
+const demos = {
+  player: ['play-pause', 'shuffle', 'repeat', 'volume'],
+  post: ['heart', 'repost', 'bookmark', 'share'],
+  form: ['password', 'save'],
+  code: ['copy'],
+  files: ['download'],
+  quick: ['wifi', 'bell', 'mic', 'theme'],
+  table: ['checkbox', 'sort', 'trash'],
+  shop: ['wishlist', 'cart'],
+  appbar: ['menu', 'inbox', 'search'],
+};
+---
+<Layout title="Examples" description="Working examples of MorpCons in real interfaces: media players, forms, tables, shops and more." active="examples">
+  <div class="wrap ex-page">
+    <header class="ex-head">
+      <p class="eyebrow">Examples</p>
+      <h1>Icons that <span class="serif">answer back</span></h1>
+      <p class="ex-lede">A state change deserves a visible reply. Each card below is a working piece of UI: click around and watch the icons morph to confirm what happened.</p>
+    </header>
+
+    <div class="ex-grid">
+      <!-- Media player -->
+      <article class="ex-card" data-demo="player">
+        <div class="ex-stage">
+          <div class="player">
+            <div class="art" aria-hidden="true"></div>
+            <div class="track"><strong>Night Drive</strong><span>The Morphs</span></div>
+            <div class="progress" aria-hidden="true"><i></i></div>
+            <div class="controls">
+              <button class="ib" type="button" data-act="shuffle" aria-pressed="false" aria-label="Shuffle"><span data-mi="shuffle" set:html={svg('shuffle')} /></button>
+              <button class="ib play" type="button" data-act="play" aria-label="Play"><span data-mi="play-pause" data-size="24" set:html={svg('play-pause', 'play', 24)} /></button>
+              <button class="ib" type="button" data-act="repeat" aria-label="Repeat: off"><span data-mi="repeat" set:html={svg('repeat')} /></button>
+              <button class="ib" type="button" data-act="volume" aria-pressed="false" aria-label="Mute"><span data-mi="volume" set:html={svg('volume')} /></button>
+            </div>
+          </div>
+        </div>
+        <div class="ex-text">
+          <h2>Media controls</h2>
+          <p>Play turns into pause, repeat cycles through off, all and one, and mute strikes the speaker.</p>
+          <Uses names={demos.player} />
+        </div>
+      </article>
+
+      <!-- Social post -->
+      <article class="ex-card" data-demo="post">
+        <div class="ex-stage">
+          <div class="post">
+            <div class="post-head"><span class="avatar" aria-hidden="true">AR</span><div><strong>Ada Reyes</strong><span>@ada · 2h</span></div></div>
+            <p>Shipped the new onboarding today. Every button now tells you it worked, without a single extra word.</p>
+            <div class="post-actions">
+              <button class="pa" type="button" data-act="like" aria-pressed="false"><span data-mi="heart" set:html={svg('heart', undefined, 18)} data-size="18" /><span class="n">128</span><span class="sr-only">likes</span></button>
+              <button class="pa" type="button" data-act="repost" aria-pressed="false"><span data-mi="repost" set:html={svg('repost', undefined, 18)} data-size="18" /><span class="n">24</span><span class="sr-only">reposts</span></button>
+              <button class="pa" type="button" data-act="bookmark" aria-pressed="false" aria-label="Bookmark"><span data-mi="bookmark" set:html={svg('bookmark', undefined, 18)} data-size="18" /></button>
+              <button class="pa" type="button" data-act="share" aria-label="Copy link"><span data-mi="share" set:html={svg('share', undefined, 18)} data-size="18" /></button>
+            </div>
+          </div>
+        </div>
+        <div class="ex-text">
+          <h2>Social actions</h2>
+          <p>Like, repost and save are toggles, so the icon itself shows whether you already did it.</p>
+          <Uses names={demos.post} />
+        </div>
+      </article>
+
+      <!-- Form -->
+      <article class="ex-card" data-demo="form">
+        <div class="ex-stage">
+          <form class="mini-form" novalidate>
+            <div class="field">
+              <label for="ex-name">Display name<span class="req" aria-hidden="true">*</span></label>
+              <input class="input" id="ex-name" name="name" required value="Ada Reyes" autocomplete="off" />
+            </div>
+            <div class="field">
+              <label for="ex-pass">Password<span class="req" aria-hidden="true">*</span></label>
+              <div class="pass">
+                <input class="input" id="ex-pass" name="password" type="password" required value="morph-me-123" autocomplete="off" />
+                <button class="ib" type="button" data-act="reveal" aria-pressed="false" aria-label="Show password"><span data-mi="password" set:html={svg('password', 'hidden', 18)} data-size="18" /></button>
+              </div>
+            </div>
+            <button class="btn btn-primary save-btn" type="submit"><span data-mi="save" set:html={svg('save', undefined, 16)} data-size="16" /><span class="save-label">Save changes</span></button>
+          </form>
+        </div>
+        <div class="ex-text">
+          <h2>Forms</h2>
+          <p>The eye shows what the field is doing. The save icon goes from idle to saving to saved, so the button reports progress.</p>
+          <Uses names={demos.form} />
+        </div>
+      </article>
+
+      <!-- Code block -->
+      <article class="ex-card" data-demo="code">
+        <div class="ex-stage">
+          <div class="snippet">
+            <div class="snippet-head"><span>Terminal</span>
+              <button class="ib light" type="button" data-act="copy" aria-label="Copy command"><span data-mi="copy" set:html={svg('copy', undefined, 16)} data-size="16" /></button>
+            </div>
+            <pre><code>npm install morpcons</code></pre>
+          </div>
+        </div>
+        <div class="ex-text">
+          <h2>Copy to clipboard</h2>
+          <p>The copy icon turns into a check for a moment, then resets. No tooltip needed.</p>
+          <Uses names={demos.code} />
+        </div>
+      </article>
+
+      <!-- Downloads -->
+      <article class="ex-card" data-demo="files">
+        <div class="ex-stage">
+          <ul class="files" role="list">
+            {files.map((f) => (
+              <li>
+                <div><strong>{f.name}</strong><span>{f.size}</span></div>
+                <button class="ib" type="button" data-act="download" data-file={f.name} aria-label={`Download ${f.name}`}><span data-mi="download" set:html={svg('download')} /></button>
+              </li>
+            ))}
+          </ul>
+        </div>
+        <div class="ex-text">
+          <h2>Downloads</h2>
+          <p>A three-state icon covers the whole job: idle, loading while it works, done when the file lands.</p>
+          <Uses names={demos.files} />
+        </div>
+      </article>
+
+      <!-- Quick settings -->
+      <article class="ex-card" data-demo="quick">
+        <div class="ex-stage">
+          <div class="tiles">
+            <button class="tile" type="button" data-act="wifi" aria-pressed="false"><span data-mi="wifi" data-state="off" set:html={svg('wifi', 'off', 22)} data-size="22" /><span class="t-label">Wi-Fi</span><span class="t-sub">Off</span></button>
+            <button class="tile" type="button" data-act="bell" aria-pressed="true"><span data-mi="bell" set:html={svg('bell', 'on', 22)} data-size="22" /><span class="t-label">Alerts</span><span class="t-sub">On</span></button>
+            <button class="tile" type="button" data-act="mic" aria-pressed="true"><span data-mi="mic" set:html={svg('mic', 'on', 22)} data-size="22" /><span class="t-label">Microphone</span><span class="t-sub">On</span></button>
+            <button class="tile" type="button" data-act="theme" aria-pressed="false"><span data-mi="theme" set:html={svg('theme', 'light', 22)} data-size="22" /><span class="t-label">Appearance</span><span class="t-sub">Light</span></button>
+          </div>
+        </div>
+        <div class="ex-text">
+          <h2>Quick settings</h2>
+          <p>On and off tiles that change shape, not only color. Wi-Fi shows a connecting state before it settles.</p>
+          <Uses names={demos.quick} />
+        </div>
+      </article>
+
+      <!-- Data table -->
+      <article class="ex-card" data-demo="table">
+        <div class="ex-stage">
+          <div class="table-wrap">
+            <div class="table-bar">
+              <span class="sel-count">0 selected</span>
+              <button class="btn btn-sm" type="button" data-act="delete" disabled><span data-mi="trash" set:html={svg('trash', undefined, 16)} data-size="16" />Delete</button>
+            </div>
+            <table class="tbl">
+              <thead>
+                <tr>
+                  <th class="c-check"><button class="ib" type="button" data-act="all" aria-label="Select all rows"><span data-mi="checkbox" set:html={svg('checkbox', 'unchecked', 18)} data-size="18" /></button></th>
+                  <th><button class="th-sort" type="button" data-act="sort" aria-label="Sort by name"><span>Name</span><span data-mi="sort" set:html={svg('sort', 'none', 16)} data-size="16" /></button></th>
+                  <th>Team</th>
+                </tr>
+              </thead>
+              <tbody>
+                {people.map((p) => (
+                  <tr data-name={p.name}>
+                    <td class="c-check"><button class="ib" type="button" data-act="row" aria-pressed="false" aria-label={`Select ${p.name}`}><span data-mi="checkbox" set:html={svg('checkbox', 'unchecked', 18)} data-size="18" /></button></td>
+                    <td>{p.name}</td>
+                    <td>{p.role}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        </div>
+        <div class="ex-text">
+          <h2>Tables</h2>
+          <p>The header checkbox shows indeterminate when only some rows are picked. The sort icon cycles none, ascending and descending, and really sorts the rows.</p>
+          <Uses names={demos.table} />
+        </div>
+      </article>
+
+      <!-- Shop -->
+      <article class="ex-card" data-demo="shop">
+        <div class="ex-stage">
+          <div class="product">
+            <div class="p-img" aria-hidden="true">
+              <button class="ib wish" type="button" data-act="wish" aria-pressed="false" aria-label="Add to wishlist"><span data-mi="wishlist" set:html={svg('wishlist', undefined, 18)} data-size="18" /></button>
+            </div>
+            <div class="p-info"><strong>Canvas tote</strong><span>$24.00</span></div>
+            <button class="btn btn-primary cart-btn" type="button" data-act="cart"><span data-mi="cart" set:html={svg('cart', undefined, 16)} data-size="16" /><span class="cart-label">Add to cart</span></button>
+          </div>
+        </div>
+        <div class="ex-text">
+          <h2>Shopping</h2>
+          <p>The cart fills when the item goes in, and the wishlist heart remembers your pick.</p>
+          <Uses names={demos.shop} />
+        </div>
+      </article>
+
+      <!-- App bar -->
+      <article class="ex-card" data-demo="appbar">
+        <div class="ex-stage">
+          <div class="phone">
+            <div class="appbar">
+              <button class="ib" type="button" data-act="menu" aria-expanded="false" aria-controls="ex-menu" aria-label="Open menu"><span data-mi="menu" set:html={svg('menu')} /></button>
+              <strong>Morph Mail</strong>
+              <button class="ib" type="button" data-act="search" aria-pressed="false" aria-label="Search"><span data-mi="search" set:html={svg('search')} /></button>
+              <button class="ib inbox" type="button" data-act="inbox" aria-label="Inbox, no new mail"><span data-mi="inbox" set:html={svg('inbox')} /></button>
+            </div>
+            <input class="input app-search" type="search" placeholder="Search mail" aria-label="Search mail" hidden />
+            <nav class="app-menu" id="ex-menu" hidden aria-label="Example menu">
+              <a href="#ex-menu">Inbox</a><a href="#ex-menu">Starred</a><a href="#ex-menu">Sent</a><a href="#ex-menu">Archive</a>
+            </nav>
+            <p class="app-body">You're all caught up.</p>
+            <button class="btn btn-sm" type="button" data-act="mail">Simulate new mail</button>
+          </div>
+        </div>
+        <div class="ex-text">
+          <h2>App bars</h2>
+          <p>The menu becomes a close button while open, search opens a field, and the inbox shows new mail with a shape change.</p>
+          <Uses names={demos.appbar} />
+        </div>
+      </article>
+    </div>
+
+    <section class="ex-foot">
+      <h2>Use them in your app</h2>
+      <p>Every icon here is one import. Set its state from your app's state and it morphs on its own.</p>
+      <div class="ex-foot-actions">
+        <a class="btn btn-primary" href="/docs/install">Install MorpCons</a>
+        <a class="btn" href="/library">Browse the library</a>
+      </div>
+    </section>
+  </div>
+</Layout>
+
+<script>
+  import { createMorpCon } from 'morpcons';
+  import 'morpcons/icons/play-pause';
+  import 'morpcons/icons/shuffle';
+  import 'morpcons/icons/repeat';
+  import 'morpcons/icons/volume';
+  import 'morpcons/icons/heart';
+  import 'morpcons/icons/repost';
+  import 'morpcons/icons/bookmark';
+  import 'morpcons/icons/share';
+  import 'morpcons/icons/password';
+  import 'morpcons/icons/save';
+  import 'morpcons/icons/copy';
+  import 'morpcons/icons/download';
+  import 'morpcons/icons/wifi';
+  import 'morpcons/icons/bell';
+  import 'morpcons/icons/mic';
+  import 'morpcons/icons/theme';
+  import 'morpcons/icons/checkbox';
+  import 'morpcons/icons/sort';
+  import 'morpcons/icons/trash';
+  import 'morpcons/icons/wishlist';
+  import 'morpcons/icons/cart';
+  import 'morpcons/icons/menu';
+  import 'morpcons/icons/search';
+  import 'morpcons/icons/inbox';
+  import { confirmModal, copyText, toast } from '../scripts/ui';
+
+  type Ctrl = ReturnType<typeof createMorpCon>;
+  const live = new Map<Element, Ctrl>();
+  document.querySelectorAll<HTMLElement>('.ex-page [data-mi]').forEach((el) => {
+    live.set(el, createMorpCon(el, { icon: el.dataset.mi!, state: el.dataset.state, size: Number(el.dataset.size) || 20 }));
+  });
+  /** The live icon inside `root`. */
+  const ic = (root: Element) => live.get(root.querySelector('[data-mi]')!)!;
+  const demo = (name: string) => document.querySelector<HTMLElement>(`[data-demo="${name}"]`)!;
+  const act = <T extends HTMLElement = HTMLButtonElement>(root: ParentNode, name: string) => root.querySelector<T>(`[data-act="${name}"]`)!;
+  const wait = (ms: number) => new Promise((r) => setTimeout(r, ms));
+  const pressed = (b: HTMLElement) => b.getAttribute('aria-pressed') === 'true';
+  /** Flip a toggle button and its icon between two states. */
+  function toggle(b: HTMLElement, off: string, on: string) {
+    const next = !pressed(b);
+    b.setAttribute('aria-pressed', String(next));
+    ic(b).setState(next ? on : off);
+    return next;
+  }
+
+  /* ---------- media player ---------- */
+  {
+    const root = demo('player');
+    const play = act(root, 'play');
+    play.addEventListener('click', () => {
+      const playing = root.classList.toggle('playing');
+      ic(play).setState(playing ? 'pause' : 'play');
+      play.setAttribute('aria-label', playing ? 'Pause' : 'Play');
+    });
+    act(root, 'shuffle').addEventListener('click', (e) => toggle(e.currentTarget as HTMLElement, 'off', 'on'));
+    act(root, 'volume').addEventListener('click', (e) => {
+      const b = e.currentTarget as HTMLElement;
+      const muted = toggle(b, 'on', 'muted');
+      b.setAttribute('aria-label', muted ? 'Unmute' : 'Mute');
+    });
+    const repeat = act(root, 'repeat');
+    const modes = ['off', 'all', 'one'];
+    repeat.addEventListener('click', () => {
+      const c = ic(repeat);
+      const next = modes[(modes.indexOf(c.state) + 1) % modes.length];
+      c.setState(next);
+      repeat.classList.toggle('on', next !== 'off');
+      repeat.setAttribute('aria-label', `Repeat: ${next}`);
+    });
+  }
+
+  /* ---------- social post ---------- */
+  {
+    const root = demo('post');
+    const counter = (name: string, off: string, on: string) => {
+      const b = act(root, name);
+      b.addEventListener('click', () => {
+        const now = toggle(b, off, on);
+        const n = b.querySelector('.n')!;
+        n.textContent = String(Number(n.textContent) + (now ? 1 : -1));
+      });
+    };
+    counter('like', 'idle', 'liked');
+    counter('repost', 'idle', 'reposted');
+    const bookmark = act(root, 'bookmark');
+    bookmark.addEventListener('click', () => {
+      const saved = toggle(bookmark, 'idle', 'saved');
+      toast(saved ? 'Post has been saved to your bookmarks.' : 'Post has been removed from your bookmarks.');
+    });
+    const share = act(root, 'share');
+    share.addEventListener('click', async () => {
+      const ok = await copyText(location.href);
+      if (!ok) return toast('Copy failed. Your browser blocked clipboard access.', 'err');
+      ic(share).setState('shared');
+      toast('Link has been copied.');
+      await wait(1800);
+      ic(share).setState('idle');
+    });
+  }
+
+  /* ---------- form ---------- */
+  {
+    const root = demo('form');
+    const form = root.querySelector('form')!;
+    const pass = root.querySelector<HTMLInputElement>('#ex-pass')!;
+    const reveal = act(root, 'reveal');
+    reveal.addEventListener('click', () => {
+      const shown = toggle(reveal, 'hidden', 'shown');
+      pass.type = shown ? 'text' : 'password';
+      reveal.setAttribute('aria-label', shown ? 'Hide password' : 'Show password');
+    });
+    const btn = form.querySelector<HTMLButtonElement>('.save-btn')!;
+    const label = btn.querySelector('.save-label')!;
+    form.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const empty = [...form.querySelectorAll<HTMLInputElement>('input[required]')].find((i) => !i.value.trim());
+      if (empty) {
+        empty.focus();
+        return toast(`${empty.labels?.[0]?.firstChild?.textContent ?? 'This field'} is required.`, 'err');
+      }
+      btn.disabled = true;
+      ic(btn).setState('saving');
+      label.textContent = 'Saving…';
+      await wait(1100);
+      ic(btn).setState('saved');
+      label.textContent = 'Saved';
+      toast('Profile has been updated successfully.');
+      await wait(1600);
+      ic(btn).setState('idle');
+      label.textContent = 'Save changes';
+      btn.disabled = false;
+    });
+  }
+
+  /* ---------- copy ---------- */
+  {
+    const root = demo('code');
+    const b = act(root, 'copy');
+    b.addEventListener('click', async () => {
+      const ok = await copyText(root.querySelector('code')!.textContent ?? '');
+      if (!ok) return toast('Copy failed. Your browser blocked clipboard access.', 'err');
+      ic(b).setState('done');
+      b.setAttribute('aria-label', 'Copied');
+      await wait(1600);
+      ic(b).setState('idle');
+      b.setAttribute('aria-label', 'Copy command');
+    });
+  }
+
+  /* ---------- downloads (simulated) ---------- */
+  demo('files').querySelectorAll<HTMLButtonElement>('[data-act="download"]').forEach((b) => {
+    b.addEventListener('click', async () => {
+      const c = ic(b);
+      if (c.state === 'loading') return;
+      if (c.state === 'done') { c.setState('idle'); b.setAttribute('aria-label', `Download ${b.dataset.file}`); return; }
+      c.setState('loading');
+      b.setAttribute('aria-label', `Downloading ${b.dataset.file}`);
+      await wait(1400 + Math.random() * 900);
+      c.setState('done');
+      b.setAttribute('aria-label', `${b.dataset.file} downloaded. Click to reset`);
+      toast(`${b.dataset.file} has been downloaded.`);
+    });
+  });
+
+  /* ---------- quick settings ---------- */
+  {
+    const root = demo('quick');
+    const sub = (b: HTMLElement, text: string) => (b.querySelector('.t-sub')!.textContent = text);
+    const wifi = act(root, 'wifi');
+    wifi.addEventListener('click', async () => {
+      const c = ic(wifi);
+      if (c.state === 'connecting') return;
+      if (c.state === 'on') { c.setState('off'); wifi.setAttribute('aria-pressed', 'false'); sub(wifi, 'Off'); return; }
+      c.setState('connecting');
+      sub(wifi, 'Connecting…');
+      await wait(1300);
+      c.setState('on');
+      wifi.setAttribute('aria-pressed', 'true');
+      sub(wifi, 'Studio 5G');
+    });
+    for (const [name, on, off] of [['bell', 'on', 'off'], ['mic', 'on', 'off']] as const) {
+      const b = act(root, name);
+      b.addEventListener('click', () => sub(b, toggle(b, off, on) ? 'On' : 'Off'));
+    }
+    const theme = act(root, 'theme');
+    theme.addEventListener('click', () => sub(theme, toggle(theme, 'light', 'dark') ? 'Dark' : 'Light'));
+  }
+
+  /* ---------- table ---------- */
+  {
+    const root = demo('table');
+    const body = root.querySelector('tbody')!;
+    const all = act(root, 'all');
+    const del = act(root, 'delete');
+    const rows = () => [...body.querySelectorAll<HTMLButtonElement>('[data-act="row"]')];
+    function sync() {
+      const list = rows();
+      const n = list.filter(pressed).length;
+      ic(all).setState(n === 0 ? 'unchecked' : n === list.length ? 'checked' : 'indeterminate');
+      all.setAttribute('aria-label', n === list.length && n ? 'Clear selection' : 'Select all rows');
+      root.querySelector('.sel-count')!.textContent = `${n} selected`;
+      del.disabled = n === 0;
+    }
+    body.addEventListener('click', (e) => {
+      const b = (e.target as Element).closest<HTMLButtonElement>('[data-act="row"]');
+      if (!b) return;
+      const on = toggle(b, 'unchecked', 'checked');
+      b.closest('tr')!.classList.toggle('sel', on);
+      sync();
+    });
+    all.addEventListener('click', () => {
+      const list = rows();
+      const on = !list.every(pressed);
+      list.forEach((b) => {
+        b.setAttribute('aria-pressed', String(on));
+        ic(b).setState(on ? 'checked' : 'unchecked');
+        b.closest('tr')!.classList.toggle('sel', on);
+      });
+      sync();
+    });
+    const sort = act(root, 'sort');
+    const original = [...body.rows];
+    sort.addEventListener('click', () => {
+      const c = ic(sort);
+      const next = c.state === 'none' ? 'asc' : c.state === 'asc' ? 'desc' : 'none';
+      c.setState(next);
+      sort.closest('th')!.setAttribute('aria-sort', next === 'asc' ? 'ascending' : next === 'desc' ? 'descending' : 'none');
+      const order = next === 'none'
+        ? original.filter((r) => r.isConnected)
+        : [...body.rows].sort((a, b) => a.dataset.name!.localeCompare(b.dataset.name!) * (next === 'asc' ? 1 : -1));
+      body.append(...order);
+    });
+    del.addEventListener('click', async () => {
+      const picked = rows().filter(pressed).map((b) => b.closest('tr')!);
+      const label = picked.length === 1 ? picked[0].dataset.name! : `${picked.length} people`;
+      const ok = await confirmModal({ title: 'Delete selected rows?', body: `${label} will be removed from this example table. Reload the page to bring them back.`, confirm: 'Delete', danger: true });
+      if (!ok) return;
+      ic(del).setState('deleted');
+      picked.forEach((r) => r.remove());
+      sync();
+      toast(`${label} ${picked.length === 1 ? 'has' : 'have'} been deleted successfully.`);
+      await wait(1200);
+      ic(del).setState('idle');
+    });
+  }
+
+  /* ---------- shop ---------- */
+  {
+    const root = demo('shop');
+    const wish = act(root, 'wish');
+    wish.addEventListener('click', () => {
+      const on = toggle(wish, 'idle', 'added');
+      wish.setAttribute('aria-label', on ? 'Remove from wishlist' : 'Add to wishlist');
+      toast(on ? 'Canvas tote has been added to your wishlist.' : 'Canvas tote has been removed from your wishlist.');
+    });
+    const cart = act(root, 'cart');
+    const label = cart.querySelector('.cart-label')!;
+    cart.addEventListener('click', () => {
+      const c = ic(cart);
+      const added = c.state === 'empty';
+      c.setState(added ? 'added' : 'empty');
+      label.textContent = added ? 'In cart' : 'Add to cart';
+      cart.classList.toggle('in-cart', added);
+      toast(added ? 'Canvas tote has been added to your cart.' : 'Canvas tote has been removed from your cart.');
+    });
+  }
+
+  /* ---------- app bar ---------- */
+  {
+    const root = demo('appbar');
+    const menu = act(root, 'menu');
+    const nav = root.querySelector<HTMLElement>('.app-menu')!;
+    menu.addEventListener('click', () => {
+      const open = menu.getAttribute('aria-expanded') !== 'true';
+      menu.setAttribute('aria-expanded', String(open));
+      menu.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+      ic(menu).setState(open ? 'close' : 'menu');
+      nav.hidden = !open;
+    });
+    nav.addEventListener('click', (e) => { e.preventDefault(); menu.click(); });
+    const search = act(root, 'search');
+    const field = root.querySelector<HTMLInputElement>('.app-search')!;
+    search.addEventListener('click', () => {
+      const on = toggle(search, 'idle', 'active');
+      field.hidden = !on;
+      if (on) field.focus();
+    });
+    const inbox = act(root, 'inbox');
+    const body = root.querySelector('.app-body')!;
+    let unread = 0;
+    act(root, 'mail').addEventListener('click', () => {
+      unread++;
+      ic(inbox).setState('new');
+      inbox.dataset.count = String(unread);
+      inbox.setAttribute('aria-label', `Inbox, ${unread} new`);
+      body.textContent = `${unread} new message${unread === 1 ? '' : 's'}. Tap the inbox to read.`;
+    });
+    inbox.addEventListener('click', () => {
+      if (!unread) return;
+      unread = 0;
+      ic(inbox).setState('empty');
+      delete inbox.dataset.count;
+      inbox.setAttribute('aria-label', 'Inbox, no new mail');
+      body.textContent = "You're all caught up.";
+    });
+  }
+</script>
+
+<style>
+  .ex-page { padding-top: 56px; padding-bottom: 96px; }
+  .ex-head { max-width: 720px; margin-bottom: 40px; }
+  .ex-head h1 { font-size: clamp(36px, 5vw, 56px); line-height: 1.05; letter-spacing: -0.03em; margin: 12px 0 14px; }
+  .ex-lede { color: var(--muted); font-size: 17px; line-height: 1.55; margin: 0; }
+
+  .ex-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(340px, 100%), 1fr)); gap: 20px; }
+  .ex-card { display: grid; grid-template-rows: 1fr auto; border: 1px solid var(--line); border-radius: var(--r-lg); background: var(--panel); overflow: hidden; }
+  .ex-stage {
+    display: grid; place-items: center; padding: 32px 24px; min-height: 260px;
+    background-color: var(--paper);
+    background-image: linear-gradient(var(--grid) 1px, transparent 1px), linear-gradient(90deg, var(--grid) 1px, transparent 1px);
+    background-size: 24px 24px; border-bottom: 1px solid var(--line);
+  }
+  .ex-text { padding: 18px 22px 22px; }
+  .ex-text h2 { font-size: 16px; margin: 0 0 6px; letter-spacing: -0.01em; }
+  .ex-text > p { margin: 0; color: var(--muted); font-size: 14px; line-height: 1.5; }
+
+  /* shared icon button */
+  .ib {
+    display: inline-grid; place-items: center; width: 38px; height: 38px; border-radius: 999px; border: 0;
+    background: transparent; color: var(--ink-2); cursor: pointer; transition: background .15s, color .15s;
+  }
+  .ib:hover { background: var(--paper-2); color: var(--ink); }
+  .ib:focus-visible, .pa:focus-visible, .tile:focus-visible, .th-sort:focus-visible { outline: 2px solid var(--signal); outline-offset: 2px; }
+  .ib[aria-pressed='true'], .ib.on { color: var(--signal); }
+  [data-mi] { display: inline-grid; place-items: center; line-height: 0; }
+
+  /* player */
+  .player { width: 100%; max-width: 280px; display: grid; gap: 14px; padding: 18px; border-radius: 18px; background: var(--panel); border: 1px solid var(--line); box-shadow: var(--shadow); }
+  .art { aspect-ratio: 16 / 9; border-radius: 12px; background: linear-gradient(135deg, #2f62f5, #e8542a 70%, #f5b83d); }
+  .track { display: grid; gap: 2px; }
+  .track strong { font-size: 15px; }
+  .track span { font-size: 13px; color: var(--muted); }
+  .progress { height: 4px; border-radius: 4px; background: var(--paper-2); overflow: hidden; }
+  .progress i { display: block; height: 100%; width: 30%; background: var(--ink); border-radius: inherit; }
+  .playing .progress i { animation: ex-progress 12s linear infinite; }
+  @keyframes ex-progress { from { width: 30%; } to { width: 100%; } }
+  .controls { display: flex; justify-content: space-between; align-items: center; }
+  .ib.play { width: 52px; height: 52px; background: var(--ink); color: var(--paper); }
+  .ib.play:hover { background: var(--ink-2); color: var(--paper); }
+
+  /* post */
+  .post { width: 100%; max-width: 320px; padding: 16px; border-radius: 16px; background: var(--panel); border: 1px solid var(--line); box-shadow: var(--shadow); }
+  .post-head { display: flex; gap: 10px; align-items: center; }
+  .post-head div { display: grid; }
+  .post-head strong { font-size: 14px; }
+  .post-head div span { font-size: 12.5px; color: var(--muted); }
+  .avatar { width: 36px; height: 36px; border-radius: 50%; display: grid; place-items: center; font: 600 12px var(--font-sans); background: var(--cobalt); color: #fff; }
+  .post p { font-size: 14px; line-height: 1.5; margin: 12px 0; }
+  .post-actions { display: flex; justify-content: space-between; }
+  .pa { display: inline-flex; align-items: center; gap: 6px; height: 34px; padding: 0 10px; border: 0; border-radius: 999px; background: transparent; color: var(--muted); cursor: pointer; font: 500 13px var(--font-mono); }
+  .pa:hover { background: var(--paper-2); color: var(--ink); }
+  .pa[aria-pressed='true'][data-act='like'] { color: #e0464c; }
+  .pa[aria-pressed='true'][data-act='repost'] { color: var(--ok); }
+  .pa[aria-pressed='true'][data-act='bookmark'] { color: var(--cobalt); }
+
+  /* form */
+  .mini-form { width: 100%; max-width: 300px; display: grid; gap: 14px; padding: 18px; border-radius: 16px; background: var(--panel); border: 1px solid var(--line); box-shadow: var(--shadow); }
+  .pass { position: relative; }
+  .pass .input { padding-right: 44px; }
+  .pass .ib { position: absolute; right: 2px; top: 1px; }
+  .pass .ib[aria-pressed='true'] { color: var(--ink); }
+  .save-btn, .cart-btn { gap: 8px; justify-content: center; }
+
+  /* snippet */
+  .snippet { width: 100%; max-width: 320px; border-radius: 12px; background: var(--code-bg); color: var(--code-ink); overflow: hidden; box-shadow: var(--shadow); }
+  .snippet-head { display: flex; justify-content: space-between; align-items: center; padding: 6px 6px 6px 14px; font: 12px var(--font-mono); color: #8b8e94; border-bottom: 1px solid #2a2d32; }
+  .snippet pre { margin: 0; padding: 16px 14px; font: 14px var(--font-mono); }
+  .snippet pre::before { content: '$ '; color: #6f7279; }
+  .ib.light { color: #b9b8b3; width: 32px; height: 32px; }
+  .ib.light:hover { background: #24262a; color: #fff; }
+
+  /* files */
+  .files { list-style: none; margin: 0; padding: 6px; width: 100%; max-width: 320px; border-radius: 14px; background: var(--panel); border: 1px solid var(--line); box-shadow: var(--shadow); }
+  .files li { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 8px 6px 8px 10px; }
+  .files li + li { border-top: 1px solid var(--line); }
+  .files div { display: grid; min-width: 0; }
+  .files strong { font-size: 13.5px; font-weight: 500; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .files span { font-size: 12px; color: var(--muted); }
+
+  /* quick settings */
+  .tiles { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; width: 100%; max-width: 300px; }
+  .tile { display: grid; justify-items: start; gap: 2px; padding: 14px; border-radius: 16px; border: 1px solid var(--line); background: var(--panel); color: var(--ink-2); cursor: pointer; text-align: left; transition: background .2s, color .2s, border-color .2s; }
+  .tile [data-mi] { margin-bottom: 8px; }
+  .tile[aria-pressed='true'] { background: var(--ink); border-color: var(--ink); color: var(--paper); }
+  .t-label { font: 600 13.5px var(--font-sans); }
+  .t-sub { font-size: 12px; opacity: .65; }
+
+  /* table */
+  .table-wrap { width: 100%; max-width: 340px; border-radius: 14px; background: var(--panel); border: 1px solid var(--line); box-shadow: var(--shadow); overflow-x: auto; }
+  .table-bar { display: flex; align-items: center; justify-content: space-between; padding: 10px 12px 10px 16px; border-bottom: 1px solid var(--line); }
+  .table-bar .btn { gap: 6px; }
+  .sel-count { font-size: 13px; color: var(--muted); }
+  .tbl { width: 100%; border-collapse: collapse; font-size: 14px; }
+  .tbl th { text-align: left; font-weight: 500; font-size: 12.5px; color: var(--muted); padding: 6px 12px; border-bottom: 1px solid var(--line); }
+  .tbl td { padding: 6px 12px; border-bottom: 1px solid var(--line); }
+  .tbl tr:last-child td { border-bottom: 0; }
+  .tbl .c-check { width: 46px; padding: 2px 4px 2px 8px; }
+  .tbl tr.sel td { background: color-mix(in srgb, var(--signal) 7%, transparent); }
+  .tbl .ib[aria-pressed='true'], .tbl thead .ib { color: var(--ink); }
+  .th-sort { display: inline-flex; align-items: center; gap: 6px; border: 0; background: none; padding: 4px 0; font: inherit; color: inherit; cursor: pointer; }
+  .th-sort:hover { color: var(--ink); }
+
+  /* shop */
+  .product { width: 100%; max-width: 240px; display: grid; gap: 12px; padding: 12px; border-radius: 16px; background: var(--panel); border: 1px solid var(--line); box-shadow: var(--shadow); }
+  .p-img { position: relative; aspect-ratio: 4 / 3; border-radius: 10px; background: radial-gradient(circle at 50% 60%, #e9dcc4 0 32%, transparent 33%), linear-gradient(160deg, #f4ead8, #d9c7a6); }
+  .wish { position: absolute; top: 8px; right: 8px; background: color-mix(in srgb, #fff 85%, transparent); color: #2a2c31; }
+  .wish:hover { background: #fff; color: #121316; }
+  .wish[aria-pressed='true'] { color: #e0464c; }
+  .p-info { display: flex; justify-content: space-between; font-size: 14px; padding: 0 2px; }
+  .p-info span { font-family: var(--font-mono); color: var(--muted); }
+  .cart-btn.in-cart { --b-bg: var(--ok); --b-line: var(--ok); --b-fg: #fff; }
+
+  /* app bar */
+  .phone { width: 100%; max-width: 280px; display: grid; gap: 10px; padding: 10px 10px 16px; border-radius: 22px; background: var(--panel); border: 1px solid var(--line); box-shadow: var(--shadow); justify-items: stretch; }
+  .appbar { display: grid; grid-template-columns: auto 1fr auto auto; align-items: center; gap: 2px; }
+  .appbar strong { font-size: 15px; padding-left: 4px; }
+  .inbox { position: relative; }
+  .inbox[data-count]::after { content: attr(data-count); position: absolute; top: 2px; right: 0; min-width: 16px; height: 16px; padding: 0 4px; border-radius: 999px; background: var(--signal); color: #fff; font: 600 10px/16px var(--font-sans); }
+  .app-menu { display: grid; border-radius: 12px; border: 1px solid var(--line); overflow: hidden; }
+  .app-menu[hidden] { display: none; }
+  .app-menu a { padding: 10px 14px; color: var(--ink); font-size: 14px; text-decoration: none; }
+  .app-menu a + a { border-top: 1px solid var(--line); }
+  .app-menu a:hover { background: var(--paper-2); }
+  .app-body { margin: 8px 4px; font-size: 13.5px; color: var(--muted); }
+  .phone .btn { justify-self: start; margin-left: 4px; }
+
+  .ex-foot { margin-top: 64px; padding: 40px; border-radius: var(--r-lg); border: 1px solid var(--line); background: var(--panel); text-align: center; }
+  .ex-foot h2 { margin: 0 0 8px; font-size: 24px; letter-spacing: -0.02em; }
+  .ex-foot p { margin: 0 auto 20px; max-width: 480px; color: var(--muted); }
+  .ex-foot-actions { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; }
+
+  @media (prefers-reduced-motion: reduce) {
+    .playing .progress i { animation: none; width: 60%; }
+  }
+</style>

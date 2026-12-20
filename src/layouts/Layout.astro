@@ -7,7 +7,7 @@ import { site } from '../lib/site';
 interface Props {
   title?: string;
   description?: string;
-  active?: 'home' | 'library' | 'icons' | 'docs';
+  active?: 'home' | 'library' | 'icons' | 'docs' | 'examples';
   bodyClass?: string;
 }
 const { title, description = 'MorpCons — open-source icons that morph between states. React, Vue and web components.', active, bodyClass } = Astro.props;
