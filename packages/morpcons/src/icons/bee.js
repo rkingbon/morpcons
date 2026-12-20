@@ -21,7 +21,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'bee',
   title: 'Bee',
   category: 'creatures',
-  tier: 'free',
   tags: ['bee', 'insect', 'honey', 'buzz', 'pollinator'],
   states: ['idle', 'buzzing'],
   duration: 520,

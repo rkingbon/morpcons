@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'location',
   title: 'Location',
   category: 'maps',
-  tier: 'paid',
   tags: ['location', 'pin', 'map', 'gps', 'locate', 'marker', 'place', 'here'],
   states: ['idle', 'locating', 'located'],
   duration: 460,

@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'dns',
   title: 'DNS',
   category: 'networks',
-  tier: 'paid',
   tags: ['dns', 'domain', 'resolve', 'lookup', 'nameserver', 'record'],
   states: ['idle', 'resolving', 'resolved'],
   revert: { resolved: 1800 },

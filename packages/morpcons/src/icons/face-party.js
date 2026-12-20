@@ -17,7 +17,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'face-party',
   title: 'Party Face',
   category: 'faces',
-  tier: 'paid',
   tags: ['party', 'celebrate', 'birthday', 'festive', 'fun', 'emoji'],
   states: ['idle', 'celebrating'],
   duration: 600,

@@ -25,7 +25,6 @@ export default registerLoader(defineLoader({
   name: 'moon-phase',
   title: 'Moon phase',
   category: 'orbit',
-  tier: 'paid',
   tags: ['moon', 'phase', 'lunar', 'night', 'crescent', 'cycle'],
   duration: 3200,
   still: 0.18,

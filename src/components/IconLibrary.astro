@@ -2,54 +2,42 @@
 /**
  * Shared icon library:
  * filter sidebar, searchable grid, and a side drawer per icon with live states,
- * install code and image export. The client script loads only this pack's icons.
+ * install code and image export. The client script loads only this pack's items.
  */
 import Layout from '../layouts/Layout.astro';
-import BuyButton from './BuyButton.astro';
 import { toSVG, type MorpConDefinition } from 'morpcons';
 import { icon as ui } from '../lib/icons';
 import { customizerDefaults } from '../scripts/customizer';
-import { canViewPro } from '../lib/server/library';
 import '../styles/library.css';
 import LibraryPacks from './LibraryPacks.astro';
-import LibraryUpsell from './LibraryUpsell.astro';
 import Customizer from './Customizer.astro';
 
 interface Props {
-  pack: 'icons' | 'unique' | 'brands';
+  pack: 'icons' | 'brands';
   list: readonly MorpConDefinition[];
   catLabels: Record<string, string>;
   title: string;
   description: string;
-  /** Plural noun used in search, counts and the hint ("icons", "unique icons"). */
+  /** Plural noun used in search, counts and the hint ("icons", "brands"). */
   noun: string;
-  /** Text under the "Full set" heading. */
-  fullsetText?: string;
 }
-const { pack, list, catLabels, title, description, noun, fullsetText } = Astro.props;
-const unlocked = await canViewPro(Astro);
-const icons = unlocked ? list : list.filter((definition) => definition.tier === 'free');
+const { pack, list: icons, catLabels, title, description, noun } = Astro.props;
 const order = Object.keys(catLabels);
 const rank = (c: string) => (order.includes(c) ? order.indexOf(c) : order.length);
 const sorted = [...icons].sort((a, b) => rank(a.category) - rank(b.category) || a.title.localeCompare(b.title));
 const cats = [...new Set(sorted.map((i) => i.category))].map((c) => ({ id: c, label: catLabels[c] ?? c, count: icons.filter((i) => i.category === c).length }));
-const free = icons.filter((i) => i.tier === 'free').length;
-const pro = list.filter((definition) => definition.tier === 'paid').length;
 const defaultStroke = pack === 'brands' ? 0 : customizerDefaults.stroke;
 const two = icons.filter((i) => i.states.length === 2).length;
 const multi = icons.length - two;
+/** Cells per batch: the grid renders this many, then adds more as the reader scrolls. */
+const PAGE = 120;
+const firstPage = sorted.slice(0, PAGE);
 ---
-<Layout title={title} description={description} active="library" license bodyClass="lib-page">
+<Layout title={title} description={description} active="library" bodyClass="lib-page">
   <h1 class="sr-only">{title}</h1>
-  <div class="lib" id="lib" data-pack={pack} data-noun={noun} data-license-catalog={unlocked ? 'unlocked' : 'locked'} style={{ '--icon': `${customizerDefaults.size}px` }}>
+  <div class="lib" id="lib" data-pack={pack} data-noun={noun} style={{ '--icon': `${customizerDefaults.size}px` }}>
     <aside class="side" aria-label="Filters">
-      <LibraryPacks current={pack} {unlocked} />
-      {unlocked && <div class="f-group" role="group" aria-labelledby="f-tier">
-        <h2 id="f-tier">Tier</h2>
-        <button type="button" class="f" data-filter="tier" data-value="all" aria-pressed="true">All<span class="n">{icons.length}</span></button>
-        <button type="button" class="f" data-filter="tier" data-value="free" aria-pressed="false">Free<span class="n">{free}</span></button>
-        <button type="button" class="f" data-filter="tier" data-value="paid" aria-pressed="false">Pro<span class="n">{pro}</span></button>
-      </div>}
+      <LibraryPacks current={pack} />
       <div class="f-group" role="group" aria-labelledby="f-cat">
         <h2 id="f-cat">Category</h2>
         <button type="button" class="f" data-filter="cat" data-value="all" aria-pressed="true">All<span class="n">{icons.length}</span></button>
@@ -71,29 +59,25 @@ const multi = icons.length - two;
           <input id="q" type="search" placeholder={`Search ${icons.length} ${noun}`} autocomplete="off" spellcheck="false" />
         </div>
         <Customizer storageKey="mc-custom-icons" stroke={pack !== 'brands'} />
-        <button class="key-btn" type="button" data-open-license>
-          <span class="when-locked">I have a key</span><span class="when-unlocked"><Fragment set:html={ui('unlock')} />Unlocked</span>
-        </button>
       </div>
 
-      <ul class="grid" id="grid" role="list">
-        {sorted.map((i) => (
-          <li data-name={i.name} data-tier={i.tier} data-cat={i.category} data-n={i.states.length > 2 ? '3' : '2'} data-q={[i.name, i.title, i.category, ...i.tags, ...i.states].join(' ').toLowerCase()}>
-            <button class="cell" type="button" aria-label={`${i.title}${i.tier === 'paid' ? ' (Pro)' : ''}: open details`}>
+      <ul class="grid" id="grid" role="list" data-page={PAGE}>
+        {firstPage.map((i) => (
+          <li data-name={i.name}>
+            <button class="cell" type="button" aria-label={`${i.title}: open details`}>
               <span class="ic" set:html={toSVG(i, { size: customizerDefaults.size, strokeWidth: defaultStroke })} />
-              {i.tier === 'paid' && <span class="pro-dot" aria-hidden="true" title="Pro" />}
               <span class="cell-name">{i.title}</span>
             </button>
           </li>
         ))}
       </ul>
+      <div class="more" id="more" aria-hidden="true"></div>
+      <script type="application/json" id="lib-order" set:html={JSON.stringify(sorted.map((i) => i.name))} />
 
       <div class="empty" id="empty" hidden>
         <p>No {noun} match <strong id="empty-q"></strong>.</p>
         <button class="btn btn-sm" type="button" id="clear">Clear search and filters</button>
       </div>
-
-      {!unlocked && pack !== 'brands' && pro > 0 && fullsetText && <LibraryUpsell {pack} count={pro} title={`${pro} Pro ${noun} in the full set`} description={fullsetText} />}
     </div>
   </div>
 
@@ -106,7 +90,7 @@ const multi = icons.length - two;
     <div class="d-head">
       <div>
         <h2 id="d-title" tabindex="-1"></h2>
-        <p class="d-meta"><span id="d-cat"></span><span class="badge" id="d-tier"></span></p>
+        <p class="d-meta"><span id="d-cat"></span></p>
       </div>
       <button class="btn btn-icon btn-ghost" type="button" id="d-close" aria-label="Close details"><Fragment set:html={ui('x')} /></button>
     </div>
@@ -128,31 +112,18 @@ const multi = icons.length - two;
         <button type="button" role="tab" data-lang="vue" aria-selected="false">Vue</button>
         <button type="button" role="tab" data-lang="html" aria-selected="false">HTML</button>
       </div>
-      <div class="unlocked-only">
-        <div class="code">
-          <div class="code-head"><span id="d-file">React</span><button class="copy-btn" type="button" data-copy="block" aria-label="Copy code"><Fragment set:html={ui('copy')} /><span>Copy</span></button></div>
-          <pre><code id="d-code"></code></pre>
-        </div>
-        <div class="d-export" id="d-export">
-          <button class="btn btn-sm" type="button" id="d-export-toggle" aria-expanded="false" aria-controls="d-export-options">
-            <Fragment set:html={ui('download')} />Export<Fragment set:html={ui('chevron-down', 'd-export-chevron')} />
-          </button>
-          <div class="d-export-options" id="d-export-options" role="group" aria-label="Export current state" hidden>
-            <button type="button" id="d-download-svg"><Fragment set:html={ui('download')} />Download SVG</button>
-            <button type="button" id="d-download-png"><Fragment set:html={ui('download')} />Download PNG</button>
-            <button type="button" id="d-copy-svg"><Fragment set:html={ui('copy')} />Copy SVG</button>
-          </div>
-        </div>
+      <div class="code">
+        <div class="code-head"><span id="d-file">React</span><button class="copy-btn" type="button" data-copy="block" aria-label="Copy code"><Fragment set:html={ui('copy')} /><span>Copy</span></button></div>
+        <pre><code id="d-code"></code></pre>
       </div>
-      <div class="locked">
-        <span class="lock-ic"><Fragment set:html={ui('lock')} /></span>
-        <div>
-          <strong>Pro icon</strong>
-          <p>Install code and source for Pro icons unlock with a license key from your purchase.</p>
-          <div class="locked-actions">
-            <BuyButton size="sm" variant="primary" />
-            <button class="btn btn-sm" type="button" data-open-license>I have a key</button>
-          </div>
+      <div class="d-export" id="d-export">
+        <button class="btn btn-sm" type="button" id="d-export-toggle" aria-expanded="false" aria-controls="d-export-options">
+          <Fragment set:html={ui('download')} />Export<Fragment set:html={ui('chevron-down', 'd-export-chevron')} />
+        </button>
+        <div class="d-export-options" id="d-export-options" role="group" aria-label="Export current state" hidden>
+          <button type="button" id="d-download-svg"><Fragment set:html={ui('download')} />Download SVG</button>
+          <button type="button" id="d-download-png"><Fragment set:html={ui('download')} />Download PNG</button>
+          <button type="button" id="d-copy-svg"><Fragment set:html={ui('copy')} />Copy SVG</button>
         </div>
       </div>
     </div>
@@ -163,11 +134,9 @@ const multi = icons.length - two;
 </Layout>
 
 <script>
-  import { createMorpCon, getMorpCon, registerMorpCon, toSVG } from 'morpcons';
+  import { createMorpCon, getMorpCon, toSVG } from 'morpcons';
   import { copyText, initCopyButtons, toast } from '../scripts/ui';
-  import { proSnippet } from '../scripts/pro-snippet';
   import { customizerDefaults, effectiveStroke, initCustomizer, snippetProps, type Custom } from '../scripts/customizer';
-  import { loadProCatalog } from '../scripts/library';
 
   type Ctrl = ReturnType<typeof createMorpCon>;
   type Def = NonNullable<ReturnType<typeof getMorpCon>>;
@@ -175,20 +144,29 @@ const multi = icons.length - two;
 
   const library = $('lib');
   const catalogs = {
-    icons: () => import('virtual:morpcons-free/icons'),
-    unique: () => import('virtual:morpcons-free/unique'),
-    brands: () => import('virtual:morpcons-free/social'),
+    icons: () => import('morpcons/icons'),
+    brands: () => import('morpcons/social'),
   };
   const pack = library.dataset.pack as keyof typeof catalogs;
-  const freeCatalog = catalogs[pack]();
-  const proCatalog = pack === 'brands' ? undefined : loadProCatalog(library, pack, registerMorpCon);
-  Promise.all([freeCatalog, proCatalog]).then(main);
+  catalogs[pack]().then(main);
 
   function main() {
   const lib = $('lib');
   const noun = lib.dataset.noun || 'icons';
   const grid = $('grid');
-  const items = [...grid.querySelectorAll<HTMLLIElement>('li')];
+  const PAGE = Number(grid.dataset.page) || 120;
+  /** Every item in display order; filters and search run on this, not on the DOM. */
+  const all = (JSON.parse($('lib-order').textContent || '[]') as string[])
+    .map((name) => getMorpCon(name))
+    .filter((d): d is Def => !!d)
+    .map((def) => ({
+      def,
+      n: def.states.length > 2 ? '3' : '2',
+      q: [def.name, def.title, def.category, ...def.tags, ...def.states].join(' ').toLowerCase(),
+    }));
+  const names = new Set(all.map((e) => e.def.name));
+  let shown = all;
+  let rendered = 0;
   const input = $<HTMLInputElement>('q');
   let custom: Custom;
   let { size, stroke } = customizerDefaults;
@@ -204,8 +182,8 @@ const multi = icons.length - two;
     }
     return c;
   };
-  for (const li of items) {
-    const def = getMorpCon(li.dataset.name!)!;
+  const cells = () => grid.querySelectorAll<HTMLLIElement>('li');
+  function wire(li: HTMLLIElement, def: Def) {
     const cell = li.querySelector<HTMLButtonElement>('.cell')!;
     const on = () => live(li).setState(def.states[1]);
     const off = () => ctrls.get(def.name)?.setState(def.states[0]);
@@ -215,6 +193,45 @@ const multi = icons.length - two;
     cell.addEventListener('blur', off);
     cell.addEventListener('click', () => openDrawer(def.name));
   }
+  function makeCell(def: Def) {
+    const li = document.createElement('li');
+    li.dataset.name = def.name;
+    const cell = document.createElement('button');
+    cell.className = 'cell';
+    cell.type = 'button';
+    cell.setAttribute('aria-label', `${def.title}: open details`);
+    const ic = document.createElement('span');
+    ic.className = 'ic';
+    ic.innerHTML = toSVG(def, { size, strokeWidth: stroke });
+    const label = document.createElement('span');
+    label.className = 'cell-name';
+    label.textContent = def.title;
+    cell.append(ic, label);
+    li.append(cell);
+    if (cur?.name === def.name && !drawer.hidden) cell.setAttribute('aria-current', 'true');
+    wire(li, def);
+    return li;
+  }
+
+  /* ---------- infinite scroll: add a batch whenever the sentinel nears the viewport ---------- */
+  const more = $('more');
+  const nearEnd = () => more.getBoundingClientRect().top < innerHeight + 900;
+  function fill() {
+    while (rendered < shown.length && nearEnd()) {
+      const frag = document.createDocumentFragment();
+      for (const e of shown.slice(rendered, rendered + PAGE)) frag.append(makeCell(e.def));
+      rendered = Math.min(shown.length, rendered + PAGE);
+      grid.append(frag);
+    }
+  }
+  new IntersectionObserver((entries) => { if (entries.some((e) => e.isIntersecting)) fill(); }, { rootMargin: '0px 0px 900px 0px' }).observe(more);
+  function reset() {
+    ctrls.forEach((c) => c.destroy());
+    ctrls.clear();
+    grid.replaceChildren();
+    rendered = 0;
+    fill();
+  }
   function applyCustom(c: Custom) {
     custom = pack === 'brands' ? { ...c, stroke: 0, nonScaling: false } : c;
     size = c.size;
@@ -223,17 +240,18 @@ const multi = icons.length - two;
     if (c.color) lib.style.setProperty('--icon-color', c.color);
     else lib.style.removeProperty('--icon-color');
     dIcon.style.color = c.color ?? '';
-    for (const li of items) {
+    for (const li of cells()) {
       const ctrl = ctrls.get(li.dataset.name!);
       if (ctrl) ctrl.update({ size, strokeWidth: stroke });
       else li.querySelector('.ic')!.innerHTML = toSVG(li.dataset.name!, { size, strokeWidth: stroke });
     }
     dctrl?.update({ strokeWidth: stroke });
     renderCode();
+    if (rendered) fill();
   }
 
   /* ---------- filters + search ---------- */
-  const filters: Record<string, string> = { tier: 'all', cat: 'all', n: 'all' };
+  const filters: Record<string, string> = { cat: 'all', n: 'all' };
   document.querySelectorAll<HTMLButtonElement>('.f').forEach((b) => {
     b.addEventListener('click', () => {
       filters[b.dataset.filter!] = b.dataset.value!;
@@ -256,21 +274,16 @@ const multi = icons.length - two;
 
   function apply() {
     const terms = input.value.trim().toLowerCase().split(/\s+/).filter(Boolean);
-    let shown = 0;
-    for (const li of items) {
-      const d = li.dataset;
-      const ok =
-        (filters.tier === 'all' || d.tier === filters.tier) &&
-        (filters.cat === 'all' || d.cat === filters.cat) &&
-        (filters.n === 'all' || d.n === filters.n) &&
-        terms.every((t) => d.q!.includes(t));
-      li.hidden = !ok;
-      if (ok) shown++;
-    }
-    const label = shown === 1 ? `1 ${noun.replace(/s$/, '')}` : `${shown} ${noun}`;
+    shown = all.filter((e) =>
+      (filters.cat === 'all' || e.def.category === filters.cat) &&
+      (filters.n === 'all' || e.n === filters.n) &&
+      terms.every((t) => e.q.includes(t)));
+    reset();
+    const count = shown.length;
+    const label = count === 1 ? `1 ${noun.replace(/s$/, '')}` : `${count} ${noun}`;
     $('hint-n').textContent = label;
     $('live').textContent = label;
-    $('empty').hidden = shown > 0;
+    $('empty').hidden = count > 0;
     $('empty-q').textContent = input.value.trim() ? `“${input.value.trim()}”` : 'these filters';
   }
 
@@ -292,19 +305,15 @@ const multi = icons.length - two;
   const catName = (c: string) => document.querySelector(`.f[data-value="${c}"]`)?.firstChild?.textContent ?? c;
 
   function openDrawer(name: string, { updateUrl = true } = {}) {
-    if (!items.some((item) => item.dataset.name === name)) return;
+    if (!names.has(name)) return;
     const def = getMorpCon(name);
     if (!def) return;
     returnTo = grid.querySelector<HTMLElement>(`li[data-name="${name}"] .cell`);
     cur = def;
     stopPlay();
     setExportOpen(false);
-    drawer.dataset.tier = def.tier;
     $('d-title').textContent = def.title;
     $('d-cat').textContent = catName(def.category);
-    const tier = $('d-tier');
-    tier.textContent = def.tier === 'free' ? 'Free' : 'Pro';
-    tier.className = def.tier === 'free' ? 'badge badge-free' : 'badge';
 
     dctrl?.destroy();
     dIcon.innerHTML = '';
@@ -369,7 +378,7 @@ const multi = icons.length - two;
     if (!cur || !dctrl) return;
     const code = snippet(cur, dctrl.state);
     const modulePack = pack === 'brands' ? 'social' : pack;
-    dCode.textContent = cur.tier === 'free' ? code : proSnippet(code, { dir: modulePack, name: cur.name, registryName: cur.name, lang: lang === 'react' ? 'react' : 'html' });
+    dCode.textContent = code;
     $('d-file').textContent = lang === 'react' ? 'React' : lang === 'vue' ? 'Vue' : 'HTML';
   }
 
@@ -476,8 +485,10 @@ const multi = icons.length - two;
   initCopyButtons(drawer);
   const cz = initCustomizer(document.querySelector<HTMLElement>('[data-cz]')!, applyCustom);
   applyCustom(cz.get());
-  const tierParam = new URLSearchParams(location.search).get('tier');
-  if (tierParam) document.querySelector<HTMLButtonElement>(`.f[data-filter="tier"][data-value="${tierParam === 'free' ? 'free' : tierParam === 'pro' ? 'paid' : 'all'}"]`)?.click();
+  // Hook up the server-rendered first batch, then keep filling as the reader scrolls.
+  cells().forEach((li) => wire(li, getMorpCon(li.dataset.name!)!));
+  rendered = cells().length;
+  fill();
   const initial = new URLSearchParams(location.search).get('icon');
   if (initial) openDrawer(initial, { updateUrl: false });
   }

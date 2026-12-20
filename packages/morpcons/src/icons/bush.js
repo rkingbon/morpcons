@@ -14,7 +14,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'bush',
   title: 'Berry Bush',
   category: 'outdoors',
-  tier: 'paid',
   tags: ['bush', 'shrub', 'berries', 'garden', 'hedge'],
   states: ['bare', 'berries'],
   duration: 600,

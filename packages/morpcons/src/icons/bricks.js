@@ -27,7 +27,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'bricks',
   title: 'Bricks',
   category: 'architecture',
-  tier: 'paid',
   tags: ['bricks', 'wall', 'masonry', 'build', 'construction'],
   states: ['empty', 'stacked'],
   duration: 650,

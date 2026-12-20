@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'loan',
   title: 'Loan',
   category: 'money',
-  tier: 'paid',
   tags: ['loan', 'borrow', 'credit', 'lending', 'financing'],
   states: ['idle', 'approved'],
   revert: { approved: 1800 },

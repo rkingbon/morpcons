@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'air-conditioner',
   title: 'Air Conditioner',
   category: 'household',
-  tier: 'paid',
   tags: ['air-conditioner', 'ac', 'cooling', 'aircon', 'hvac'],
   states: ['off', 'on'],
   duration: 560,

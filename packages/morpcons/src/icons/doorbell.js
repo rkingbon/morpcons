@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'doorbell',
   title: 'Doorbell',
   category: 'household',
-  tier: 'paid',
   tags: ['doorbell', 'ring', 'visitor', 'door', 'chime'],
   states: ['idle', 'ringing'],
   duration: 560,

@@ -16,7 +16,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'fine-tune',
   title: 'Fine-Tune',
   category: 'ai',
-  tier: 'paid',
   tags: ['fine-tune', 'tune', 'adjust', 'custom model', 'dial', 'ai'],
   states: ['base', 'tuned'],
   duration: 650,

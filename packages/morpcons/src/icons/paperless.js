@@ -22,7 +22,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'paperless',
   title: 'Paperless',
   category: 'ecology',
-  tier: 'paid',
   tags: ['paperless', 'digital', 'ebill', 'save', 'trees'],
   states: ['paper', 'digital'],
   duration: 760,

@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'resize',
   title: 'Resize',
   category: 'cursors',
-  tier: 'paid',
   tags: ['resize', 'scale', 'stretch', 'corner', 'cursor', 'size'],
   states: ['idle', 'resizing'],
   duration: 480,

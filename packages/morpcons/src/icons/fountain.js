@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'fountain',
   title: 'Fountain',
   category: 'architecture',
-  tier: 'paid',
   tags: ['fountain', 'plaza', 'park', 'water', 'square'],
   states: ['off', 'on'],
   duration: 620,

@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'auction',
   title: 'Auction',
   category: 'retail',
-  tier: 'paid',
   tags: ['auction', 'bid', 'gavel', 'sold', 'marketplace'],
   states: ['idle', 'sold'],
   duration: 700,

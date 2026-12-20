@@ -16,7 +16,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'connector',
   title: 'Connector',
   category: 'pointers',
-  tier: 'paid',
   tags: ['connector', 'line', 'diagram', 'flowchart', 'link', 'elbow'],
   states: ['straight', 'elbow'],
   duration: 540,

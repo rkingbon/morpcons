@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'audit',
   title: 'Audit',
   category: 'money',
-  tier: 'paid',
   tags: ['audit', 'review', 'compliance', 'inspect', 'accounting'],
   states: ['idle', 'audited'],
   duration: 620,

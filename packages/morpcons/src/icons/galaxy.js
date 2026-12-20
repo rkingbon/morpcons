@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'galaxy',
   title: 'Galaxy',
   category: 'lab',
-  tier: 'paid',
   tags: ['galaxy', 'spiral', 'milky-way', 'space', 'cosmos'],
   states: ['still', 'rotating'],
   duration: 620,

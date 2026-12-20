@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'takeout',
   title: 'Takeout',
   category: 'food',
-  tier: 'free',
   tags: ['takeout', 'takeaway', 'order', 'pickup', 'delivery'],
   states: ['idle', 'ready'],
   duration: 600,

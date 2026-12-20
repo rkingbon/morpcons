@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'cuckoo-clock',
   title: 'Cuckoo Clock',
   category: 'time',
-  tier: 'paid',
   tags: ['cuckoo', 'clock', 'hourly', 'chime', 'vintage'],
   states: ['idle', 'cuckoo'],
   duration: 600,

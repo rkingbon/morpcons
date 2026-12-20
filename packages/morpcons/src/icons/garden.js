@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'garden',
   title: 'Garden Bed',
   category: 'outdoors',
-  tier: 'paid',
   tags: ['garden', 'bed', 'plant', 'vegetables', 'grow'],
   states: ['empty', 'planted'],
   duration: 600,

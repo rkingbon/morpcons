@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'incident',
   title: 'Incident',
   category: 'alerts',
-  tier: 'paid',
   tags: ['incident', 'outage', 'on call', 'issue', 'resolved', 'postmortem'],
   states: ['open', 'resolved'],
   duration: 640,

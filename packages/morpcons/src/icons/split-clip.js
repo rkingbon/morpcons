@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'split-clip',
   title: 'Split Clip',
   category: 'audio-video',
-  tier: 'paid',
   tags: ['split', 'clip', 'cut', 'razor', 'edit'],
   states: ['whole', 'split'],
   duration: 620,

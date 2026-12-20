@@ -16,7 +16,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'classify',
   title: 'Classify',
   category: 'ai',
-  tier: 'paid',
   tags: ['classify', 'sort', 'categorize', 'label', 'group', 'ai'],
   states: ['mixed', 'sorted'],
   duration: 560,

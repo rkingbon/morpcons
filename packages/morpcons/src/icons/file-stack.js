@@ -12,7 +12,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'file-stack',
   title: 'Documents Stack',
   category: 'documents',
-  tier: 'paid',
   tags: ['documents', 'pages', 'stack', 'multiple files', 'batch'],
   states: ['single', 'stacked'],
   duration: 600,

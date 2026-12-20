@@ -13,7 +13,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'gear-shift',
   title: 'Gear Shift',
   category: 'vehicles',
-  tier: 'paid',
   tags: ['gear', 'shift', 'transmission', 'park', 'drive'],
   states: STATES,
   duration: 420,

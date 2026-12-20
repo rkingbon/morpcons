@@ -14,8 +14,7 @@ const tooth = (x1, x2, y) => line(x1, y, x2, y);
 export default registerMorpCon(defineMorpCon({
   name: 'files-zip',
   title: 'Files to Zip',
-  category: 'tech',
-  tier: 'paid',
+  category: 'documents',
   tags: ['files', 'zip', 'archive', 'compress', 'documents', 'bundle', 'pack', 'download', 'export'],
   states: ['files', 'zipped'],
   duration: 660,

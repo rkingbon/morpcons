@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'promotions',
   title: 'Promotions',
   category: 'inbox',
-  tier: 'paid',
   tags: ['promotions', 'offers', 'deals', 'marketing', 'promo', 'tab'],
   states: ['idle', 'new'],
   duration: 640,

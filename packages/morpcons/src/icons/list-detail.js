@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'list-detail',
   title: 'List and Detail',
   category: 'layout',
-  tier: 'paid',
   tags: ['list detail', 'master detail', 'split view', 'inbox layout', 'two pane', 'preview'],
   states: ['list', 'detail'],
   duration: 680,

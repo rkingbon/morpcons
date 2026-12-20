@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'trackpad',
   title: 'Trackpad',
   category: 'hardware',
-  tier: 'paid',
   tags: ['trackpad', 'touchpad', 'gesture', 'laptop', 'swipe', 'input'],
   states: ['idle', 'swiping'],
   duration: 560,

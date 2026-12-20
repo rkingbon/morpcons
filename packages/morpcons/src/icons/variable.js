@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'variable',
   title: 'Variable',
   category: 'developer',
-  tier: 'paid',
   tags: ['variable', 'var', 'value', 'assign', 'parameter', 'code'],
   states: ['idle', 'assigned'],
   duration: 520,

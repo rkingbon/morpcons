@@ -23,7 +23,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'dolphin',
   title: 'Dolphin',
   category: 'creatures',
-  tier: 'paid',
   tags: ['dolphin', 'ocean', 'sea', 'marine', 'jump'],
   states: ['swimming', 'jumping'],
   duration: 620,

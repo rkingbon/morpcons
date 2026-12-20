@@ -20,7 +20,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'chart-sunburst',
   title: 'Sunburst Chart',
   category: 'data-visuals',
-  tier: 'paid',
   tags: ['sunburst', 'hierarchy', 'radial', 'rings', 'breakdown'],
   states: ['collapsed', 'expanded'],
   duration: 620,

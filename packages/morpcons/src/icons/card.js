@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'card',
   title: 'Card Payment',
   category: 'money',
-  tier: 'paid',
   tags: ['credit card', 'card', 'payment', 'pay', 'checkout', 'processing', 'paid', 'debit'],
   states: ['idle', 'processing', 'paid'],
   revert: { paid: 1700 },

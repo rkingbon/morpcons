@@ -12,7 +12,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'desert',
   title: 'Desert',
   category: 'outdoors',
-  tier: 'paid',
   tags: ['desert', 'dunes', 'sand', 'arid', 'sahara'],
   states: ['still', 'windy'],
   duration: 600,

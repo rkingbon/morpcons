@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'wind',
   title: 'Wind',
   category: 'sky',
-  tier: 'paid',
   tags: ['wind', 'breeze', 'air', 'weather', 'gust', 'fan', 'calm', 'windy'],
   states: ['calm', 'windy'],
   duration: 560,

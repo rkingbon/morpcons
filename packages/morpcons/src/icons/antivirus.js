@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'antivirus',
   title: 'Antivirus',
   category: 'privacy',
-  tier: 'paid',
   tags: ['antivirus', 'malware', 'scan', 'virus', 'protection', 'security'],
   states: ['idle', 'scanning', 'clean'],
   duration: 560,

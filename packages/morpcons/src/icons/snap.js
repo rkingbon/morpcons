@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'snap',
   title: 'Snap',
   category: 'creative',
-  tier: 'paid',
   tags: ['snap', 'grid', 'magnet', 'align'],
   states: ['off', 'on'],
   duration: 560,

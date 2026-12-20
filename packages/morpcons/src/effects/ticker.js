@@ -5,7 +5,6 @@ export default registerTextEffect(defineTextEffect({
   name: 'ticker',
   title: 'Stock ticker',
   category: 'numbers',
-  tier: 'paid',
   tags: ['ticker', 'stock', 'price', 'change', 'up', 'down', 'trading'],
   duration: 500,
   stagger: 35,

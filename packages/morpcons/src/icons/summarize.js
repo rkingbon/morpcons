@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'summarize',
   title: 'Summarize',
   category: 'ai',
-  tier: 'paid',
   tags: ['summarize', 'summary', 'tldr', 'condense', 'ai', 'shorten', 'digest', 'text'],
   states: ['full', 'summary'],
   duration: 560,

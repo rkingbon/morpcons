@@ -5,7 +5,7 @@
  *   node scripts/icon-sheet.mjs copy menu heart        # specific icons
  *   node scripts/icon-sheet.mjs --all                  # every icon file
  *   node scripts/icon-sheet.mjs --out tmp/sheets/x.png copy
- *   node scripts/icon-sheet.mjs --pack unique --all     # the Unique pack (src/unique)
+ *   node scripts/icon-sheet.mjs --pack social --all     # another pack (src/social)
  *
  * For each icon the sheet shows: every state (static, 48px), every state at
  * 20px (legibility), then each transition in the cycle (and back) as frames.
@@ -19,11 +19,11 @@ import { dirname, join, resolve } from 'node:path';
 import sharp from 'sharp';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
-// --pack unique reads packages/morpcons/src/unique instead of src/icons.
+// --pack <dir> reads packages/morpcons/src/<dir> instead of src/icons.
 const packArg = process.argv.indexOf('--pack');
 const pack = packArg > 0 ? process.argv[packArg + 1] : 'icons';
 const iconDir = join(root, 'packages/morpcons/src', pack);
-const fileFor = (name) => [iconDir, join(root, 'packages/morpcons/src/icons'), join(root, 'packages/morpcons/src/unique')].map((d) => join(d, `${name}.js`)).find((p) => existsSync(p)) ?? join(iconDir, `${name}.js`);
+const fileFor = (name) => [iconDir, join(root, 'packages/morpcons/src/icons')].map((d) => join(d, `${name}.js`)).find((p) => existsSync(p)) ?? join(iconDir, `${name}.js`);
 const core = await import(pathToFileURL(join(root, 'packages/morpcons/src/core.js')).href);
 const { createMorpCon, toSVG } = core;
 
@@ -105,8 +105,7 @@ for (const name of names) {
   }
   if (!def?._parts) { problems.push(`${name}: default export is not a defineMorpCon() icon`); continue; }
   if (def.name !== name) problems.push(`${name}: file name and icon name ("${def.name}") differ`);
-  for (const k of ['title', 'category', 'tier']) if (!def[k]) problems.push(`${name}: missing ${k}`);
-  if (!['free', 'paid'].includes(def.tier)) problems.push(`${name}: tier must be "free" or "paid"`);
+  for (const k of ['title', 'category']) if (!def[k]) problems.push(`${name}: missing ${k}`);
   if (!def.tags?.length) problems.push(`${name}: add search tags`);
 
   const statics = def.states.map((s) => {
@@ -115,7 +114,7 @@ for (const name of names) {
     return { svg, label: s };
   });
   const small = def.states.map((s) => ({ svg: toSVG(def, { state: s, size: 20 }), label: `${s} @20`, small: true }));
-  rows.push({ title: `${def.name} · ${def.tier} · ${def.category}`, cells: [...statics, ...small] });
+  rows.push({ title: `${def.name} · ${def.category}`, cells: [...statics, ...small] });
 
   const cyc = def.cycle;
   const pairs = cyc.map((s, i) => [s, cyc[(i + 1) % cyc.length]]);

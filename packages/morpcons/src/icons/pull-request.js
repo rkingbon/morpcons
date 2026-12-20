@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'pull-request',
   title: 'Pull Request',
   category: 'developer',
-  tier: 'free',
   tags: ['pull request', 'pr', 'merge request', 'review', 'git', 'branch'],
   states: ['open', 'merged', 'closed'],
   cycle: ['open', 'merged', 'open', 'closed'],

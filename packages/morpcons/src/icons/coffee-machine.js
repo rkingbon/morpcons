@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'coffee-machine',
   title: 'Coffee Machine',
   category: 'household',
-  tier: 'paid',
   tags: ['coffee', 'machine', 'espresso', 'brew', 'kitchen'],
   states: ['idle', 'brewing'],
   duration: 600,

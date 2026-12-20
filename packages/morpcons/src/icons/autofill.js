@@ -15,7 +15,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'autofill',
   title: 'Autofill',
   category: 'identity',
-  tier: 'paid',
   tags: ['autofill', 'password manager', 'keychain', 'saved login', 'fill', 'credentials'],
   states: ['empty', 'filled'],
   duration: 620,

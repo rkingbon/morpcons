@@ -22,7 +22,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'canoe',
   title: 'Canoe',
   category: 'outdoors',
-  tier: 'paid',
   tags: ['canoe', 'kayak', 'paddle', 'river', 'boat'],
   states: ['docked', 'paddling'],
   duration: 620,

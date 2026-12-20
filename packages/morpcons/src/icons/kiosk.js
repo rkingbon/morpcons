@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'kiosk',
   title: 'Kiosk',
   category: 'hardware',
-  tier: 'paid',
   tags: ['kiosk', 'self service', 'terminal', 'check-in', 'screen', 'stand'],
   states: ['idle', 'active'],
   duration: 520,

@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'home',
   title: 'Home',
   category: 'household',
-  tier: 'free',
   tags: ['home', 'house', 'start', 'main', 'dashboard', 'index', 'active'],
   states: ['idle', 'active'],
   duration: 480,

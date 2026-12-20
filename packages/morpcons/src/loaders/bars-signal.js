@@ -16,7 +16,6 @@ export default registerLoader(defineLoader({
   name: 'bars-signal',
   title: 'Signal bars',
   category: 'bars',
-  tier: 'paid',
   tags: ['signal', 'wifi', 'network', 'connecting', 'cellular', 'strength', 'bars'],
   duration: 1800,
   still: 0.5,

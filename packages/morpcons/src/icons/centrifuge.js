@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'centrifuge',
   title: 'Centrifuge',
   category: 'lab',
-  tier: 'paid',
   tags: ['centrifuge', 'spin', 'sample', 'lab', 'separate'],
   states: ['idle', 'spinning'],
   duration: 560,

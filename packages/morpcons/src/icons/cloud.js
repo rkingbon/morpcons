@@ -12,7 +12,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'cloud',
   title: 'Cloud Sync',
   category: 'networks',
-  tier: 'paid',
   tags: ['cloud', 'sync', 'synced', 'syncing', 'offline', 'backup', 'storage', 'upload'],
   states: ['synced', 'syncing', 'offline'],
   duration: 480,

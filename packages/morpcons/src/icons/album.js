@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'album',
   title: 'Album',
   category: 'camera',
-  tier: 'free',
   tags: ['album', 'photos', 'collection', 'book'],
   states: ['closed', 'open'],
   duration: 640,

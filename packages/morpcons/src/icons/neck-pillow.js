@@ -20,7 +20,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'neck-pillow',
   title: 'Neck Pillow',
   category: 'trips',
-  tier: 'paid',
   tags: ['neck', 'pillow', 'travel', 'comfort', 'flight'],
   states: ['flat', 'inflated'],
   duration: 600,

@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'pinch',
   title: 'Pinch',
   category: 'cursors',
-  tier: 'paid',
   tags: ['pinch', 'zoom gesture', 'two fingers', 'touch', 'shrink', 'gesture'],
   states: ['open', 'pinched'],
   duration: 600,

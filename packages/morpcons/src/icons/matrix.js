@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'matrix',
   title: 'Matrix',
   category: 'math',
-  tier: 'paid',
   tags: ['matrix', 'grid', 'linear algebra', 'brackets', 'array'],
   states: ['empty', 'filled'],
   duration: 680,

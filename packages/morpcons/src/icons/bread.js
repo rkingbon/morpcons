@@ -11,7 +11,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'bread',
   title: 'Bread',
   category: 'food',
-  tier: 'paid',
   tags: ['bread', 'loaf', 'bakery', 'toast', 'baked'],
   states: ['whole', 'sliced'],
   duration: 620,

@@ -7,7 +7,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'gif',
   title: 'GIF',
   category: 'messaging',
-  tier: 'paid',
   tags: ['gif', 'animated', 'meme', 'reaction', 'chat', 'media'],
   states: ['idle', 'playing'],
   duration: 520,

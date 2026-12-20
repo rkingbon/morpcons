@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'cherry',
   title: 'Cherries',
   category: 'food',
-  tier: 'paid',
   tags: ['cherry', 'fruit', 'berry', 'sweet', 'summer'],
   states: ['idle', 'picked'],
   duration: 620,

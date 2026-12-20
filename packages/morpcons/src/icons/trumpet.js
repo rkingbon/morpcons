@@ -13,7 +13,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'trumpet',
   title: 'Trumpet',
   category: 'audio-video',
-  tier: 'paid',
   tags: ['trumpet', 'brass', 'horn', 'jazz'],
   states: ['idle', 'playing'],
   duration: 680,

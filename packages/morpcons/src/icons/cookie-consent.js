@@ -14,7 +14,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'cookie-consent',
   title: 'Cookie Consent',
   category: 'privacy',
-  tier: 'free',
   tags: ['cookie', 'consent', 'gdpr', 'tracking', 'banner', 'web privacy'],
   states: ['idle', 'accepted'],
   duration: 640,

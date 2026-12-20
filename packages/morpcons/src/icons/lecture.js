@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'lecture',
   title: 'Lecture',
   category: 'learning',
-  tier: 'paid',
   tags: ['lecture', 'teacher', 'instructor', 'class', 'presentation'],
   states: ['idle', 'presenting'],
   duration: 600,

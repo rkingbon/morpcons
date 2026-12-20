@@ -13,7 +13,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'debate',
   title: 'Debate',
   category: 'community',
-  tier: 'paid',
   tags: ['debate', 'discussion', 'argue', 'opinions', 'versus', 'conversation'],
   states: ['idle', 'arguing'],
   duration: 700,

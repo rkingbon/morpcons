@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'pair',
   title: 'Pair',
   category: 'people',
-  tier: 'paid',
   tags: ['pair', 'buddy', 'partner', 'pairing', 'mentor', 'duo'],
   states: ['solo', 'paired'],
   duration: 680,

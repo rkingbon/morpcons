@@ -20,7 +20,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'safety-goggles',
   title: 'Safety Goggles',
   category: 'lab',
-  tier: 'paid',
   tags: ['goggles', 'safety', 'protection', 'eyes', 'lab'],
   states: ['off', 'on'],
   duration: 560,

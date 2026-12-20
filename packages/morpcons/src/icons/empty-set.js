@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'empty-set',
   title: 'Empty Set',
   category: 'math',
-  tier: 'paid',
   tags: ['empty set', 'null', 'none', 'zero', 'set theory'],
   states: ['set', 'empty'],
   duration: 640,

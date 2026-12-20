@@ -28,8 +28,7 @@ const dots = Object.fromEntries([8, 12, 16].map((x, i) => [`dot${i}`, { d: circl
 export default registerMorpCon(defineMorpCon({
   name: 'bubble-idea',
   title: 'Chat to Idea',
-  category: 'communication',
-  tier: 'paid',
+  category: 'messaging',
   tags: ['chat', 'speech bubble', 'lightbulb', 'idea', 'brainstorm', 'suggestion', 'tip', 'insight'],
   states: ['chat', 'idea'],
   duration: 660,

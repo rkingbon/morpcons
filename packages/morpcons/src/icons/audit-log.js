@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'audit-log',
   title: 'Audit Log',
   category: 'privacy',
-  tier: 'paid',
   tags: ['audit log', 'activity log', 'history', 'compliance', 'trail', 'events'],
   states: ['idle', 'logged'],
   duration: 620,

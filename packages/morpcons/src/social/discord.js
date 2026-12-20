@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'discord',
   title: 'Discord',
   category: 'social',
-  tier: 'free',
   tags: ['social media', 'brand', 'chat', 'community', 'gaming'],
   states: ['idle', 'active'],
   duration: 360,

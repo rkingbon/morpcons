@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'recurring',
   title: 'Recurring Event',
   category: 'time',
-  tier: 'paid',
   tags: ['recurring', 'repeat', 'weekly', 'series', 'routine'],
   states: ['once', 'recurring'],
   duration: 680,

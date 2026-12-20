@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'student',
   title: 'Student',
   category: 'learning',
-  tier: 'paid',
   tags: ['student', 'learner', 'pupil', 'graduate', 'alumni'],
   states: ['idle', 'graduated'],
   duration: 580,

@@ -20,7 +20,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'contact-share',
   title: 'Share Contact',
   category: 'people',
-  tier: 'paid',
   tags: ['share contact', 'vcard', 'business card', 'send contact', 'card', 'details'],
   states: ['idle', 'shared'],
   duration: 680,

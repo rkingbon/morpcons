@@ -27,7 +27,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'crutches',
   title: 'Crutches',
   category: 'inclusive',
-  tier: 'paid',
   tags: ['crutches', 'injury', 'mobility', 'walking aid', 'recovery', 'disability'],
   states: ['idle', 'walking'],
   duration: 560,

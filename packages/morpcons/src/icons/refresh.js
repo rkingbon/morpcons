@@ -7,7 +7,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'refresh',
   title: 'Sync',
   category: 'pointers',
-  tier: 'paid',
   tags: ['refresh', 'sync', 'reload', 'update', 'rotate', 'synced'],
   states: ['idle', 'syncing', 'synced'],
   revert: { synced: 1800 },

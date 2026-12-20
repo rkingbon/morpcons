@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'sticky-keys',
   title: 'Sticky Keys',
   category: 'inclusive',
-  tier: 'paid',
   tags: ['sticky keys', 'modifier', 'keyboard', 'shift', 'motor', 'settings'],
   states: ['off', 'on'],
   duration: 520,

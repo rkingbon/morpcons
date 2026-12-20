@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'burst',
   title: 'Burst',
   category: 'camera',
-  tier: 'paid',
   tags: ['burst', 'continuous', 'shots', 'sequence'],
   states: ['single', 'burst'],
   duration: 620,

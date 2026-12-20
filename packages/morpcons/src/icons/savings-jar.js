@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'savings-jar',
   title: 'Savings Jar',
   category: 'money',
-  tier: 'free',
   tags: ['savings', 'jar', 'save', 'piggy', 'goal'],
   states: ['empty', 'full'],
   duration: 640,

@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'dropdown',
   title: 'Dropdown',
   category: 'layout',
-  tier: 'free',
   tags: ['dropdown', 'select', 'menu', 'picker', 'options', 'combobox'],
   states: ['closed', 'open'],
   duration: 520,

@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'chevron',
   title: 'Expand / Collapse',
   category: 'pointers',
-  tier: 'free',
   tags: ['chevron', 'expand', 'collapse', 'accordion', 'dropdown', 'caret', 'arrow'],
   states: ['collapsed', 'expanded'],
   duration: 340,

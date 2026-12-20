@@ -12,7 +12,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'bedtime',
   title: 'Bedtime',
   category: 'time',
-  tier: 'paid',
   tags: ['bedtime', 'sleep', 'night', 'wind down', 'sleep schedule'],
   states: ['awake', 'asleep'],
   duration: 700,

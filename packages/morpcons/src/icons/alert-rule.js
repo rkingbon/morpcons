@@ -11,7 +11,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'alert-rule',
   title: 'Alert Rule',
   category: 'alerts',
-  tier: 'paid',
   tags: ['alert rule', 'trigger', 'automation', 'condition', 'monitoring', 'notify'],
   states: ['idle', 'triggered'],
   duration: 680,

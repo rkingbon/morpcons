@@ -14,7 +14,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'hiking-boot',
   title: 'Hiking Boot',
   category: 'outdoors',
-  tier: 'paid',
   tags: ['hiking', 'boot', 'trek', 'walk', 'trail'],
   states: ['idle', 'walking'],
   duration: 560,

@@ -10,8 +10,7 @@ const leg = (x1, y1, x2, y2) => ({ d: line(x1, y1, x2, y2), fixed: { draw: 0 } }
 export default registerMorpCon(defineMorpCon({
   name: 'bug-check',
   title: 'Bug to Check',
-  category: 'tech',
-  tier: 'paid',
+  category: 'developer',
   tags: ['bug', 'fix', 'fixed', 'debug', 'check', 'resolved', 'issue', 'qa', 'done'],
   states: ['bug', 'fixed'],
   duration: 640,

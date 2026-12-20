@@ -22,7 +22,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'mail-merge',
   title: 'Mail Merge',
   category: 'inbox',
-  tier: 'paid',
   tags: ['mail merge', 'personalize', 'bulk', 'template', 'variables', 'campaign'],
   states: ['template', 'merged'],
   duration: 680,

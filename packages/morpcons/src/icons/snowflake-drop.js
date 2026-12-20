@@ -74,8 +74,7 @@ for (let i = 0; i < 6; i++) {
 export default registerMorpCon(defineMorpCon({
   name: 'snowflake-drop',
   title: 'Snowflake to Drop',
-  category: 'weather',
-  tier: 'paid',
+  category: 'sky',
   tags: ['snowflake', 'snow', 'drop', 'water', 'melt', 'thaw', 'winter', 'cold', 'temperature', 'weather'],
   states: ['snow', 'drop'],
   duration: 720,

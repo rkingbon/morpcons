@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'rain-gauge',
   title: 'Rain Gauge',
   category: 'sky',
-  tier: 'paid',
   tags: ['rain', 'gauge', 'rainfall', 'measure', 'precipitation'],
   states: ['empty', 'full'],
   duration: 700,

@@ -19,7 +19,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'bat',
   title: 'Bat',
   category: 'creatures',
-  tier: 'paid',
   tags: ['bat', 'night', 'halloween', 'cave', 'wings'],
   states: ['hanging', 'flying'],
   duration: 600,

@@ -17,7 +17,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'message-edit',
   title: 'Edit Message',
   category: 'messaging',
-  tier: 'paid',
   tags: ['edit message', 'edited', 'correct', 'change', 'chat', 'update'],
   states: ['idle', 'edited'],
   duration: 560,

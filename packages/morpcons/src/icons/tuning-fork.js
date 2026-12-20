@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'tuning-fork',
   title: 'Tuning Fork',
   category: 'audio-video',
-  tier: 'paid',
   tags: ['tuning', 'fork', 'pitch', 'tune'],
   states: ['idle', 'ringing'],
   duration: 560,

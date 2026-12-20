@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'trash',
   title: 'Delete',
   category: 'documents',
-  tier: 'paid',
   tags: ['trash', 'delete', 'remove', 'bin', 'deleted', 'discard'],
   states: ['idle', 'deleted'],
   duration: 620,

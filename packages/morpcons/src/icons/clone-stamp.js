@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'clone-stamp',
   title: 'Clone Stamp',
   category: 'creative',
-  tier: 'paid',
   tags: ['clone', 'stamp', 'duplicate', 'retouch'],
   states: ['idle', 'stamped'],
   duration: 560,

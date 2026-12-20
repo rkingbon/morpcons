@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'jersey',
   title: 'Jersey',
   category: 'fitness',
-  tier: 'paid',
   tags: ['jersey', 'shirt', 'team', 'uniform', 'player'],
   states: ['plain', 'numbered'],
   duration: 620,

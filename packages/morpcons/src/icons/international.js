@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'international',
   title: 'International Shipping',
   category: 'shipping',
-  tier: 'free',
   tags: ['international', 'worldwide', 'global', 'overseas', 'cross border'],
   states: ['domestic', 'international'],
   duration: 640,

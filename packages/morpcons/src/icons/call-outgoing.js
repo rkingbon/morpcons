@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'call-outgoing',
   title: 'Outgoing Call',
   category: 'messaging',
-  tier: 'paid',
   tags: ['outgoing call', 'calling', 'dial', 'phone', 'call', 'ring out'],
   states: ['idle', 'calling'],
   duration: 520,

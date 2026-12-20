@@ -14,7 +14,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'user-find',
   title: 'Find User',
   category: 'people',
-  tier: 'paid',
   tags: ['find user', 'search people', 'lookup', 'directory', 'member search', 'people search'],
   states: ['idle', 'searching'],
   duration: 600,

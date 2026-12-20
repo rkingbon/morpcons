@@ -11,7 +11,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'recipe',
   title: 'Recipe',
   category: 'food',
-  tier: 'paid',
   tags: ['recipe', 'cookbook', 'cooking', 'instructions', 'meal'],
   states: ['closed', 'open'],
   duration: 600,

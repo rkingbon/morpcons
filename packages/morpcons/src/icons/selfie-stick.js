@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'selfie-stick',
   title: 'Selfie Stick',
   category: 'camera',
-  tier: 'paid',
   tags: ['selfie', 'stick', 'pole', 'extend'],
   states: ['folded', 'extended'],
   duration: 680,

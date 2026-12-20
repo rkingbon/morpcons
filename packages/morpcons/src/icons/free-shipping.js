@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'free-shipping',
   title: 'Free Shipping',
   category: 'shipping',
-  tier: 'free',
   tags: ['free shipping', 'free delivery', 'offer', 'no cost', 'promo'],
   states: ['idle', 'applied'],
   duration: 520,

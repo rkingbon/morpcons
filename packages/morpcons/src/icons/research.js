@@ -13,7 +13,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'research',
   title: 'Deep Research',
   category: 'ai',
-  tier: 'paid',
   tags: ['research', 'deep research', 'investigate', 'web', 'sources', 'search'],
   states: ['idle', 'researching', 'done'],
   revert: { done: 1800 },

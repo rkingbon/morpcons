@@ -18,7 +18,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'neural-net',
   title: 'Neural Network',
   category: 'ai',
-  tier: 'free',
   tags: ['neural', 'network', 'model', 'deep learning', 'ai', 'nodes'],
   states: ['idle', 'active'],
   duration: 650,

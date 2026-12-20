@@ -20,7 +20,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'roof',
   title: 'Roof',
   category: 'architecture',
-  tier: 'paid',
   tags: ['roof', 'roofing', 'repair', 'shingles', 'house'],
   states: ['damaged', 'repaired'],
   duration: 650,

@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'accordion',
   title: 'Accordion',
   category: 'layout',
-  tier: 'free',
   tags: ['accordion', 'collapse', 'expand', 'faq', 'sections', 'disclosure'],
   states: ['collapsed', 'expanded'],
   duration: 520,

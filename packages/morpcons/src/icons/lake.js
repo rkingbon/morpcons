@@ -11,7 +11,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'lake',
   title: 'Lake',
   category: 'outdoors',
-  tier: 'paid',
   tags: ['lake', 'pond', 'water', 'calm', 'ripple'],
   states: ['calm', 'rippling'],
   duration: 600,

@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'iot-device',
   title: 'IoT Device',
   category: 'networks',
-  tier: 'paid',
   tags: ['iot', 'smart device', 'sensor', 'connected', 'device', 'internet of things'],
   states: ['offline', 'online'],
   duration: 540,

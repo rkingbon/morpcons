@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'siren',
   title: 'Siren',
   category: 'alerts',
-  tier: 'free',
   tags: ['siren', 'emergency', 'alarm', 'police', 'urgent', 'beacon'],
   states: ['off', 'on'],
   duration: 560,

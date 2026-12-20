@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'fuel-pump',
   title: 'Fuel Pump',
   category: 'vehicles',
-  tier: 'free',
   tags: ['fuel', 'gas', 'petrol', 'station', 'pump'],
   states: ['idle', 'fueling'],
   duration: 560,

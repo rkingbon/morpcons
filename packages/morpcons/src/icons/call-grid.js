@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'call-grid',
   title: 'Call Layout',
   category: 'messaging',
-  tier: 'paid',
   tags: ['gallery view', 'speaker view', 'layout', 'video call', 'tiles', 'participants'],
   states: ['speaker', 'grid'],
   duration: 560,

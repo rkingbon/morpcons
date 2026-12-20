@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'garage-door',
   title: 'Garage Door',
   category: 'household',
-  tier: 'paid',
   tags: ['garage', 'door', 'opener', 'car', 'home'],
   states: ['closed', 'open'],
   duration: 640,

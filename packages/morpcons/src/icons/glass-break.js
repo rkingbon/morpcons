@@ -14,7 +14,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'glass-break',
   title: 'Glass Break Sensor',
   category: 'privacy',
-  tier: 'paid',
   tags: ['glass break', 'window sensor', 'burglary', 'break in', 'alarm', 'detector'],
   states: ['intact', 'broken'],
   duration: 600,

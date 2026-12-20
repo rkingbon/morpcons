@@ -15,7 +15,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'chart-radar',
   title: 'Radar Chart',
   category: 'data-visuals',
-  tier: 'paid',
   tags: ['radar', 'spider', 'skills', 'comparison', 'polygon'],
   states: ['small', 'large'],
   duration: 580,

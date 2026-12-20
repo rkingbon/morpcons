@@ -29,7 +29,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'tool-call',
   title: 'Tool Call',
   category: 'ai',
-  tier: 'paid',
   tags: ['tool call', 'function', 'tool use', 'agent', 'action', 'plugin'],
   states: ['idle', 'calling', 'done'],
   revert: { done: 1600 },

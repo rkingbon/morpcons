@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'specimen-jar',
   title: 'Specimen Jar',
   category: 'lab',
-  tier: 'paid',
   tags: ['specimen', 'jar', 'sample', 'biology', 'collection'],
   states: ['empty', 'preserved'],
   duration: 650,

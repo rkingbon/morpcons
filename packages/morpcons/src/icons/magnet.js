@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'magnet',
   title: 'Magnet',
   category: 'workshop',
-  tier: 'free',
   tags: ['magnet', 'attract', 'magnetic', 'pull'],
   states: ['off', 'attracting'],
   duration: 560,

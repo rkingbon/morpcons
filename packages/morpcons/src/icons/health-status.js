@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'health-status',
   title: 'Health Status',
   category: 'alerts',
-  tier: 'paid',
   tags: ['health', 'uptime', 'status', 'monitoring', 'heartbeat', 'service'],
   states: ['healthy', 'degraded', 'down'],
   duration: 600,

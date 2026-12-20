@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'water-tower',
   title: 'Water Tower',
   category: 'architecture',
-  tier: 'paid',
   tags: ['water', 'tower', 'tank', 'supply', 'utility'],
   states: ['empty', 'full'],
   duration: 650,

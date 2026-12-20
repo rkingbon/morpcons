@@ -14,7 +14,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'lifebuoy',
   title: 'Lifebuoy',
   category: 'alerts',
-  tier: 'paid',
   tags: ['lifebuoy', 'support', 'help', 'rescue', 'assistance', 'help center'],
   states: ['idle', 'spinning'],
   duration: 760,

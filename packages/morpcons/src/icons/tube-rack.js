@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'tube-rack',
   title: 'Sample Rack',
   category: 'lab',
-  tier: 'paid',
   tags: ['rack', 'samples', 'tubes', 'batch', 'lab'],
   states: ['empty', 'full'],
   duration: 560,

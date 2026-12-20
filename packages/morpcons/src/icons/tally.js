@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'tally',
   title: 'Tally Marks',
   category: 'math',
-  tier: 'paid',
   tags: ['tally', 'count', 'marks', 'score', 'counter'],
   states: ['four', 'five'],
   duration: 560,

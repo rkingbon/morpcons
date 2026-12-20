@@ -11,7 +11,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'multi-select',
   title: 'Multi Select',
   category: 'cursors',
-  tier: 'paid',
   tags: ['multi select', 'multiple', 'bulk', 'selection', 'many', 'checkboxes'],
   states: ['single', 'multiple'],
   duration: 560,

@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'parentheses',
   title: 'Parentheses',
   category: 'math',
-  tier: 'paid',
   tags: ['parentheses', 'brackets', 'group', 'expression', 'order'],
   states: ['open', 'grouped'],
   duration: 600,

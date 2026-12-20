@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'rotate',
   title: 'Rotate',
   category: 'creative',
-  tier: 'paid',
   tags: ['rotate', 'orientation', 'portrait', 'landscape', 'turn', 'image', 'screen', 'rotate 90'],
   states: ['portrait', 'landscape'],
   duration: 560,

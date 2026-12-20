@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'ballot-box',
   title: 'Ballot Box',
   category: 'community',
-  tier: 'paid',
   tags: ['ballot', 'election', 'vote', 'cast vote', 'democracy', 'poll'],
   states: ['empty', 'cast'],
   duration: 800,

@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'sailboat',
   title: 'Sailboat',
   category: 'vehicles',
-  tier: 'paid',
   tags: ['sailboat', 'sail', 'yacht', 'boat', 'sea'],
   states: ['calm', 'sailing'],
   duration: 620,

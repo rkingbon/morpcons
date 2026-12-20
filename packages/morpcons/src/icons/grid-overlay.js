@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'grid-overlay',
   title: 'Grid Overlay',
   category: 'camera',
-  tier: 'paid',
   tags: ['grid', 'overlay', 'thirds', 'composition'],
   states: ['off', 'on'],
   duration: 640,

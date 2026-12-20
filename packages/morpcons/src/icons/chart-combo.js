@@ -15,7 +15,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'chart-combo',
   title: 'Combo Chart',
   category: 'data-visuals',
-  tier: 'paid',
   tags: ['combo', 'mixed', 'bar and line', 'overlay', 'dual axis'],
   states: ['bars', 'combo'],
   duration: 620,

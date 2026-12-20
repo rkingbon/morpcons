@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'appointment',
   title: 'Appointment',
   category: 'health',
-  tier: 'free',
   tags: ['appointment', 'booking', 'doctor', 'visit', 'schedule'],
   states: ['idle', 'booked'],
   duration: 520,

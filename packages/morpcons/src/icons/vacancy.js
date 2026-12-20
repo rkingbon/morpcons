@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'vacancy',
   title: 'Vacancy',
   category: 'people',
-  tier: 'paid',
   tags: ['vacancy', 'hiring', 'open role', 'job', 'recruit', 'position'],
   states: ['open', 'filled'],
   duration: 660,

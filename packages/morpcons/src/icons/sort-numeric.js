@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'sort-numeric',
   title: 'Sort 1 to 9',
   category: 'type',
-  tier: 'paid',
   tags: ['sort', 'numeric', '1 to 9', 'order', 'ascending', 'descending'],
   states: ['asc', 'desc'],
   duration: 520,

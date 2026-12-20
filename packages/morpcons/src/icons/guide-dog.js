@@ -13,7 +13,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'guide-dog',
   title: 'Guide Dog',
   category: 'inclusive',
-  tier: 'paid',
   tags: ['guide dog', 'service animal', 'blind', 'assistance dog', 'harness', 'mobility'],
   states: ['idle', 'walking'],
   duration: 520,

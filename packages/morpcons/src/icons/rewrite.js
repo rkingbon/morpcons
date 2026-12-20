@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'rewrite',
   title: 'Rewrite',
   category: 'ai',
-  tier: 'paid',
   tags: ['rewrite', 'rephrase', 'paraphrase', 'improve', 'edit', 'tone'],
   states: ['original', 'rewritten'],
   duration: 620,

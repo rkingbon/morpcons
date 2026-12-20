@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'screen-record',
   title: 'Screen Record',
   category: 'audio-video',
-  tier: 'paid',
   tags: ['screen', 'record', 'capture', 'recording'],
   states: ['idle', 'recording'],
   duration: 460,

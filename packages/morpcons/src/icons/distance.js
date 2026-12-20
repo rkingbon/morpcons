@@ -13,7 +13,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'distance',
   title: 'Distance',
   category: 'maps',
-  tier: 'free',
   tags: ['distance', 'measure', 'ruler', 'length', 'map'],
   states: ['idle', 'measuring'],
   duration: 600,

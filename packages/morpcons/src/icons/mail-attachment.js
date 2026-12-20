@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'mail-attachment',
   title: 'Email Attachment',
   category: 'inbox',
-  tier: 'free',
   tags: ['attachment', 'email attachment', 'paperclip', 'file', 'attach', 'mail'],
   states: ['idle', 'attached'],
   duration: 560,

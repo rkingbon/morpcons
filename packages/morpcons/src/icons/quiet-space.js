@@ -14,7 +14,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'quiet-space',
   title: 'Quiet Space',
   category: 'inclusive',
-  tier: 'paid',
   tags: ['quiet room', 'sensory', 'calm', 'autism', 'noise', 'low stimulation'],
   states: ['busy', 'quiet'],
   duration: 600,

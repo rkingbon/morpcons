@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'elevation',
   title: 'Elevation',
   category: 'maps',
-  tier: 'paid',
   tags: ['elevation', 'altitude', 'profile', 'hill', 'climb'],
   states: ['flat', 'climb'],
   duration: 600,

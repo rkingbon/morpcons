@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'vegan',
   title: 'Vegan',
   category: 'food',
-  tier: 'paid',
   tags: ['vegan', 'vegetarian', 'plant-based', 'diet', 'label'],
   states: ['off', 'on'],
   duration: 560,

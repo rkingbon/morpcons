@@ -18,7 +18,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'face-devil',
   title: 'Devil',
   category: 'faces',
-  tier: 'paid',
   tags: ['devil', 'mischief', 'evil', 'naughty', 'horns', 'emoji'],
   states: ['idle', 'horns'],
   duration: 520,

@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'instant-camera',
   title: 'Instant Camera',
   category: 'camera',
-  tier: 'paid',
   tags: ['instant', 'camera', 'polaroid', 'print'],
   states: ['idle', 'printed'],
   duration: 900,

@@ -16,7 +16,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'focus-mode',
   title: 'Focus Mode',
   category: 'layout',
-  tier: 'paid',
   tags: ['focus mode', 'zen', 'distraction free', 'center', 'hide panels', 'writing'],
   states: ['off', 'on'],
   duration: 640,

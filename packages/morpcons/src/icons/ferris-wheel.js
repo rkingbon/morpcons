@@ -14,7 +14,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'ferris-wheel',
   title: 'Ferris Wheel',
   category: 'trips',
-  tier: 'paid',
   tags: ['ferris', 'wheel', 'fair', 'amusement', 'ride'],
   states: ['idle', 'turning'],
   duration: 500,

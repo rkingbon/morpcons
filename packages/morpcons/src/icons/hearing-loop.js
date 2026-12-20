@@ -11,7 +11,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'hearing-loop',
   title: 'Hearing Loop',
   category: 'inclusive',
-  tier: 'paid',
   tags: ['hearing loop', 't-coil', 'induction loop', 'ear', 'hearing', 'venue'],
   states: ['off', 'active'],
   duration: 560,

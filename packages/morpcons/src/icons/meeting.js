@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'meeting',
   title: 'Meeting',
   category: 'people',
-  tier: 'paid',
   tags: ['meeting', 'team meeting', 'discussion', 'conference', 'huddle', 'collaboration'],
   states: ['idle', 'in-meeting'],
   duration: 620,

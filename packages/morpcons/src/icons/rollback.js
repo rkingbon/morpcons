@@ -17,7 +17,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'rollback',
   title: 'Rollback',
   category: 'developer',
-  tier: 'paid',
   tags: ['rollback', 'revert', 'undo deploy', 'restore', 'previous', 'recover'],
   states: ['idle', 'rolling-back', 'done'],
   revert: { done: 1800 },

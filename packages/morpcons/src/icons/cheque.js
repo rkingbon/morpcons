@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'cheque',
   title: 'Cheque',
   category: 'money',
-  tier: 'paid',
   tags: ['cheque', 'check', 'payment', 'sign', 'bank'],
   states: ['blank', 'signed'],
   duration: 640,

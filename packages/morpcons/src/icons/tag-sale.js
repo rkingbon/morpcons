@@ -12,8 +12,7 @@ const slash = align([0, 0.2, 0.4, 0.6, 0.8, 1, 1, 0.8, 0.6, 0.4, 0.2, 0].map(ler
 export default registerMorpCon(defineMorpCon({
   name: 'tag-sale',
   title: 'Tag to Sale',
-  category: 'commerce',
-  tier: 'paid',
+  category: 'retail',
   tags: ['tag', 'price', 'sale', 'discount', 'percent', 'offer', 'deal', 'coupon', 'promo'],
   states: ['tag', 'sale'],
   duration: 640,

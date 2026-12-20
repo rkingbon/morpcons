@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'group-by',
   title: 'Group By',
   category: 'layout',
-  tier: 'paid',
   tags: ['group by', 'grouping', 'sections', 'categorize', 'table', 'list'],
   states: ['flat', 'grouped'],
   duration: 560,

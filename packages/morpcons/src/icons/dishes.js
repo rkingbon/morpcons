@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'dishes',
   title: 'Dishes',
   category: 'household',
-  tier: 'paid',
   tags: ['dishes', 'plates', 'wash', 'kitchen', 'clean'],
   states: ['dirty', 'clean'],
   duration: 600,

@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'font-readable',
   title: 'Readable Font',
   category: 'inclusive',
-  tier: 'paid',
   tags: ['dyslexia', 'readable font', 'font', 'legibility', 'reading', 'typeface'],
   states: ['default', 'readable'],
   duration: 520,

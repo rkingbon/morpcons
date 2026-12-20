@@ -33,7 +33,6 @@ export default registerLoader(defineLoader({
   name: 'heartbeat',
   title: 'Heartbeat',
   category: 'pulse',
-  tier: 'paid',
   tags: ['heartbeat', 'ecg', 'pulse', 'health', 'medical', 'monitor', 'cardio'],
   duration: 1800,
   still: 0.62,

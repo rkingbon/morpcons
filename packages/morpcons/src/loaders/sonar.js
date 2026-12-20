@@ -18,7 +18,6 @@ export default registerLoader(defineLoader({
   name: 'sonar',
   title: 'Sonar',
   category: 'pulse',
-  tier: 'paid',
   tags: ['sonar', 'signal', 'broadcast', 'wireless', 'transmit', 'waves', 'connect'],
   duration: 1800,
   still: 0.15,

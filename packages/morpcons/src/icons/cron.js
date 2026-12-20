@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'cron',
   title: 'Cron Job',
   category: 'developer',
-  tier: 'paid',
   tags: ['cron', 'schedule', 'job', 'recurring', 'task', 'timer'],
   states: ['idle', 'scheduled'],
   duration: 620,

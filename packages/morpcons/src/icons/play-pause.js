@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'play-pause',
   title: 'Play / Pause',
   category: 'audio-video',
-  tier: 'free',
   tags: ['play', 'pause', 'media', 'video', 'audio', 'player'],
   states: ['play', 'pause'],
   duration: 380,

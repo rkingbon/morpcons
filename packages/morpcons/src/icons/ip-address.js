@@ -14,7 +14,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'ip-address',
   title: 'IP Address',
   category: 'networks',
-  tier: 'paid',
   tags: ['ip', 'address', 'ipv4', 'ipv6', 'host', 'network'],
   states: ['idle', 'assigned'],
   duration: 600,

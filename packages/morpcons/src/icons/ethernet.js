@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'ethernet',
   title: 'Ethernet',
   category: 'networks',
-  tier: 'free',
   tags: ['ethernet', 'lan', 'cable', 'wired', 'port', 'network'],
   states: ['unplugged', 'connected'],
   duration: 480,

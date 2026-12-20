@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'choropleth',
   title: 'Choropleth Map',
   category: 'data-visuals',
-  tier: 'paid',
   tags: ['choropleth', 'map', 'regions', 'geo', 'density'],
   states: ['empty', 'shaded'],
   duration: 620,

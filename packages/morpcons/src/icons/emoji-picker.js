@@ -14,7 +14,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'emoji-picker',
   title: 'Emoji Picker',
   category: 'messaging',
-  tier: 'free',
   tags: ['emoji picker', 'emoji', 'smileys', 'insert emoji', 'keyboard', 'chat'],
   states: ['closed', 'open'],
   duration: 560,

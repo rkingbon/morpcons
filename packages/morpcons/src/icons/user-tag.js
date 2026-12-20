@@ -11,7 +11,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'user-tag',
   title: 'Tag Person',
   category: 'people',
-  tier: 'paid',
   tags: ['tag person', 'mention', 'photo tag', 'label', 'identify', 'people tag'],
   states: ['untagged', 'tagged'],
   duration: 580,

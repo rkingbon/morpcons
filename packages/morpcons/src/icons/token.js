@@ -16,7 +16,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'token',
   title: 'Token Count',
   category: 'ai',
-  tier: 'paid',
   tags: ['tokens', 'count', 'usage', 'quota', 'cost', 'limit'],
   states: ['low', 'high'],
   duration: 600,

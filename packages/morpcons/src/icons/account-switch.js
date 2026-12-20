@@ -13,7 +13,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'account-switch',
   title: 'Switch Account',
   category: 'identity',
-  tier: 'free',
   tags: ['switch account', 'accounts', 'profiles', 'swap user', 'multi account', 'change'],
   states: ['a', 'b'],
   duration: 560,

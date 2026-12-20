@@ -15,7 +15,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'grill',
   title: 'Grill',
   category: 'food',
-  tier: 'paid',
   tags: ['grill', 'bbq', 'barbecue', 'cookout', 'flame'],
   states: ['off', 'on'],
   duration: 620,

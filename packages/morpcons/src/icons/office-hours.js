@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'office-hours',
   title: 'Office Hours',
   category: 'time',
-  tier: 'paid',
   tags: ['office hours', 'opening hours', 'business hours', 'open now', 'hours'],
   states: ['closed', 'open'],
   duration: 720,

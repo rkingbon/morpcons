@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'parcel-sort',
   title: 'Parcel Sorting',
   category: 'shipping',
-  tier: 'paid',
   tags: ['sort', 'routing', 'hub', 'distribution', 'split'],
   states: ['idle', 'sorted'],
   duration: 640,

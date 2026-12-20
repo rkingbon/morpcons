@@ -15,7 +15,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'pen-sparkle',
   title: 'AI Write',
   category: 'ai',
-  tier: 'free',
   tags: ['ai write', 'compose', 'draft', 'pen', 'generate', 'writer'],
   states: ['idle', 'writing', 'done'],
   revert: { done: 1800 },

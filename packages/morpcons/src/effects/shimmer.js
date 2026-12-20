@@ -5,7 +5,6 @@ export default registerTextEffect(defineTextEffect({
   name: 'shimmer',
   title: 'Shimmer',
   category: 'text',
-  tier: 'paid',
   tags: ['shimmer', 'thinking', 'ai', 'loading', 'skeleton', 'shine'],
   duration: 450,
   samples: ['Thinking…', 'Searching the web…', 'Writing a draft…', 'Almost done…'],

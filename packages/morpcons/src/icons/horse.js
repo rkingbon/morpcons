@@ -22,7 +22,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'horse',
   title: 'Horse',
   category: 'creatures',
-  tier: 'paid',
   tags: ['horse', 'pony', 'farm', 'ride', 'equine'],
   states: ['standing', 'galloping'],
   duration: 600,

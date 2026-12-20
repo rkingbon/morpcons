@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'projector',
   title: 'Projector',
   category: 'audio-video',
-  tier: 'paid',
   tags: ['projector', 'cinema', 'presentation', 'beam'],
   states: ['off', 'on'],
   duration: 600,

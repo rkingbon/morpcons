@@ -18,7 +18,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'pharmacy',
   title: 'Pharmacy',
   category: 'health',
-  tier: 'paid',
   tags: ['pharmacy', 'drugstore', 'chemist', 'medicine', 'store'],
   states: ['closed', 'open'],
   duration: 620,

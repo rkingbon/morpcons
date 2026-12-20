@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'timezone',
   title: 'Time Zone',
   category: 'time',
-  tier: 'free',
   tags: ['time zone', 'utc', 'world clock', 'gmt', 'local time'],
   states: ['local', 'utc'],
   duration: 640,

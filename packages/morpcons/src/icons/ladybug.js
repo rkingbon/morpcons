@@ -18,7 +18,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'ladybug',
   title: 'Ladybug',
   category: 'creatures',
-  tier: 'paid',
   tags: ['ladybug', 'ladybird', 'insect', 'bug', 'luck'],
   states: ['closed', 'flying'],
   duration: 620,

@@ -22,7 +22,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'path-arrow',
   title: 'Path Arrow',
   category: 'pointers',
-  tier: 'paid',
   tags: ['path', 'squiggle', 'journey', 'winding', 'arrow', 'route'],
   states: ['idle', 'traced'],
   duration: 650,

@@ -21,7 +21,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'overcast',
   title: 'Overcast',
   category: 'sky',
-  tier: 'paid',
   tags: ['overcast', 'clouds', 'cloudy', 'grey', 'weather'],
   states: ['partly', 'fully'],
   duration: 620,

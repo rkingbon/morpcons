@@ -13,7 +13,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'whistle',
   title: 'Whistle',
   category: 'fitness',
-  tier: 'paid',
   tags: ['whistle', 'referee', 'coach', 'start', 'foul'],
   states: ['idle', 'blowing'],
   duration: 520,

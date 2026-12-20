@@ -13,7 +13,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'slideshow',
   title: 'Slideshow',
   category: 'camera',
-  tier: 'paid',
   tags: ['slideshow', 'photos', 'presentation', 'play'],
   states: ['paused', 'playing'],
   duration: 700,

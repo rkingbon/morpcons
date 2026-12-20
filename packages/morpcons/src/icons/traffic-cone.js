@@ -11,7 +11,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'traffic-cone',
   title: 'Traffic Cone',
   category: 'workshop',
-  tier: 'paid',
   tags: ['cone', 'traffic', 'roadworks', 'construction'],
   states: ['idle', 'blinking'],
   duration: 480,

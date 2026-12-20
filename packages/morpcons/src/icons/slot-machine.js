@@ -13,7 +13,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'slot-machine',
   title: 'Slot Machine',
   category: 'games',
-  tier: 'paid',
   tags: ['slot', 'machine', 'casino', 'jackpot', 'spin'],
   states: ['idle', 'spinning', 'jackpot'],
   revert: { jackpot: 1800 },

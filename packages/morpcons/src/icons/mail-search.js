@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'mail-search',
   title: 'Search Mail',
   category: 'inbox',
-  tier: 'free',
   tags: ['search mail', 'find email', 'inbox search', 'lookup', 'email', 'filter'],
   states: ['idle', 'searching'],
   duration: 600,

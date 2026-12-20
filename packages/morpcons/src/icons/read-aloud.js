@@ -21,7 +21,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'read-aloud',
   title: 'Read Aloud',
   category: 'ai',
-  tier: 'paid',
   tags: ['read aloud', 'text to speech', 'tts', 'listen', 'voice', 'speak'],
   states: ['idle', 'speaking'],
   duration: 600,

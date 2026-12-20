@@ -11,7 +11,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'contacts-import',
   title: 'Import Contacts',
   category: 'people',
-  tier: 'paid',
   tags: ['import contacts', 'sync contacts', 'upload', 'csv', 'address book', 'crm'],
   states: ['idle', 'imported'],
   duration: 760,

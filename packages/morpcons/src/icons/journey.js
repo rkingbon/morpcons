@@ -19,7 +19,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'journey',
   title: 'Journey',
   category: 'maps',
-  tier: 'paid',
   tags: ['journey', 'trip', 'origin', 'destination', 'start'],
   states: ['idle', 'started'],
   duration: 500,

@@ -16,7 +16,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'task',
   title: 'Task Status',
   category: 'alerts',
-  tier: 'paid',
   tags: ['task', 'todo', 'doing', 'done', 'in progress', 'complete', 'checklist', 'status'],
   states: ['todo', 'doing', 'done'],
   duration: 520,

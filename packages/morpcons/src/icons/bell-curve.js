@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'bell-curve',
   title: 'Bell Curve',
   category: 'math',
-  tier: 'paid',
   tags: ['normal distribution', 'gaussian', 'bell curve', 'standard deviation', 'statistics'],
   states: ['narrow', 'wide'],
   duration: 720,

@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'calendar-range',
   title: 'Date Range',
   category: 'time',
-  tier: 'free',
   tags: ['date range', 'period', 'from to', 'booking', 'span'],
   states: ['single', 'range'],
   duration: 560,

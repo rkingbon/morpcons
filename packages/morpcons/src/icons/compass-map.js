@@ -13,8 +13,7 @@ const dial = align(ellipsePts(12, 12, 9, 9, 16), map);
 export default registerMorpCon(defineMorpCon({
   name: 'compass-map',
   title: 'Compass to Map',
-  category: 'travel',
-  tier: 'paid',
+  category: 'maps',
   tags: ['compass', 'map', 'navigation', 'direction', 'explore', 'route', 'guide', 'adventure', 'discover'],
   states: ['compass', 'map'],
   duration: 660,

@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'photo-strip',
   title: 'Photo Strip',
   category: 'camera',
-  tier: 'paid',
   tags: ['photo', 'booth', 'strip', 'print'],
   states: ['idle', 'printing'],
   duration: 900,

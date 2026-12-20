@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'pointer-stick',
   title: 'Teacher Pointer',
   category: 'learning',
-  tier: 'paid',
   tags: ['pointer', 'teacher', 'explain', 'board', 'lesson'],
   states: ['idle', 'pointing'],
   duration: 560,

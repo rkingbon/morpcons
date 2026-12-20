@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'toaster',
   title: 'Toaster',
   category: 'household',
-  tier: 'paid',
   tags: ['toaster', 'toast', 'breakfast', 'kitchen', 'bread'],
   states: ['idle', 'popped'],
   duration: 560,

@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'scratch-card',
   title: 'Scratch Card',
   category: 'games',
-  tier: 'paid',
   tags: ['scratch', 'card', 'lottery', 'prize', 'reveal'],
   states: ['covered', 'scratched'],
   duration: 700,

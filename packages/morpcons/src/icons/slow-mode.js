@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'slow-mode',
   title: 'Slow Mode',
   category: 'messaging',
-  tier: 'paid',
   tags: ['slow mode', 'rate limit', 'chat', 'throttle', 'moderation', 'cooldown'],
   states: ['off', 'on'],
   duration: 640,

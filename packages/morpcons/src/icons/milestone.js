@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'milestone',
   title: 'Milestone',
   category: 'community',
-  tier: 'paid',
   tags: ['milestone', 'goal', 'achievement', 'anniversary', 'progress', 'reached'],
   states: ['idle', 'reached'],
   duration: 680,

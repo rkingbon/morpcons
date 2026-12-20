@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'venn',
   title: 'Venn Diagram',
   category: 'math',
-  tier: 'paid',
   tags: ['venn', 'sets', 'union', 'intersection', 'overlap'],
   states: ['apart', 'overlapping'],
   duration: 680,

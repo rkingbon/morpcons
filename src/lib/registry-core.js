@@ -2,15 +2,13 @@
  * Registry items in the shadcn/ui format (https://ui.shadcn.com/schema/registry-item.json).
  * Pure functions: the server route, the agent skill and the tests all build on these.
  *
- * Names: icons and unique icons use their own name (`copy`, `egg-chick`; the two sets never share a
- * name), social icons `social-<name>`, loaders `loader-<name>`, effects `effect-<name>`.
+ * Names: icons use their own name (`copy`, `egg-chick`), social icons `social-<name>`, loaders `loader-<name>`, effects `effect-<name>`.
  * Files land in `lib/morpcons/<pack>/<name>.js` and import the engine from
  * the `morpcons` package, so a copied item registers into the same engine as the components.
  */
 
 export const KINDS = {
   icon: { dir: 'icons', prefix: '' },
-  unique: { dir: 'unique', prefix: '' },
   social: { dir: 'social', prefix: 'social-' },
   loader: { dir: 'loaders', prefix: 'loader-' },
   effect: { dir: 'effects', prefix: 'effect-' },
@@ -42,7 +40,7 @@ export function describe(source) {
 export const registryName = (kind, name) => KINDS[kind].prefix + name;
 export const filePath = (kind, name) => `lib/morpcons/${KINDS[kind].dir}/${name}.js`;
 
-/** Parse a registry name back into { kind, name }. Unprefixed names are `icon` (callers also check the unique pack). */
+/** Parse a registry name back into { kind, name }. Unprefixed names are `icon`. */
 export function parseName(full) {
   if (!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(full)) return null;
   for (const kind of ['social', 'loader', 'effect']) {
@@ -61,7 +59,6 @@ export function itemMeta(kind, def, source = '') {
     title: def.title,
     description: describe(source),
     category: def.category,
-    tier: def.tier === 'free' ? 'free' : 'pro',
     tags: def.tags ?? [],
   };
   if (def.states) meta.states = def.states;
@@ -72,7 +69,7 @@ export function itemMeta(kind, def, source = '') {
 /** Usage snippet for docs, the skill and the MCP server. */
 export function usage(meta, { from = 'package' } = {}) {
   const mod = from === 'package' ? `morpcons/${KINDS[meta.kind].dir}/${meta.id}` : `@/${filePath(meta.kind, meta.id).replace(/\.js$/, '')}`;
-  if (meta.kind === 'icon' || meta.kind === 'unique' || meta.kind === 'social') {
+  if (meta.kind === 'icon' || meta.kind === 'social') {
     const s = meta.states ?? ['idle'];
     const state = s.length > 1 ? `{on ? '${s[1]}' : '${s[0]}'}` : `"${s[0]}"`;
     const stroke = meta.kind === 'social' ? ' strokeWidth={0}' : '';
@@ -97,7 +94,7 @@ export function registryItem(kind, def, source) {
     dependencies: ['morpcons'],
     files: [{ path, type: 'registry:file', target: path, content: rewriteImports(source) }],
     docs: `Import the file once, then use it by name:\n\n${usage(meta, { from: 'local' })}`,
-    meta: { kind, id: meta.id, tier: meta.tier, category: meta.category, tags: meta.tags, ...(meta.states && { states: meta.states }), ...(meta.samples && { samples: meta.samples }) },
+    meta: { kind, id: meta.id, category: meta.category, tags: meta.tags, ...(meta.states && { states: meta.states }), ...(meta.samples && { samples: meta.samples }) },
   };
 }
 

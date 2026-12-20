@@ -13,7 +13,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'iron',
   title: 'Iron',
   category: 'household',
-  tier: 'paid',
   tags: ['iron', 'ironing', 'steam', 'clothes', 'press'],
   states: ['cold', 'hot'],
   duration: 600,

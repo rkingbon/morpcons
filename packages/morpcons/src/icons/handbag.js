@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'handbag',
   title: 'Handbag',
   category: 'retail',
-  tier: 'paid',
   tags: ['handbag', 'purse', 'accessories', 'fashion', 'clutch'],
   states: ['closed', 'open'],
   duration: 750,

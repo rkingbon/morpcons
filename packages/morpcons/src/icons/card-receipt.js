@@ -17,8 +17,7 @@ const receipt = [
 export default registerMorpCon(defineMorpCon({
   name: 'card-receipt',
   title: 'Card to Receipt',
-  category: 'commerce',
-  tier: 'paid',
+  category: 'money',
   tags: ['credit card', 'receipt', 'payment', 'paid', 'checkout', 'invoice', 'transaction', 'purchase'],
   states: ['card', 'paid'],
   duration: 680,

@@ -17,7 +17,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'high-five',
   title: 'High Five',
   category: 'people',
-  tier: 'paid',
   tags: ['high five', 'celebrate', 'teamwork', 'congrats', 'cheers', 'success'],
   states: ['apart', 'clap'],
   duration: 620,

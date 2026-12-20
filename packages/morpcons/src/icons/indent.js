@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'indent',
   title: 'Indent / Outdent',
   category: 'text',
-  tier: 'paid',
   tags: ['indent', 'outdent', 'increase indent', 'decrease indent', 'tab', 'paragraph', 'text', 'nest'],
   states: ['in', 'out'],
   duration: 460,

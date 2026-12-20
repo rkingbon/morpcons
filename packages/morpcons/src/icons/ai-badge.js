@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'ai-badge',
   title: 'AI Label',
   category: 'ai',
-  tier: 'paid',
   tags: ['ai label', 'ai generated', 'badge', 'disclosure', 'tag', 'content'],
   states: ['hidden', 'shown'],
   duration: 560,

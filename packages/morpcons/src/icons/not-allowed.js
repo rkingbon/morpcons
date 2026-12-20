@@ -13,7 +13,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'not-allowed',
   title: 'Not Allowed',
   category: 'cursors',
-  tier: 'paid',
   tags: ['not allowed', 'blocked', 'disabled', 'forbidden', 'no', 'cursor'],
   states: ['allowed', 'blocked'],
   duration: 540,

@@ -18,7 +18,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'rotate-arrow',
   title: 'Rotate Arrow',
   category: 'pointers',
-  tier: 'paid',
   tags: ['rotate', 'clockwise', 'counterclockwise', 'turn', 'spin', 'orientation'],
   states: ['ccw', 'cw'],
   duration: 520,

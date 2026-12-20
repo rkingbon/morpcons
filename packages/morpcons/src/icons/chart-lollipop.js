@@ -29,7 +29,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'chart-lollipop',
   title: 'Lollipop Chart',
   category: 'data-visuals',
-  tier: 'paid',
   tags: ['lollipop', 'dot plot', 'stems', 'values', 'chart'],
   states: ['low', 'high'],
   duration: 620,

@@ -16,7 +16,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'capitol',
   title: 'Capitol',
   category: 'architecture',
-  tier: 'paid',
   tags: ['capitol', 'government', 'parliament', 'dome', 'civic'],
   states: ['idle', 'session'],
   duration: 650,

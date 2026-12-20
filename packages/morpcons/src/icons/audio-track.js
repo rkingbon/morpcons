@@ -11,7 +11,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'audio-track',
   title: 'Audio Track',
   category: 'audio-video',
-  tier: 'paid',
   tags: ['audio', 'track', 'language', 'dub'],
   states: ['one', 'two'],
   duration: 520,

@@ -23,7 +23,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'raindrops',
   title: 'Rain',
   category: 'sky',
-  tier: 'free',
   tags: ['rain', 'drops', 'shower', 'wet', 'weather'],
   states: ['light', 'heavy'],
   duration: 560,

@@ -21,7 +21,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'gps-track',
   title: 'GPS Track',
   category: 'maps',
-  tier: 'paid',
   tags: ['track', 'recording', 'path', 'trail', 'activity'],
   states: ['idle', 'recording'],
   duration: 520,

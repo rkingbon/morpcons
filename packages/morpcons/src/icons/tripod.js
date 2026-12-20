@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'tripod',
   title: 'Tripod',
   category: 'camera',
-  tier: 'paid',
   tags: ['tripod', 'stand', 'stability', 'mount'],
   states: ['folded', 'extended'],
   duration: 620,

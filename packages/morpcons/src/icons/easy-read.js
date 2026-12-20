@@ -14,7 +14,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'easy-read',
   title: 'Easy Read',
   category: 'inclusive',
-  tier: 'paid',
   tags: ['easy read', 'plain language', 'simple', 'cognitive', 'clarity', 'summary'],
   states: ['standard', 'easy'],
   duration: 600,

@@ -11,7 +11,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'volunteer',
   title: 'Volunteer',
   category: 'people',
-  tier: 'paid',
   tags: ['volunteer', 'help', 'charity', 'give back', 'nonprofit', 'community'],
   states: ['idle', 'helping'],
   duration: 640,

@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'rating',
   title: 'Rating',
   category: 'community',
-  tier: 'paid',
   tags: ['star', 'rating', 'review', 'favorite', 'half star', 'score', 'feedback', 'full'],
   states: ['empty', 'half', 'full'],
   duration: 480,

@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'folder-tree',
   title: 'Folder Tree',
   category: 'documents',
-  tier: 'paid',
   tags: ['folder tree', 'directory', 'hierarchy', 'explorer', 'nested'],
   states: ['collapsed', 'expanded'],
   duration: 600,

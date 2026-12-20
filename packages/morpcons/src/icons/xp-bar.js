@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'xp-bar',
   title: 'XP Bar',
   category: 'games',
-  tier: 'paid',
   tags: ['xp', 'experience', 'points', 'progress', 'bar'],
   states: ['empty', 'filling', 'full'],
   duration: 600,

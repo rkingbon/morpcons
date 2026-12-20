@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'forklift',
   title: 'Forklift',
   category: 'shipping',
-  tier: 'paid',
   tags: ['forklift', 'lift', 'warehouse', 'loading', 'equipment'],
   states: ['down', 'lifted'],
   duration: 600,

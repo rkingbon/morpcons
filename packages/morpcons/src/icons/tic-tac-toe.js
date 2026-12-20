@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'tic-tac-toe',
   title: 'Tic-Tac-Toe',
   category: 'games',
-  tier: 'paid',
   tags: ['tic', 'tac', 'toe', 'noughts', 'crosses', 'grid'],
   states: ['empty', 'won'],
   duration: 700,

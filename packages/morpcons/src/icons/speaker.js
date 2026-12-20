@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'speaker',
   title: 'Speaker',
   category: 'audio-video',
-  tier: 'paid',
   tags: ['speaker', 'audio', 'sound', 'music', 'woofer', 'stereo', 'loudspeaker', 'on', 'off'],
   states: ['off', 'on'],
   duration: 460,

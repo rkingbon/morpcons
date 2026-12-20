@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'laser',
   title: 'Laser',
   category: 'lab',
-  tier: 'paid',
   tags: ['laser', 'beam', 'light', 'optics', 'pointer'],
   states: ['off', 'on'],
   duration: 480,

@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'door-sensor',
   title: 'Door Sensor',
   category: 'privacy',
-  tier: 'paid',
   tags: ['door sensor', 'contact sensor', 'open close', 'smart home', 'entry', 'alarm'],
   states: ['closed', 'open'],
   duration: 750,

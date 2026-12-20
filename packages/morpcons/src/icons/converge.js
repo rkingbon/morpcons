@@ -22,7 +22,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'converge',
   title: 'Converge',
   category: 'pointers',
-  tier: 'paid',
   tags: ['converge', 'focus', 'center', 'gather', 'collapse', 'inward'],
   states: ['apart', 'together'],
   duration: 520,

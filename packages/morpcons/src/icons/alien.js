@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'alien',
   title: 'Alien',
   category: 'games',
-  tier: 'paid',
   tags: ['alien', 'invader', 'pixel', 'retro'],
   states: ['idle', 'moving'],
   duration: 480,

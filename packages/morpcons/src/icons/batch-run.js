@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'batch-run',
   title: 'Batch Run',
   category: 'ai',
-  tier: 'paid',
   tags: ['batch', 'bulk', 'run', 'jobs', 'queue', 'process'],
   states: ['idle', 'running'],
   duration: 520,

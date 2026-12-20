@@ -13,8 +13,7 @@ const floppy = align(resample([[3, 3, 0.3], [16, 3, 0.15], [21, 8, 0.15], [21, 2
 export default registerMorpCon(defineMorpCon({
   name: 'floppy-cloud',
   title: 'Floppy to Cloud',
-  category: 'tech',
-  tier: 'paid',
+  category: 'networks',
   tags: ['save', 'floppy', 'disk', 'cloud', 'sync', 'synced', 'backup', 'autosave', 'saved'],
   states: ['saved', 'synced'],
   duration: 660,

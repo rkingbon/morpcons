@@ -5,7 +5,6 @@ export default registerTextEffect(defineTextEffect({
   name: 'typewriter',
   title: 'Typewriter',
   category: 'text',
-  tier: 'paid',
   tags: ['typewriter', 'typing', 'caret', 'cursor', 'terminal', 'hero'],
   duration: 700,
   samples: ['Build faster.', 'Build better.', 'Ship today.', 'Ship with joy.'],

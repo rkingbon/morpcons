@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'yoga',
   title: 'Yoga',
   category: 'fitness',
-  tier: 'free',
   tags: ['yoga', 'meditation', 'pose', 'stretch', 'mindful'],
   states: ['seated', 'pose'],
   duration: 640,

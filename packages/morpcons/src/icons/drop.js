@@ -12,7 +12,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'drop',
   title: 'Drop',
   category: 'creative',
-  tier: 'paid',
   tags: ['drop', 'water', 'fill', 'color', 'ink', 'liquid', 'humidity', 'empty', 'full'],
   states: ['empty', 'full'],
   duration: 640,

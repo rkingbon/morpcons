@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'status',
   title: 'Status',
   category: 'alerts',
-  tier: 'paid',
   tags: ['loading', 'success', 'error', 'spinner', 'check', 'fail', 'progress', 'result'],
   states: ['loading', 'success', 'error'],
   duration: 480,

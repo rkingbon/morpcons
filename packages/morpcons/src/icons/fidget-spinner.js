@@ -14,7 +14,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'fidget-spinner',
   title: 'Fidget Spinner',
   category: 'games',
-  tier: 'paid',
   tags: ['fidget', 'spinner', 'toy', 'spin'],
   states: ['idle', 'spinning'],
   duration: 600,

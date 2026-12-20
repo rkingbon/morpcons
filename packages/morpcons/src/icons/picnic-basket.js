@@ -13,7 +13,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'picnic-basket',
   title: 'Picnic Basket',
   category: 'outdoors',
-  tier: 'paid',
   tags: ['picnic', 'basket', 'park', 'lunch', 'outing'],
   states: ['closed', 'open'],
   duration: 560,

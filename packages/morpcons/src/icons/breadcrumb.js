@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'breadcrumb',
   title: 'Breadcrumb',
   category: 'layout',
-  tier: 'paid',
   tags: ['breadcrumb', 'path', 'navigation', 'trail', 'hierarchy', 'location'],
   states: ['collapsed', 'expanded'],
   duration: 560,

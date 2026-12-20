@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'street-view',
   title: 'Street View',
   category: 'maps',
-  tier: 'paid',
   tags: ['street', 'view', 'figure', 'panorama', 'explore'],
   states: ['idle', 'dropped'],
   duration: 560,

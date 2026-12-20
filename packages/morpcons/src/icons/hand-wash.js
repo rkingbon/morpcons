@@ -11,7 +11,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'hand-wash',
   title: 'Hand Washing',
   category: 'health',
-  tier: 'paid',
   tags: ['hand', 'wash', 'hygiene', 'soap', 'clean'],
   states: ['idle', 'washing'],
   duration: 560,

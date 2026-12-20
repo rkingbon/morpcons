@@ -29,7 +29,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'bowling',
   title: 'Bowling',
   category: 'fitness',
-  tier: 'paid',
   tags: ['bowling', 'pins', 'strike', 'ball', 'alley'],
   states: ['standing', 'strike'],
   duration: 620,

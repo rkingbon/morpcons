@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'remote-desktop',
   title: 'Remote Desktop',
   category: 'networks',
-  tier: 'paid',
   tags: ['remote desktop', 'remote access', 'support', 'screen', 'control', 'rdp'],
   states: ['idle', 'connected'],
   duration: 560,

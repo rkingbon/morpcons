@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'diff',
   title: 'Diff',
   category: 'developer',
-  tier: 'paid',
   tags: ['diff', 'changes', 'compare', 'patch', 'split', 'unified'],
   states: ['unified', 'split'],
   duration: 560,

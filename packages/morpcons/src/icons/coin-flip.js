@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'coin-flip',
   title: 'Coin Flip',
   category: 'games',
-  tier: 'paid',
   tags: ['coin', 'flip', 'toss', 'chance', 'decide'],
   states: ['heads', 'tails'],
   duration: 680,

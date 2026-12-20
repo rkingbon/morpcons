@@ -11,7 +11,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'drop-cap',
   title: 'Drop Cap',
   category: 'text',
-  tier: 'paid',
   tags: ['drop cap', 'initial', 'first letter', 'typography', 'editorial', 'magazine'],
   states: ['off', 'on'],
   duration: 620,

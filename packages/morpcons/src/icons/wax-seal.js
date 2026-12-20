@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'wax-seal',
   title: 'Wax Seal',
   category: 'inbox',
-  tier: 'paid',
   tags: ['wax seal', 'sealed', 'letter', 'official', 'invitation', 'envelope'],
   states: ['sealed', 'broken'],
   duration: 600,

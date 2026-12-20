@@ -12,7 +12,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'fridge',
   title: 'Fridge',
   category: 'household',
-  tier: 'free',
   tags: ['fridge', 'refrigerator', 'kitchen', 'cold', 'appliance'],
   states: ['closed', 'open'],
   duration: 600,

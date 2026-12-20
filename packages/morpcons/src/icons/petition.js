@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'petition',
   title: 'Petition',
   category: 'community',
-  tier: 'paid',
   tags: ['petition', 'sign', 'campaign', 'cause', 'signatures', 'activism'],
   states: ['open', 'signed'],
   duration: 900,

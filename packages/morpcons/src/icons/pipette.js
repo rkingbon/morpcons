@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'pipette',
   title: 'Color Picker',
   category: 'creative',
-  tier: 'paid',
   tags: ['pipette', 'eyedropper', 'color picker', 'pick color', 'sample', 'dropper', 'picked', 'swatch'],
   states: ['idle', 'picked'],
   duration: 520,

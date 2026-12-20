@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'oximeter',
   title: 'Oxygen Level',
   category: 'health',
-  tier: 'paid',
   tags: ['oximeter', 'spo2', 'oxygen', 'pulse', 'saturation'],
   states: ['idle', 'reading'],
   duration: 600,

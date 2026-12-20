@@ -15,7 +15,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'water-slide',
   title: 'Water Slide',
   category: 'trips',
-  tier: 'paid',
   tags: ['water', 'slide', 'park', 'fun', 'summer'],
   states: ['idle', 'sliding'],
   duration: 560,

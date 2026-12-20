@@ -13,7 +13,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'cargo-ship',
   title: 'Cargo Ship',
   category: 'shipping',
-  tier: 'paid',
   tags: ['cargo ship', 'sea freight', 'ocean', 'vessel', 'port'],
   states: ['docked', 'sailing'],
   duration: 560,

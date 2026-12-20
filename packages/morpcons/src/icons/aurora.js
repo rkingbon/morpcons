@@ -14,7 +14,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'aurora',
   title: 'Aurora',
   category: 'sky',
-  tier: 'paid',
   tags: ['aurora', 'northern', 'lights', 'borealis', 'sky'],
   states: ['still', 'shimmering'],
   duration: 650,

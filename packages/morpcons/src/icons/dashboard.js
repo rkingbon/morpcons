@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'dashboard',
   title: 'Dashboard',
   category: 'data-visuals',
-  tier: 'free',
   tags: ['dashboard', 'overview', 'analytics', 'widgets', 'admin'],
   states: ['idle', 'live'],
   duration: 620,

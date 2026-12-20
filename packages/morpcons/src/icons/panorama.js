@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'panorama',
   title: 'Panorama',
   category: 'camera',
-  tier: 'paid',
   tags: ['panorama', 'wide', 'sweep', 'landscape'],
   states: ['idle', 'sweeping'],
   duration: 760,

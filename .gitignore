@@ -23,10 +23,10 @@ pnpm-debug.log*
 # jetbrains setting folder
 .idea/
 
-# release artifacts (built by `npm run release`)
-release/
-public/downloads/
+# scratch output (icon sheets, etc.)
 tmp/
 
-# free-only npm build (scripts/build-npm.mjs)
+# old paid-release artifacts (kept out of git)
+release/
 dist-npm/
+public/downloads/

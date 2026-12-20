@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'deselect',
   title: 'Deselect',
   category: 'cursors',
-  tier: 'paid',
   tags: ['deselect', 'clear selection', 'select none', 'unselect', 'cancel', 'selection'],
   states: ['selected', 'cleared'],
   duration: 600,

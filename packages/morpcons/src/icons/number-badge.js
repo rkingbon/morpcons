@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'number-badge',
   title: 'Number Badge',
   category: 'type',
-  tier: 'free',
   tags: ['number badge', 'count', 'step', 'numbered', 'circle number', 'counter'],
   states: ['idle', 'incremented'],
   duration: 480,

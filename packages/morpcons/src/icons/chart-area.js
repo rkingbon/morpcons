@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'chart-area',
   title: 'Area Chart',
   category: 'data-visuals',
-  tier: 'free',
   tags: ['area', 'chart', 'graph', 'volume', 'analytics'],
   states: ['low', 'high'],
   duration: 560,

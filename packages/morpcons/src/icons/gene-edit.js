@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'gene-edit',
   title: 'Gene Editing',
   category: 'lab',
-  tier: 'paid',
   tags: ['gene', 'editing', 'crispr', 'dna', 'biotech'],
   states: ['idle', 'cut'],
   duration: 520,

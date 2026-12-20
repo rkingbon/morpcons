@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'mention',
   title: 'Mention',
   category: 'messaging',
-  tier: 'free',
   tags: ['mention', 'at', 'tag', 'ping', 'notify', 'reply'],
   states: ['idle', 'mentioned'],
   duration: 620,

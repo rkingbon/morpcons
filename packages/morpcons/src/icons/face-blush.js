@@ -16,7 +16,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'face-blush',
   title: 'Blush',
   category: 'faces',
-  tier: 'paid',
   tags: ['blush', 'shy', 'flattered', 'embarrassed', 'cute', 'emoji'],
   states: ['idle', 'blushing'],
   duration: 520,

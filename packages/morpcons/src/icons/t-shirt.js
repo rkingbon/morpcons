@@ -11,7 +11,6 @@ export default registerMorpCon(defineMorpCon({
   name: 't-shirt',
   title: 'T-Shirt',
   category: 'retail',
-  tier: 'paid',
   tags: ['t-shirt', 'shirt', 'clothing', 'apparel', 'tee'],
   states: ['folded', 'unfolded'],
   duration: 700,

@@ -10,7 +10,6 @@ export default registerLoader(defineLoader({
   name: 'hexagon',
   title: 'Hexagon draw',
   category: 'shapes',
-  tier: 'paid',
   tags: ['hexagon', 'draw', 'outline', 'stroke', 'shape', 'geometric', 'loading'],
   duration: 2000,
   still: 0.36,

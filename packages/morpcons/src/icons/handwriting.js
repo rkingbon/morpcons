@@ -14,7 +14,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'handwriting',
   title: 'Handwriting',
   category: 'type',
-  tier: 'paid',
   tags: ['handwriting', 'cursive', 'script', 'signature', 'writing', 'font'],
   states: ['idle', 'writing'],
   duration: 900,

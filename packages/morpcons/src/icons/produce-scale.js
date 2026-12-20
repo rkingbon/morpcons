@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'produce-scale',
   title: 'Produce Scale',
   category: 'retail',
-  tier: 'paid',
   tags: ['scale', 'weigh', 'grocery', 'produce', 'kilograms'],
   states: ['empty', 'weighed'],
   duration: 900,

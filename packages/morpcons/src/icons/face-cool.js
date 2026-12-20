@@ -17,7 +17,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'face-cool',
   title: 'Cool',
   category: 'faces',
-  tier: 'free',
   tags: ['cool', 'sunglasses', 'chill', 'confident', 'swag', 'emoji'],
   states: ['idle', 'sunglasses'],
   duration: 520,

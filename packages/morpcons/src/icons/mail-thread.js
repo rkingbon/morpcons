@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'mail-thread',
   title: 'Email Thread',
   category: 'inbox',
-  tier: 'paid',
   tags: ['thread', 'conversation', 'email chain', 'replies', 'expand', 'collapse'],
   states: ['collapsed', 'expanded'],
   duration: 560,

@@ -18,7 +18,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'fern',
   title: 'Fern',
   category: 'outdoors',
-  tier: 'paid',
   tags: ['fern', 'plant', 'forest', 'frond', 'green'],
   states: ['curled', 'unfurled'],
   duration: 700,

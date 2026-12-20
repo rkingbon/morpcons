@@ -21,7 +21,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'fiber',
   title: 'Fiber Optic',
   category: 'networks',
-  tier: 'paid',
   tags: ['fiber', 'optic', 'cable', 'broadband', 'light', 'internet'],
   states: ['idle', 'active'],
   duration: 600,

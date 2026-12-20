@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'crystal-ball',
   title: 'Prediction',
   category: 'ai',
-  tier: 'paid',
   tags: ['prediction', 'forecast', 'predict', 'future', 'insight', 'crystal ball'],
   states: ['idle', 'predicting'],
   duration: 620,

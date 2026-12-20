@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'ab-test',
   title: 'A/B Test',
   category: 'lab',
-  tier: 'free',
   tags: ['ab', 'test', 'experiment', 'variant', 'split'],
   states: ['a', 'b'],
   duration: 480,

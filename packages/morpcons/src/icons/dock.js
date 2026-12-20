@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'dock',
   title: 'Dock',
   category: 'layout',
-  tier: 'paid',
   tags: ['dock', 'taskbar', 'apps', 'bar', 'launcher', 'bottom bar'],
   states: ['hidden', 'shown'],
   duration: 680,

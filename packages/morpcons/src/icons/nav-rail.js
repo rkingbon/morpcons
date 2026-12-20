@@ -16,7 +16,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'nav-rail',
   title: 'Navigation Rail',
   category: 'layout',
-  tier: 'paid',
   tags: ['nav rail', 'navigation', 'side nav', 'collapse', 'menu', 'rail'],
   states: ['collapsed', 'expanded'],
   duration: 620,

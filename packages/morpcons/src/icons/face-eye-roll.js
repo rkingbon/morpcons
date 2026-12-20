@@ -15,7 +15,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'face-eye-roll',
   title: 'Eye Roll',
   category: 'faces',
-  tier: 'paid',
   tags: ['eye roll', 'annoyed', 'whatever', 'sarcasm', 'bored', 'emoji'],
   states: ['idle', 'rolled'],
   duration: 600,

@@ -15,7 +15,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'microwave',
   title: 'Microwave',
   category: 'household',
-  tier: 'paid',
   tags: ['microwave', 'heat', 'kitchen', 'appliance', 'reheat'],
   states: ['idle', 'heating', 'done'],
   duration: 520,

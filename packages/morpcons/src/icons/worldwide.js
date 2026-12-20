@@ -17,7 +17,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'worldwide',
   title: 'Worldwide',
   category: 'maps',
-  tier: 'paid',
   tags: ['worldwide', 'global', 'international', 'everywhere', 'world'],
   states: ['local', 'global'],
   duration: 620,

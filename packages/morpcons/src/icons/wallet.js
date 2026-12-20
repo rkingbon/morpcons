@@ -21,7 +21,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'wallet',
   title: 'Wallet',
   category: 'money',
-  tier: 'paid',
   tags: ['wallet', 'payment', 'money', 'balance', 'card', 'pay', 'open', 'funds'],
   states: ['closed', 'open'],
   duration: 600,

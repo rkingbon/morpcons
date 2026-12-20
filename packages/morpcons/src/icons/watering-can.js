@@ -15,7 +15,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'watering-can',
   title: 'Watering Can',
   category: 'outdoors',
-  tier: 'free',
   tags: ['watering', 'can', 'garden', 'plants', 'water'],
   states: ['idle', 'pouring'],
   duration: 560,

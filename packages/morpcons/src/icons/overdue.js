@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'overdue',
   title: 'Overdue',
   category: 'alerts',
-  tier: 'paid',
   tags: ['overdue', 'late', 'past due', 'deadline', 'missed', 'warning'],
   states: ['on-time', 'overdue'],
   duration: 600,

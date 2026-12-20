@@ -13,7 +13,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'secondhand',
   title: 'Secondhand',
   category: 'ecology',
-  tier: 'paid',
   tags: ['secondhand', 'thrift', 'preloved', 'resale', 'vintage'],
   states: ['idle', 'reused'],
   duration: 900,

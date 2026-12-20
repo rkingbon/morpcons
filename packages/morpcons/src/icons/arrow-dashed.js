@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'arrow-dashed',
   title: 'Dashed Arrow',
   category: 'pointers',
-  tier: 'paid',
   tags: ['dashed arrow', 'pending', 'dotted', 'in transit', 'optional', 'flow'],
   states: ['idle', 'moving'],
   duration: 420,

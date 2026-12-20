@@ -31,8 +31,7 @@ const wave = (y, x0, x1, amp, n = 6) =>
 export default registerMorpCon(defineMorpCon({
   name: 'beach-sunset',
   title: 'Day to Sunset',
-  category: 'travel',
-  tier: 'paid',
+  category: 'trips',
   tags: ['beach', 'sun', 'sunset', 'sea', 'ocean', 'evening', 'vacation', 'summer', 'holiday'],
   states: ['day', 'sunset'],
   duration: 720,

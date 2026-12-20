@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'vpn',
   title: 'VPN',
   category: 'networks',
-  tier: 'free',
   tags: ['vpn', 'private', 'tunnel', 'secure', 'network', 'proxy'],
   states: ['off', 'on'],
   duration: 500,

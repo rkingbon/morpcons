@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'slash-command',
   title: 'Slash Command',
   category: 'type',
-  tier: 'paid',
   tags: ['slash command', 'commands', 'menu', 'shortcut', 'insert', 'editor'],
   states: ['idle', 'open'],
   duration: 540,

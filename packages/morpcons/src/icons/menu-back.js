@@ -7,7 +7,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'menu-back',
   title: 'Menu / Back',
   category: 'layout',
-  tier: 'paid',
   tags: ['hamburger', 'menu', 'back', 'arrow', 'return', 'previous', 'navigation', 'drawer'],
   states: ['menu', 'back'],
   duration: 520,

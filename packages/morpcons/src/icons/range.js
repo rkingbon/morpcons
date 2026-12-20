@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'range',
   title: 'Range Slider',
   category: 'layout',
-  tier: 'free',
   tags: ['range', 'slider', 'track', 'value', 'volume', 'adjust'],
   states: ['min', 'max'],
   duration: 600,

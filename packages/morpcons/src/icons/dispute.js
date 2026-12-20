@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'dispute',
   title: 'Payment Dispute',
   category: 'money',
-  tier: 'paid',
   tags: ['dispute', 'chargeback', 'claim', 'problem', 'resolution'],
   states: ['open', 'resolved'],
   duration: 600,

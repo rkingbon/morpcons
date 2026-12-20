@@ -15,7 +15,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'face-unamused',
   title: 'Unamused',
   category: 'faces',
-  tier: 'paid',
   tags: ['unamused', 'meh', 'bored', 'unimpressed', 'annoyed', 'emoji'],
   states: ['idle', 'unamused'],
   duration: 520,

@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'youtube',
   title: 'YouTube',
   category: 'social',
-  tier: 'free',
   tags: ['social media', 'brand', 'video', 'streaming', 'shorts'],
   states: ['idle', 'active'],
   duration: 360,

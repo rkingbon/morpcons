@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'gold-bars',
   title: 'Gold Bars',
   category: 'money',
-  tier: 'paid',
   tags: ['gold', 'bullion', 'bars', 'asset', 'reserve'],
   states: ['one', 'stacked'],
   duration: 640,

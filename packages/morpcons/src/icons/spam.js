@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'spam',
   title: 'Spam',
   category: 'inbox',
-  tier: 'free',
   tags: ['spam', 'junk', 'unwanted', 'mail', 'filter', 'report'],
   states: ['idle', 'flagged'],
   duration: 520,

@@ -21,7 +21,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'dialpad',
   title: 'Dial Pad',
   category: 'messaging',
-  tier: 'free',
   tags: ['dialpad', 'keypad', 'dial', 'phone', 'numbers', 'call'],
   states: ['hidden', 'shown'],
   duration: 560,

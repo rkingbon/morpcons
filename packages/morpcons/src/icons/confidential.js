@@ -11,7 +11,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'confidential',
   title: 'Confidential',
   category: 'privacy',
-  tier: 'paid',
   tags: ['confidential', 'classified', 'secret', 'nda', 'sensitive', 'folder'],
   states: ['open', 'sealed'],
   duration: 700,

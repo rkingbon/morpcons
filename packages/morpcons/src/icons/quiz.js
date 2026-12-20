@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'quiz',
   title: 'Quiz',
   category: 'learning',
-  tier: 'free',
   tags: ['quiz', 'test', 'question', 'trivia', 'assessment'],
   states: ['unanswered', 'correct', 'wrong'],
   duration: 520,

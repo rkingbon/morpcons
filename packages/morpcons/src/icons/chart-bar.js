@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'chart-bar',
   title: 'Bar Chart',
   category: 'data-visuals',
-  tier: 'paid',
   tags: ['chart', 'bar chart', 'analytics', 'stats', 'graph', 'growth', 'report', 'metrics'],
   states: ['low', 'high'],
   duration: 600,

@@ -18,7 +18,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'verified',
   title: 'Verified',
   category: 'identity',
-  tier: 'paid',
   tags: ['verified', 'badge', 'check', 'approved', 'certified', 'trusted', 'official', 'seal'],
   states: ['idle', 'verified'],
   duration: 560,

@@ -28,8 +28,7 @@ const bands = Object.fromEntries(R.map((r, i) => [
 export default registerMorpCon(defineMorpCon({
   name: 'rain-rainbow',
   title: 'Rain to Rainbow',
-  category: 'weather',
-  tier: 'free',
+  category: 'sky',
   tags: ['rain', 'rainbow', 'cloud', 'weather', 'hope', 'clear', 'after the storm', 'forecast', 'pride'],
   states: ['rain', 'rainbow'],
   duration: 720,

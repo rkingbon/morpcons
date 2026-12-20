@@ -7,7 +7,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'power-grid',
   title: 'Power Grid',
   category: 'ecology',
-  tier: 'paid',
   tags: ['grid', 'pylon', 'power', 'outage', 'electricity'],
   states: ['online', 'outage'],
   duration: 560,

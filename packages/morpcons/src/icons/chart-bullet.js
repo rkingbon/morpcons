@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'chart-bullet',
   title: 'Bullet Chart',
   category: 'data-visuals',
-  tier: 'paid',
   tags: ['bullet', 'target', 'progress', 'range', 'performance'],
   states: ['below', 'above'],
   duration: 600,

@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'perfume',
   title: 'Perfume',
   category: 'retail',
-  tier: 'paid',
   tags: ['perfume', 'fragrance', 'beauty', 'cosmetics', 'scent'],
   states: ['idle', 'spraying'],
   duration: 680,

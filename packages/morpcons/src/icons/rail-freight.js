@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'rail-freight',
   title: 'Rail Freight',
   category: 'shipping',
-  tier: 'paid',
   tags: ['rail', 'freight train', 'cargo', 'railway', 'transport'],
   states: ['idle', 'moving'],
   duration: 600,

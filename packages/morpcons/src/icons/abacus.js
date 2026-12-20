@@ -26,7 +26,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'abacus',
   title: 'Abacus',
   category: 'math',
-  tier: 'paid',
   tags: ['abacus', 'counting', 'beads', 'arithmetic', 'learning'],
   states: ['reset', 'counted'],
   duration: 860,

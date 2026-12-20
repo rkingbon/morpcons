@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'shipping-label',
   title: 'Shipping Label',
   category: 'shipping',
-  tier: 'free',
   tags: ['label', 'shipping label', 'address', 'postage', 'print'],
   states: ['blank', 'printed'],
   duration: 640,

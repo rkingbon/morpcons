@@ -9,7 +9,6 @@ export default registerLoader(defineLoader({
   name: 'ripple',
   title: 'Ripple',
   category: 'pulse',
-  tier: 'free',
   tags: ['ripple', 'rings', 'wave', 'pulse', 'water', 'expand', 'loading'],
   duration: 1800,
   still: 0.2,

@@ -11,7 +11,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'hourglass',
   title: 'Hourglass',
   category: 'time',
-  tier: 'paid',
   tags: ['hourglass', 'wait', 'loading', 'time', 'pending', 'sand timer', 'running', 'busy'],
   states: ['idle', 'running'],
   duration: 520,

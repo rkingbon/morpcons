@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'split',
   title: 'Split',
   category: 'pointers',
-  tier: 'free',
   tags: ['split', 'fork', 'divide', 'branch', 'diverge', 'separate'],
   states: ['single', 'split'],
   duration: 540,

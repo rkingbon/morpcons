@@ -11,7 +11,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'chart-anomaly',
   title: 'Anomaly',
   category: 'data-visuals',
-  tier: 'paid',
   tags: ['anomaly', 'outlier', 'spike', 'detection', 'alert'],
   states: ['normal', 'anomaly'],
   duration: 600,

@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'copy',
   title: 'Copy',
   category: 'text',
-  tier: 'free',
   tags: ['copy', 'clipboard', 'duplicate', 'copied', 'done', 'check'],
   states: ['idle', 'done'],
   revert: { done: 1600 },

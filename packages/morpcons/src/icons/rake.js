@@ -13,7 +13,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'rake',
   title: 'Rake',
   category: 'outdoors',
-  tier: 'paid',
   tags: ['rake', 'leaves', 'autumn', 'garden', 'yard'],
   states: ['idle', 'raking'],
   duration: 600,

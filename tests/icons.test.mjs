@@ -70,9 +70,7 @@ test('catalog: at least 200 icons, names unique, all registered', () => {
   for (const i of icons) assert.equal(getMorpCon(i.name), i);
 });
 
-test('icons drawn from the plan keep their planned category, states and tier', () => {
-  // The overall ~20% free share is enforced on the whole plan by `npm run plan:check`;
-  // while the plan is only partly drawn, the drawn share can differ.
+test('icons drawn from the plan keep their planned category and states', () => {
   const dir = new URL('../plan/icons/', import.meta.url);
   const planned = new Map();
   for (const f of readdirSync(dir)) for (const e of JSON.parse(readFileSync(new URL(f, dir), 'utf8')).icons) planned.set(e.name, { ...e, category: f.replace(/\.json$/, '') });
@@ -80,7 +78,6 @@ test('icons drawn from the plan keep their planned category, states and tier', (
     const p = planned.get(i.name);
     if (!p) continue; // one of the original 200
     assert.equal(i.category, p.category, `${i.name}: category`);
-    assert.equal(i.tier, p.tier, `${i.name}: tier`);
     assert.deepEqual([...i.states], p.states, `${i.name}: states`);
   }
 });
@@ -89,7 +86,7 @@ test('every icon has complete metadata', () => {
   for (const i of icons) {
     assert.match(i.name, /^[a-z0-9]+(-[a-z0-9]+)*$/, `${i.name}: kebab-case name`);
     assert.ok(i.title && i.title !== i.name, `${i.name}: human title`);
-    assert.ok(['free', 'paid'].includes(i.tier), `${i.name}: tier`);
+    assert.equal(i.tier, undefined, `${i.name}: no tier (everything is open source)`);
     assert.ok(categoryIds.includes(i.category), `${i.name}: category "${i.category}" is in src/lib/categories.js`);
     assert.ok(i.tags.length >= 3, `${i.name}: at least 3 tags`);
   }

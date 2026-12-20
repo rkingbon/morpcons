@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'opacity',
   title: 'Opacity',
   category: 'creative',
-  tier: 'free',
   tags: ['opacity', 'transparency', 'alpha', 'fade'],
   states: ['solid', 'transparent'],
   duration: 520,

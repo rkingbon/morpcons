@@ -30,7 +30,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'american-football',
   title: 'American Football',
   category: 'fitness',
-  tier: 'paid',
   tags: ['football', 'nfl', 'ball', 'throw', 'rugby'],
   states: ['idle', 'thrown'],
   duration: 600,

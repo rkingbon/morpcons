@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'user-add',
   title: 'Add User',
   category: 'people',
-  tier: 'free',
   tags: ['user', 'add', 'person', 'invite', 'contact', 'friend', 'follow', 'added', 'member'],
   states: ['idle', 'added'],
   revert: { added: 1600 },

@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'edge-swipe',
   title: 'Edge Swipe',
   category: 'cursors',
-  tier: 'paid',
   tags: ['edge swipe', 'back gesture', 'swipe in', 'mobile', 'navigation', 'gesture'],
   states: ['idle', 'swiped'],
   duration: 600,

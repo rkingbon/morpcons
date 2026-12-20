@@ -22,7 +22,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'sprinkler',
   title: 'Sprinkler',
   category: 'outdoors',
-  tier: 'paid',
   tags: ['sprinkler', 'lawn', 'irrigation', 'water', 'yard'],
   states: ['off', 'on'],
   duration: 560,

@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'text-direction',
   title: 'Text Direction',
   category: 'text',
-  tier: 'paid',
   tags: ['text direction', 'rtl', 'ltr', 'right to left', 'language', 'bidi'],
   states: ['ltr', 'rtl'],
   duration: 620,

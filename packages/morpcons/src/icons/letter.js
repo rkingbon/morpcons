@@ -17,7 +17,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'letter',
   title: 'Letter',
   category: 'inbox',
-  tier: 'paid',
   tags: ['letter', 'paper', 'correspondence', 'mail', 'note', 'document'],
   states: ['folded', 'unfolded'],
   duration: 620,

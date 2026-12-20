@@ -11,7 +11,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'iv-drip',
   title: 'IV Drip',
   category: 'health',
-  tier: 'paid',
   tags: ['iv', 'drip', 'infusion', 'hospital', 'fluids'],
   states: ['idle', 'dripping'],
   duration: 600,

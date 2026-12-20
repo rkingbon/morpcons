@@ -16,8 +16,7 @@ const egg = align(
 export default registerMorpCon(defineMorpCon({
   name: 'egg-chick',
   title: 'Egg to Chick',
-  category: 'nature',
-  tier: 'free',
+  category: 'creatures',
   tags: ['egg', 'chick', 'hatch', 'bird', 'birth', 'new', 'launch', 'easter', 'spring'],
   states: ['egg', 'cracked', 'chick'],
   duration: 620,

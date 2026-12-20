@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'pronouns',
   title: 'Pronouns',
   category: 'identity',
-  tier: 'paid',
   tags: ['pronouns', 'gender', 'identity', 'profile', 'inclusive', 'she they'],
   states: ['idle', 'set'],
   duration: 560,

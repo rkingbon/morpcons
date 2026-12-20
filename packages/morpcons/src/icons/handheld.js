@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'handheld',
   title: 'Handheld',
   category: 'games',
-  tier: 'paid',
   tags: ['handheld', 'console', 'portable', 'gaming', 'device'],
   states: ['off', 'on'],
   duration: 500,

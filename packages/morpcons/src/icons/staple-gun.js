@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'staple-gun',
   title: 'Staple Gun',
   category: 'workshop',
-  tier: 'paid',
   tags: ['staple', 'gun', 'fasten', 'upholstery', 'tool'],
   states: ['idle', 'fired'],
   duration: 420,

@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'hospital',
   title: 'Hospital',
   category: 'health',
-  tier: 'free',
   tags: ['hospital', 'clinic', 'medical', 'emergency', 'care'],
   states: ['idle', 'emergency'],
   duration: 520,

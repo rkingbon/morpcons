@@ -12,7 +12,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'ampersand',
   title: 'Ampersand',
   category: 'type',
-  tier: 'paid',
   tags: ['ampersand', 'and', 'join', 'with', 'symbol', 'combine'],
   states: ['idle', 'joined'],
   duration: 640,

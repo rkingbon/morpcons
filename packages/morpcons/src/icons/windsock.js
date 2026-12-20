@@ -14,7 +14,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'windsock',
   title: 'Windsock',
   category: 'sky',
-  tier: 'paid',
   tags: ['windsock', 'wind', 'airport', 'direction', 'breeze'],
   states: ['limp', 'full'],
   duration: 650,

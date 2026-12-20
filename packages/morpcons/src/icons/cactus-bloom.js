@@ -25,8 +25,7 @@ const arm = (pts) => blob(pts, { closed: false });
 export default registerMorpCon(defineMorpCon({
   name: 'cactus-bloom',
   title: 'Cactus to Bloom',
-  category: 'nature',
-  tier: 'paid',
+  category: 'outdoors',
   tags: ['cactus', 'flower', 'bloom', 'desert', 'plant', 'succulent', 'blossom', 'resilience', 'surprise'],
   states: ['cactus', 'bloom'],
   duration: 640,

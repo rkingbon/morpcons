@@ -25,7 +25,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'ruler',
   title: 'Ruler',
   category: 'workshop',
-  tier: 'free',
   tags: ['ruler', 'measure', 'length', 'scale'],
   states: ['idle', 'measuring'],
   duration: 480,

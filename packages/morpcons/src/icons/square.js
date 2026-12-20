@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'square',
   title: 'Square',
   category: 'geometry',
-  tier: 'free',
   tags: ['square', 'box', 'shape', 'quad', 'block'],
   states: ['upright', 'turned'],
   duration: 600,

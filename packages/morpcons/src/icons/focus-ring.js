@@ -46,7 +46,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'focus-ring',
   title: 'Focus Ring',
   category: 'cursors',
-  tier: 'paid',
   tags: ['focus', 'keyboard', 'ring', 'outline', 'accessible', 'active'],
   states: ['unfocused', 'focused'],
   duration: 520,

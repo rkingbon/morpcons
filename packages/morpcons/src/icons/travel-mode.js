@@ -27,7 +27,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'travel-mode',
   title: 'Travel Mode',
   category: 'maps',
-  tier: 'free',
   tags: ['travel', 'mode', 'walk', 'drive', 'transit', 'commute'],
   states: STATES,
   duration: 560,

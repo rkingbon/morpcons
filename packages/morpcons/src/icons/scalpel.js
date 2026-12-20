@@ -13,7 +13,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'scalpel',
   title: 'Scalpel',
   category: 'health',
-  tier: 'paid',
   tags: ['scalpel', 'surgery', 'operation', 'surgeon', 'blade'],
   states: ['idle', 'cutting'],
   duration: 640,

@@ -12,8 +12,7 @@ const carryHandle = [[9, 11.4, 0], [9, 7.4], [12, 4.2], [15, 7.4], [15, 11.4, 0]
 export default registerMorpCon(defineMorpCon({
   name: 'cart-bag',
   title: 'Cart to Bag',
-  category: 'commerce',
-  tier: 'paid',
+  category: 'retail',
   tags: ['cart', 'bag', 'shopping', 'checkout', 'purchase', 'buy', 'order', 'store'],
   states: ['cart', 'bag'],
   duration: 640,

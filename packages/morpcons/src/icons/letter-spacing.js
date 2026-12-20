@@ -15,7 +15,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'letter-spacing',
   title: 'Letter Spacing',
   category: 'text',
-  tier: 'paid',
   tags: ['letter spacing', 'tracking', 'kerning', 'spacing', 'typography', 'text'],
   states: ['tight', 'loose'],
   duration: 520,

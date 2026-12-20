@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'contact-book',
   title: 'Contacts',
   category: 'people',
-  tier: 'free',
   tags: ['contacts', 'address book', 'phonebook', 'directory', 'people', 'crm'],
   states: ['closed', 'open'],
   duration: 640,

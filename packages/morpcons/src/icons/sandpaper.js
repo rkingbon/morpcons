@@ -11,7 +11,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'sandpaper',
   title: 'Sandpaper',
   category: 'workshop',
-  tier: 'paid',
   tags: ['sandpaper', 'sand', 'smooth', 'finish', 'wood'],
   states: ['idle', 'sanding'],
   duration: 480,

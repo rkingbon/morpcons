@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'bunsen-burner',
   title: 'Bunsen Burner',
   category: 'lab',
-  tier: 'paid',
   tags: ['bunsen', 'burner', 'flame', 'heat', 'lab'],
   states: ['off', 'on'],
   duration: 520,

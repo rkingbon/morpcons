@@ -21,7 +21,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'cell-tower',
   title: 'Cell Tower',
   category: 'networks',
-  tier: 'paid',
   tags: ['cell tower', 'cellular', 'antenna', 'mast', 'carrier', 'coverage'],
   states: ['idle', 'transmitting'],
   duration: 520,

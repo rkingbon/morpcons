@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'density',
   title: 'Density',
   category: 'layout',
-  tier: 'paid',
   tags: ['density', 'spacing', 'compact', 'comfortable', 'rows', 'list', 'layout', 'line height'],
   states: ['comfortable', 'compact'],
   duration: 480,

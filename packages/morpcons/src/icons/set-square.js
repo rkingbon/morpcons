@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'set-square',
   title: 'Set Square',
   category: 'geometry',
-  tier: 'paid',
   tags: ['set square', 'triangle ruler', 'drafting', 'right angle', 'tool'],
   states: ['idle', 'aligned'],
   duration: 640,

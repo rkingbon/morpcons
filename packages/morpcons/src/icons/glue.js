@@ -24,7 +24,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'glue',
   title: 'Glue',
   category: 'creative',
-  tier: 'paid',
   tags: ['glue', 'adhesive', 'craft', 'stick'],
   states: ['closed', 'squeezing'],
   duration: 600,

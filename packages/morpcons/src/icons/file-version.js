@@ -13,7 +13,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'file-version',
   title: 'File Version',
   category: 'documents',
-  tier: 'paid',
   tags: ['version', 'revision', 'history', 'rollback', 'v2'],
   states: ['current', 'previous'],
   duration: 640,

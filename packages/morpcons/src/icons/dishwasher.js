@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'dishwasher',
   title: 'Dishwasher',
   category: 'household',
-  tier: 'paid',
   tags: ['dishwasher', 'dishes', 'kitchen', 'clean', 'appliance'],
   states: ['idle', 'running'],
   duration: 560,

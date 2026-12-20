@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'cooking-pot',
   title: 'Cooking Pot',
   category: 'food',
-  tier: 'free',
   tags: ['pot', 'cooking', 'boil', 'soup', 'stove'],
   states: ['idle', 'boiling'],
   duration: 560,

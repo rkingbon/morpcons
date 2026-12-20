@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'pendulum',
   title: 'Pendulum',
   category: 'lab',
-  tier: 'paid',
   tags: ['pendulum', 'swing', 'physics', 'motion', 'gravity'],
   states: ['still', 'swinging'],
   duration: 520,

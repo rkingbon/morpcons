@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'passkey',
   title: 'Passkey',
   category: 'identity',
-  tier: 'free',
   tags: ['passkey', 'webauthn', 'passwordless', 'sign in', 'key', 'security'],
   states: ['idle', 'created'],
   duration: 560,

@@ -13,7 +13,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'headlight',
   title: 'Headlight',
   category: 'vehicles',
-  tier: 'paid',
   tags: ['headlight', 'beam', 'lights', 'high', 'low'],
   states: ['low', 'high'],
   duration: 500,

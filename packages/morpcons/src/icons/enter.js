@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'enter',
   title: 'Enter',
   category: 'pointers',
-  tier: 'free',
   tags: ['enter', 'return', 'submit', 'keyboard', 'confirm', 'new line'],
   states: ['idle', 'pressed'],
   revert: { pressed: 700 },

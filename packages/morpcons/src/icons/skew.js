@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'skew',
   title: 'Skew',
   category: 'creative',
-  tier: 'paid',
   tags: ['skew', 'slant', 'shear', 'distort'],
   states: ['straight', 'skewed'],
   duration: 520,

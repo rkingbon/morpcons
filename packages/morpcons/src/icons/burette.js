@@ -12,7 +12,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'burette',
   title: 'Burette',
   category: 'lab',
-  tier: 'paid',
   tags: ['burette', 'titration', 'drip', 'chemistry', 'measure'],
   states: ['idle', 'dripping'],
   duration: 500,

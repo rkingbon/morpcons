@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'bulletin-board',
   title: 'Bulletin Board',
   category: 'community',
-  tier: 'paid',
   tags: ['bulletin board', 'announcements', 'notice board', 'pinboard', 'community', 'news'],
   states: ['empty', 'posted'],
   duration: 720,

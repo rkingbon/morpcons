@@ -20,7 +20,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'release',
   title: 'Release',
   category: 'developer',
-  tier: 'paid',
   tags: ['release', 'version', 'tag', 'changelog', 'publish', 'semver'],
   states: ['draft', 'published'],
   duration: 560,

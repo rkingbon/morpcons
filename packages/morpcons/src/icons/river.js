@@ -23,7 +23,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'river',
   title: 'River',
   category: 'outdoors',
-  tier: 'free',
   tags: ['river', 'stream', 'water', 'creek', 'flow'],
   states: ['still', 'flowing'],
   duration: 560,

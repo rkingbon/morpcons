@@ -13,7 +13,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'excavator',
   title: 'Excavator',
   category: 'vehicles',
-  tier: 'paid',
   tags: ['excavator', 'digger', 'construction', 'backhoe'],
   states: ['idle', 'digging'],
   duration: 700,

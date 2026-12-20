@@ -17,8 +17,7 @@ const bolt = poly([13.6, 11.2], [10, 16.6], [14.2, 16.6], [10.8, 21.8]);
 export default registerMorpCon(defineMorpCon({
   name: 'cloud-storm',
   title: 'Cloud to Storm',
-  category: 'weather',
-  tier: 'paid',
+  category: 'sky',
   tags: ['cloud', 'storm', 'lightning', 'thunder', 'weather', 'thunderstorm', 'bolt', 'forecast', 'alert'],
   states: ['cloud', 'storm'],
   duration: 680,

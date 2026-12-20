@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'full-width',
   title: 'Full Width',
   category: 'layout',
-  tier: 'paid',
   tags: ['full width', 'stretch', 'container', 'wide', 'layout', 'edge'],
   states: ['contained', 'full'],
   duration: 520,

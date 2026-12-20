@@ -23,7 +23,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'prism',
   title: 'Prism',
   category: 'geometry',
-  tier: 'paid',
   tags: ['prism', 'refraction', 'light', 'triangle', 'spectrum'],
   states: ['idle', 'refracting'],
   duration: 760,

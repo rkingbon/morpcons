@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'blender',
   title: 'Blender',
   category: 'household',
-  tier: 'paid',
   tags: ['blender', 'smoothie', 'mix', 'kitchen', 'appliance'],
   states: ['idle', 'blending'],
   duration: 560,

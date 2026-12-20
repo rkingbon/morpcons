@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'light-meter',
   title: 'Light Meter',
   category: 'camera',
-  tier: 'paid',
   tags: ['light', 'meter', 'exposure', 'reading'],
   states: ['low', 'ok'],
   duration: 720,

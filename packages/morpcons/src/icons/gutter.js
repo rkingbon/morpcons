@@ -23,7 +23,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'gutter',
   title: 'Line Numbers',
   category: 'text',
-  tier: 'paid',
   tags: ['line numbers', 'gutter', 'lines', 'code', 'editor', 'numbering'],
   states: ['hidden', 'shown'],
   duration: 640,

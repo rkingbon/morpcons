@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'file-preview',
   title: 'Preview File',
   category: 'documents',
-  tier: 'paid',
   tags: ['preview', 'quick look', 'view', 'peek', 'open'],
   states: ['hidden', 'previewing'],
   duration: 520,

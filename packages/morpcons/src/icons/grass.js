@@ -11,7 +11,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'grass',
   title: 'Grass',
   category: 'outdoors',
-  tier: 'paid',
   tags: ['grass', 'lawn', 'meadow', 'field', 'yard'],
   states: ['still', 'swaying'],
   duration: 620,

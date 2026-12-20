@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'check-in',
   title: 'Check-In',
   category: 'maps',
-  tier: 'free',
   tags: ['check', 'in', 'visit', 'place', 'arrive', 'social'],
   states: ['idle', 'checked'],
   duration: 560,

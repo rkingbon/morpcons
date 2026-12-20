@@ -27,7 +27,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'soccer-ball',
   title: 'Soccer Ball',
   category: 'fitness',
-  tier: 'free',
   tags: ['soccer', 'football', 'ball', 'sport', 'kick'],
   states: ['idle', 'kicked'],
   duration: 620,

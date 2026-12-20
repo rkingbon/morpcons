@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'intercom',
   title: 'Intercom',
   category: 'messaging',
-  tier: 'paid',
   tags: ['intercom', 'buzzer', 'entry phone', 'door phone', 'building', 'call'],
   states: ['idle', 'buzzing'],
   duration: 520,

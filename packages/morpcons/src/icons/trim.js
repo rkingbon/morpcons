@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'trim',
   title: 'Trim',
   category: 'audio-video',
-  tier: 'paid',
   tags: ['trim', 'cut', 'clip', 'edit'],
   states: ['full', 'trimmed'],
   duration: 560,

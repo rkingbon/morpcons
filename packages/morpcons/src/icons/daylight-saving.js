@@ -15,7 +15,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'daylight-saving',
   title: 'Daylight Saving',
   category: 'time',
-  tier: 'paid',
   tags: ['daylight saving', 'dst', 'clock change', 'summer time', 'spring forward'],
   states: ['standard', 'dst'],
   duration: 700,

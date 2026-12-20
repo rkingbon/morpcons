@@ -21,7 +21,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'installments',
   title: 'Installments',
   category: 'money',
-  tier: 'paid',
   tags: ['installments', 'pay later', 'bnpl', 'split payment', 'plan'],
   states,
   duration: 480,

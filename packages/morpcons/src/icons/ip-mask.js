@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'ip-mask',
   title: 'Hide IP',
   category: 'privacy',
-  tier: 'paid',
   tags: ['hide ip', 'ip address', 'mask', 'anonymous', 'network privacy', 'proxy'],
   states: ['exposed', 'masked'],
   duration: 600,

@@ -14,7 +14,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'sunglasses',
   title: 'Sunglasses',
   category: 'retail',
-  tier: 'paid',
   tags: ['sunglasses', 'eyewear', 'accessories', 'shades', 'fashion'],
   states: ['folded', 'on'],
   duration: 760,

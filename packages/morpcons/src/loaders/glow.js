@@ -9,7 +9,6 @@ export default registerLoader(defineLoader({
   name: 'glow',
   title: 'Glow',
   category: 'pulse',
-  tier: 'paid',
   tags: ['glow', 'halo', 'light', 'aura', 'soft', 'pulse', 'shine'],
   duration: 2600,
   still: 0.25,

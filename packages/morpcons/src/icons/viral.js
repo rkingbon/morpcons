@@ -14,7 +14,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'viral',
   title: 'Viral',
   category: 'community',
-  tier: 'paid',
   tags: ['viral', 'spread', 'reach', 'trending', 'share', 'network effect'],
   states: ['idle', 'spreading'],
   duration: 760,

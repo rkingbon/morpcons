@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'code-sparkle',
   title: 'AI Code',
   category: 'ai',
-  tier: 'paid',
   tags: ['ai code', 'generate', 'code', 'copilot', 'assistant', 'brackets'],
   states: ['idle', 'generating', 'done'],
   revert: { done: 1800 },

@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'party-popper',
   title: 'Party Popper',
   category: 'community',
-  tier: 'paid',
   tags: ['party', 'celebrate', 'confetti', 'congrats', 'tada', 'launch'],
   states: ['idle', 'popped'],
   duration: 760,

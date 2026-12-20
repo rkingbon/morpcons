@@ -17,7 +17,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'face-smirk',
   title: 'Smirk',
   category: 'faces',
-  tier: 'paid',
   tags: ['smirk', 'sly', 'smug', 'knowing', 'flirt', 'emoji'],
   states: ['neutral', 'smirk'],
   duration: 480,

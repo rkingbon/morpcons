@@ -17,7 +17,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'drought',
   title: 'Drought',
   category: 'sky',
-  tier: 'paid',
   tags: ['drought', 'dry', 'arid', 'heat', 'climate'],
   states: ['normal', 'dry'],
   duration: 700,

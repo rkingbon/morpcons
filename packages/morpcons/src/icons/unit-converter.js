@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'unit-converter',
   title: 'Unit Converter',
   category: 'math',
-  tier: 'paid',
   tags: ['convert', 'units', 'conversion', 'measure', 'swap'],
   states: ['a', 'b'],
   duration: 760,

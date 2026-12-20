@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'blowtorch',
   title: 'Blowtorch',
   category: 'workshop',
-  tier: 'paid',
   tags: ['blowtorch', 'torch', 'flame', 'weld'],
   states: ['off', 'on'],
   duration: 480,

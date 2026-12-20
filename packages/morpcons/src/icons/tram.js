@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'tram',
   title: 'Tram',
   category: 'vehicles',
-  tier: 'paid',
   tags: ['tram', 'streetcar', 'trolley', 'light', 'rail'],
   states: ['idle', 'moving'],
   duration: 600,

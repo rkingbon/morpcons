@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'sim',
   title: 'SIM Card',
   category: 'networks',
-  tier: 'paid',
   tags: ['sim', 'esim', 'card', 'carrier', 'mobile', 'phone'],
   states: ['missing', 'inserted'],
   duration: 560,

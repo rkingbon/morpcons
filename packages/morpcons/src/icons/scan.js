@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'scan',
   title: 'Scan',
   category: 'camera',
-  tier: 'paid',
   tags: ['scan', 'qr', 'barcode', 'camera', 'capture', 'scanning', 'done', 'focus'],
   states: ['idle', 'scanning', 'done'],
   revert: { done: 1800 },

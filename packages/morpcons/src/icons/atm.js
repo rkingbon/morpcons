@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'atm',
   title: 'ATM',
   category: 'money',
-  tier: 'paid',
   tags: ['atm', 'cash machine', 'withdraw', 'cashpoint', 'bank'],
   states: ['idle', 'dispensing'],
   duration: 620,

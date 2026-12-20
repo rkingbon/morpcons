@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'glacier',
   title: 'Glacier',
   category: 'ecology',
-  tier: 'paid',
   tags: ['glacier', 'ice', 'melting', 'climate', 'arctic'],
   states: ['intact', 'melting'],
   duration: 800,

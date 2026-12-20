@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'skateboard',
   title: 'Skateboard',
   category: 'fitness',
-  tier: 'paid',
   tags: ['skateboard', 'skate', 'board', 'street', 'trick'],
   states: ['idle', 'rolling'],
   duration: 600,

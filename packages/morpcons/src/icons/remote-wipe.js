@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'remote-wipe',
   title: 'Remote Wipe',
   category: 'privacy',
-  tier: 'paid',
   tags: ['remote wipe', 'erase device', 'lost phone', 'mdm', 'factory reset', 'find device'],
   states: ['idle', 'wiping', 'wiped'],
   duration: 800,

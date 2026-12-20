@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'number-line',
   title: 'Number Line',
   category: 'math',
-  tier: 'paid',
   tags: ['number line', 'scale', 'integers', 'position', 'ticks'],
   states: ['idle', 'marked'],
   duration: 720,

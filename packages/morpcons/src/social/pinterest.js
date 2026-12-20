@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'pinterest',
   title: 'Pinterest',
   category: 'social',
-  tier: 'free',
   tags: ['social media', 'brand', 'pins', 'boards', 'images'],
   states: ['idle', 'active'],
   duration: 360,

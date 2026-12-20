@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'queue',
   title: 'Queue',
   category: 'developer',
-  tier: 'paid',
   tags: ['queue', 'jobs', 'messages', 'buffer', 'worker', 'fifo'],
   states: ['empty', 'busy'],
   duration: 560,

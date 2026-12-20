@@ -11,7 +11,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'goal-net',
   title: 'Goal',
   category: 'fitness',
-  tier: 'paid',
   tags: ['goal', 'net', 'score', 'soccer', 'hockey'],
   states: ['empty', 'scored'],
   duration: 600,

@@ -14,7 +14,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'font-weight',
   title: 'Font Weight',
   category: 'type',
-  tier: 'paid',
   tags: ['font weight', 'thin', 'regular', 'bold', 'variable font', 'typography'],
   states: ['light', 'regular', 'bold'],
   duration: 480,

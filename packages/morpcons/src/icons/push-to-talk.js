@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'push-to-talk',
   title: 'Push to Talk',
   category: 'messaging',
-  tier: 'paid',
   tags: ['push to talk', 'ptt', 'hold to talk', 'voice', 'chat', 'radio'],
   states: ['idle', 'talking'],
   duration: 520,

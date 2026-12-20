@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'keyboard',
   title: 'Keyboard',
   category: 'hardware',
-  tier: 'paid',
   tags: ['keyboard', 'type', 'input', 'keys', 'hide keyboard', 'show keyboard', 'visible', 'hidden'],
   states: ['visible', 'hidden'],
   duration: 480,

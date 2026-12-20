@@ -19,7 +19,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'butterfly',
   title: 'Butterfly',
   category: 'creatures',
-  tier: 'free',
   tags: ['butterfly', 'insect', 'wings', 'spring', 'nature'],
   states: ['resting', 'flying'],
   duration: 640,

@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'beer',
   title: 'Beer',
   category: 'food',
-  tier: 'paid',
   tags: ['beer', 'mug', 'pint', 'pub', 'ale'],
   states: ['empty', 'full'],
   duration: 620,

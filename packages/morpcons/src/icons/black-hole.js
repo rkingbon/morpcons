@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'black-hole',
   title: 'Black Hole',
   category: 'lab',
-  tier: 'paid',
   tags: ['black-hole', 'gravity', 'space', 'singularity', 'cosmos'],
   states: ['idle', 'pulling'],
   duration: 620,

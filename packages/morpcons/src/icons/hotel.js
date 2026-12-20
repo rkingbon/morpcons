@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'hotel',
   title: 'Hotel',
   category: 'trips',
-  tier: 'free',
   tags: ['hotel', 'stay', 'lodging', 'booking', 'room'],
   states: ['vacant', 'booked'],
   duration: 620,

@@ -13,7 +13,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'book',
   title: 'Book',
   category: 'learning',
-  tier: 'free',
   tags: ['book', 'read', 'reading', 'library', 'novel'],
   states: ['closed', 'open'],
   duration: 560,

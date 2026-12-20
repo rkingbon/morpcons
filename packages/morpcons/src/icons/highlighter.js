@@ -24,7 +24,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'highlighter',
   title: 'Highlighter',
   category: 'learning',
-  tier: 'paid',
   tags: ['highlighter', 'highlight', 'mark', 'study', 'notes'],
   states: ['idle', 'highlighting'],
   duration: 640,

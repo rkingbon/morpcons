@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'split-shipment',
   title: 'Split Shipment',
   category: 'shipping',
-  tier: 'paid',
   tags: ['split shipment', 'partial', 'multiple packages', 'separate', 'order'],
   states: ['whole', 'split'],
   duration: 640,

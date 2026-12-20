@@ -26,7 +26,6 @@ export default registerLoader(defineLoader({
   name: 'bars-stripes',
   title: 'Striped bar',
   category: 'bars',
-  tier: 'paid',
   tags: ['progress', 'stripes', 'barber', 'capsule', 'candy', 'loading'],
   duration: 3400,
   still: 0.4,

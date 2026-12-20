@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'dual-monitor',
   title: 'Dual Monitor',
   category: 'hardware',
-  tier: 'paid',
   tags: ['dual monitor', 'multi screen', 'displays', 'extend', 'setup', 'desk'],
   states: ['single', 'dual'],
   duration: 560,

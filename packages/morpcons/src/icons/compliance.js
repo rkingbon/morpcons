@@ -18,7 +18,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'compliance',
   title: 'Compliance',
   category: 'privacy',
-  tier: 'paid',
   tags: ['compliance', 'gdpr', 'hipaa', 'soc2', 'certified', 'regulation'],
   states: ['pending', 'compliant'],
   duration: 600,

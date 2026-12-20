@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'basket',
   title: 'Basket',
   category: 'retail',
-  tier: 'free',
   tags: ['basket', 'shopping', 'grocery', 'items', 'cart'],
   states: ['empty', 'full'],
   duration: 700,

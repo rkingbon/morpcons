@@ -24,7 +24,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'insurance',
   title: 'Insurance',
   category: 'money',
-  tier: 'paid',
   tags: ['insurance', 'cover', 'protection', 'policy', 'premium'],
   states: ['idle', 'covered'],
   duration: 620,

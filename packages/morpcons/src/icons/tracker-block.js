@@ -11,7 +11,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'tracker-block',
   title: 'Tracker Blocker',
   category: 'privacy',
-  tier: 'paid',
   tags: ['tracker', 'block tracking', 'do not track', 'ad tracking', 'privacy', 'blocker'],
   states: ['allowed', 'blocked'],
   duration: 600,

@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'receipt',
   title: 'Receipt',
   category: 'money',
-  tier: 'paid',
   tags: ['receipt', 'invoice', 'bill', 'order', 'purchase', 'printed', 'total', 'transaction'],
   states: ['idle', 'printed'],
   duration: 640,

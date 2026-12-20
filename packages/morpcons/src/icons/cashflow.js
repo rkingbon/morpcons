@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'cashflow',
   title: 'Cash Flow',
   category: 'money',
-  tier: 'paid',
   tags: ['cash flow', 'income', 'expenses', 'in out', 'flow'],
   states: ['in', 'out'],
   duration: 560,

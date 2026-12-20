@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'answer',
   title: 'Accepted Answer',
   category: 'community',
-  tier: 'paid',
   tags: ['answer', 'accepted', 'solution', 'q&a', 'best answer', 'resolved'],
   states: ['idle', 'accepted'],
   duration: 700,

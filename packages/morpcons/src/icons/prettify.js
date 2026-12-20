@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'prettify',
   title: 'Format Code',
   category: 'developer',
-  tier: 'paid',
   tags: ['format', 'prettier', 'lint', 'indent', 'clean code', 'beautify'],
   states: ['messy', 'formatted'],
   duration: 560,

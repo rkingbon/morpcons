@@ -15,7 +15,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'sensor',
   title: 'Sensor',
   category: 'hardware',
-  tier: 'paid',
   tags: ['sensor', 'detect', 'motion', 'proximity', 'iot', 'smart'],
   states: ['idle', 'detecting'],
   duration: 520,

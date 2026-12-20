@@ -12,7 +12,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'e-waste',
   title: 'E-Waste',
   category: 'ecology',
-  tier: 'paid',
   tags: ['ewaste', 'electronics', 'recycle', 'device', 'disposal'],
   states: ['idle', 'recycled'],
   duration: 680,

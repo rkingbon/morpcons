@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'metronome',
   title: 'Metronome',
   category: 'audio-video',
-  tier: 'paid',
   tags: ['metronome', 'tempo', 'beat', 'bpm'],
   states: ['idle', 'ticking'],
   duration: 520,

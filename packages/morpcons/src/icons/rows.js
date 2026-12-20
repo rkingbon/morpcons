@@ -11,7 +11,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'rows',
   title: 'Rows',
   category: 'layout',
-  tier: 'paid',
   tags: ['rows', 'stack', 'horizontal split', 'layout', 'sections', 'grid'],
   states: ['one', 'two', 'three'],
   duration: 520,

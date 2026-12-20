@@ -13,7 +13,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'multiroom',
   title: 'Multi-Room Audio',
   category: 'audio-video',
-  tier: 'paid',
   tags: ['multiroom', 'speakers', 'group', 'home'],
   states: ['one', 'all'],
   duration: 720,

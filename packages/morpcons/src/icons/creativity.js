@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'creativity',
   title: 'Creativity Dial',
   category: 'ai',
-  tier: 'paid',
   tags: ['temperature', 'creativity', 'randomness', 'setting', 'variation', 'ai'],
   states: ['low', 'high'],
   duration: 600,

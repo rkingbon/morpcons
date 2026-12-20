@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'rank',
   title: 'Rank',
   category: 'community',
-  tier: 'paid',
   tags: ['rank', 'level', 'rank up', 'military', 'progress', 'status'],
   states: ['low', 'high'],
   duration: 720,

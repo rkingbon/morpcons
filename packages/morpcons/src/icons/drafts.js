@@ -23,7 +23,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'drafts',
   title: 'Drafts',
   category: 'inbox',
-  tier: 'free',
   tags: ['drafts', 'draft', 'unsent', 'saved', 'mail', 'folder'],
   states: ['empty', 'saved'],
   duration: 640,

@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'rolling-pin',
   title: 'Rolling Pin',
   category: 'food',
-  tier: 'paid',
   tags: ['rolling', 'pin', 'dough', 'baking', 'pastry'],
   states: ['idle', 'rolling'],
   duration: 620,

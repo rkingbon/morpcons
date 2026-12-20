@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'mobility-scooter',
   title: 'Mobility Scooter',
   category: 'inclusive',
-  tier: 'paid',
   tags: ['mobility scooter', 'scooter', 'elderly', 'mobility', 'disability', 'ride'],
   states: ['idle', 'moving'],
   duration: 560,

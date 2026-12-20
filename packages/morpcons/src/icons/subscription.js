@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'subscription',
   title: 'Subscription',
   category: 'money',
-  tier: 'paid',
   tags: ['subscription', 'recurring', 'plan', 'billing', 'renew'],
   states: ['active', 'cancelled'],
   duration: 560,

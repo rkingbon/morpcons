@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'dispatch',
   title: 'Dispatch',
   category: 'shipping',
-  tier: 'paid',
   tags: ['dispatch', 'ship out', 'fulfil', 'send', 'outbound'],
   states: ['queued', 'dispatched'],
   duration: 620,

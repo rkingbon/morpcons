@@ -7,7 +7,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'regenerate',
   title: 'Regenerate',
   category: 'ai',
-  tier: 'paid',
   tags: ['regenerate', 'retry', 'reroll', 'ai', 'redo', 'refresh', 'variation', 'done'],
   states: ['idle', 'regenerating', 'done'],
   revert: { done: 1700 },

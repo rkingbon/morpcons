@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'threshold',
   title: 'Threshold',
   category: 'alerts',
-  tier: 'paid',
   tags: ['threshold', 'limit', 'alert', 'monitoring', 'spike', 'exceeded'],
   states: ['below', 'above'],
   duration: 680,

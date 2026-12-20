@@ -12,7 +12,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'calendar-flip',
   title: 'Tear-off Calendar',
   category: 'time',
-  tier: 'paid',
   tags: ['day', 'tear off', 'date', 'new day', 'daily'],
   states: ['idle', 'flipped'],
   duration: 720,

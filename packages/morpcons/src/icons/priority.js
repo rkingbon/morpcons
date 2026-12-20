@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'priority',
   title: 'Priority',
   category: 'alerts',
-  tier: 'free',
   tags: ['priority', 'urgency', 'level', 'importance', 'triage', 'task'],
   states: ['low', 'medium', 'high'],
   duration: 560,

@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'quantity',
   title: 'Quantity',
   category: 'retail',
-  tier: 'free',
   tags: ['quantity', 'stepper', 'amount', 'count', 'add more'],
   states: ['decrease', 'increase'],
   duration: 600,

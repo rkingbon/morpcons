@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'toolbar',
   title: 'Toolbar',
   category: 'layout',
-  tier: 'paid',
   tags: ['toolbar', 'actions', 'controls', 'bar', 'tools', 'overflow'],
   states: ['collapsed', 'expanded'],
   duration: 560,

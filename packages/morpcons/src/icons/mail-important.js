@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'mail-important',
   title: 'Important',
   category: 'inbox',
-  tier: 'paid',
   tags: ['important', 'priority', 'urgent', 'email', 'marker', 'flag'],
   states: ['normal', 'important'],
   duration: 480,

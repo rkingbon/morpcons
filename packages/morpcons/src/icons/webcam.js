@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'webcam',
   title: 'Webcam',
   category: 'hardware',
-  tier: 'free',
   tags: ['webcam', 'camera', 'video', 'privacy', 'shutter', 'meeting'],
   states: ['off', 'on'],
   duration: 560,

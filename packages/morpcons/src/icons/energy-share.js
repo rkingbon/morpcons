@@ -11,7 +11,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'energy-share',
   title: 'Energy Sharing',
   category: 'ecology',
-  tier: 'paid',
   tags: ['energy', 'share', 'peer', 'community', 'grid'],
   states: ['idle', 'sending'],
   duration: 560,

@@ -17,7 +17,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'operators',
   title: 'Operators',
   category: 'math',
-  tier: 'paid',
   tags: ['operators', 'arithmetic', 'math', 'symbols', 'calculate'],
   states: STATES,
   duration: 560,

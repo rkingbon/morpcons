@@ -17,7 +17,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'pool',
   title: 'Pool',
   category: 'trips',
-  tier: 'paid',
   tags: ['pool', 'swimming', 'resort', 'water'],
   states: ['calm', 'splash'],
   duration: 560,

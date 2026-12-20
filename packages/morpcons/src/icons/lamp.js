@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'lamp',
   title: 'Lamp',
   category: 'household',
-  tier: 'free',
   tags: ['lamp', 'light', 'desk', 'reading', 'floor-lamp'],
   states: ['off', 'on'],
   duration: 520,

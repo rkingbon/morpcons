@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'service-bell',
   title: 'Service Bell',
   category: 'food',
-  tier: 'paid',
   tags: ['bell', 'service', 'order', 'ready', 'counter'],
   states: ['idle', 'ringing'],
   duration: 480,

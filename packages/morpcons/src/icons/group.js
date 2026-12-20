@@ -24,7 +24,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'group',
   title: 'Group',
   category: 'creative',
-  tier: 'free',
   tags: ['group', 'objects', 'combine', 'select'],
   states: ['ungrouped', 'grouped'],
   duration: 560,

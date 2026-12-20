@@ -12,7 +12,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'ringer',
   title: 'Ringer',
   category: 'alerts',
-  tier: 'paid',
   tags: ['ringer', 'ring mode', 'vibrate', 'silent', 'sound mode', 'phone'],
   states: ['ring', 'vibrate', 'silent'],
   duration: 660,

@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'bow',
   title: 'Bow',
   category: 'games',
-  tier: 'paid',
   tags: ['bow', 'archery', 'arrow', 'shoot', 'ranged'],
   states: ['drawn', 'released'],
   duration: 460,

@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'glyph',
   title: 'Glyph',
   category: 'type',
-  tier: 'paid',
   tags: ['glyph', 'letterform', 'vector', 'font design', 'outline', 'character'],
   states: ['idle', 'selected'],
   duration: 560,

@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'add',
   title: 'Add',
   category: 'math',
-  tier: 'free',
   tags: ['add', 'plus', 'new', 'create', 'added', 'check', 'done'],
   states: ['idle', 'added'],
   revert: { added: 1600 },

@@ -14,7 +14,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'tote',
   title: 'Reusable Tote',
   category: 'ecology',
-  tier: 'paid',
   tags: ['tote', 'reusable', 'bag', 'canvas', 'shopping'],
   states: ['empty', 'full'],
   duration: 640,

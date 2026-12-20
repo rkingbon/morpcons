@@ -18,7 +18,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'rental',
   title: 'Rental',
   category: 'retail',
-  tier: 'paid',
   tags: ['rent', 'rental', 'hire', 'lease', 'borrow'],
   states: ['available', 'rented'],
   duration: 800,

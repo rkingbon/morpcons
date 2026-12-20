@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'bathtub',
   title: 'Bathtub',
   category: 'household',
-  tier: 'paid',
   tags: ['bathtub', 'bath', 'bathroom', 'relax', 'soak'],
   states: ['empty', 'full'],
   duration: 680,

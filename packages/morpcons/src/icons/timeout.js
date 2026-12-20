@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'timeout',
   title: 'Timeout',
   category: 'alerts',
-  tier: 'paid',
   tags: ['timeout', 'expired', 'timed out', 'session', 'deadline', 'late'],
   states: ['running', 'expired'],
   duration: 680,

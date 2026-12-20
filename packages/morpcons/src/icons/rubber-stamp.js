@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'rubber-stamp',
   title: 'Rubber Stamp',
   category: 'documents',
-  tier: 'paid',
   tags: ['stamp', 'approve', 'notary', 'official', 'seal'],
   states: ['idle', 'stamped'],
   duration: 680,

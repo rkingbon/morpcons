@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'invert-selection',
   title: 'Invert Selection',
   category: 'cursors',
-  tier: 'paid',
   tags: ['invert', 'selection', 'reverse', 'inverse', 'select', 'swap'],
   states: ['normal', 'inverted'],
   duration: 520,

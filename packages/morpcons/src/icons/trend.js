@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'trend',
   title: 'Trend',
   category: 'data-visuals',
-  tier: 'paid',
   tags: ['trend', 'trending', 'up', 'down', 'growth', 'decline', 'stocks', 'market'],
   states: ['up', 'down'],
   duration: 520,

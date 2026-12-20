@@ -12,7 +12,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'thread',
   title: 'Thread',
   category: 'messaging',
-  tier: 'free',
   tags: ['thread', 'replies', 'discussion', 'nested', 'conversation', 'slack'],
   states: ['collapsed', 'expanded'],
   duration: 580,

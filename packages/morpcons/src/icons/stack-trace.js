@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'stack-trace',
   title: 'Stack Trace',
   category: 'developer',
-  tier: 'paid',
   tags: ['stack trace', 'error', 'exception', 'traceback', 'debug', 'crash'],
   states: ['collapsed', 'expanded'],
   duration: 560,

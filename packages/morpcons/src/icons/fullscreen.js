@@ -14,7 +14,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'fullscreen',
   title: 'Fullscreen',
   category: 'layout',
-  tier: 'paid',
   tags: ['fullscreen', 'exit fullscreen', 'maximize', 'minimize', 'screen', 'video', 'corners'],
   states: ['off', 'on'],
   duration: 440,

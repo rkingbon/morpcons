@@ -21,7 +21,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'line-height',
   title: 'Line Height',
   category: 'text',
-  tier: 'paid',
   tags: ['line height', 'leading', 'spacing', 'lines', 'typography', 'text'],
   states: ['tight', 'loose'],
   duration: 520,

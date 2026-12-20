@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'secrets',
   title: 'Secrets',
   category: 'developer',
-  tier: 'paid',
   tags: ['secrets', 'env vars', 'api key', 'token', 'masked', 'credentials'],
   states: ['masked', 'revealed'],
   duration: 500,

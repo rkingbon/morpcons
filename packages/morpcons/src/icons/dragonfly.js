@@ -24,7 +24,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'dragonfly',
   title: 'Dragonfly',
   category: 'creatures',
-  tier: 'paid',
   tags: ['dragonfly', 'insect', 'pond', 'wings', 'fly'],
   states: ['hovering', 'darting'],
   duration: 520,

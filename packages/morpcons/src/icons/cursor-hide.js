@@ -12,7 +12,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'cursor-hide',
   title: 'Hide Cursor',
   category: 'cursors',
-  tier: 'paid',
   tags: ['hide cursor', 'invisible', 'idle', 'pointer', 'hidden', 'mouse'],
   states: ['visible', 'hidden'],
   duration: 620,

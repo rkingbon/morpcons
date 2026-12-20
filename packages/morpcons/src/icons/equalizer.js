@@ -20,7 +20,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'equalizer',
   title: 'Equalizer',
   category: 'audio-video',
-  tier: 'paid',
   tags: ['equalizer', 'audio', 'levels', 'music', 'playing', 'paused', 'sound', 'visualizer', 'bars'],
   states: ['paused', 'playing'],
   duration: 480,

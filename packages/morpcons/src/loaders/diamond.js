@@ -16,7 +16,6 @@ export default registerLoader(defineLoader({
   name: 'diamond',
   title: 'Bouncing diamond',
   category: 'shapes',
-  tier: 'paid',
   tags: ['diamond', 'bounce', 'jump', 'gem', 'squash', 'playful', 'loading'],
   duration: 2600,
   still: 0.06,

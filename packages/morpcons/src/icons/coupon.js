@@ -28,7 +28,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'coupon',
   title: 'Coupon',
   category: 'retail',
-  tier: 'free',
   tags: ['coupon', 'voucher', 'promo code', 'clip', 'offer'],
   states: ['idle', 'clipped'],
   duration: 900,

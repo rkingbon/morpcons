@@ -14,7 +14,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'duct-tape',
   title: 'Duct Tape',
   category: 'workshop',
-  tier: 'paid',
   tags: ['duct', 'tape', 'roll', 'fix', 'patch'],
   states: ['rolled', 'torn'],
   duration: 520,

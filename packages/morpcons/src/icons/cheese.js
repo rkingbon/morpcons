@@ -12,7 +12,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'cheese',
   title: 'Cheese',
   category: 'food',
-  tier: 'paid',
   tags: ['cheese', 'dairy', 'wedge', 'deli', 'slice'],
   states: ['whole', 'wedge'],
   duration: 560,

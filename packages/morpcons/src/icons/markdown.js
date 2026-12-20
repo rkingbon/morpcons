@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'markdown',
   title: 'Markdown',
   category: 'text',
-  tier: 'paid',
   tags: ['markdown', 'md', 'syntax', 'preview', 'writing', 'format'],
   states: ['edit', 'preview'],
   duration: 640,

@@ -15,7 +15,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'profile-edit',
   title: 'Edit Profile',
   category: 'identity',
-  tier: 'paid',
   tags: ['edit profile', 'profile', 'account settings', 'user', 'change', 'bio'],
   states: ['idle', 'editing'],
   duration: 600,

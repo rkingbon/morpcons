@@ -21,7 +21,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'recycle',
   title: 'Recycle',
   category: 'ecology',
-  tier: 'free',
   tags: ['recycle', 'reuse', 'waste', 'green', 'sustainable'],
   states: ['idle', 'recycling'],
   duration: 700,

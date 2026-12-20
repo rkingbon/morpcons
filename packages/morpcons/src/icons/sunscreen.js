@@ -18,7 +18,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'sunscreen',
   title: 'Sunscreen',
   category: 'health',
-  tier: 'paid',
   tags: ['sunscreen', 'spf', 'sun', 'skin', 'lotion'],
   states: ['off', 'applied'],
   duration: 600,

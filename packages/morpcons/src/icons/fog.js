@@ -26,7 +26,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'fog',
   title: 'Fog',
   category: 'sky',
-  tier: 'free',
   tags: ['fog', 'mist', 'haze', 'visibility', 'weather'],
   states: ['clear', 'foggy'],
   duration: 620,

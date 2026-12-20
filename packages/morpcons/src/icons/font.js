@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'font',
   title: 'Font',
   category: 'type',
-  tier: 'free',
   tags: ['font', 'typeface', 'typography', 'family', 'serif', 'sans'],
   states: ['serif', 'sans'],
   duration: 480,

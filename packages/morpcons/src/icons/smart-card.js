@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'smart-card',
   title: 'Smart Card',
   category: 'identity',
-  tier: 'paid',
   tags: ['smart card', 'chip card', 'reader', 'cac', 'piv', 'login'],
   states: ['idle', 'inserted'],
   duration: 600,

@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'anemometer',
   title: 'Anemometer',
   category: 'sky',
-  tier: 'paid',
   tags: ['anemometer', 'wind', 'speed', 'gauge', 'station'],
   states: ['still', 'spinning'],
   duration: 600,

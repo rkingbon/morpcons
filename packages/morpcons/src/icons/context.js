@@ -21,7 +21,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'context',
   title: 'Context Window',
   category: 'ai',
-  tier: 'paid',
   tags: ['context', 'window', 'tokens', 'memory', 'limit', 'length'],
   states: ['empty', 'half', 'full'],
   duration: 560,

@@ -11,7 +11,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'violin',
   title: 'Violin',
   category: 'audio-video',
-  tier: 'paid',
   tags: ['violin', 'strings', 'orchestra', 'classical'],
   states: ['idle', 'bowing'],
   duration: 680,

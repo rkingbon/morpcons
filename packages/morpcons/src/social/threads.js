@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'threads',
   title: 'Threads',
   category: 'social',
-  tier: 'free',
   tags: ['social media', 'brand', 'meta', 'microblogging'],
   states: ['idle', 'active'],
   duration: 360,

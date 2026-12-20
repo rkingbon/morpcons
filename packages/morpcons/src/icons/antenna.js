@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'antenna',
   title: 'Antenna',
   category: 'networks',
-  tier: 'paid',
   tags: ['antenna', 'tv', 'receive', 'reception', 'aerial', 'broadcast'],
   states: ['idle', 'receiving'],
   duration: 560,

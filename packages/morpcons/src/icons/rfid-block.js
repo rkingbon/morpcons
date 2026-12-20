@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'rfid-block',
   title: 'RFID Blocking',
   category: 'privacy',
-  tier: 'paid',
   tags: ['rfid', 'nfc block', 'contactless', 'skimming', 'card sleeve', 'wallet'],
   states: ['exposed', 'shielded'],
   duration: 750,

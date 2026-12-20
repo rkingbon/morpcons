@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'mystery-box',
   title: 'Mystery Box',
   category: 'games',
-  tier: 'paid',
   tags: ['mystery', 'box', 'question', 'loot', 'surprise'],
   states: ['closed', 'open'],
   duration: 600,

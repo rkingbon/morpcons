@@ -17,7 +17,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'bamboo',
   title: 'Bamboo',
   category: 'outdoors',
-  tier: 'paid',
   tags: ['bamboo', 'plant', 'zen', 'growth', 'asia'],
   states: ['short', 'tall'],
   duration: 650,

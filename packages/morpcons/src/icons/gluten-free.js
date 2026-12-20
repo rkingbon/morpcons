@@ -11,7 +11,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'gluten-free',
   title: 'Gluten Free',
   category: 'food',
-  tier: 'paid',
   tags: ['gluten', 'free', 'wheat', 'allergen', 'diet'],
   states: ['off', 'on'],
   duration: 480,

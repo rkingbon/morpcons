@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'chopsticks',
   title: 'Chopsticks',
   category: 'food',
-  tier: 'paid',
   tags: ['chopsticks', 'asian', 'sushi', 'eat', 'noodles'],
   states: ['open', 'pinched'],
   duration: 560,

@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'bento',
   title: 'Bento Grid',
   category: 'layout',
-  tier: 'paid',
   tags: ['bento', 'grid', 'tiles', 'cards', 'layout', 'features'],
   states: ['idle', 'rearranged'],
   duration: 760,

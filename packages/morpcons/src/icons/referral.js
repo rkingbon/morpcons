@@ -12,7 +12,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'referral',
   title: 'Referral',
   category: 'people',
-  tier: 'paid',
   tags: ['referral', 'refer a friend', 'invite', 'affiliate', 'recommend', 'growth'],
   states: ['idle', 'referred'],
   duration: 760,

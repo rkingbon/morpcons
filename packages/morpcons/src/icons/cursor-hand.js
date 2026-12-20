@@ -16,8 +16,7 @@ const arrow = align(resample([
 export default registerMorpCon(defineMorpCon({
   name: 'cursor-hand',
   title: 'Arrow to Pointer',
-  category: 'tech',
-  tier: 'paid',
+  category: 'cursors',
   tags: ['cursor', 'pointer', 'hand', 'click', 'mouse', 'select', 'link', 'tap', 'hover'],
   states: ['arrow', 'pointer'],
   duration: 600,

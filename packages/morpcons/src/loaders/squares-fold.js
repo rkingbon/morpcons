@@ -30,7 +30,6 @@ export default registerLoader(defineLoader({
   name: 'squares-fold',
   title: 'Folding squares',
   category: 'shapes',
-  tier: 'paid',
   tags: ['squares', 'grid', 'fold', 'tiles', 'cube', 'sequence', 'loading'],
   duration: 2400,
   still: 0.16,

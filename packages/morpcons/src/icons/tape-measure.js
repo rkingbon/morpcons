@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'tape-measure',
   title: 'Tape Measure',
   category: 'workshop',
-  tier: 'free',
   tags: ['tape', 'measure', 'length', 'measure'],
   states: ['retracted', 'extended'],
   duration: 560,

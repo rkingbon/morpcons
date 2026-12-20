@@ -11,7 +11,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'hanger',
   title: 'Hanger',
   category: 'retail',
-  tier: 'paid',
   tags: ['hanger', 'clothes', 'wardrobe', 'fashion', 'apparel'],
   states: ['empty', 'hanging'],
   duration: 800,

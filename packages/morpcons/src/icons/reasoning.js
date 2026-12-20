@@ -21,7 +21,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'reasoning',
   title: 'Reasoning',
   category: 'ai',
-  tier: 'paid',
   tags: ['reasoning', 'think', 'chain', 'logic', 'steps', 'thought'],
   states: ['idle', 'thinking', 'done'],
   revert: { done: 1800 },

@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'ping',
   title: 'Ping',
   category: 'networks',
-  tier: 'paid',
   tags: ['ping', 'latency', 'response time', 'echo', 'test', 'network'],
   states: ['idle', 'pinging'],
   duration: 480,

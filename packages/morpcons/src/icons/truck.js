@@ -16,7 +16,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'truck',
   title: 'Delivery',
   category: 'shipping',
-  tier: 'paid',
   tags: ['truck', 'delivery', 'shipping', 'van', 'transport', 'delivering', 'delivered', 'logistics'],
   states: ['idle', 'delivering', 'delivered'],
   revert: { delivered: 1800 },

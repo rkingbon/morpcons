@@ -15,7 +15,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'biofuel',
   title: 'Biofuel',
   category: 'ecology',
-  tier: 'paid',
   tags: ['biofuel', 'biodiesel', 'ethanol', 'fuel', 'plant'],
   states: ['empty', 'full'],
   duration: 800,

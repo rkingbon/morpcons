@@ -19,7 +19,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'cursor',
   title: 'Cursor',
   category: 'cursors',
-  tier: 'free',
   tags: ['cursor', 'pointer', 'arrow', 'mouse', 'click', 'select'],
   states: ['idle', 'clicking'],
   duration: 460,

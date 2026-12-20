@@ -13,7 +13,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'dictation',
   title: 'Dictation',
   category: 'inclusive',
-  tier: 'paid',
   tags: ['dictation', 'speech to text', 'voice typing', 'mic', 'input', 'transcribe'],
   states: ['idle', 'listening'],
   duration: 600,

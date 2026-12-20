@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'file-audio',
   title: 'Audio File',
   category: 'documents',
-  tier: 'paid',
   tags: ['audio file', 'mp3', 'wav', 'sound', 'recording'],
   states: ['idle', 'playing'],
   duration: 480,

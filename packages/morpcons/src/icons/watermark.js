@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'watermark',
   title: 'Watermark',
   category: 'camera',
-  tier: 'paid',
   tags: ['watermark', 'copyright', 'brand', 'protect'],
   states: ['off', 'on'],
   duration: 640,

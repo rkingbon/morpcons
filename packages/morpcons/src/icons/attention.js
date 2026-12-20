@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'attention',
   title: 'Attention',
   category: 'alerts',
-  tier: 'paid',
   tags: ['attention', 'pulse', 'highlight', 'new', 'beacon', 'hotspot'],
   states: ['idle', 'pulsing'],
   duration: 600,

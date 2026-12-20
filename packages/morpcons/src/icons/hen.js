@@ -36,7 +36,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'hen',
   title: 'Hen',
   category: 'creatures',
-  tier: 'paid',
   tags: ['hen', 'chicken', 'poultry', 'farm', 'bird'],
   states: ['idle', 'pecking'],
   duration: 580,

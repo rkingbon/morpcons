@@ -5,7 +5,6 @@ export default registerTextEffect(defineTextEffect({
   name: 'fade-words',
   title: 'Fade in words',
   category: 'text',
-  tier: 'paid',
   tags: ['fade', 'words', 'blur', 'reveal', 'headline', 'stagger'],
   duration: 600,
   stagger: 70,

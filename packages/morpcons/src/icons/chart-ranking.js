@@ -20,7 +20,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'chart-ranking',
   title: 'Ranking Chart',
   category: 'data-visuals',
-  tier: 'paid',
   tags: ['ranking', 'horizontal bars', 'leaderboard', 'top', 'sorted'],
   states: ['unsorted', 'sorted'],
   duration: 600,

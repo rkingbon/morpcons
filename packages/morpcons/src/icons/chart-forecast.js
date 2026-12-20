@@ -17,7 +17,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'chart-forecast',
   title: 'Forecast',
   category: 'data-visuals',
-  tier: 'paid',
   tags: ['forecast', 'prediction', 'projection', 'future', 'estimate'],
   states: ['actual', 'forecast'],
   duration: 620,

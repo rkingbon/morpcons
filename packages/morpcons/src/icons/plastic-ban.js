@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'plastic-ban',
   title: 'No Plastic',
   category: 'ecology',
-  tier: 'paid',
   tags: ['plastic', 'free', 'ban', 'no', 'single-use'],
   states: ['allowed', 'banned'],
   duration: 640,

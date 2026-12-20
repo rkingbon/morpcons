@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'money-envelope',
   title: 'Money Envelope',
   category: 'money',
-  tier: 'paid',
   tags: ['envelope', 'red envelope', 'cash gift', 'budget envelope', 'bonus'],
   states: ['closed', 'open'],
   duration: 620,

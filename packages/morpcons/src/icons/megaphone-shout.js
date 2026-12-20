@@ -12,8 +12,7 @@ const rest = { rotate: 14 };
 export default registerMorpCon(defineMorpCon({
   name: 'megaphone-shout',
   title: 'Megaphone to Announcement',
-  category: 'communication',
-  tier: 'paid',
+  category: 'messaging',
   tags: ['megaphone', 'announce', 'announcement', 'shout', 'broadcast', 'marketing', 'promote', 'loud', 'news'],
   states: ['quiet', 'announce'],
   duration: 620,

@@ -50,7 +50,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'weather',
   title: 'Weather',
   category: 'sky',
-  tier: 'paid',
   tags: ['weather', 'forecast', 'sun', 'cloud', 'rain', 'storm', 'lightning', 'climate', 'sunny'],
   states: ['sunny', 'cloudy', 'rainy', 'stormy'],
   duration: 620,

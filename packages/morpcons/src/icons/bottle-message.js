@@ -20,8 +20,7 @@ const flat = { rotate: 0, x: 0, y: 0 };
 export default registerMorpCon(defineMorpCon({
   name: 'bottle-message',
   title: 'Message in a Bottle',
-  category: 'communication',
-  tier: 'paid',
+  category: 'messaging',
   tags: ['bottle', 'message', 'scroll', 'letter', 'note', 'ocean', 'castaway', 'announcement', 'read'],
   states: ['bottle', 'scroll'],
   duration: 720,

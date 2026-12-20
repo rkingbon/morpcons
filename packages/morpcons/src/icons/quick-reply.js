@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'quick-reply',
   title: 'Quick Reply',
   category: 'messaging',
-  tier: 'paid',
   tags: ['quick reply', 'instant reply', 'canned response', 'shortcut', 'chat', 'template'],
   states: ['idle', 'sent'],
   revert: { sent: 1600 },

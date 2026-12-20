@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'pagination',
   title: 'Pagination',
   category: 'layout',
-  tier: 'paid',
   tags: ['pagination', 'pages', 'next', 'previous', 'paging', 'dots'],
   states: ['previous', 'next'],
   duration: 520,

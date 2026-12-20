@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'quest',
   title: 'Quest',
   category: 'games',
-  tier: 'paid',
   tags: ['quest', 'mission', 'task', 'scroll', 'objective'],
   states: ['open', 'complete'],
   duration: 560,

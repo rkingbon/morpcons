@@ -24,7 +24,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'locker',
   title: 'Locker',
   category: 'learning',
-  tier: 'paid',
   tags: ['locker', 'school', 'gym', 'storage', 'cubby'],
   states: ['closed', 'open'],
   duration: 560,

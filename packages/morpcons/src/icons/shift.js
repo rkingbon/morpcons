@@ -12,7 +12,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'shift',
   title: 'Shift',
   category: 'people',
-  tier: 'paid',
   tags: ['shift', 'on duty', 'roster', 'schedule', 'clock in', 'worker'],
   states: ['off-duty', 'on-duty'],
   duration: 640,

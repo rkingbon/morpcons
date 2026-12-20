@@ -22,7 +22,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'maintenance',
   title: 'Maintenance',
   category: 'alerts',
-  tier: 'paid',
   tags: ['maintenance', 'downtime', 'service', 'scheduled', 'repair', 'under construction'],
   states: ['scheduled', 'active'],
   duration: 640,

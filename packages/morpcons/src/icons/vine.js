@@ -17,7 +17,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'vine',
   title: 'Vine',
   category: 'outdoors',
-  tier: 'paid',
   tags: ['vine', 'ivy', 'climb', 'creeper', 'grow'],
   states: ['short', 'climbing'],
   duration: 650,

@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'space-helmet',
   title: 'Space Helmet',
   category: 'lab',
-  tier: 'paid',
   tags: ['astronaut', 'helmet', 'space', 'visor', 'explore'],
   states: ['closed', 'open'],
   duration: 560,

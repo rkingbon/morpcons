@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'chart-axis',
   title: 'Plot Point',
   category: 'data-visuals',
-  tier: 'paid',
   tags: ['axes', 'plot', 'point', 'coordinate', 'xy'],
   states: ['empty', 'plotted'],
   duration: 560,

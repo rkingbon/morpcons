@@ -15,7 +15,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'thanks',
   title: 'Thanks',
   category: 'community',
-  tier: 'paid',
   tags: ['thanks', 'thank you', 'gratitude', 'pray', 'please', 'appreciate'],
   states: ['idle', 'thanked'],
   duration: 640,

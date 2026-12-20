@@ -16,7 +16,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'coin',
   title: 'Coin',
   category: 'money',
-  tier: 'free',
   tags: ['coin', 'money', 'token', 'credit', 'change'],
   states: ['idle', 'spinning'],
   duration: 560,

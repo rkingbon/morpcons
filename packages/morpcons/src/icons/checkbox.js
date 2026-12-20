@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'checkbox',
   title: 'Checkbox',
   category: 'layout',
-  tier: 'free',
   tags: ['checkbox', 'check', 'tick', 'select', 'checked', 'unchecked', 'indeterminate', 'todo'],
   states: ['unchecked', 'checked', 'indeterminate'],
   duration: 420,

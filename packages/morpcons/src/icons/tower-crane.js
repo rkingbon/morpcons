@@ -11,7 +11,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'tower-crane',
   title: 'Tower Crane',
   category: 'architecture',
-  tier: 'paid',
   tags: ['crane', 'construction', 'lifting', 'site', 'building'],
   states: ['idle', 'lifting'],
   duration: 650,

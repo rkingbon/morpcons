@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'counter',
   title: 'Counter',
   category: 'math',
-  tier: 'paid',
   tags: ['counter', 'increment', 'plus one', 'count', 'tally'],
   states: ['idle', 'incremented'],
   duration: 640,

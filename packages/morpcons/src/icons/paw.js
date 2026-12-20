@@ -24,7 +24,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'paw',
   title: 'Paw Print',
   category: 'creatures',
-  tier: 'free',
   tags: ['paw', 'pet', 'print', 'track', 'animal'],
   states: ['idle', 'stamped'],
   duration: 600,

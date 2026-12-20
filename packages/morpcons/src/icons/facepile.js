@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'facepile',
   title: 'Avatar Stack',
   category: 'people',
-  tier: 'paid',
   tags: ['avatar stack', 'facepile', 'members', 'participants', 'collaborators', 'viewers'],
   states: ['stacked', 'expanded'],
   duration: 680,

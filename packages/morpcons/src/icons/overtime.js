@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'overtime',
   title: 'Overtime',
   category: 'time',
-  tier: 'paid',
   tags: ['overtime', 'extra hours', 'late shift', 'timesheet', 'work hours'],
   states: ['regular', 'overtime'],
   duration: 700,

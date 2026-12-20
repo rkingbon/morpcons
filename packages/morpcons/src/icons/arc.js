@@ -14,7 +14,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'arc',
   title: 'Arc',
   category: 'geometry',
-  tier: 'paid',
   tags: ['arc', 'curve', 'sector', 'bend', 'path'],
   states: ['short', 'long'],
   duration: 680,

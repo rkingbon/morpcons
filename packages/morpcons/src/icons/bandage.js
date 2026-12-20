@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'bandage',
   title: 'Bandage',
   category: 'health',
-  tier: 'free',
   tags: ['bandage', 'plaster', 'band-aid', 'wound', 'heal'],
   states: ['idle', 'applied'],
   duration: 560,

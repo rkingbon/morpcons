@@ -13,7 +13,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'robot-arm',
   title: 'Robot Arm',
   category: 'ai',
-  tier: 'paid',
   tags: ['robot arm', 'automation', 'industrial', 'manufacturing', 'pick', 'assembly'],
   states: ['idle', 'moving'],
   duration: 640,

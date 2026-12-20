@@ -16,7 +16,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'repair',
   title: 'Repair',
   category: 'workshop',
-  tier: 'paid',
   tags: ['repair', 'fix', 'maintenance', 'service'],
   states: ['broken', 'fixed'],
   duration: 560,

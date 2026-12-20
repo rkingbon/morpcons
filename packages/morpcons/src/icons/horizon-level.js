@@ -14,7 +14,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'horizon-level',
   title: 'Horizon Level',
   category: 'camera',
-  tier: 'paid',
   tags: ['horizon', 'level', 'straighten', 'tilt'],
   states: ['tilted', 'level'],
   duration: 620,

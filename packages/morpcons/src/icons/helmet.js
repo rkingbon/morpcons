@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'helmet',
   title: 'Sports Helmet',
   category: 'fitness',
-  tier: 'paid',
   tags: ['helmet', 'safety', 'cycling', 'skate', 'protection'],
   states: ['off', 'on'],
   duration: 600,

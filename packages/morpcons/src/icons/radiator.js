@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'radiator',
   title: 'Radiator',
   category: 'household',
-  tier: 'paid',
   tags: ['radiator', 'heater', 'heating', 'warm', 'winter'],
   states: ['cold', 'hot'],
   duration: 600,

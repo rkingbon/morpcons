@@ -22,7 +22,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'timetable',
   title: 'Class Timetable',
   category: 'learning',
-  tier: 'paid',
   tags: ['timetable', 'class schedule', 'periods', 'school week', 'planner'],
   states: ['empty', 'filled'],
   duration: 640,

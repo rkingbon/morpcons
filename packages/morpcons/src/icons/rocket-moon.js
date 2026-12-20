@@ -22,8 +22,7 @@ const moon = align(ellipsePts(11.5, 14, 7.5, 7.5, 14), rocket);
 export default registerMorpCon(defineMorpCon({
   name: 'rocket-moon',
   title: 'Rocket to Moon',
-  category: 'travel',
-  tier: 'paid',
+  category: 'vehicles',
   tags: ['rocket', 'moon', 'space', 'launch', 'landing', 'mission', 'explore', 'goal', 'startup'],
   states: ['launch', 'landed'],
   duration: 720,

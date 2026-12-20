@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'tab-order',
   title: 'Tab Order',
   category: 'inclusive',
-  tier: 'paid',
   tags: ['tab order', 'keyboard navigation', 'tab key', 'sequence', 'forms', 'focus'],
   states: ['idle', 'stepping'],
   duration: 520,

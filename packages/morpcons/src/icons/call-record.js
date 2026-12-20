@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'call-record',
   title: 'Record Call',
   category: 'messaging',
-  tier: 'paid',
   tags: ['record call', 'call recording', 'voice record', 'phone', 'compliance', 'record'],
   states: ['idle', 'recording'],
   duration: 560,

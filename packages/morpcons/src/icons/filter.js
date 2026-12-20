@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'filter',
   title: 'Filter',
   category: 'layout',
-  tier: 'free',
   tags: ['filter', 'funnel', 'refine', 'narrow', 'search', 'active', 'facets'],
   states: ['idle', 'active'],
   duration: 420,

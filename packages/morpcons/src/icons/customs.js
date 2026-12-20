@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'customs',
   title: 'Customs',
   category: 'shipping',
-  tier: 'paid',
   tags: ['customs', 'duties', 'import', 'clearance', 'declaration'],
   states: ['pending', 'cleared'],
   duration: 620,

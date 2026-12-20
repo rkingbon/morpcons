@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'percent',
   title: 'Percent',
   category: 'math',
-  tier: 'free',
   tags: ['percent', 'percentage', 'rate', 'ratio', 'discount'],
   states: ['idle', 'applied'],
   duration: 600,

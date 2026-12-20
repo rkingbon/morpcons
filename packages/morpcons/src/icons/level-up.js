@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'level-up',
   title: 'Level Up',
   category: 'games',
-  tier: 'free',
   tags: ['level', 'up', 'rank', 'progress', 'upgrade'],
   states: ['idle', 'leveled'],
   duration: 560,

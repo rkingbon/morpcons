@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'single-sign-on',
   title: 'Single Sign-On',
   category: 'identity',
-  tier: 'paid',
   tags: ['sso', 'single sign on', 'saml', 'oauth', 'enterprise', 'login'],
   states: ['idle', 'connected'],
   duration: 600,

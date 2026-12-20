@@ -47,7 +47,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'alert',
   title: 'Alert',
   category: 'alerts',
-  tier: 'free',
   tags: ['alert', 'warning', 'caution', 'resolved', 'triangle', 'exclamation', 'check', 'notice'],
   states: ['warning', 'resolved'],
   duration: 560,

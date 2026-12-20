@@ -14,7 +14,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'pointer-trail',
   title: 'Pointer Trail',
   category: 'cursors',
-  tier: 'paid',
   tags: ['pointer trail', 'accessibility', 'cursor', 'find', 'motion', 'mouse'],
   states: ['off', 'on'],
   duration: 620,

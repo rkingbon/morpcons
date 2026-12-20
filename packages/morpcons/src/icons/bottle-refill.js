@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'bottle-refill',
   title: 'Refill Bottle',
   category: 'ecology',
-  tier: 'paid',
   tags: ['bottle', 'refill', 'reusable', 'water', 'station'],
   states: ['empty', 'refilled'],
   duration: 900,

@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'ssd',
   title: 'SSD',
   category: 'hardware',
-  tier: 'paid',
   tags: ['ssd', 'nvme', 'solid state', 'storage', 'drive', 'fast'],
   states: ['idle', 'writing'],
   duration: 560,

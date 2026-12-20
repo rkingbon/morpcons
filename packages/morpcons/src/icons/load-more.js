@@ -12,7 +12,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'load-more',
   title: 'Load More',
   category: 'pointers',
-  tier: 'paid',
   tags: ['load more', 'show more', 'more', 'infinite scroll', 'expand', 'next page'],
   states: ['idle', 'loading'],
   duration: 480,

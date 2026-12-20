@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'spray-bottle',
   title: 'Spray Bottle',
   category: 'household',
-  tier: 'paid',
   tags: ['spray', 'bottle', 'cleaner', 'disinfect', 'mist'],
   states: ['idle', 'spraying'],
   duration: 540,

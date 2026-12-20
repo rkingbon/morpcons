@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'air-purifier',
   title: 'Air Purifier',
   category: 'household',
-  tier: 'paid',
   tags: ['air', 'purifier', 'filter', 'clean', 'allergy'],
   states: ['off', 'on'],
   duration: 600,

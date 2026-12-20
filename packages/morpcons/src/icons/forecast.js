@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'forecast',
   title: 'Forecast',
   category: 'sky',
-  tier: 'free',
   tags: ['forecast', 'weather', 'week', 'outlook', 'daily'],
   states: ['today', 'week'],
   duration: 650,

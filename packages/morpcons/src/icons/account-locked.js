@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'account-locked',
   title: 'Account Locked',
   category: 'identity',
-  tier: 'paid',
   tags: ['account locked', 'suspended', 'locked out', 'security', 'user', 'blocked'],
   states: ['active', 'locked'],
   duration: 600,

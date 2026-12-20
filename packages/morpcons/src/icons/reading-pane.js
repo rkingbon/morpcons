@@ -20,7 +20,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'reading-pane',
   title: 'Reading Pane',
   category: 'inbox',
-  tier: 'paid',
   tags: ['reading pane', 'preview', 'split view', 'layout', 'mail view', 'panel'],
   states: ['off', 'on'],
   duration: 620,

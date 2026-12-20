@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'merry-go-round',
   title: 'Merry-Go-Round',
   category: 'trips',
-  tier: 'paid',
   tags: ['carousel', 'merry-go-round', 'fair', 'amusement', 'ride'],
   states: ['stopped', 'spinning'],
   duration: 600,

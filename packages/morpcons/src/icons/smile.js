@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'smile',
   title: 'Mood',
   category: 'faces',
-  tier: 'free',
   tags: ['smile', 'emoji', 'face', 'mood', 'happy', 'sad', 'neutral', 'reaction', 'feedback'],
   states: ['neutral', 'happy', 'sad'],
   duration: 480,

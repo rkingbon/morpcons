@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'itinerary',
   title: 'Itinerary',
   category: 'trips',
-  tier: 'free',
   tags: ['itinerary', 'plan', 'schedule', 'trip', 'agenda'],
   states: ['empty', 'planned'],
   duration: 620,

@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'ear',
   title: 'Hearing',
   category: 'inclusive',
-  tier: 'free',
   tags: ['ear', 'hearing', 'deaf', 'listen', 'audio', 'sound off'],
   states: ['hearing', 'muted'],
   duration: 480,

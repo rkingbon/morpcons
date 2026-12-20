@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'eco-badge',
   title: 'Eco Certified',
   category: 'ecology',
-  tier: 'paid',
   tags: ['eco', 'certified', 'badge', 'green', 'label'],
   states: ['idle', 'certified'],
   duration: 680,

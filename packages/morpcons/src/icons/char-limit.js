@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'char-limit',
   title: 'Character Limit',
   category: 'type',
-  tier: 'paid',
   tags: ['character limit', 'count', 'max length', 'limit', 'tweet', 'input'],
   states: ['under', 'near', 'over'],
   duration: 520,

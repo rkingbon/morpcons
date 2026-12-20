@@ -20,7 +20,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'lungs',
   title: 'Lungs',
   category: 'health',
-  tier: 'paid',
   tags: ['lungs', 'breathe', 'respiratory', 'air', 'breathing'],
   states: ['idle', 'breathing'],
   duration: 650,

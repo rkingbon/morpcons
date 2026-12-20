@@ -26,7 +26,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'mail-bulk',
   title: 'Bulk Email',
   category: 'inbox',
-  tier: 'paid',
   tags: ['bulk email', 'mass email', 'blast', 'campaign', 'marketing', 'send all'],
   states: ['idle', 'sending'],
   duration: 760,

@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'radio',
   title: 'Radio',
   category: 'layout',
-  tier: 'free',
   tags: ['radio', 'option', 'select', 'choice', 'on', 'off', 'selected', 'form'],
   states: ['off', 'on'],
   duration: 380,

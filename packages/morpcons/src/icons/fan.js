@@ -26,7 +26,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'fan',
   title: 'Fan',
   category: 'household',
-  tier: 'paid',
   tags: ['fan', 'cooling', 'air', 'ventilation', 'ac', 'climate', 'spin', 'on', 'off'],
   states: ['off', 'on'],
   duration: 600,

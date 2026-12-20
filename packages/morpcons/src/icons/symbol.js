@@ -15,7 +15,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'symbol',
   title: 'Special Character',
   category: 'type',
-  tier: 'paid',
   tags: ['special character', 'symbol', 'omega', 'character map', 'glyph', 'insert'],
   states: ['idle', 'inserted'],
   duration: 600,

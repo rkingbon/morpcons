@@ -11,7 +11,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'visibility',
   title: 'Visibility',
   category: 'privacy',
-  tier: 'free',
   tags: ['visibility', 'public', 'private', 'audience', 'sharing', 'who can see'],
   states: ['public', 'private'],
   duration: 600,

@@ -11,7 +11,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'user-mute',
   title: 'Mute Participant',
   category: 'people',
-  tier: 'paid',
   tags: ['mute participant', 'mute user', 'silence', 'moderator', 'call', 'meeting'],
   states: ['idle', 'muted'],
   duration: 560,

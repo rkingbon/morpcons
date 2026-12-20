@@ -18,7 +18,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'acorn',
   title: 'Acorn',
   category: 'outdoors',
-  tier: 'paid',
   tags: ['acorn', 'oak', 'nut', 'autumn', 'seed'],
   states: ['hanging', 'dropped'],
   duration: 650,

@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'lock',
   title: 'Lock',
   category: 'privacy',
-  tier: 'paid',
   tags: ['lock', 'unlock', 'security', 'private', 'password', 'padlock'],
   states: ['locked', 'unlocked'],
   duration: 460,

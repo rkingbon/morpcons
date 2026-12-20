@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'net-zero',
   title: 'Net Zero',
   category: 'ecology',
-  tier: 'paid',
   tags: ['net', 'zero', 'neutral', 'balance', 'climate'],
   states: ['emitting', 'balanced'],
   duration: 700,

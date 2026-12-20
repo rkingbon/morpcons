@@ -13,7 +13,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'stamp-card',
   title: 'Loyalty Card',
   category: 'retail',
-  tier: 'paid',
   tags: ['loyalty', 'stamp card', 'rewards', 'punch card', 'points'],
   states: ['empty', 'full'],
   duration: 760,

@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'calendar-slot',
   title: 'Calendar Slot',
   category: 'time',
-  tier: 'paid',
   tags: ['slot', 'booking', 'appointment', 'availability', 'calendar'],
   states: ['open', 'booked'],
   duration: 600,

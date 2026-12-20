@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'tablet',
   title: 'Tablet',
   category: 'hardware',
-  tier: 'free',
   tags: ['tablet', 'ipad', 'device', 'screen', 'touch', 'mobile'],
   states: ['off', 'on'],
   duration: 520,

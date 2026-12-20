@@ -13,7 +13,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'regex',
   title: 'Regex',
   category: 'developer',
-  tier: 'paid',
   tags: ['regex', 'regular expression', 'pattern', 'match', 'search', 'code'],
   states: ['idle', 'matched'],
   duration: 600,

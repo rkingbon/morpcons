@@ -7,7 +7,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'extension',
   title: 'Extension',
   category: 'developer',
-  tier: 'paid',
   tags: ['extension', 'plugin', 'add-on', 'addon', 'integration', 'install'],
   states: ['disabled', 'enabled'],
   duration: 540,

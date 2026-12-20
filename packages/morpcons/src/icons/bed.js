@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'bed',
   title: 'Bed',
   category: 'household',
-  tier: 'free',
   tags: ['bed', 'bedroom', 'sleep', 'hotel', 'room'],
   states: ['empty', 'sleeping'],
   duration: 600,

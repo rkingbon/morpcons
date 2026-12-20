@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'power-meter',
   title: 'Power Meter',
   category: 'ecology',
-  tier: 'paid',
   tags: ['meter', 'electricity', 'usage', 'kwh', 'consumption'],
   states: ['idle', 'spinning'],
   duration: 600,

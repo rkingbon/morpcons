@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'feedback',
   title: 'Feedback',
   category: 'community',
-  tier: 'paid',
   tags: ['feedback', 'suggestion', 'opinion', 'survey', 'comments', 'voice of customer'],
   states: ['idle', 'sent'],
   duration: 700,

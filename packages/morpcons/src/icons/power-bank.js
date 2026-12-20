@@ -16,7 +16,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'power-bank',
   title: 'Power Bank',
   category: 'hardware',
-  tier: 'free',
   tags: ['power bank', 'portable charger', 'battery pack', 'charge', 'travel', 'usb'],
   states: ['low', 'full'],
   duration: 560,

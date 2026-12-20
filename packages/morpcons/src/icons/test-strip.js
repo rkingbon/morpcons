@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'test-strip',
   title: 'Test Result',
   category: 'health',
-  tier: 'paid',
   tags: ['test', 'rapid', 'covid', 'result', 'strip'],
   states: ['pending', 'negative', 'positive'],
   duration: 520,

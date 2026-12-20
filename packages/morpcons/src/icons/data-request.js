@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'data-request',
   title: 'Data Request',
   category: 'privacy',
-  tier: 'paid',
   tags: ['data request', 'download my data', 'gdpr', 'export', 'dsar', 'takeout'],
   states: ['idle', 'exported'],
   duration: 640,

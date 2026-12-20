@@ -14,7 +14,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'cylinder',
   title: 'Cylinder',
   category: 'geometry',
-  tier: 'paid',
   tags: ['cylinder', '3d', 'tube', 'can', 'solid'],
   states: ['short', 'tall'],
   duration: 680,

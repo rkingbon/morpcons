@@ -22,7 +22,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'load-balancer',
   title: 'Load Balancer',
   category: 'networks',
-  tier: 'paid',
   tags: ['load balancer', 'traffic', 'distribute', 'scale', 'proxy', 'servers'],
   states: ['idle', 'balancing'],
   duration: 500,

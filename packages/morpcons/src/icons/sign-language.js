@@ -11,7 +11,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'sign-language',
   title: 'Sign Language',
   category: 'inclusive',
-  tier: 'free',
   tags: ['sign language', 'asl', 'deaf', 'hands', 'interpreter', 'gesture'],
   states: ['idle', 'signing'],
   duration: 560,

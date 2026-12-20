@@ -14,7 +14,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'stitches',
   title: 'Stitches',
   category: 'health',
-  tier: 'paid',
   tags: ['stitches', 'sutures', 'wound', 'surgery', 'heal'],
   states: ['open', 'closed'],
   duration: 640,

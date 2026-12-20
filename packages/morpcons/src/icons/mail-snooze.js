@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'mail-snooze',
   title: 'Snooze Email',
   category: 'inbox',
-  tier: 'paid',
   tags: ['snooze', 'remind later', 'defer', 'email', 'later', 'clock'],
   states: ['idle', 'snoozed'],
   duration: 600,

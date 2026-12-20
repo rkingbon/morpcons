@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'camera',
   title: 'Camera',
   category: 'camera',
-  tier: 'paid',
   tags: ['camera', 'video', 'webcam', 'video camera', 'call', 'record', 'off', 'on'],
   states: ['on', 'off'],
   duration: 420,

@@ -30,7 +30,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'sankey',
   title: 'Sankey Diagram',
   category: 'data-visuals',
-  tier: 'paid',
   tags: ['sankey', 'flow', 'allocation', 'budget', 'paths'],
   states: ['idle', 'flowing'],
   duration: 560,

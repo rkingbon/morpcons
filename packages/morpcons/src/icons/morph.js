@@ -12,7 +12,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'morph',
   title: 'Shape Morph',
   category: 'geometry',
-  tier: 'paid',
   tags: ['morph', 'transform', 'shape', 'tween', 'change'],
   states: ['circle', 'square'],
   duration: 720,

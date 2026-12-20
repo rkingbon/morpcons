@@ -25,7 +25,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'code',
   title: 'Code / Preview',
   category: 'developer',
-  tier: 'paid',
   tags: ['code', 'preview', 'source', 'html', 'developer', 'view', 'eye', 'brackets'],
   states: ['code', 'preview'],
   duration: 560,

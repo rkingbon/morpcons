@@ -12,7 +12,6 @@ export default registerLoader(defineLoader({
   name: 'square-spin',
   title: 'Flipping card',
   category: 'shapes',
-  tier: 'paid',
   tags: ['square', 'flip', 'card', '3d', 'spin', 'rotate', 'loading'],
   duration: 2000,
   still: 0.2,

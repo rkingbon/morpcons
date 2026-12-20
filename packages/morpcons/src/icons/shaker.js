@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'shaker',
   title: 'Protein Shaker',
   category: 'fitness',
-  tier: 'paid',
   tags: ['shaker', 'protein', 'shake', 'supplement', 'gym'],
   states: ['idle', 'shaking'],
   duration: 520,

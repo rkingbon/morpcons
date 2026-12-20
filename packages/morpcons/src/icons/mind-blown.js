@@ -19,7 +19,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'mind-blown',
   title: 'Mind Blown',
   category: 'faces',
-  tier: 'paid',
   tags: ['mind blown', 'amazed', 'shocked', 'wow', 'explode', 'emoji'],
   states: ['idle', 'blown'],
   duration: 560,

@@ -5,8 +5,7 @@ import { blob, circle, ellipsePts, line, poly, rect } from '../shapes.js';
 export default registerMorpCon(defineMorpCon({
   name: 'passport-stamp',
   title: 'Passport to Stamp',
-  category: 'travel',
-  tier: 'paid',
+  category: 'trips',
   tags: ['passport', 'stamp', 'visa', 'border', 'travel', 'approved', 'verified', 'immigration', 'id'],
   states: ['passport', 'stamped'],
   duration: 660,

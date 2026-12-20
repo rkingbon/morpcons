@@ -19,7 +19,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'countdown',
   title: 'Countdown',
   category: 'time',
-  tier: 'free',
   tags: ['countdown', 'launch', 'count down', 'timer', 'start'],
   states: ['three', 'two', 'one', 'zero'],
   duration: 560,

@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'security-level',
   title: 'Security Level',
   category: 'privacy',
-  tier: 'paid',
   tags: ['security level', 'strength', 'protection', 'risk', 'score', 'settings'],
   states: ['low', 'medium', 'high'],
   duration: 520,

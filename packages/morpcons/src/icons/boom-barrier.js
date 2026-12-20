@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'boom-barrier',
   title: 'Boom Barrier',
   category: 'vehicles',
-  tier: 'paid',
   tags: ['barrier', 'boom', 'gate', 'toll', 'checkpoint'],
   states: ['closed', 'open'],
   duration: 650,

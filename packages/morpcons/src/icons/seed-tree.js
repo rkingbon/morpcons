@@ -31,8 +31,7 @@ const seed = align(
 export default registerMorpCon(defineMorpCon({
   name: 'seed-tree',
   title: 'Seed to Tree',
-  category: 'nature',
-  tier: 'free',
+  category: 'outdoors',
   tags: ['seed', 'sprout', 'tree', 'plant', 'grow', 'growth', 'nature', 'progress', 'startup', 'eco'],
   states: ['seed', 'sprout', 'tree'],
   duration: 680,

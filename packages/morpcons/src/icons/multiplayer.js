@@ -12,7 +12,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'multiplayer',
   title: 'Multiplayer',
   category: 'games',
-  tier: 'free',
   tags: ['multiplayer', 'coop', 'party', 'players', 'online'],
   states: ['solo', 'party'],
   duration: 560,

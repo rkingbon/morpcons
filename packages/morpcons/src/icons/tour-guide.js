@@ -12,7 +12,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'tour-guide',
   title: 'Tour Guide',
   category: 'trips',
-  tier: 'paid',
   tags: ['tour', 'guide', 'group', 'excursion', 'flag'],
   states: ['idle', 'leading'],
   duration: 560,

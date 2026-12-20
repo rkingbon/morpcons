@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'chart-annotate',
   title: 'Annotate Chart',
   category: 'data-visuals',
-  tier: 'paid',
   tags: ['annotation', 'note', 'callout', 'label', 'chart'],
   states: ['idle', 'annotated'],
   duration: 600,

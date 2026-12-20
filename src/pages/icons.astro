@@ -1,15 +1,10 @@
 ---
 import { icons } from 'morpcons/icons';
 import Layout from '../layouts/Layout.astro';
-import BuyButton from '../components/BuyButton.astro';
 import { categories } from '../lib/categories';
 import { iconPreviewSize } from '../lib/icon-catalog';
 import { icon as ui } from '../lib/icons';
-import { canViewPro } from '../lib/server/library';
 
-export const prerender = false;
-Astro.response.headers.set('Cache-Control', 'private, no-store');
-const unlocked = await canViewPro(Astro);
 const byCategory = categories.map(({ id, label }) => ({
   id,
   label,
@@ -17,8 +12,8 @@ const byCategory = categories.map(({ id, label }) => ({
     .sort((a, b) => a.title.localeCompare(b.title)),
 })).filter(({ entries }) => entries.length > 0);
 ---
-<Layout title="Icons" description={`Browse all ${icons.length} MorpCons icons by category and preview their states.`} active="icons" license>
-  <div class="wrap icon-catalog" id="icon-catalog" data-license-catalog={unlocked ? 'unlocked' : 'locked'}>
+<Layout title="Icons" description={`Browse all ${icons.length} MorpCons icons by category and preview their states.`} active="icons">
+  <div class="wrap icon-catalog" id="icon-catalog">
     <header class="catalog-heading">
       <h1>Icon <span class="serif">catalog</span></h1>
       <p>Find an icon by name or category, then explore its states.</p>
@@ -47,7 +42,7 @@ const byCategory = categories.map(({ id, label }) => ({
               {entries.map((icon) => (
                 <li>
                   <button type="button" class="icon-badge" aria-haspopup="dialog"
-                    data-icon-name={icon.name} data-title={icon.title} data-category={label} data-tier={icon.tier}
+                    data-icon-name={icon.name} data-title={icon.title} data-category={label}
                     data-states={JSON.stringify(icon.states)} data-search={[icon.name, icon.title, label, ...icon.tags, ...icon.states].join(' ').toLowerCase()}>
                     {icon.title}
                   </button>
@@ -78,7 +73,7 @@ const byCategory = categories.map(({ id, label }) => ({
       </div>
       <dl class="detail-facts">
         <div><dt>ViewBox</dt><dd>24 × 24</dd></div>
-        <div><dt>License</dt><dd><span class="badge" id="detail-tier"></span> <a href="/license">Terms</a></dd></div>
+        <div><dt>License</dt><dd><a href="/docs/license">MIT</a></dd></div>
       </dl>
       <div class="detail-install">
         <div class="detail-install-label"><h3>Add to a project</h3><a href="/docs/cli">CLI docs</a></div>
@@ -86,16 +81,8 @@ const byCategory = categories.map(({ id, label }) => ({
           <code id="detail-command"></code>
           <button type="button" class="btn btn-sm" id="detail-copy-command">Copy command</button>
         </div>
-        <p id="detail-cli-note" hidden>Pro installation requires your license key.</p>
       </div>
       <footer class="detail-actions">
-        <div id="detail-locked">
-          <p>Unlock the original SVG and live animation with a license key.</p>
-          <div class="detail-buttons">
-            <BuyButton size="sm" variant="primary" />
-            <button type="button" class="btn btn-sm" data-open-license>I have a key</button>
-          </div>
-        </div>
         <button type="button" class="btn btn-primary" id="detail-copy-svg" hidden>
           <Fragment set:html={ui('copy')} />Copy SVG
         </button>
@@ -105,9 +92,8 @@ const byCategory = categories.map(({ id, label }) => ({
 </Layout>
 
 <script>
-  import { createMorpCon, getMorpCon, registerMorpCon, toSVG } from 'morpcons/core';
+  import { createMorpCon, getMorpCon, toSVG } from 'morpcons/core';
   import { iconPreviewSize, iconPreviewUrl } from '../lib/icon-catalog';
-  import { loadProCatalog } from '../scripts/library';
   import { copyText, toast } from '../scripts/ui';
 
   const $ = <T extends HTMLElement = HTMLElement>(id: string) => document.getElementById(id) as T;
@@ -167,7 +153,7 @@ const byCategory = categories.map(({ id, label }) => ({
   }
 
   async function openDetails(button: HTMLButtonElement) {
-    const { iconName, title, category, tier, states: stateList } = button.dataset;
+    const { iconName, title, category, states: stateList } = button.dataset;
     if (!iconName || !stateList) return;
     const item = { name: iconName, states: JSON.parse(stateList) as string[], frame: 0 };
     current = item;
@@ -175,14 +161,9 @@ const byCategory = categories.map(({ id, label }) => ({
     controller = undefined;
     vector.hidden = true;
     svgCopy.hidden = true;
-    $('detail-locked').hidden = false;
     $('detail-title').textContent = title ?? '';
     $('detail-category').textContent = category ?? '';
-    const badge = $('detail-tier');
-    badge.textContent = tier === 'free' ? 'Free' : 'Pro';
-    badge.className = tier === 'free' ? 'badge badge-free' : 'badge badge-paid';
     $('detail-command').textContent = `npx morpcons add ${iconName}`;
-    $('detail-cli-note').hidden = tier !== 'paid';
     preview.style.setProperty('--state-art', `url("${iconPreviewUrl(iconName)}")`);
     preview.style.setProperty('--state-count', String(item.states.length));
     states.replaceChildren(...item.states.map((state, index) => {
@@ -205,11 +186,7 @@ const byCategory = categories.map(({ id, label }) => ({
     if (!dialog.open) dialog.showModal();
     setIconUrl(iconName);
 
-    if (catalog.dataset.licenseCatalog !== 'unlocked') return;
-    definitions ??= Promise.all([
-      import('virtual:morpcons-free/icons'),
-      loadProCatalog(catalog, 'icons', registerMorpCon),
-    ]).then(([, loaded]) => loaded).catch(() => false);
+    definitions ??= import('morpcons/icons').then(() => true, () => false);
     if (!(await definitions) || current !== item || !dialog.open) return;
     const definition = getMorpCon(iconName);
     if (!definition) return;
@@ -217,7 +194,6 @@ const byCategory = categories.map(({ id, label }) => ({
     vector.hidden = false;
     setFrame(item.frame);
     svgCopy.hidden = false;
-    $('detail-locked').hidden = true;
   }
 
   for (const button of badges.values()) button.addEventListener('click', () => void openDetails(button));
@@ -309,7 +285,6 @@ const byCategory = categories.map(({ id, label }) => ({
   .detail-command code { overflow-wrap: anywhere; font-size: 12px; }
   .detail-install p, .detail-actions p { color: var(--muted); font-size: 13px; margin-top: 8px; }
   .detail-actions p { margin-top: 0; }
-  .detail-buttons { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 9px; }
   .icon-catalog [hidden], .icon-dialog [hidden] { display: none; }
   @media (max-width: 760px) {
     .catalog-content { grid-template-columns: minmax(0, 1fr); gap: 18px; }

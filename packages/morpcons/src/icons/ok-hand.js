@@ -13,7 +13,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'ok-hand',
   title: 'OK Hand',
   category: 'community',
-  tier: 'paid',
   tags: ['ok', 'okay', 'perfect', 'good', 'approve', 'gesture'],
   states: ['idle', 'ok'],
   duration: 640,

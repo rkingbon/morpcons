@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'juice',
   title: 'Juice Box',
   category: 'food',
-  tier: 'paid',
   tags: ['juice', 'box', 'carton', 'drink', 'kids'],
   states: ['full', 'empty'],
   duration: 520,

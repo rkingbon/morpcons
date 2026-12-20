@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'navigation-arrow',
   title: 'Navigation Arrow',
   category: 'maps',
-  tier: 'free',
   tags: ['navigation', 'gps', 'heading', 'arrow', 'follow'],
   states: ['idle', 'following'],
   duration: 560,

@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'email-confirm',
   title: 'Confirm Email',
   category: 'identity',
-  tier: 'paid',
   tags: ['confirm email', 'verify email', 'activation', 'signup', 'email', 'link'],
   states: ['pending', 'confirmed'],
   duration: 560,

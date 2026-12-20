@@ -17,7 +17,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'hexagon',
   title: 'Hexagon',
   category: 'geometry',
-  tier: 'free',
   tags: ['hexagon', 'six sides', 'honeycomb', 'polygon', 'cell'],
   states: ['outline', 'filled'],
   duration: 640,

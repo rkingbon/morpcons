@@ -14,7 +14,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'treadmill',
   title: 'Treadmill',
   category: 'fitness',
-  tier: 'paid',
   tags: ['treadmill', 'running', 'gym', 'machine', 'cardio'],
   states: ['off', 'running'],
   duration: 520,

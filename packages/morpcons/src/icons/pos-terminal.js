@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'pos-terminal',
   title: 'Card Terminal',
   category: 'retail',
-  tier: 'paid',
   tags: ['pos', 'terminal', 'card reader', 'point of sale', 'payment'],
   states: ['idle', 'approved'],
   duration: 640,

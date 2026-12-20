@@ -8,7 +8,6 @@ export default registerLoader(defineLoader({
   name: 'bars-fade',
   title: 'Fading bars',
   category: 'bars',
-  tier: 'paid',
   tags: ['bars', 'fade', 'opacity', 'sequence', 'scanner', 'loading'],
   duration: 1200,
   still: 0.3,

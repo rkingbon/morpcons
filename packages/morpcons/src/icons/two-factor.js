@@ -13,7 +13,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'two-factor',
   title: 'Two-Factor Auth',
   category: 'identity',
-  tier: 'free',
   tags: ['2fa', 'two factor', 'mfa', 'authentication', 'security', 'phone'],
   states: ['off', 'on'],
   duration: 540,

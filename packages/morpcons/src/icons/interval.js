@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'interval',
   title: 'Interval Timer',
   category: 'fitness',
-  tier: 'paid',
   tags: ['interval', 'hiit', 'timer', 'rounds', 'tabata'],
   states: ['work', 'rest'],
   duration: 620,

@@ -11,7 +11,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'carbon-footprint',
   title: 'Carbon Footprint',
   category: 'ecology',
-  tier: 'free',
   tags: ['carbon', 'footprint', 'impact', 'climate', 'offset'],
   states: ['large', 'small'],
   duration: 650,

@@ -24,7 +24,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'call-quality',
   title: 'Call Quality',
   category: 'messaging',
-  tier: 'paid',
   tags: ['call quality', 'connection', 'network', 'signal', 'audio quality', 'hd voice'],
   states: ['poor', 'good'],
   duration: 600,

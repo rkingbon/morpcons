@@ -16,7 +16,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'before-after',
   title: 'Before / After',
   category: 'camera',
-  tier: 'paid',
   tags: ['before', 'after', 'compare', 'edit'],
   states: ['before', 'after'],
   duration: 700,

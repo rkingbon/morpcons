@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'telehealth',
   title: 'Telehealth',
   category: 'health',
-  tier: 'paid',
   tags: ['telehealth', 'telemedicine', 'video', 'virtual', 'consult'],
   states: ['idle', 'connected'],
   duration: 560,

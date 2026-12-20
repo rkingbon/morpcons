@@ -16,7 +16,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'trophy',
   title: 'Trophy',
   category: 'games',
-  tier: 'paid',
   tags: ['trophy', 'award', 'win', 'prize', 'achievement', 'cup', 'won', 'winner'],
   states: ['idle', 'won'],
   duration: 600,

@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'monitor',
   title: 'Monitor',
   category: 'hardware',
-  tier: 'paid',
   tags: ['monitor', 'display', 'screen', 'desktop', 'computer', 'power', 'on', 'off'],
   states: ['off', 'on'],
   duration: 520,

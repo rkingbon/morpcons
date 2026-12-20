@@ -16,7 +16,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'map-legend',
   title: 'Map Legend',
   category: 'maps',
-  tier: 'paid',
   tags: ['legend', 'key', 'symbols', 'map', 'guide'],
   states: ['collapsed', 'expanded'],
   duration: 560,

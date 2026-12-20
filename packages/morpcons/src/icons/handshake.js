@@ -17,7 +17,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'handshake',
   title: 'Handshake',
   category: 'people',
-  tier: 'free',
   tags: ['handshake', 'deal', 'agreement', 'partnership', 'welcome', 'trust'],
   states: ['apart', 'shaking'],
   duration: 760,

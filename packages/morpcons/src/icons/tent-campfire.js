@@ -13,8 +13,7 @@ const tent = align(resample([[12, 3.5, 0], [21, 20, 0], [3, 20, 0]], 12), flame)
 export default registerMorpCon(defineMorpCon({
   name: 'tent-campfire',
   title: 'Tent to Campfire',
-  category: 'travel',
-  tier: 'paid',
+  category: 'trips',
   tags: ['tent', 'camping', 'campfire', 'fire', 'flame', 'outdoors', 'adventure', 'night', 'trip'],
   states: ['tent', 'campfire'],
   duration: 680,

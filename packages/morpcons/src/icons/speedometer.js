@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'speedometer',
   title: 'Speedometer',
   category: 'vehicles',
-  tier: 'paid',
   tags: ['speedometer', 'speed', 'dashboard', 'gauge', 'velocity'],
   states: ['slow', 'fast'],
   duration: 600,

@@ -27,7 +27,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'relay',
   title: 'Relay',
   category: 'pointers',
-  tier: 'paid',
   tags: ['relay', 'pass', 'chain', 'forward', 'hand off', 'hop'],
   states: ['idle', 'relayed'],
   duration: 600,

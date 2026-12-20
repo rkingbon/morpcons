@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'link-preview',
   title: 'Link Preview',
   category: 'text',
-  tier: 'paid',
   tags: ['link preview', 'unfurl', 'embed', 'card', 'url', 'rich link'],
   states: ['collapsed', 'expanded'],
   duration: 640,

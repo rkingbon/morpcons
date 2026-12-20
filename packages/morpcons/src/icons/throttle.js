@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'throttle',
   title: 'Rate Limit',
   category: 'alerts',
-  tier: 'paid',
   tags: ['rate limit', 'throttle', 'limit reached', 'quota', '429', 'api'],
   states: ['ok', 'throttled'],
   duration: 680,

@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'text-color',
   title: 'Text Color',
   category: 'text',
-  tier: 'paid',
   tags: ['text color', 'font color', 'color', 'a', 'format', 'paint'],
   states: ['idle', 'applied'],
   duration: 600,

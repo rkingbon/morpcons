@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'hot-air-balloon',
   title: 'Hot Air Balloon',
   category: 'vehicles',
-  tier: 'paid',
   tags: ['hot', 'air', 'balloon', 'flight', 'ride', 'sky'],
   states: ['grounded', 'flying'],
   duration: 700,

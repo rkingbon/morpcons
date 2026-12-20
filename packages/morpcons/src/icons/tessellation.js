@@ -20,7 +20,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'tessellation',
   title: 'Tessellation',
   category: 'geometry',
-  tier: 'paid',
   tags: ['tessellation', 'tiles', 'pattern', 'honeycomb', 'repeat'],
   states: ['single', 'tiled'],
   duration: 820,

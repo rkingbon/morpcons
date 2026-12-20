@@ -22,7 +22,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'biodegrade',
   title: 'Biodegradable',
   category: 'ecology',
-  tier: 'paid',
   tags: ['biodegradable', 'compostable', 'decompose', 'natural', 'material'],
   states: ['idle', 'decomposing'],
   duration: 800,

@@ -20,7 +20,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'quadrant',
   title: 'Quadrant Chart',
   category: 'data-visuals',
-  tier: 'paid',
   tags: ['quadrant', 'matrix', '2x2', 'priority', 'positioning'],
   states: ['empty', 'plotted'],
   duration: 600,

@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'hand-raise',
   title: 'Raise Hand',
   category: 'people',
-  tier: 'paid',
   tags: ['hand', 'raise hand', 'wave', 'question', 'hello', 'raised', 'meeting', 'attention'],
   states: ['down', 'raised'],
   duration: 640,

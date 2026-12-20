@@ -19,7 +19,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'barn',
   title: 'Barn',
   category: 'architecture',
-  tier: 'paid',
   tags: ['barn', 'farm', 'agriculture', 'storage', 'ranch'],
   states: ['closed', 'open'],
   duration: 600,

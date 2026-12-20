@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'upload',
   title: 'Upload',
   category: 'pointers',
-  tier: 'free',
   tags: ['upload', 'import', 'attach', 'cloud', 'progress', 'uploading', 'done'],
   states: ['idle', 'uploading', 'done'],
   revert: { done: 1800 },

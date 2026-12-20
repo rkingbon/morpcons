@@ -20,7 +20,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'facepalm',
   title: 'Facepalm',
   category: 'faces',
-  tier: 'paid',
   tags: ['facepalm', 'ugh', 'oops', 'embarrassed', 'mistake', 'emoji'],
   states: ['idle', 'facepalm'],
   duration: 560,

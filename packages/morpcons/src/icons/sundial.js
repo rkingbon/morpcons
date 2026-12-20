@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'sundial',
   title: 'Sundial',
   category: 'time',
-  tier: 'paid',
   tags: ['sundial', 'sun time', 'shadow', 'ancient', 'daylight'],
   states: ['morning', 'evening'],
   duration: 760,

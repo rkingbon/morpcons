@@ -13,7 +13,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'cooler',
   title: 'Cooler',
   category: 'trips',
-  tier: 'paid',
   tags: ['cooler', 'ice', 'box', 'drinks', 'chest'],
   states: ['closed', 'open'],
   duration: 600,

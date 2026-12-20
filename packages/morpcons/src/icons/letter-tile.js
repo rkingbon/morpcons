@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'letter-tile',
   title: 'Letter Tile',
   category: 'type',
-  tier: 'paid',
   tags: ['letter tile', 'word game', 'scrabble', 'tile', 'spell', 'letters'],
   states: ['idle', 'placed'],
   duration: 520,

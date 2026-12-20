@@ -11,8 +11,7 @@ const dollarS = blob([[14.8, 8.8], [13, 7.9], [10.9, 8], [9.6, 9.4], [10.4, 11.1
 export default registerMorpCon(defineMorpCon({
   name: 'coin-stack',
   title: 'Coin to Stack',
-  category: 'commerce',
-  tier: 'paid',
+  category: 'money',
   tags: ['coin', 'coins', 'stack', 'money', 'savings', 'wealth', 'earnings', 'finance', 'balance'],
   states: ['coin', 'stack'],
   duration: 680,

@@ -12,7 +12,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'distillation',
   title: 'Distillation',
   category: 'lab',
-  tier: 'paid',
   tags: ['distillation', 'condense', 'chemistry', 'vapor', 'purify'],
   states: ['idle', 'distilling'],
   duration: 540,

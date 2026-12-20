@@ -20,7 +20,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'face-drool',
   title: 'Drool',
   category: 'faces',
-  tier: 'paid',
   tags: ['drool', 'hungry', 'yummy', 'crave', 'want', 'emoji'],
   states: ['idle', 'drooling'],
   duration: 560,

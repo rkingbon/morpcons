@@ -13,7 +13,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'touch-target',
   title: 'Touch Target',
   category: 'inclusive',
-  tier: 'paid',
   tags: ['touch target', 'tap area', 'motor', 'mobile', 'button size', 'hit area'],
   states: ['small', 'large'],
   duration: 520,

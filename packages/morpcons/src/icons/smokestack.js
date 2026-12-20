@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'smokestack',
   title: 'Smokestack',
   category: 'ecology',
-  tier: 'paid',
   tags: ['smokestack', 'factory', 'pollution', 'industry', 'emissions'],
   states: ['idle', 'smoking'],
   duration: 760,

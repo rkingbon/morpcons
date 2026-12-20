@@ -12,7 +12,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'pliers',
   title: 'Pliers',
   category: 'workshop',
-  tier: 'paid',
   tags: ['pliers', 'grip', 'pinch', 'tool'],
   states: ['open', 'closed'],
   duration: 420,

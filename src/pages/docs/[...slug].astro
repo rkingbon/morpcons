@@ -6,6 +6,7 @@ import VueDemo from '../../components/demos/VueDemo.vue';
 import { toSVG } from 'morpcons';
 import { icons } from 'morpcons/icons';
 import { loaders } from 'morpcons/loaders';
+import * as featured from '../../lib/featured.js';
 import { loaderSVG } from 'morpcons';
 
 export async function getStaticPaths() {
@@ -20,11 +21,12 @@ const html = entry.rendered?.html?.replaceAll('https://morpcons.example', origin
 
 const strip = ['menu', 'play-pause', 'copy', 'heart', 'theme', 'eye', 'mail', 'upload', 'share', 'checkbox']
   .map((n) => icons.find((i) => i.name === n)!)
-  .filter((icon) => icon?.tier === 'free');
-const freeLoaders = loaders.filter((l) => l.tier === 'free');
+  .filter(Boolean);
+const featuredLoaders = loaders.filter((l) => featured.loaders.includes(l.name));
+const featuredIcons = new Set(featured.icons);
 const list = [...icons].sort((a, b) => a.name.localeCompare(b.name));
 ---
-<DocsLayout title={entry.data.title} description={entry.data.description} slug={entry.id} headings={headings} license={entry.id === 'unlock'}>
+<DocsLayout title={entry.data.title} description={entry.data.description} slug={entry.id} headings={headings}>
   {entry.id === 'index' && (
     <div class="hero" slot="hero">
       <div class="strip">
@@ -39,11 +41,11 @@ const list = [...icons].sort((a, b) => a.name.localeCompare(b.name));
   {entry.id === 'loaders' && (
     <div class="hero" slot="hero">
       <div class="strip">
-        {freeLoaders.map((l) => (
+        {featuredLoaders.map((l) => (
           <a class="strip-i" href={`/library/loaders?loader=${l.name}`} aria-label={l.title} title={l.title} data-loader-name={l.name} set:html={loaderSVG(l, { size: 26 })} />
         ))}
       </div>
-      <p>The free loaders, running live. Open one to see its code.</p>
+      <p>A few of the loaders, running live. Open one to see its code.</p>
     </div>
   )}
 
@@ -51,14 +53,13 @@ const list = [...icons].sort((a, b) => a.name.localeCompare(b.name));
 
   {entry.id === 'icons' && (
     <table class="icon-table">
-      <thead><tr><th><span class="sr-only">Preview</span></th><th>Name</th><th>States</th><th>Tier</th></tr></thead>
+      <thead><tr><th><span class="sr-only">Preview</span></th><th>Name</th><th>States</th></tr></thead>
       <tbody>
         {list.map((i) => (
           <tr>
-            <td>{i.tier === 'free' && <span class="row-i" data-morp={i.name} data-size="22" data-morp-hover="tr" set:html={toSVG(i, { size: 22 })} />}</td>
+            <td>{featuredIcons.has(i.name) && <span class="row-i" data-morp={i.name} data-size="22" data-morp-hover="tr" set:html={toSVG(i, { size: 22 })} />}</td>
             <td><a href={`/library?icon=${i.name}`}><code>{i.name}</code></a></td>
             <td>{i.states.join(' → ')}</td>
-            <td>{i.tier === 'free' ? 'Free' : 'Pro'}</td>
           </tr>
         ))}
       </tbody>
@@ -79,13 +80,10 @@ const list = [...icons].sort((a, b) => a.name.localeCompare(b.name));
       <div class="demo"><VueDemo client:load /></div>
     </>
   )}
-  {entry.id === 'unlock' && (
-    <p><button class="btn btn-primary" type="button" data-open-license>I have a license key</button></p>
-  )}
 </DocsLayout>
 <script>
   import { createLoader } from 'morpcons';
-  import 'virtual:morpcons-free/loaders';
+  import 'virtual:morpcons-featured/loaders';
   document.querySelectorAll<HTMLElement>('[data-loader-name]').forEach((el) => createLoader(el, { name: el.dataset.loaderName!, size: 26 }));
 </script>
 

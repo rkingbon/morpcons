@@ -12,7 +12,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'petri-dish',
   title: 'Petri Dish',
   category: 'lab',
-  tier: 'paid',
   tags: ['petri', 'dish', 'culture', 'bacteria', 'biology'],
   states: ['empty', 'growing'],
   duration: 620,

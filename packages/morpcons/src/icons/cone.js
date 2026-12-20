@@ -15,7 +15,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'cone',
   title: 'Cone',
   category: 'geometry',
-  tier: 'paid',
   tags: ['cone', '3d', 'solid', 'funnel', 'point'],
   states: ['upright', 'tipped'],
   duration: 720,

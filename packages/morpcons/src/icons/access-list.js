@@ -26,7 +26,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'access-list',
   title: 'Allow / Block List',
   category: 'privacy',
-  tier: 'paid',
   tags: ['allowlist', 'blocklist', 'whitelist', 'blacklist', 'rules', 'filter'],
   states: ['allowed', 'blocked'],
   duration: 900,

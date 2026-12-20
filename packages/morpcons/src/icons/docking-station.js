@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'docking-station',
   title: 'Docking Station',
   category: 'hardware',
-  tier: 'paid',
   tags: ['dock', 'docking station', 'laptop', 'usb-c', 'desk', 'ports'],
   states: ['undocked', 'docked'],
   duration: 560,

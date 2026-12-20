@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'boarding-pass',
   title: 'Boarding Pass',
   category: 'trips',
-  tier: 'free',
   tags: ['boarding', 'pass', 'flight', 'ticket', 'gate'],
   states: ['pending', 'boarding'],
   duration: 600,

@@ -15,7 +15,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'tap',
   title: 'Tap',
   category: 'cursors',
-  tier: 'free',
   tags: ['tap', 'touch', 'finger', 'press', 'mobile', 'gesture'],
   states: ['idle', 'tapped'],
   duration: 520,

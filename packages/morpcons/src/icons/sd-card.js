@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'sd-card',
   title: 'SD Card',
   category: 'hardware',
-  tier: 'paid',
   tags: ['sd card', 'memory card', 'camera', 'storage', 'microsd', 'card'],
   states: ['ejected', 'inserted'],
   duration: 560,

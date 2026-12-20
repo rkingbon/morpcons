@@ -25,7 +25,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'pairing',
   title: 'Pairing',
   category: 'networks',
-  tier: 'paid',
   tags: ['pair', 'pairing', 'connect device', 'link', 'bond', 'accessory'],
   states: ['unpaired', 'paired'],
   duration: 520,

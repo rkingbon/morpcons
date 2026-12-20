@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'bell',
   title: 'Notifications',
   category: 'alerts',
-  tier: 'paid',
   tags: ['bell', 'notification', 'alert', 'mute', 'alarm', 'reminder'],
   states: ['on', 'off'],
   duration: 600,

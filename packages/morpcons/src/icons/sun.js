@@ -14,7 +14,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'sun',
   title: 'Sun',
   category: 'sky',
-  tier: 'free',
   tags: ['sun', 'sunny', 'day', 'clear', 'weather'],
   states: ['idle', 'shining'],
   duration: 600,

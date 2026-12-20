@@ -15,8 +15,7 @@ const wheels = (r) => `${circle(6.8, 17, r)} ${circle(17.2, 17, r)}`;
 export default registerMorpCon(defineMorpCon({
   name: 'road-car',
   title: 'Road to Car',
-  category: 'travel',
-  tier: 'paid',
+  category: 'vehicles',
   tags: ['road', 'car', 'drive', 'driving', 'trip', 'route', 'commute', 'travel', 'transport'],
   states: ['road', 'driving'],
   duration: 680,

@@ -31,7 +31,6 @@ export default registerLoader(defineLoader({
   name: 'infinity',
   title: 'Infinity',
   category: 'shapes',
-  tier: 'paid',
   tags: ['infinity', 'loop', 'lemniscate', 'figure eight', 'endless', 'loading'],
   duration: 2000,
   still: 0.12,

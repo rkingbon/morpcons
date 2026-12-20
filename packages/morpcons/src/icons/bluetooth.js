@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'bluetooth',
   title: 'Bluetooth',
   category: 'networks',
-  tier: 'paid',
   tags: ['bluetooth', 'wireless', 'pairing', 'connect', 'device', 'on', 'off'],
   states: ['off', 'on'],
   duration: 440,

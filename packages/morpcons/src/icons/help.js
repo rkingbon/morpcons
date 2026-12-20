@@ -25,7 +25,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'help',
   title: 'Help',
   category: 'alerts',
-  tier: 'paid',
   tags: ['help', 'question', 'faq', 'support', 'unknown', 'close', 'dismiss', 'hint'],
   states: ['question', 'close'],
   duration: 480,

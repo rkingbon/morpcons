@@ -41,7 +41,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'chart-compare',
   title: 'Compare Series',
   category: 'data-visuals',
-  tier: 'paid',
   tags: ['compare', 'series', 'benchmark', 'versus', 'overlay'],
   states: ['single', 'compared'],
   duration: 600,

@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'lifeguard-tower',
   title: 'Lifeguard Tower',
   category: 'trips',
-  tier: 'paid',
   tags: ['lifeguard', 'tower', 'beach', 'safety', 'swim'],
   states: ['idle', 'alert'],
   duration: 600,

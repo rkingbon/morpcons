@@ -15,7 +15,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'storm-warning',
   title: 'Storm Warning',
   category: 'sky',
-  tier: 'paid',
   tags: ['storm', 'warning', 'severe', 'alert', 'weather'],
   states: ['idle', 'alert'],
   duration: 600,

@@ -18,8 +18,7 @@ const bar = (x) => ({ d: line(x, 10.5, x, 13.5), origin: [x, 12], scale: 0, full
 export default registerMorpCon(defineMorpCon({
   name: 'battery-bolt',
   title: 'Battery to Bolt',
-  category: 'tech',
-  tier: 'free',
+  category: 'hardware',
   tags: ['battery', 'bolt', 'charging', 'power', 'energy', 'lightning', 'full', 'charge', 'electric'],
   states: ['empty', 'charging', 'full'],
   duration: 640,

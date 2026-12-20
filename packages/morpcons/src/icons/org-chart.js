@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'org-chart',
   title: 'Org Chart',
   category: 'people',
-  tier: 'free',
   tags: ['org chart', 'hierarchy', 'organization', 'structure', 'team tree', 'reporting'],
   states: ['collapsed', 'expanded'],
   duration: 700,

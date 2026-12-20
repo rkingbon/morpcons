@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'domino',
   title: 'Domino',
   category: 'games',
-  tier: 'paid',
   tags: ['domino', 'tiles', 'chain', 'topple'],
   states: ['standing', 'toppled'],
   duration: 760,

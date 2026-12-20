@@ -12,7 +12,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'frost',
   title: 'Frost',
   category: 'sky',
-  tier: 'paid',
   tags: ['frost', 'ice', 'freeze', 'cold', 'winter'],
   states: ['clear', 'frosted'],
   duration: 650,

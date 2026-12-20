@@ -14,7 +14,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'hard-hat',
   title: 'Hard Hat',
   category: 'workshop',
-  tier: 'paid',
   tags: ['hard', 'hat', 'helmet', 'safety', 'construction'],
   states: ['idle', 'safety'],
   duration: 480,

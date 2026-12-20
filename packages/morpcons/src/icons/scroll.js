@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'scroll',
   title: 'Scroll',
   category: 'cursors',
-  tier: 'paid',
   tags: ['scroll', 'swipe up', 'page', 'gesture', 'touch', 'list'],
   states: ['idle', 'scrolling'],
   duration: 500,

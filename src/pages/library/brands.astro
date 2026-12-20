@@ -1,9 +1,6 @@
 ---
 import IconLibrary from '../../components/IconLibrary.astro';
 import { social } from 'morpcons/social';
-
-export const prerender = false;
-Astro.response.headers.set('Cache-Control', 'private, no-store');
 ---
 <IconLibrary
   pack="brands"

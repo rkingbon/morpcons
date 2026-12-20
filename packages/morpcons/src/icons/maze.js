@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'maze',
   title: 'Maze',
   category: 'games',
-  tier: 'paid',
   tags: ['maze', 'labyrinth', 'puzzle', 'path'],
   states: ['unsolved', 'solved'],
   duration: 900,

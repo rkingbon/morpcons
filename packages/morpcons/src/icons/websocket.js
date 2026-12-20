@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'websocket',
   title: 'WebSocket',
   category: 'networks',
-  tier: 'paid',
   tags: ['websocket', 'realtime', 'socket', 'stream', 'connection', 'live'],
   states: ['closed', 'open'],
   duration: 560,

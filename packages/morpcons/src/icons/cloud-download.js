@@ -12,7 +12,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'cloud-download',
   title: 'Cloud Download',
   category: 'networks',
-  tier: 'paid',
   tags: ['download', 'cloud', 'sync', 'restore', 'downloading', 'import', 'done', 'storage'],
   states: ['idle', 'downloading', 'done'],
   revert: { done: 1800 },

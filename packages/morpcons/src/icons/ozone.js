@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'ozone',
   title: 'Ozone Layer',
   category: 'sky',
-  tier: 'paid',
   tags: ['ozone', 'layer', 'atmosphere', 'climate', 'uv'],
   states: ['intact', 'thinning'],
   duration: 650,

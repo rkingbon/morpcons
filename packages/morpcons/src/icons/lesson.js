@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'lesson',
   title: 'Lesson',
   category: 'learning',
-  tier: 'paid',
   tags: ['lesson', 'module', 'unit', 'course step', 'chapter'],
   states: ['locked', 'unlocked', 'complete'],
   duration: 520,

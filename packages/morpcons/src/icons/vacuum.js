@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'vacuum',
   title: 'Vacuum',
   category: 'household',
-  tier: 'free',
   tags: ['vacuum', 'hoover', 'clean', 'floor', 'chores'],
   states: ['idle', 'cleaning'],
   duration: 600,

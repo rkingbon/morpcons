@@ -27,7 +27,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'sale-sign',
   title: 'Sale Sign',
   category: 'retail',
-  tier: 'paid',
   tags: ['sale', 'sign', 'clearance', 'promotion', 'shop'],
   states: ['idle', 'on-sale'],
   duration: 800,

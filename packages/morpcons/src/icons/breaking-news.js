@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'breaking-news',
   title: 'Breaking News',
   category: 'alerts',
-  tier: 'paid',
   tags: ['breaking news', 'news alert', 'headline', 'urgent', 'live news', 'ticker'],
   states: ['idle', 'breaking'],
   duration: 700,

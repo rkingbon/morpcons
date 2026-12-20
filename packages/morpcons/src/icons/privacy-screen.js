@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'privacy-screen',
   title: 'Privacy Screen',
   category: 'privacy',
-  tier: 'paid',
   tags: ['privacy screen', 'privacy filter', 'monitor', 'shoulder surfing', 'display', 'office'],
   states: ['off', 'on'],
   duration: 560,

@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'compare',
   title: 'Less / Greater',
   category: 'math',
-  tier: 'paid',
   tags: ['less than', 'greater than', 'compare', 'inequality', 'sign'],
   states: ['less', 'greater'],
   duration: 560,

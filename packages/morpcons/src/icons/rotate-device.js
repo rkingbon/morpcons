@@ -15,7 +15,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'rotate-device',
   title: 'Rotate Device',
   category: 'hardware',
-  tier: 'paid',
   tags: ['rotate', 'orientation', 'portrait', 'landscape', 'phone', 'screen rotation', 'device', 'turn'],
   states: ['portrait', 'landscape'],
   duration: 600,

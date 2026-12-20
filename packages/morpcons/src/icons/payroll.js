@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'payroll',
   title: 'Payroll',
   category: 'money',
-  tier: 'paid',
   tags: ['payroll', 'salary', 'wages', 'payday', 'employees'],
   states: ['idle', 'paid'],
   revert: { paid: 1800 },

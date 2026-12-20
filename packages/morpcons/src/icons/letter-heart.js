@@ -15,8 +15,7 @@ const C = [12, 12.4]; // heart centre: the small heart scales around it
 export default registerMorpCon(defineMorpCon({
   name: 'letter-heart',
   title: 'Letter to Heart',
-  category: 'communication',
-  tier: 'paid',
+  category: 'inbox',
   tags: ['letter', 'envelope', 'heart', 'love', 'valentine', 'message', 'like', 'favorite'],
   states: ['sealed', 'open', 'heart'],
   duration: 680,

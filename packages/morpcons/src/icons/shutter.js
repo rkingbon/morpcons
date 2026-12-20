@@ -23,7 +23,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'shutter',
   title: 'Shutter',
   category: 'camera',
-  tier: 'paid',
   tags: ['shutter', 'aperture', 'camera', 'capture', 'photo', 'snap', 'lens', 'screenshot'],
   states: ['idle', 'capture'],
   revert: { capture: 500 },

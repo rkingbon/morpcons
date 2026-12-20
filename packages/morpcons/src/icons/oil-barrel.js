@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'oil-barrel',
   title: 'Oil Barrel',
   category: 'ecology',
-  tier: 'paid',
   tags: ['oil', 'barrel', 'fossil', 'fuel', 'petroleum'],
   states: ['full', 'empty'],
   duration: 560,

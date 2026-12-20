@@ -26,7 +26,6 @@ export interface MorpConDefinitionInput {
   name: string;
   title?: string;
   category?: string;
-  tier?: 'free' | 'paid';
   tags?: string[];
   states: string[];
   cycle?: string[];
@@ -39,7 +38,7 @@ export interface MorpConDefinitionInput {
   loops?: Record<string, (t: number) => Record<string, { rotate?: number; scale?: number; opacity?: number; x?: number; y?: number }>>;
 }
 
-export interface MorpConDefinition extends Readonly<Required<Pick<MorpConDefinitionInput, 'name' | 'title' | 'category' | 'tier' | 'tags' | 'states' | 'cycle' | 'duration'>>> {
+export interface MorpConDefinition extends Readonly<Required<Pick<MorpConDefinitionInput, 'name' | 'title' | 'category' | 'tags' | 'states' | 'cycle' | 'duration'>>> {
   readonly revert?: Record<string, number>;
 }
 

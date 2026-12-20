@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'credit-score',
   title: 'Credit Score',
   category: 'money',
-  tier: 'paid',
   tags: ['credit score', 'rating', 'credit', 'report', 'loan'],
   states: ['low', 'high'],
   duration: 650,

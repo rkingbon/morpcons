@@ -17,7 +17,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'floor-plan',
   title: 'Floor Plan',
   category: 'architecture',
-  tier: 'paid',
   tags: ['floor', 'plan', 'layout', 'rooms', 'measure', 'architect'],
   states: ['outline', 'measured'],
   duration: 620,

@@ -17,7 +17,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'snorkel',
   title: 'Snorkel',
   category: 'trips',
-  tier: 'paid',
   tags: ['snorkel', 'diving', 'mask', 'underwater', 'sea'],
   states: ['idle', 'submerged'],
   duration: 640,

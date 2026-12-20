@@ -17,7 +17,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'chat-thread',
   title: 'Chat Thread',
   category: 'messaging',
-  tier: 'paid',
   tags: ['thread', 'replies', 'chat', 'conversation', 'discussion'],
   states: ['collapsed', 'expanded'],
   duration: 600,

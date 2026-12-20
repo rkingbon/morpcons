@@ -28,7 +28,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'chart-candlestick',
   title: 'Candlestick Chart',
   category: 'data-visuals',
-  tier: 'paid',
   tags: ['candlestick', 'stocks', 'trading', 'ohlc', 'market'],
   states: ['bearish', 'bullish'],
   duration: 620,

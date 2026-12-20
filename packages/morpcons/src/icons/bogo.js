@@ -12,7 +12,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'bogo',
   title: 'Buy One Get One',
   category: 'retail',
-  tier: 'paid',
   tags: ['bogo', 'buy one get one', 'free item', 'offer', '2 for 1'],
   states: ['one', 'two'],
   duration: 720,

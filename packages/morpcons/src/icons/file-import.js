@@ -11,7 +11,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'file-import',
   title: 'Import File',
   category: 'documents',
-  tier: 'free',
   tags: ['import', 'load', 'open file', 'upload', 'bring in'],
   states: ['idle', 'imported'],
   duration: 560,

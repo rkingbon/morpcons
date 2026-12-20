@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'family',
   title: 'Family',
   category: 'people',
-  tier: 'paid',
   tags: ['family', 'parents', 'household', 'kids', 'relatives', 'home'],
   states: ['couple', 'family'],
   duration: 680,

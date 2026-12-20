@@ -34,7 +34,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'sphere',
   title: 'Sphere',
   category: 'geometry',
-  tier: 'free',
   tags: ['sphere', 'ball', '3d', 'orb', 'globe'],
   states: ['still', 'spinning'],
   duration: 700,

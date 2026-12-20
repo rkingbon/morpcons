@@ -17,7 +17,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'giraffe',
   title: 'Giraffe',
   category: 'creatures',
-  tier: 'paid',
   tags: ['giraffe', 'safari', 'zoo', 'tall', 'animal'],
   states: ['grazing', 'upright'],
   duration: 620,

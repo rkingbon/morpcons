@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'reply',
   title: 'Reply',
   category: 'inbox',
-  tier: 'paid',
   tags: ['reply', 'reply all', 'respond', 'answer', 'email', 'message', 'back'],
   states: ['reply', 'reply-all'],
   duration: 460,

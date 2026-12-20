@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'energy-rating',
   title: 'Energy Rating',
   category: 'ecology',
-  tier: 'paid',
   tags: ['energy', 'rating', 'label', 'efficiency', 'grade'],
   states: ['low', 'high'],
   duration: 640,

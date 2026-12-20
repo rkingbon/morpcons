@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'playlist-add',
   title: 'Add to Playlist',
   category: 'audio-video',
-  tier: 'paid',
   tags: ['playlist', 'add', 'queue', 'list', 'plus', 'added', 'music', 'library'],
   states: ['idle', 'added'],
   revert: { added: 1600 },

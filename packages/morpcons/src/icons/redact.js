@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'redact',
   title: 'Redact',
   category: 'documents',
-  tier: 'paid',
   tags: ['redact', 'censor', 'black out', 'privacy', 'hide text'],
   states: ['visible', 'redacted'],
   duration: 600,

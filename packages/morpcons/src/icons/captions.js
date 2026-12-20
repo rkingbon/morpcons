@@ -20,7 +20,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'captions',
   title: 'Captions',
   category: 'inclusive',
-  tier: 'paid',
   tags: ['captions', 'subtitles', 'cc', 'closed captions', 'transcript', 'accessibility', 'on', 'off'],
   states: ['off', 'on'],
   duration: 520,

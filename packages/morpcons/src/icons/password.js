@@ -16,7 +16,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'password',
   title: 'Password',
   category: 'identity',
-  tier: 'free',
   tags: ['password', 'secret', 'masked', 'show password', 'field', 'credentials'],
   states: ['hidden', 'shown'],
   duration: 560,

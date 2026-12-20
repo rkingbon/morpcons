@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'pomodoro',
   title: 'Pomodoro',
   category: 'time',
-  tier: 'paid',
   tags: ['pomodoro', 'focus', 'productivity', 'work timer', 'break'],
   states: ['focus', 'break'],
   duration: 720,

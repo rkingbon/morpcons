@@ -14,7 +14,6 @@ export default registerLoader(defineLoader({
   name: 'blocks',
   title: 'Swapping blocks',
   category: 'shapes',
-  tier: 'paid',
   tags: ['blocks', 'swap', 'tetris', 'squares', 'shuffle', 'exchange', 'loading'],
   duration: 2000,
   still: 0.17,

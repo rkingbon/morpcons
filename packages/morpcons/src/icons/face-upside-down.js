@@ -16,7 +16,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'face-upside-down',
   title: 'Upside Down',
   category: 'faces',
-  tier: 'paid',
   tags: ['upside down', 'silly', 'ironic', 'sarcasm', 'flip', 'emoji'],
   states: ['upright', 'flipped'],
   duration: 640,

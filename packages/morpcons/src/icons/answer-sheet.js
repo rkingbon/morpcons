@@ -25,7 +25,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'answer-sheet',
   title: 'Answer Sheet',
   category: 'learning',
-  tier: 'paid',
   tags: ['answer sheet', 'bubble sheet', 'multiple choice', 'exam', 'omr'],
   states: ['blank', 'filled'],
   duration: 640,

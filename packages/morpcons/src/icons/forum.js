@@ -14,7 +14,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'forum',
   title: 'Forum',
   category: 'community',
-  tier: 'paid',
   tags: ['forum', 'discussion', 'board', 'community', 'topics', 'threads'],
   states: ['idle', 'new-post'],
   duration: 680,

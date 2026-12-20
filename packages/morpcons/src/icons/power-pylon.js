@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'power-pylon',
   title: 'Power Pylon',
   category: 'architecture',
-  tier: 'paid',
   tags: ['pylon', 'power', 'line', 'electricity', 'grid', 'utility'],
   states: ['off', 'on'],
   duration: 480,

@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'geothermal',
   title: 'Geothermal',
   category: 'ecology',
-  tier: 'paid',
   tags: ['geothermal', 'heat', 'earth', 'energy', 'renewable'],
   states: ['idle', 'venting'],
   duration: 800,

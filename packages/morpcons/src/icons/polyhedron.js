@@ -28,7 +28,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'polyhedron',
   title: 'Polyhedron',
   category: 'geometry',
-  tier: 'paid',
   tags: ['polyhedron', 'icosahedron', 'faces', '3d', 'gem'],
   states: ['wire', 'solid'],
   duration: 600,

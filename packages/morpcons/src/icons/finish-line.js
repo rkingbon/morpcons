@@ -16,7 +16,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'finish-line',
   title: 'Finish Line',
   category: 'fitness',
-  tier: 'paid',
   tags: ['finish', 'line', 'race', 'goal', 'complete'],
   states: ['idle', 'crossed'],
   duration: 620,

@@ -18,7 +18,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'backup-codes',
   title: 'Backup Codes',
   category: 'identity',
-  tier: 'paid',
   tags: ['backup codes', 'recovery codes', '2fa', 'emergency', 'codes', 'account recovery'],
   states: ['hidden', 'revealed'],
   duration: 560,

@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'lunch-break',
   title: 'Lunch Break',
   category: 'time',
-  tier: 'paid',
   tags: ['lunch', 'break', 'pause', 'away', 'meal', 'schedule'],
   states: ['working', 'break'],
   duration: 680,

@@ -20,7 +20,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'bug',
   title: 'Bug',
   category: 'developer',
-  tier: 'free',
   tags: ['bug', 'issue', 'defect', 'debug', 'error', 'beetle'],
   states: ['idle', 'crawling'],
   duration: 480,

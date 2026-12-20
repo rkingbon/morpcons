@@ -15,7 +15,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'knowledge-base',
   title: 'Knowledge Base',
   category: 'ai',
-  tier: 'paid',
   tags: ['knowledge', 'docs', 'index', 'rag', 'library', 'base'],
   states: ['idle', 'indexed'],
   duration: 600,

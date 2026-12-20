@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'mitosis',
   title: 'Cell Division',
   category: 'lab',
-  tier: 'paid',
   tags: ['cell', 'mitosis', 'division', 'biology', 'growth'],
   states: ['one', 'two'],
   duration: 560,

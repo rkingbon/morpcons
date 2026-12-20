@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'garden-gate',
   title: 'Garden Gate',
   category: 'outdoors',
-  tier: 'paid',
   tags: ['gate', 'fence', 'garden', 'yard', 'entrance'],
   states: ['closed', 'open'],
   duration: 600,

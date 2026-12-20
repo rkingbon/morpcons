@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'arrow-diagonal',
   title: 'Diagonal Arrow',
   category: 'pointers',
-  tier: 'free',
   tags: ['arrow', 'diagonal', 'northeast', 'direction', 'corner', 'trend'],
   states: ['up-right', 'down-right', 'down-left', 'up-left'],
   duration: 440,

@@ -11,7 +11,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'valve',
   title: 'Valve',
   category: 'workshop',
-  tier: 'paid',
   tags: ['valve', 'tap', 'flow', 'wheel'],
   states: ['closed', 'open'],
   duration: 600,

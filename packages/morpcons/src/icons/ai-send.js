@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'ai-send',
   title: 'AI Send / Stop',
   category: 'ai',
-  tier: 'paid',
   tags: ['send', 'stop', 'prompt', 'submit', 'ai', 'chat', 'generate', 'cancel'],
   states: ['send', 'stop'],
   duration: 520,

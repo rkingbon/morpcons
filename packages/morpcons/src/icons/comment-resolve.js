@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'comment-resolve',
   title: 'Resolve Comment',
   category: 'messaging',
-  tier: 'paid',
   tags: ['resolve', 'resolved comment', 'done', 'review', 'thread', 'feedback'],
   states: ['open', 'resolved'],
   duration: 560,

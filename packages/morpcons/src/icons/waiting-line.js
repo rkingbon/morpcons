@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'waiting-line',
   title: 'Waiting Line',
   category: 'people',
-  tier: 'paid',
   tags: ['queue', 'line', 'waiting', 'next', 'turn', 'order'],
   states: ['waiting', 'next'],
   duration: 640,

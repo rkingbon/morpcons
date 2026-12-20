@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'chapters',
   title: 'Chapters',
   category: 'audio-video',
-  tier: 'paid',
   tags: ['chapters', 'sections', 'segments', 'video'],
   states: ['collapsed', 'expanded'],
   duration: 560,

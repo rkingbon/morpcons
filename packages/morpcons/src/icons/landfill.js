@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'landfill',
   title: 'Landfill',
   category: 'ecology',
-  tier: 'paid',
   tags: ['landfill', 'waste', 'dump', 'garbage', 'trash'],
   states: ['low', 'high'],
   duration: 760,

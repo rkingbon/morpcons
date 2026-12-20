@@ -16,7 +16,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'difficulty',
   title: 'Difficulty Level',
   category: 'learning',
-  tier: 'paid',
   tags: ['difficulty', 'level', 'beginner', 'advanced', 'skill level'],
   states: LEVELS,
   duration: 460,

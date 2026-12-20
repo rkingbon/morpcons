@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'potion',
   title: 'Potion',
   category: 'games',
-  tier: 'paid',
   tags: ['potion', 'elixir', 'magic', 'health', 'rpg'],
   states: ['full', 'empty'],
   duration: 620,

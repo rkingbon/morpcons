@@ -17,7 +17,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'face-star-eyes',
   title: 'Star Struck',
   category: 'faces',
-  tier: 'paid',
   tags: ['star struck', 'amazed', 'excited', 'fan', 'wow', 'emoji'],
   states: ['idle', 'star-eyes'],
   duration: 560,

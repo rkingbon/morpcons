@@ -13,7 +13,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'cutout',
   title: 'Remove Background',
   category: 'ai',
-  tier: 'paid',
   tags: ['remove background', 'cutout', 'mask', 'photo', 'isolate', 'matting'],
   states: ['with', 'removed'],
   duration: 560,

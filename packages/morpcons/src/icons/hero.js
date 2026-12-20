@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'hero',
   title: 'Hero Section',
   category: 'layout',
-  tier: 'paid',
   tags: ['hero', 'landing page', 'header', 'banner', 'above the fold', 'marketing'],
   states: ['hidden', 'shown'],
   duration: 700,

@@ -15,7 +15,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'drag',
   title: 'Drag Handle',
   category: 'cursors',
-  tier: 'paid',
   tags: ['drag', 'grip', 'handle', 'reorder', 'move', 'grab', 'grabbing', 'sortable'],
   states: ['idle', 'grabbing'],
   duration: 360,

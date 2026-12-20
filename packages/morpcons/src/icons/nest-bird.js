@@ -16,8 +16,7 @@ const gliding = align([
 export default registerMorpCon(defineMorpCon({
   name: 'nest-bird',
   title: 'Nest to Bird',
-  category: 'nature',
-  tier: 'paid',
+  category: 'creatures',
   tags: ['nest', 'bird', 'home', 'land', 'arrive', 'family', 'welcome', 'nature', 'spring'],
   states: ['empty', 'landed'],
   duration: 720,

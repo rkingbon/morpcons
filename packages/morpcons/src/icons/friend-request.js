@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'friend-request',
   title: 'Friend Request',
   category: 'community',
-  tier: 'paid',
   tags: ['friend request', 'add friend', 'connect', 'accept', 'social', 'friends'],
   states: ['pending', 'accepted'],
   duration: 640,

@@ -41,7 +41,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'wave',
   title: 'Wave',
   category: 'people',
-  tier: 'paid',
   tags: ['wave', 'hello', 'hi', 'greeting', 'hand', 'waving', 'welcome', 'goodbye'],
   states: ['idle', 'waving'],
   duration: 560,

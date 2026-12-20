@@ -20,7 +20,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'yoga-mat',
   title: 'Yoga Mat',
   category: 'fitness',
-  tier: 'paid',
   tags: ['mat', 'yoga', 'pilates', 'exercise', 'floor'],
   states: ['rolled', 'unrolled'],
   duration: 620,

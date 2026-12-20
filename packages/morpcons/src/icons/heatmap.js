@@ -28,7 +28,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'heatmap',
   title: 'Heatmap',
   category: 'data-visuals',
-  tier: 'paid',
   tags: ['heatmap', 'grid', 'density', 'intensity', 'matrix'],
   states: ['cold', 'hot'],
   duration: 640,

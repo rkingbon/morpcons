@@ -22,7 +22,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'hedgehog',
   title: 'Hedgehog',
   category: 'creatures',
-  tier: 'paid',
   tags: ['hedgehog', 'spiky', 'defense', 'animal', 'garden'],
   states: ['relaxed', 'curled'],
   duration: 600,

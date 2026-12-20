@@ -14,7 +14,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'long-press',
   title: 'Long Press',
   category: 'cursors',
-  tier: 'paid',
   tags: ['long press', 'hold', 'press and hold', 'touch', 'gesture', 'force'],
   states: ['idle', 'pressed'],
   duration: 650,

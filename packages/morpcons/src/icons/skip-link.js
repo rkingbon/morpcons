@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'skip-link',
   title: 'Skip Link',
   category: 'inclusive',
-  tier: 'paid',
   tags: ['skip link', 'skip to content', 'keyboard', 'navigation', 'bypass', 'web'],
   states: ['hidden', 'focused'],
   duration: 560,

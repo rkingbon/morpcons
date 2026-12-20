@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'incognito',
   title: 'Incognito',
   category: 'privacy',
-  tier: 'free',
   tags: ['incognito', 'private browsing', 'anonymous', 'spy', 'hidden', 'private mode'],
   states: ['off', 'on'],
   duration: 620,

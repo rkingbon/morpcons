@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'gem',
   title: 'Gem',
   category: 'games',
-  tier: 'paid',
   tags: ['gem', 'jewel', 'crystal', 'collect', 'reward'],
   states: ['idle', 'collected'],
   duration: 600,

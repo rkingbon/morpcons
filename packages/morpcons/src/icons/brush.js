@@ -34,7 +34,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'brush',
   title: 'Brush',
   category: 'creative',
-  tier: 'paid',
   tags: ['brush', 'paint', 'paintbrush', 'draw', 'art', 'color', 'painting', 'stroke'],
   states: ['idle', 'painting'],
   duration: 600,

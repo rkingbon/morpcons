@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'wheelbarrow',
   title: 'Wheelbarrow',
   category: 'outdoors',
-  tier: 'paid',
   tags: ['wheelbarrow', 'garden', 'soil', 'haul', 'yard'],
   states: ['empty', 'full'],
   duration: 600,

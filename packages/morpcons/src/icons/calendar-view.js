@@ -20,7 +20,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'calendar-view',
   title: 'Calendar View',
   category: 'time',
-  tier: 'paid',
   tags: ['calendar view', 'day', 'week', 'month', 'switch view'],
   states: ['day', 'week', 'month'],
   duration: 560,

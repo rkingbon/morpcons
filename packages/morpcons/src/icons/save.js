@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'save',
   title: 'Save',
   category: 'documents',
-  tier: 'paid',
   tags: ['save', 'floppy', 'disk', 'store', 'saving', 'saved', 'done'],
   states: ['idle', 'saving', 'saved'],
   revert: { saved: 1800 },

@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'wireframe',
   title: 'Wireframe',
   category: 'layout',
-  tier: 'paid',
   tags: ['wireframe', 'mockup', 'prototype', 'placeholder', 'sketch', 'ux'],
   states: ['idle', 'filled'],
   duration: 640,

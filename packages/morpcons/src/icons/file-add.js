@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'file-add',
   title: 'New File',
   category: 'documents',
-  tier: 'free',
   tags: ['file', 'add', 'new file', 'document', 'create', 'page', 'added', 'plus'],
   states: ['idle', 'added'],
   revert: { added: 1600 },

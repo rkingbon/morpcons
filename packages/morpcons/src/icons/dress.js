@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'dress',
   title: 'Dress',
   category: 'retail',
-  tier: 'paid',
   tags: ['dress', 'clothing', 'fashion', 'womenswear', 'apparel'],
   states: ['idle', 'twirl'],
   duration: 800,

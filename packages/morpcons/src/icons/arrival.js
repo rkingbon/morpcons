@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'arrival',
   title: 'Arrival',
   category: 'maps',
-  tier: 'paid',
   tags: ['arrival', 'eta', 'destination', 'time', 'arrive'],
   states: ['en-route', 'arrived'],
   duration: 650,

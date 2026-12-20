@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'today',
   title: 'Today',
   category: 'time',
-  tier: 'free',
   tags: ['today', 'now', 'current date', 'jump to today', 'date'],
   states: ['idle', 'today'],
   duration: 600,

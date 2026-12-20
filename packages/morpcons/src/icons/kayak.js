@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'kayak',
   title: 'Kayak',
   category: 'trips',
-  tier: 'paid',
   tags: ['kayak', 'canoe', 'paddle', 'river'],
   states: ['idle', 'paddling'],
   duration: 560,

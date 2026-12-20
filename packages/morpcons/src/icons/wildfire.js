@@ -15,7 +15,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'wildfire',
   title: 'Wildfire',
   category: 'sky',
-  tier: 'paid',
   tags: ['wildfire', 'fire', 'forest', 'smoke', 'alert'],
   states: ['none', 'burning'],
   duration: 700,

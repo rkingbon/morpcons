@@ -16,7 +16,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'sos',
   title: 'SOS',
   category: 'alerts',
-  tier: 'free',
   tags: ['sos', 'emergency', 'help', 'distress', 'panic', 'rescue'],
   states: ['idle', 'sending'],
   duration: 560,

@@ -36,7 +36,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'pipe',
   title: 'Pipe',
   category: 'workshop',
-  tier: 'paid',
   tags: ['pipe', 'plumbing', 'water', 'flow'],
   states: ['dry', 'flowing'],
   duration: 480,

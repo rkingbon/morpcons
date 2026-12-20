@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'pendulum-clock',
   title: 'Pendulum Clock',
   category: 'time',
-  tier: 'paid',
   tags: ['pendulum', 'grandfather clock', 'tick tock', 'antique', 'time'],
   states: ['still', 'swinging'],
   duration: 560,

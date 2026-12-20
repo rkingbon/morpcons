@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'accessibility',
   title: 'Accessibility',
   category: 'inclusive',
-  tier: 'free',
   tags: ['accessibility', 'a11y', 'universal access', 'disability', 'inclusive', 'settings'],
   states: ['off', 'on'],
   duration: 520,

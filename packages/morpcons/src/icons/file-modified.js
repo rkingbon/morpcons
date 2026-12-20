@@ -11,7 +11,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'file-modified',
   title: 'Unsaved Changes',
   category: 'documents',
-  tier: 'paid',
   tags: ['unsaved', 'modified', 'changed', 'dirty', 'pending save'],
   states: ['saved', 'modified'],
   duration: 520,

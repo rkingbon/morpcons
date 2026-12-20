@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'cctv',
   title: 'CCTV',
   category: 'camera',
-  tier: 'paid',
   tags: ['cctv', 'security', 'surveillance', 'camera'],
   states: ['idle', 'recording'],
   duration: 600,

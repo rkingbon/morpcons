@@ -12,7 +12,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'curved-text',
   title: 'Text on Path',
   category: 'type',
-  tier: 'paid',
   tags: ['text on path', 'curved text', 'arc text', 'typography', 'logo', 'badge'],
   states: ['straight', 'curved'],
   duration: 600,

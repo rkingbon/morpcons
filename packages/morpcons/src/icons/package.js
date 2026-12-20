@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'package',
   title: 'Package',
   category: 'shipping',
-  tier: 'paid',
   tags: ['package', 'box', 'parcel', 'shipping', 'unbox', 'order', 'open', 'delivery'],
   states: ['closed', 'open'],
   duration: 600,

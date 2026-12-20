@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'seatbelt',
   title: 'Seatbelt',
   category: 'vehicles',
-  tier: 'paid',
   tags: ['seatbelt', 'safety', 'buckle', 'seat', 'car'],
   states: ['unbuckled', 'buckled'],
   duration: 600,

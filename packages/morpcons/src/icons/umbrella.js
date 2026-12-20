@@ -22,7 +22,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'umbrella',
   title: 'Umbrella',
   category: 'sky',
-  tier: 'paid',
   tags: ['umbrella', 'rain', 'weather', 'protection', 'insurance', 'cover', 'open', 'closed'],
   states: ['closed', 'open'],
   duration: 560,

@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'input-language',
   title: 'Input Language',
   category: 'type',
-  tier: 'paid',
   tags: ['input language', 'keyboard layout', 'language', 'ime', 'switch', 'alphabet'],
   states: ['latin', 'other'],
   duration: 560,

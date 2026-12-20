@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'beaker',
   title: 'Beaker',
   category: 'lab',
-  tier: 'paid',
   tags: ['beaker', 'mix', 'chemistry', 'solution', 'lab'],
   states: ['idle', 'mixing'],
   duration: 560,

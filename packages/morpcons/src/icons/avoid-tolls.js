@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'avoid-tolls',
   title: 'Avoid Tolls',
   category: 'maps',
-  tier: 'paid',
   tags: ['avoid', 'tolls', 'toll', 'road', 'route', 'options'],
   states: ['off', 'on'],
   duration: 480,

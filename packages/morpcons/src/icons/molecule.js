@@ -23,7 +23,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'molecule',
   title: 'Molecule',
   category: 'lab',
-  tier: 'free',
   tags: ['molecule', 'chemistry', 'bond', 'compound', 'structure'],
   states: ['idle', 'rotating'],
   duration: 600,

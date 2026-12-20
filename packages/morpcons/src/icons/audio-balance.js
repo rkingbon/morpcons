@@ -20,7 +20,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'audio-balance',
   title: 'Audio Balance',
   category: 'inclusive',
-  tier: 'paid',
   tags: ['balance', 'audio balance', 'left right', 'hearing', 'stereo', 'settings'],
   states: ['left', 'center', 'right'],
   duration: 520,

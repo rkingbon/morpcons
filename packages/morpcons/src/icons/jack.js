@@ -20,7 +20,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'jack',
   title: 'Jack',
   category: 'workshop',
-  tier: 'paid',
   tags: ['jack', 'lift', 'car', 'raise'],
   states: ['lowered', 'raised'],
   duration: 640,

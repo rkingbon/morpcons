@@ -1,17 +1,24 @@
 {
   "name": "morpcons",
   "version": "0.4.0",
-  "private": true,
   "description": "Icons that morph between states.",
   "type": "module",
-  "license": "SEE LICENSE IN LICENSE.md",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/rkingbon/morpcons.git",
+    "directory": "packages/morpcons"
+  },
+  "homepage": "https://github.com/rkingbon/morpcons#readme",
+  "bugs": {
+    "url": "https://github.com/rkingbon/morpcons/issues"
+  },
   "sideEffects": [
     "./src/index.js",
     "./src/element.js",
     "./src/loader-element.js",
     "./src/text-element.js",
     "./src/icons/*.js",
-    "./src/unique/*.js",
     "./src/social/*.js",
     "./src/loaders/*.js",
     "./src/effects/*.js"
@@ -46,14 +53,6 @@
     "./icons/*": {
       "types": "./types/icon.d.ts",
       "default": "./src/icons/*.js"
-    },
-    "./unique": {
-      "types": "./types/unique.d.ts",
-      "default": "./src/unique/index.js"
-    },
-    "./unique/*": {
-      "types": "./types/icon.d.ts",
-      "default": "./src/unique/*.js"
     },
     "./social": {
       "types": "./types/social.d.ts",
@@ -94,7 +93,7 @@
     "types",
     "bin",
     "README.md",
-    "LICENSE.md"
+    "LICENSE"
   ],
   "peerDependencies": {
     "react": ">=18",

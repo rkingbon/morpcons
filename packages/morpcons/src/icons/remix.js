@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'remix',
   title: 'Remix',
   category: 'community',
-  tier: 'paid',
   tags: ['remix', 'duet', 'mashup', 'derivative', 'fork', 'creative'],
   states: ['original', 'remixed'],
   duration: 720,

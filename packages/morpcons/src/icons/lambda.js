@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'lambda',
   title: 'Serverless Function',
   category: 'developer',
-  tier: 'paid',
   tags: ['lambda', 'serverless', 'function', 'cloud', 'invoke', 'faas'],
   states: ['idle', 'invoked'],
   revert: { invoked: 1600 },

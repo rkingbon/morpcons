@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'autopilot',
   title: 'Autopilot',
   category: 'ai',
-  tier: 'paid',
   tags: ['autopilot', 'auto mode', 'automatic', 'hands free', 'ai', 'mode'],
   states: ['off', 'on'],
   duration: 560,

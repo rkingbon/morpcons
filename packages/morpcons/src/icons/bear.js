@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'bear',
   title: 'Bear',
   category: 'creatures',
-  tier: 'paid',
   tags: ['bear', 'wild', 'forest', 'teddy', 'hibernate'],
   states: ['awake', 'hibernating'],
   duration: 560,

@@ -23,7 +23,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'boxplot',
   title: 'Box Plot',
   category: 'data-visuals',
-  tier: 'paid',
   tags: ['box plot', 'whisker', 'quartile', 'spread', 'statistics'],
   states: ['narrow', 'wide'],
   duration: 600,

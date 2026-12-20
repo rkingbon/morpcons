@@ -11,7 +11,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'scoreboard',
   title: 'Scoreboard',
   category: 'fitness',
-  tier: 'paid',
   tags: ['scoreboard', 'score', 'match', 'points', 'game'],
   states: ['idle', 'scored'],
   duration: 560,

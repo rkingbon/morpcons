@@ -18,7 +18,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'invite-code',
   title: 'Invite Code',
   category: 'identity',
-  tier: 'paid',
   tags: ['invite code', 'referral code', 'access code', 'beta', 'redeem', 'join'],
   states: ['empty', 'redeemed'],
   duration: 640,

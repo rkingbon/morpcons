@@ -15,7 +15,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'live-chat',
   title: 'Live Chat',
   category: 'messaging',
-  tier: 'paid',
   tags: ['live chat', 'support chat', 'help', 'customer service', 'chat widget', 'agent'],
   states: ['offline', 'online'],
   duration: 520,

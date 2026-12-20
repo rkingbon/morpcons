@@ -11,7 +11,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'invite',
   title: 'Invite',
   category: 'people',
-  tier: 'paid',
   tags: ['invite', 'invitation', 'join', 'add member', 'send invite', 'onboard'],
   states: ['idle', 'sent'],
   duration: 600,

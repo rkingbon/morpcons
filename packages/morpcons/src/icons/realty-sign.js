@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'realty-sign',
   title: 'Realty Sign',
   category: 'architecture',
-  tier: 'paid',
   tags: ['real', 'estate', 'sale', 'sold', 'property', 'listing', 'house'],
   states: ['for-sale', 'sold'],
   duration: 600,

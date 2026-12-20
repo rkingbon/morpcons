@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'medal',
   title: 'Medal',
   category: 'fitness',
-  tier: 'free',
   tags: ['medal', 'award', 'winner', 'achievement', 'gold'],
   states: ['idle', 'awarded'],
   duration: 640,

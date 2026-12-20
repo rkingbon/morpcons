@@ -15,7 +15,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'call-waiting',
   title: 'Call Waiting',
   category: 'messaging',
-  tier: 'paid',
   tags: ['call waiting', 'second call', 'incoming', 'phone', 'hold', 'switch'],
   states: ['idle', 'waiting'],
   duration: 520,

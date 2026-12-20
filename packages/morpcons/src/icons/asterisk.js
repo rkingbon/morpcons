@@ -16,7 +16,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'asterisk',
   title: 'Asterisk',
   category: 'type',
-  tier: 'free',
   tags: ['asterisk', 'required', 'footnote', 'wildcard', 'star', 'mandatory'],
   states: ['idle', 'spinning'],
   duration: 560,

@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'hug',
   title: 'Hug',
   category: 'people',
-  tier: 'paid',
   tags: ['hug', 'embrace', 'care', 'support', 'friendship', 'comfort'],
   states: ['apart', 'hugging'],
   duration: 680,

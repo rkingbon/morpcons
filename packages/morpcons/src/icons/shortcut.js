@@ -20,7 +20,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'shortcut',
   title: 'Shortcut',
   category: 'maps',
-  tier: 'paid',
   tags: ['shortcut', 'faster', 'route', 'quick', 'path'],
   states: ['long', 'short'],
   duration: 560,

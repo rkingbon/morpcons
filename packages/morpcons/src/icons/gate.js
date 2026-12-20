@@ -23,7 +23,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'gate',
   title: 'Gate',
   category: 'architecture',
-  tier: 'free',
   tags: ['gate', 'entrance', 'fence', 'access', 'entry'],
   states: ['closed', 'open'],
   duration: 600,

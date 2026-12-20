@@ -1,7 +1,6 @@
 /**
  * MorpCons MCP server (Model Context Protocol over stdio, newline-delimited JSON-RPC 2.0).
- * Tools: search_morpcons, get_morpcon. Pro source needs MORPCONS_LICENSE_KEY; the key is only
- * sent to the registry and never included in tool output.
+ * Tools: search_morpcons, get_morpcon.
  */
 import { readFileSync } from 'node:fs';
 import { createInterface } from 'node:readline';
@@ -13,24 +12,23 @@ const PROTOCOL = '2025-06-18';
 const TOOLS = [
   {
     name: 'search_morpcons',
-    description: 'Search MorpCons animated icons, unique icons (objects that transform into other objects, like egg → chick), social media icons, loaders and text effects by name, title, category or tag. Returns names, states and tiers. Use before writing code so you only use names that exist.',
+    description: 'Search MorpCons animated icons (including ones that transform into other objects, like egg → chick), social media icons, loaders and text effects by name, title, category or tag. Returns names and states. Use before writing code so you only use names that exist.',
     inputSchema: {
       type: 'object',
       properties: {
         query: { type: 'string', description: 'Words to match, e.g. "copy", "menu close", "spinner", "counter". Empty lists everything.' },
-        kind: { type: 'string', enum: ['icon', 'unique', 'social', 'loader', 'effect'], description: 'Only this kind of item.' },
-        tier: { type: 'string', enum: ['free', 'pro'], description: 'Only free or only Pro items.' },
+        kind: { type: 'string', enum: ['icon', 'social', 'loader', 'effect'], description: 'Only this kind of item.' },
         limit: { type: 'number', description: 'Maximum results (default 25).' },
       },
     },
   },
   {
     name: 'get_morpcon',
-    description: 'Get one MorpCons item: its states, usage code for React, Vue and HTML, the install command, and its source file when available (free items, or Pro items with a license key).',
+    description: 'Get one MorpCons item: its states, usage code for React, Vue and HTML, the install command, and its source file.',
     inputSchema: {
       type: 'object',
       properties: {
-        name: { type: 'string', description: 'Registry name: an icon or unique icon ("copy", "egg-chick"), "social-<name>", "loader-<name>" or "effect-<name>".' },
+        name: { type: 'string', description: 'Registry name: an icon ("copy", "egg-chick"), "social-<name>", "loader-<name>" or "effect-<name>".' },
         includeSource: { type: 'boolean', description: 'Include the item\'s source file (default false).' },
       },
       required: ['name'],
@@ -38,12 +36,12 @@ const TOOLS = [
   },
 ];
 
-const dirOf = { icon: 'icons', unique: 'unique', social: 'social', loader: 'loaders', effect: 'effects' };
+const dirOf = { icon: 'icons', social: 'social', loader: 'loaders', effect: 'effects' };
 
 export function usageFor(m) {
   const mod = `morpcons/${dirOf[m.kind]}/${m.id}`;
   const social = m.kind === 'social';
-  if (m.kind === 'icon' || m.kind === 'unique' || social) {
+  if (m.kind === 'icon' || social) {
     const [a, b = a] = m.states || ['idle'];
     return [
       `React:\nimport { MorpCon } from 'morpcons/react';\nimport '${mod}';\n<MorpCon name="${m.id}" state={on ? '${b}' : '${a}'}${social ? ' strokeWidth={0}' : ''} />`,
@@ -65,17 +63,17 @@ export function usageFor(m) {
 }
 
 /** Returns an async handler: JSON-RPC message in, response (or null for notifications) out. */
-export function createMcpHandler({ registry, key = '', fetch } = {}) {
-  const client = createClient({ registry, key: key.trim(), fetch });
+export function createMcpHandler({ registry, fetch } = {}) {
+  const client = createClient({ registry, fetch });
   const text = (t, isError = false) => ({ content: [{ type: 'text', text: t }], ...(isError && { isError: true }) });
 
   async function callTool(name, args = {}) {
     if (name === 'search_morpcons') {
       const items = await client.index();
       const limit = Math.max(1, Math.min(200, Number(args.limit) || 25));
-      const found = search(items, args.query || '', { kind: args.kind, tier: args.tier });
+      const found = search(items, args.query || '', { kind: args.kind });
       if (!found.length) return text(`No MorpCons match "${args.query ?? ''}". Try a broader word.`);
-      const lines = found.slice(0, limit).map((i) => `- ${i.name} (${i.kind}, ${i.tier}): ${i.title}${i.states ? ` — states: ${i.states.join(', ')}` : ''}`);
+      const lines = found.slice(0, limit).map((i) => `- ${i.name} (${i.kind}): ${i.title}${i.states ? ` — states: ${i.states.join(', ')}` : ''}`);
       return text(`${found.length} match${found.length === 1 ? '' : 'es'}${found.length > limit ? `, showing ${limit}` : ''}:\n${lines.join('\n')}`);
     }
     if (name === 'get_morpcon') {
@@ -83,7 +81,7 @@ export function createMcpHandler({ registry, key = '', fetch } = {}) {
       const m = items.find((i) => i.name === args.name);
       if (!m) return text(`No MorpCons item named "${args.name}". Use search_morpcons to find names.`, true);
       const out = [
-        `${m.title} — ${m.kind}, ${m.tier === 'pro' ? 'Pro (needs a MorpCons license)' : 'free'}`,
+        `${m.title} — ${m.kind}`,
         m.description && m.description !== m.title ? m.description : '',
         m.states ? `States: ${m.states.join(', ')} (first is the default)` : '',
         m.samples ? `Sample values: ${m.samples.join(', ')}` : '',
@@ -94,7 +92,7 @@ export function createMcpHandler({ registry, key = '', fetch } = {}) {
       if (args.includeSource) {
         const res = await client.item(m.name);
         if (res.item) out.push('', `Source (${res.item.files[0].path}):`, res.item.files[0].content);
-        else out.push('', `Source not available: ${res.message}${res.status === 401 ? ' Set MORPCONS_LICENSE_KEY in the MCP server environment.' : ''}`);
+        else out.push('', `Source not available: ${res.message}`);
       }
       return text(out.join('\n'));
     }
@@ -137,7 +135,7 @@ export function serveStdio(opts) {
   const handle = createMcpHandler(opts);
   const rl = createInterface({ input: process.stdin });
   const send = (o) => process.stdout.write(JSON.stringify(o) + '\n');
-  process.stderr.write(`morpcons MCP server ready (registry ${opts.registry}${opts.key ? ', license key set' : ''})\n`);
+  process.stderr.write(`morpcons MCP server ready (registry ${opts.registry})\n`);
   rl.on('line', async (lineText) => {
     if (!lineText.trim()) return;
     let msg;

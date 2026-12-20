@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'gpu',
   title: 'Graphics Card',
   category: 'hardware',
-  tier: 'paid',
   tags: ['gpu', 'graphics card', 'video card', 'render', 'gaming', 'compute'],
   states: ['idle', 'rendering'],
   duration: 560,

@@ -17,7 +17,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'water-filter',
   title: 'Water Filter',
   category: 'ecology',
-  tier: 'paid',
   tags: ['water', 'filter', 'purify', 'clean', 'drinking'],
   states: ['dirty', 'clean'],
   duration: 700,

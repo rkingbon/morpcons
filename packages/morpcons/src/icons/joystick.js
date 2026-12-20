@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'joystick',
   title: 'Joystick',
   category: 'games',
-  tier: 'free',
   tags: ['joystick', 'arcade', 'stick', 'control', 'retro'],
   states: ['center', 'tilted'],
   duration: 460,

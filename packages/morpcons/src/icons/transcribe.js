@@ -20,7 +20,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'transcribe',
   title: 'Transcribe',
   category: 'ai',
-  tier: 'free',
   tags: ['transcribe', 'speech to text', 'dictation', 'caption', 'audio', 'notes'],
   states: ['idle', 'transcribing', 'done'],
   revert: { done: 2000 },

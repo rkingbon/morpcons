@@ -11,7 +11,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'banana',
   title: 'Banana',
   category: 'food',
-  tier: 'paid',
   tags: ['banana', 'fruit', 'peel', 'snack', 'tropical'],
   states: ['closed', 'peeled'],
   duration: 620,

@@ -26,7 +26,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'snake',
   title: 'Snake',
   category: 'creatures',
-  tier: 'paid',
   tags: ['snake', 'serpent', 'reptile', 'python', 'danger'],
   states: ['coiled', 'striking'],
   duration: 620,

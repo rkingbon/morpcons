@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'weight-scale',
   title: 'Weight Scale',
   category: 'fitness',
-  tier: 'paid',
   tags: ['scale', 'weight', 'bathroom', 'bmi', 'body'],
   states: ['idle', 'weighing'],
   duration: 640,

@@ -18,7 +18,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'line-spacing',
   title: 'Line Spacing',
   category: 'inclusive',
-  tier: 'paid',
   tags: ['line spacing', 'line height', 'text spacing', 'readability', 'leading', 'typography'],
   states: ['tight', 'loose'],
   duration: 500,

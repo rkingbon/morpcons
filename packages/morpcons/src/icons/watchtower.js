@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'watchtower',
   title: 'Watchtower',
   category: 'architecture',
-  tier: 'paid',
   tags: ['watchtower', 'lookout', 'tower', 'guard', 'observation'],
   states: ['off', 'on'],
   duration: 600,

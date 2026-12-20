@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'transit-line',
   title: 'Transit Line',
   category: 'maps',
-  tier: 'paid',
   tags: ['transit', 'metro', 'subway', 'line', 'stops'],
   states: ['idle', 'active'],
   duration: 600,

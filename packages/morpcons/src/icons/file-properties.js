@@ -12,7 +12,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'file-properties',
   title: 'File Properties',
   category: 'documents',
-  tier: 'paid',
   tags: ['properties', 'file info', 'metadata', 'details', 'attributes'],
   states: ['idle', 'shown'],
   duration: 560,

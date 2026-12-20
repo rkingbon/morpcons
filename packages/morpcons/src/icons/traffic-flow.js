@@ -23,7 +23,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'traffic-flow',
   title: 'Traffic Flow',
   category: 'maps',
-  tier: 'paid',
   tags: ['traffic', 'congestion', 'jam', 'road', 'commute'],
   states: ['clear', 'slow', 'jammed'],
   duration: 520,

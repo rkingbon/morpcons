@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'shower',
   title: 'Shower',
   category: 'household',
-  tier: 'free',
   tags: ['shower', 'bathroom', 'water', 'wash', 'head'],
   states: ['off', 'on'],
   duration: 520,

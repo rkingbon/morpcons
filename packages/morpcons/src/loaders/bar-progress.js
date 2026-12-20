@@ -22,7 +22,6 @@ export default registerLoader(defineLoader({
   name: 'bar-progress',
   title: 'Indeterminate bar',
   category: 'bars',
-  tier: 'free',
   tags: ['progress', 'bar', 'indeterminate', 'material', 'linear', 'loading'],
   duration: 1800,
   still: 0.24,

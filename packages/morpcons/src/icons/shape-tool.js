@@ -51,7 +51,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'shape-tool',
   title: 'Shape Tool',
   category: 'creative',
-  tier: 'free',
   tags: ['shapes', 'tool', 'draw', 'vector'],
   states: ['square', 'circle', 'triangle'],
   duration: 520,

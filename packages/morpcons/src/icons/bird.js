@@ -12,7 +12,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'bird',
   title: 'Bird',
   category: 'creatures',
-  tier: 'free',
   tags: ['bird', 'fly', 'tweet', 'animal', 'wing'],
   states: ['perched', 'flying'],
   duration: 560,

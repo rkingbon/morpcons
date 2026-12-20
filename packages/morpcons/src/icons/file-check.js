@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'file-check',
   title: 'Approved File',
   category: 'documents',
-  tier: 'free',
   tags: ['approved', 'verified', 'reviewed', 'accepted', 'done'],
   states: ['pending', 'approved'],
   duration: 560,

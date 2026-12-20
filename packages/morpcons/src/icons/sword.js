@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'sword',
   title: 'Sword',
   category: 'games',
-  tier: 'paid',
   tags: ['sword', 'attack', 'weapon', 'fight', 'rpg'],
   states: ['idle', 'slash'],
   duration: 480,

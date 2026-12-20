@@ -16,8 +16,7 @@ const kernel = align(resample([
 export default registerMorpCon(defineMorpCon({
   name: 'kernel-popcorn',
   title: 'Kernel to Popcorn',
-  category: 'lifestyle',
-  tier: 'paid',
+  category: 'food',
   tags: ['popcorn', 'kernel', 'corn', 'pop', 'movie', 'snack', 'cinema', 'film', 'surprise'],
   states: ['kernel', 'popped'],
   duration: 660,

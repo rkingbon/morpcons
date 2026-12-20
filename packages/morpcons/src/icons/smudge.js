@@ -22,7 +22,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'smudge',
   title: 'Smudge',
   category: 'creative',
-  tier: 'paid',
   tags: ['smudge', 'blend', 'finger', 'soften'],
   states: ['idle', 'smudging'],
   duration: 600,

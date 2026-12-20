@@ -13,7 +13,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'sapling-hand',
   title: 'Plant Care',
   category: 'ecology',
-  tier: 'paid',
   tags: ['sapling', 'hand', 'care', 'plant', 'protect'],
   states: ['empty', 'holding'],
   duration: 760,

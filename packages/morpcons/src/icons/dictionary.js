@@ -15,7 +15,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'dictionary',
   title: 'Dictionary',
   category: 'learning',
-  tier: 'paid',
   tags: ['dictionary', 'definition', 'glossary', 'lookup', 'words'],
   states: ['closed', 'searching'],
   duration: 600,

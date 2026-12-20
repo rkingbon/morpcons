@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'chalkboard',
   title: 'Chalkboard',
   category: 'learning',
-  tier: 'paid',
   tags: ['chalkboard', 'blackboard', 'whiteboard', 'class', 'teach'],
   states: ['blank', 'written'],
   duration: 620,

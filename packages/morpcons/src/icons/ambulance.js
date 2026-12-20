@@ -12,7 +12,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'ambulance',
   title: 'Ambulance',
   category: 'vehicles',
-  tier: 'paid',
   tags: ['ambulance', 'emergency', 'medical', 'siren', 'paramedic'],
   states: ['idle', 'siren'],
   duration: 520,

@@ -12,7 +12,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'tty',
   title: 'TTY',
   category: 'inclusive',
-  tier: 'paid',
   tags: ['tty', 'text telephone', 'deaf', 'relay', 'phone', 'typing'],
   states: ['idle', 'typing'],
   duration: 520,

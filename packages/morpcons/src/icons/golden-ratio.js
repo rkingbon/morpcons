@@ -32,7 +32,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'golden-ratio',
   title: 'Golden Ratio',
   category: 'geometry',
-  tier: 'paid',
   tags: ['golden ratio', 'fibonacci', 'proportion', 'composition', 'spiral'],
   states: ['rectangles', 'spiral'],
   duration: 900,

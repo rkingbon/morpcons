@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'reverse',
   title: 'Reverse',
   category: 'pointers',
-  tier: 'paid',
   tags: ['reverse', 'flip', 'turn around', 'backward', 'invert', 'direction'],
   states: ['forward', 'reversed'],
   duration: 560,

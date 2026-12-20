@@ -16,7 +16,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'water-wheel',
   title: 'Water Wheel',
   category: 'ecology',
-  tier: 'paid',
   tags: ['water', 'wheel', 'hydro', 'hydropower', 'mill', 'renewable'],
   states: ['idle', 'turning'],
   duration: 900,

@@ -13,7 +13,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'flip-phone',
   title: 'Flip Phone',
   category: 'hardware',
-  tier: 'paid',
   tags: ['flip phone', 'foldable', 'clamshell', 'phone', 'fold', 'mobile'],
   states: ['closed', 'open'],
   duration: 600,

@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'visa',
   title: 'Visa',
   category: 'trips',
-  tier: 'free',
   tags: ['visa', 'entry', 'permit', 'travel', 'document', 'approval'],
   states: ['pending', 'approved'],
   duration: 560,

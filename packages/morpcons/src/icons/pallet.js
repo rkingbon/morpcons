@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'pallet',
   title: 'Pallet',
   category: 'shipping',
-  tier: 'free',
   tags: ['pallet', 'skid', 'freight', 'load', 'cargo'],
   states: ['empty', 'loaded'],
   duration: 620,

@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'cartridge',
   title: 'Cartridge',
   category: 'games',
-  tier: 'paid',
   tags: ['cartridge', 'game', 'retro', 'console'],
   states: ['ejected', 'inserted'],
   duration: 600,

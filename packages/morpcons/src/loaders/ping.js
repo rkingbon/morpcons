@@ -10,7 +10,6 @@ export default registerLoader(defineLoader({
   name: 'ping',
   title: 'Ping',
   category: 'pulse',
-  tier: 'free',
   tags: ['ping', 'pulse', 'notification', 'live', 'beacon', 'status', 'online'],
   duration: 1600,
   still: 0.25,

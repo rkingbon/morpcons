@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'message-schedule',
   title: 'Schedule Message',
   category: 'messaging',
-  tier: 'paid',
   tags: ['schedule message', 'send later', 'timed', 'delay', 'chat', 'calendar'],
   states: ['idle', 'scheduled'],
   duration: 600,

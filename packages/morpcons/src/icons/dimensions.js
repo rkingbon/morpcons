@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'dimensions',
   title: 'Dimensions',
   category: 'geometry',
-  tier: 'paid',
   tags: ['dimensions', 'width', 'height', 'size', 'measure'],
   states: ['idle', 'measured'],
   duration: 620,

@@ -20,8 +20,7 @@ const curve = (pts) => blob(pts, { closed: false });
 export default registerMorpCon(defineMorpCon({
   name: 'brain-bulb',
   title: 'Brain to Bulb',
-  category: 'work',
-  tier: 'paid',
+  category: 'learning',
   tags: ['brain', 'thinking', 'mind', 'idea', 'lightbulb', 'insight', 'creative', 'brainstorm', 'eureka'],
   states: ['thinking', 'idea'],
   duration: 680,

@@ -16,7 +16,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'volcano',
   title: 'Volcano',
   category: 'outdoors',
-  tier: 'paid',
   tags: ['volcano', 'eruption', 'lava', 'mountain', 'geology'],
   states: ['dormant', 'erupting'],
   duration: 620,

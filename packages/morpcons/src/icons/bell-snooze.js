@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'bell-snooze',
   title: 'Snooze Notifications',
   category: 'alerts',
-  tier: 'free',
   tags: ['snooze', 'notifications', 'remind later', 'bell', 'pause', 'mute'],
   states: ['idle', 'snoozed'],
   duration: 640,

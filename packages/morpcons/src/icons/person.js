@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'person',
   title: 'Person',
   category: 'people',
-  tier: 'paid',
   tags: ['person', 'human', 'figure', 'pedestrian', 'body', 'walk'],
   states: ['standing', 'walking'],
   duration: 600,

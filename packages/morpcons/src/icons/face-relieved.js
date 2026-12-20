@@ -15,7 +15,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'face-relieved',
   title: 'Relieved',
   category: 'faces',
-  tier: 'paid',
   tags: ['relieved', 'phew', 'calm', 'relaxed', 'content', 'emoji'],
   states: ['tense', 'relieved'],
   duration: 640,

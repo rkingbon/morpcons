@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'cursor-copy',
   title: 'Copy Cursor',
   category: 'cursors',
-  tier: 'paid',
   tags: ['copy cursor', 'duplicate', 'alt drag', 'add', 'cursor', 'plus'],
   states: ['idle', 'copying'],
   duration: 480,

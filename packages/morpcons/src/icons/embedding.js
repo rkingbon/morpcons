@@ -19,7 +19,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'embedding',
   title: 'Embedding',
   category: 'ai',
-  tier: 'paid',
   tags: ['embedding', 'vector', 'cluster', 'similarity', 'semantic', 'ai'],
   states: ['raw', 'embedded'],
   duration: 620,

@@ -11,7 +11,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'window-stack',
   title: 'Windows',
   category: 'layout',
-  tier: 'paid',
   tags: ['windows', 'multiple windows', 'stack', 'cascade', 'new window', 'tabs'],
   states: ['single', 'stacked'],
   duration: 560,

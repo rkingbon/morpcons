@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'menu-dots',
   title: 'More',
   category: 'layout',
-  tier: 'paid',
   tags: ['more', 'ellipsis', 'dots', 'options', 'menu', 'overflow', 'close', 'actions'],
   states: ['more', 'close'],
   duration: 480,

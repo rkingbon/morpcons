@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'schedule',
   title: 'Schedule',
   category: 'time',
-  tier: 'free',
   tags: ['schedule', 'send later', 'plan', 'queue', 'post later'],
   states: ['now', 'later'],
   duration: 640,

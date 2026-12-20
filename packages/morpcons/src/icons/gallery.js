@@ -20,7 +20,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'gallery',
   title: 'Gallery',
   category: 'camera',
-  tier: 'free',
   tags: ['gallery', 'photos', 'images', 'library'],
   states: ['grid', 'fanned'],
   duration: 620,

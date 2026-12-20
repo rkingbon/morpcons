@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'sms-verify',
   title: 'SMS Verification',
   category: 'identity',
-  tier: 'paid',
   tags: ['sms code', 'phone verification', 'text code', 'otp', 'mobile', 'verify'],
   states: ['pending', 'confirmed'],
   duration: 600,

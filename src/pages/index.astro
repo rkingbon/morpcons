@@ -1,36 +1,35 @@
 ---
 /**
  * Homepage: what MorpCons are, a live product demo, swap-vs-morph comparison,
- * the catalog, code, features, pricing and FAQ.
+ * the catalog, code, features, open source and FAQ.
  */
 import Layout from '../layouts/Layout.astro';
-import BuyButton from '../components/BuyButton.astro';
 import CodeBlock from '../components/CodeBlock.astro';
 import { icons } from 'morpcons/icons';
 import { toSVG, loaderSVG, formatValue } from 'morpcons';
 import { loaders } from 'morpcons/loaders';
 import { effects } from 'morpcons/effects';
-import { unique } from 'morpcons/unique';
 import { icon as ui } from '../lib/icons';
 import { site } from '../lib/site';
+import * as featured from '../lib/featured.js';
 
 const get = (n: string) => icons.find((i) => i.name === n)!;
-const free = icons.filter((i) => i.tier === 'free').length;
+const isFeatured = (list: readonly string[]) => { const set = new Set(list); return <T extends { name: string }>(item: T) => set.has(item.name); };
 const target = 200;
 const compare = ['menu', 'play-pause', 'theme', 'copy'].map(get);
 const complete = icons.length >= target;
-const fxPick = effects.filter((effect) => effect.tier === 'free');
-// The free unique icons (they tell the best stories), in a deliberate order.
-const uniquePick = ['egg-chick', 'seed-tree', 'envelope-plane', 'bulb-rocket', 'coin-piggy', 'ice-water', 'rain-rainbow', 'gift-open', 'battery-bolt', 'dice-roll']
-  .map((n) => unique.find((u) => u.name === n && u.tier === 'free'))
-  .filter((u): u is (typeof unique)[number] => !!u);
-// Free loaders for the public demo strip.
-const loaderPick = loaders.filter((loader) => loader.tier === 'free');
+const fxPick = effects.filter(isFeatured(featured.effects));
+// Icons that transform into another object (they tell the best stories), in a deliberate order.
+const storyPick = ['egg-chick', 'seed-tree', 'envelope-plane', 'bulb-rocket', 'coin-piggy', 'ice-water', 'rain-rainbow', 'gift-open', 'battery-bolt', 'dice-roll']
+  .map((n) => icons.find((i) => i.name === n))
+  .filter((i): i is (typeof icons)[number] => !!i);
+// Featured loaders for the demo strip.
+const loaderPick = loaders.filter(isFeatured(featured.loaders));
 // Up to 40 icons for the wall, taken round-robin across categories so every kind shows up.
 const byCat = new Map<string, typeof icons>();
-for (const i of icons.filter((icon) => icon.tier === 'free').sort((a, b) => a.title.localeCompare(b.title))) byCat.set(i.category, [...(byCat.get(i.category) ?? []), i]);
+for (const i of icons.filter(isFeatured(featured.icons)).sort((a, b) => a.title.localeCompare(b.title))) byCat.set(i.category, [...(byCat.get(i.category) ?? []), i]);
 const wall: typeof icons = [];
-for (let r = 0; wall.length < Math.min(40, free); r++) for (const list of byCat.values()) if (list[r] && wall.length < 40) wall.push(list[r]);
+for (let r = 0; wall.length < Math.min(40, featured.icons.length); r++) for (const list of byCat.values()) if (list[r] && wall.length < 40) wall.push(list[r]);
 
 const code = {
   react: `import { MorpCon } from 'morpcons/react';
@@ -75,26 +74,25 @@ const features = [
 ];
 
 const faqs = [
-  { q: 'What is the difference between Free and Pro?', a: `${free} icons are free for any project, including commercial ones. The full collection is a one-time purchase: ${complete ? `all ${icons.length} icons` : `${icons.length} icons today, growing to ${target} at v1.0`}, plus ${unique.length} unique icons, ${loaders.length} loaders and ${effects.length} text effects.` },
-  { q: 'Can I use them in client work?', a: 'Yes. Both the free icons and the paid license cover commercial projects and client work, in unlimited end products. You cannot resell the icons as an icon set. See the license page for details.' },
-  { q: 'Do I get new icons when they are added?', a: 'Yes. A purchase includes every icon and pack added to the collection later. Update the package, or add new items with the CLI and your license key.' },
+  { q: 'Is it really free?', a: `Yes. MorpCons is open source under the MIT license. All ${icons.length} icons, ${loaders.length} loaders and ${effects.length} text effects are free for any project, including commercial and client work.` },
+  { q: 'Can I contribute?', a: 'Yes, please. Fork the repository on GitHub, add or fix an icon, and open a pull request. Every pull request is reviewed before it is merged. See CONTRIBUTING.md for how to add an icon.' },
   { q: 'Do I need React?', a: 'No. There are components for React and Vue, a <morp-con> web component that works in plain HTML, Astro, Svelte or anything else, and a plain JavaScript API.' },
-  { q: 'Is it on npm?', a: 'Yes. Run npm install morpcons (or pnpm, Yarn, Bun). The package has the engine, the React and Vue components, the web components and every free item. Pro items install with your license key through the MorpCons CLI (npx morpcons add <name>) or the shadcn registry.' },
+  { q: 'Is it on npm?', a: 'Yes. Run npm install morpcons (or pnpm, Yarn, Bun). The package has the engine, the React and Vue components, the web components and every item. You can also copy single items into your project with the CLI (npx morpcons add <name>) or the shadcn registry.' },
   { q: 'Does it work with AI coding agents?', a: 'Yes. Install the MorpCons agent skill (npx morpcons skill) or add the MCP server (npx morpcons mcp), and agents like Claude Code, Cursor and VS Code look up real icon names and states instead of guessing.' },
-  { q: 'How do I get my license key?', a: 'After checkout, Polar emails your receipt with a link to your customer portal. Your license key is listed there under the purchase.' },
+  { q: 'Can I use the brand logos?', a: 'The code and animation are MIT licensed. The logos themselves are trademarks of their owners, so follow each brand\'s guidelines when you use them.' },
 ];
 ---
-<Layout title="Icons that morph between states" description={`MorpCons are animated UI icons that morph between states: menu to close, play to pause, copy to done. ${free} free. React, Vue and web components.`} active="home" license>
+<Layout title="Icons that morph between states" description={`MorpCons are free, open-source animated UI icons that morph between states: menu to close, play to pause, copy to done. React, Vue and web components.`} active="home">
   <!-- HERO -->
   <section class="hero">
     <div class="wrap hero-grid">
       <div class="hero-copy">
-        <p class="eyebrow">Preview 0.3 · {icons.length} icons · {free} free</p>
+        <p class="eyebrow">Open source · MIT · {icons.length} icons</p>
         <h1>Icons that <span class="serif">morph</span>.</h1>
         <p class="sub">MorpCons animate between their states instead of swapping. Menu becomes close, play becomes pause, copy draws a check. Set a state and the icon handles the motion.</p>
         <div class="cta">
           <a class="btn btn-primary btn-lg" href="/library">Browse the library <Fragment set:html={ui('arrow')} /></a>
-          <a class="btn btn-lg" href="/docs">Read the docs</a>
+          <a class="btn btn-lg" href={site.github} rel="noopener">Star on GitHub</a>
         </div>
         <code class="one-liner">&lt;MorpCon name="copy" state=&#123;copied ? 'done' : 'idle'&#125; /&gt;</code>
       </div>
@@ -171,29 +169,28 @@ const faqs = [
         {wall.map((i) => (
           <a class="w" href={`/library?icon=${i.name}`} data-name={i.name} aria-label={i.title} title={i.title}>
             <span class="w-ic" set:html={toSVG(i, { size: 28 })} />
-            {i.tier === 'free' && <span class="w-free">Free</span>}
           </a>
         ))}
       </div>
     </div>
   </section>
 
-  <!-- UNIQUE -->
-  {uniquePick.length > 0 && (
+  <!-- STORY ICONS -->
+  {storyPick.length > 0 && (
     <section class="section">
       <div class="wrap">
         <div class="head row-head">
           <div>
-            <h2>Plus {unique.length} unique icons.</h2>
-            <p>Icons that become something else: an egg hatches, a seed grows into a tree, an envelope folds into a paper plane.</p>
+            <h2>Icons that tell a story.</h2>
+            <p>Some icons become something else: an egg hatches, a seed grows into a tree, an envelope folds into a paper plane.</p>
           </div>
-          <a class="btn" href="/library/unique">Browse unique icons <Fragment set:html={ui('arrow')} /></a>
+          <a class="btn" href="/library">Browse the library <Fragment set:html={ui('arrow')} /></a>
         </div>
         <div class="uq" id="uq">
-          {uniquePick.map((u) => (
-            <a class="uq-tile" href={`/library/unique?icon=${u.name}`} data-uq={u.name}>
+          {storyPick.map((u) => (
+            <a class="uq-tile" href={`/library?icon=${u.name}`} data-uq={u.name}>
               <span class="uq-ic" set:html={toSVG(u, { size: 44 })} />
-              <span class="uq-name">{u.title}{u.tier === 'free' && <span class="w-free fx-free">Free</span>}</span>
+              <span class="uq-name">{u.title}</span>
             </a>
           ))}
         </div>
@@ -215,7 +212,6 @@ const faqs = [
         {loaderPick.map((l) => (
           <a class="w" href={`/library/loaders?loader=${l.name}`} aria-label={l.title} title={l.title} data-loader-name={l.name}>
             <span class="w-ic" set:html={loaderSVG(l, { size: 28 })} />
-            {l.tier === 'free' && <span class="w-free">Free</span>}
           </a>
         ))}
       </div>
@@ -236,7 +232,7 @@ const faqs = [
         {fxPick.map((e) => (
           <a class="fx-tile" href={`/library/effects?effect=${e.name}`}>
             <span class="fx-val" data-fx-name={e.name}>{formatValue(e.samples[0], { locale: 'en-US' })}</span>
-            <span class="fx-name">{e.title}{e.tier === 'free' && <span class="w-free fx-free">Free</span>}</span>
+            <span class="fx-name">{e.title}</span>
           </a>
         ))}
       </div>
@@ -285,52 +281,33 @@ const faqs = [
     </div>
   </section>
 
-  <!-- PRICING -->
-  <section class="section" id="pricing">
+  <!-- OPEN SOURCE -->
+  <section class="section" id="open-source">
     <div class="wrap">
       <div class="head center">
-        <h2>Pay once. Keep every update.</h2>
-        <p>No subscription. Every icon and pack added later is included.</p>
+        <h2>Free and open source.</h2>
+        <p>MorpCons is MIT licensed. Use every icon, loader and text effect in any project, commercial or not, and help make the set better.</p>
       </div>
-      <div class="plans">
-        <article class="plan">
-          <h3>Free</h3>
-          <p class="price">$0</p>
-          <p class="blurb">For trying MorpCons and for small projects.</p>
+      <div class="oss">
+        <article class="oss-card">
+          <h3>Use it anywhere</h3>
           <ul>
-            <li><Fragment set:html={ui('check')} />{free} icons, {unique.filter((u) => u.tier === 'free').length} unique icons</li>
-            <li><Fragment set:html={ui('check')} />{loaders.filter((l) => l.tier === 'free').length} loaders, {effects.filter((e) => e.tier === 'free').length} text effects</li>
+            <li><Fragment set:html={ui('check')} />All {icons.length} icons, {loaders.length} loaders and {effects.length} text effects</li>
             <li><Fragment set:html={ui('check')} />React, Vue, web component and JS</li>
-            <li><Fragment set:html={ui('check')} />Commercial use</li>
+            <li><Fragment set:html={ui('check')} />Commercial and client work</li>
           </ul>
-          <a class="btn" href="/library?tier=free">Browse free icons</a>
+          <a class="btn" href="/library">Browse the library</a>
         </article>
-        <article class="plan featured">
-          <h3>{site.plans.personal.name}</h3>
-          <p class="price">{site.plans.personal.price ?? <span class="tbd">Price at launch</span>}</p>
-          <p class="blurb">{site.plans.personal.blurb}</p>
+        <article class="oss-card">
+          <h3>Contribute</h3>
           <ul>
-            <li><Fragment set:html={ui('check')} />{complete ? `All ${icons.length} icons` : `All ${icons.length} icons, ${target} at v1.0`}</li>
-            <li><Fragment set:html={ui('check')} />All {unique.length} unique icons</li>
-            <li><Fragment set:html={ui('check')} />All {loaders.length} loaders and {effects.length} text effects</li>
-            <li><Fragment set:html={ui('check')} />Every future update</li>
-            <li><Fragment set:html={ui('check')} />Client work, unlimited projects</li>
+            <li><Fragment set:html={ui('check')} />Fork the repo and draw a new icon or fix one</li>
+            <li><Fragment set:html={ui('check')} />Open a pull request</li>
+            <li><Fragment set:html={ui('check')} />Every pull request is reviewed before it's merged</li>
           </ul>
-          <BuyButton plan="personal" block />
-        </article>
-        <article class="plan">
-          <h3>{site.plans.team.name}</h3>
-          <p class="price">{site.plans.team.price ?? <span class="tbd">Price at launch</span>}</p>
-          <p class="blurb">{site.plans.team.blurb}</p>
-          <ul>
-            <li><Fragment set:html={ui('check')} />Everything in {site.plans.personal.name}</li>
-            <li><Fragment set:html={ui('check')} />Up to {site.plans.team.seats} people</li>
-            <li><Fragment set:html={ui('check')} />One shared license key</li>
-          </ul>
-          <BuyButton plan="team" variant="" block />
+          <a class="btn btn-primary" href={site.github} rel="noopener">View on GitHub</a>
         </article>
       </div>
-      <p class="plans-note">Already bought? <button class="link-btn" type="button" data-open-license>Enter your license key</button></p>
     </div>
   </section>
 
@@ -356,7 +333,7 @@ const faqs = [
       <h2>Give your interface some motion.</h2>
       <div class="cta">
         <a class="btn btn-primary btn-lg" href="/library">Browse the library <Fragment set:html={ui('arrow')} /></a>
-        <BuyButton size="lg" variant="" />
+        <a class="btn btn-lg" href={site.github} rel="noopener">Star on GitHub</a>
       </div>
     </div>
   </section>
@@ -364,9 +341,9 @@ const faqs = [
 
 <script>
   import { createLoader, createMorpCon, getMorpCon, toSVG } from 'morpcons';
-  import 'virtual:morpcons-free/icons';
-  import 'virtual:morpcons-free/loaders';
-  import 'virtual:morpcons-free/effects';
+  import 'virtual:morpcons-featured/icons';
+  import 'virtual:morpcons-featured/loaders';
+  import 'virtual:morpcons-featured/effects';
   import { createTextEffect, getTextEffect } from 'morpcons';
   import { copyText, toast } from '../scripts/ui';
   import { initMorps } from '../scripts/morp-decor';
@@ -536,7 +513,7 @@ const faqs = [
 </script>
 
 <script>
-  // Unique icons: load the pack when the section is near, then let each tile play its story on a loop.
+  // Story icons: load the featured icons when the section is near, then let each tile play its story on a loop.
   import { createMorpCon } from 'morpcons';
   const uq = document.getElementById('uq');
   if (uq) {
@@ -545,7 +522,7 @@ const faqs = [
     let visible = false;
     const start = async () => {
       started = true;
-      await import('virtual:morpcons-free/unique');
+      await import('virtual:morpcons-featured/icons');
       const tiles = [...uq.querySelectorAll<HTMLElement>('[data-uq]')].map((t) =>
         createMorpCon(t.querySelector<HTMLElement>('.uq-ic')!, { name: t.dataset.uq!, size: 44 }),
       );
@@ -601,7 +578,7 @@ const faqs = [
   .pill-btn span:first-child { display: inline-flex; }
   .demo-hint { text-align: center; font-size: 13px; color: var(--faint); }
 
-  /* unique */
+  /* story icons */
   .uq { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 10px; }
   .uq-tile { display: grid; justify-items: center; gap: 14px; padding: 28px 12px 16px; border-radius: 18px; background: var(--paper-2); color: var(--ink); text-decoration: none; border: 1px solid transparent; transition: border-color .15s; }
   .uq-tile:hover { border-color: var(--line-strong); }
@@ -636,7 +613,6 @@ const faqs = [
   .w { position: relative; aspect-ratio: 1; display: grid; place-items: center; border-radius: 16px; background: var(--paper-2); color: var(--ink); border: 1px solid transparent; transition: background-color .15s, border-color .15s; }
   .w:hover { background: var(--panel); border-color: var(--line); }
   .w-ic { display: inline-flex; line-height: 0; }
-  .w-free { position: absolute; top: 7px; right: 8px; font: 500 9.5px var(--font-mono); text-transform: uppercase; letter-spacing: .05em; color: var(--free); }
 
   .loaders { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 8px; }
   @media (max-width: 1100px) { .loaders { grid-template-columns: repeat(6, minmax(0, 1fr)); } }
@@ -647,7 +623,6 @@ const faqs = [
   .fx-tile:hover { background: var(--panel); border-color: var(--line); }
   .fx-val { place-self: center; font-size: clamp(24px, 3vw, 34px); font-weight: 600; letter-spacing: -0.03em; overflow: hidden; max-width: 100%; }
   .fx-name { display: flex; align-items: center; gap: 8px; font-size: 13px; color: var(--muted); }
-  .fx-free { position: static; }
   @media (max-width: 860px) { .fx { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
   @media (max-width: 520px) { .fx { grid-template-columns: minmax(0, 1fr); } }
 
@@ -655,7 +630,7 @@ const faqs = [
   .code-grid { display: grid; grid-template-columns: minmax(0, .85fr) minmax(0, 1.15fr); gap: clamp(32px, 5vw, 72px); align-items: center; }
   .ticks { list-style: none; padding: 0; margin: 24px 0; display: grid; gap: 10px; color: var(--ink-2); font-size: 15px; }
   .ticks li { display: flex; gap: 10px; align-items: start; }
-  .ticks :global(svg), .plan li :global(svg) { width: 16px; height: 16px; flex: none; margin-top: 3px; color: var(--ok); }
+  .ticks :global(svg), .oss li :global(svg) { width: 16px; height: 16px; flex: none; margin-top: 3px; color: var(--ok); }
   .ticks code { font-size: 13px; background: var(--paper-2); padding: 1px 5px; border-radius: 5px; }
   .link { display: inline-flex; align-items: center; gap: 6px; font-weight: 500; text-decoration: none; }
   .link :global(svg) { width: 15px; height: 15px; }
@@ -674,18 +649,12 @@ const faqs = [
   .feature h3 { font-size: 17px; }
   .feature p { color: var(--muted); font-size: 14.5px; }
 
-  /* pricing */
-  .plans { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; align-items: stretch; }
-  .plan { display: grid; grid-template-rows: auto auto auto 1fr auto; gap: 10px; padding: 28px; border-radius: 22px; background: var(--paper-2); }
-  .plan.featured { background: var(--panel); border: 1px solid var(--line-strong); box-shadow: var(--shadow-lg); }
-  .plan h3 { font-size: 15px; font-weight: 500; color: var(--muted); }
-  .price { font-size: 40px; font-weight: 600; letter-spacing: -0.04em; line-height: 1; }
-  .tbd { font-size: 20px; letter-spacing: -0.02em; color: var(--ink-2); }
-  .blurb { color: var(--muted); font-size: 14.5px; }
-  .plan ul { list-style: none; padding: 0; margin: 8px 0 16px; display: grid; gap: 8px; font-size: 14.5px; align-content: start; }
-  .plan li { display: flex; gap: 10px; }
-  .plans-note { text-align: center; margin-top: 22px; color: var(--muted); font-size: 14.5px; }
-  .link-btn { border: 0; background: none; padding: 0; color: var(--ink); font: inherit; font-weight: 500; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
+  /* open source */
+  .oss { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; max-width: 880px; margin: 0 auto; }
+  .oss-card { display: grid; grid-template-rows: auto 1fr auto; gap: 10px; padding: 28px; border-radius: 22px; background: var(--paper-2); justify-items: start; }
+  .oss-card h3 { font-size: 17px; }
+  .oss ul { list-style: none; padding: 0; margin: 8px 0 16px; display: grid; gap: 8px; font-size: 14.5px; align-content: start; color: var(--ink-2); }
+  .oss li { display: flex; gap: 10px; }
 
   /* faq */
   .faq-grid { display: grid; grid-template-columns: minmax(0, .6fr) minmax(0, 1.4fr); gap: 40px; align-items: start; }
@@ -705,7 +674,7 @@ const faqs = [
 
   @media (max-width: 960px) {
     .hero-grid, .code-grid, .faq-grid { grid-template-columns: minmax(0, 1fr); }
-    .features, .plans { grid-template-columns: minmax(0, 1fr); }
+    .features, .oss { grid-template-columns: minmax(0, 1fr); }
     .faq-grid { gap: 8px; }
   }
   @media (min-width: 640px) and (max-width: 960px) {

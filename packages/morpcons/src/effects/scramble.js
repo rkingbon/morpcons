@@ -7,7 +7,6 @@ export default registerTextEffect(defineTextEffect({
   name: 'scramble',
   title: 'Scramble',
   category: 'text',
-  tier: 'free',
   tags: ['scramble', 'decode', 'hacker', 'glitch', 'reveal', 'cipher'],
   duration: 900,
   samples: ['Deploying build', 'All systems go', 'Access granted', 'Decrypting…'],

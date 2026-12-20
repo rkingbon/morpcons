@@ -22,7 +22,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'pillbox',
   title: 'Pill Organizer',
   category: 'health',
-  tier: 'paid',
   tags: ['pillbox', 'organizer', 'weekly', 'medication', 'reminder'],
   states: ['full', 'empty'],
   duration: 640,

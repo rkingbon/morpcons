@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'pet-bowl',
   title: 'Pet Bowl',
   category: 'creatures',
-  tier: 'free',
   tags: ['pet', 'bowl', 'food', 'feed', 'dog', 'cat'],
   states: ['empty', 'full'],
   duration: 560,

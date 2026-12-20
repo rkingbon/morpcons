@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'dependency',
   title: 'Dependencies',
   category: 'developer',
-  tier: 'paid',
   tags: ['dependency', 'package', 'npm', 'modules', 'install', 'library'],
   states: ['resolving', 'installed'],
   duration: 620,

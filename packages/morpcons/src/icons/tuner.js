@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'tuner',
   title: 'Tuner',
   category: 'audio-video',
-  tier: 'paid',
   tags: ['radio', 'tuner', 'fm', 'station'],
   states: ['off', 'tuned'],
   duration: 600,

@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'washing-machine',
   title: 'Washing Machine',
   category: 'household',
-  tier: 'free',
   tags: ['washing', 'machine', 'laundry', 'washer', 'appliance'],
   states: ['idle', 'spinning'],
   duration: 560,

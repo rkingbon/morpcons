@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'support-agent',
   title: 'Support Agent',
   category: 'people',
-  tier: 'free',
   tags: ['support', 'agent', 'customer service', 'help desk', 'headset', 'call center'],
   states: ['idle', 'talking'],
   duration: 600,

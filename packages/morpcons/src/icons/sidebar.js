@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'sidebar',
   title: 'Sidebar',
   category: 'layout',
-  tier: 'paid',
   tags: ['sidebar', 'panel', 'drawer', 'layout', 'collapse', 'expand'],
   states: ['open', 'closed'],
   duration: 440,

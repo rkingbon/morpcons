@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'interest',
   title: 'Interest',
   category: 'money',
-  tier: 'paid',
   tags: ['interest', 'apr', 'yield', 'rate', 'earn'],
   states: ['idle', 'accruing'],
   duration: 620,

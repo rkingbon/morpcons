@@ -17,8 +17,7 @@ const wave = (r, n) => arcPts(S[0], S[1], r, -135, -45, n);
 export default registerMorpCon(defineMorpCon({
   name: 'satellite-signal',
   title: 'Satellite Dish to Signal',
-  category: 'communication',
-  tier: 'paid',
+  category: 'networks',
   tags: ['satellite', 'dish', 'antenna', 'signal', 'broadcast', 'wireless', 'connection', 'network', 'radio'],
   states: ['dish', 'signal'],
   duration: 680,

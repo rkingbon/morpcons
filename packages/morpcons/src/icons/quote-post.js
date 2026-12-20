@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'quote-post',
   title: 'Quote Post',
   category: 'community',
-  tier: 'paid',
   tags: ['quote post', 'quote tweet', 'share with comment', 'embed', 'repost', 'social'],
   states: ['idle', 'quoted'],
   duration: 700,

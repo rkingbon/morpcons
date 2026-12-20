@@ -44,7 +44,6 @@ export default registerTextEffect(defineTextEffect({
   name: 'segment',
   title: 'Seven segment',
   category: 'numbers',
-  tier: 'paid',
   tags: ['seven segment', 'lcd', 'digital', 'clock', 'timer', 'display', 'retro'],
   duration: 420,
   stagger: 18,

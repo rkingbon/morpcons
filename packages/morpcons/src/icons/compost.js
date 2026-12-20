@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'compost',
   title: 'Compost',
   category: 'ecology',
-  tier: 'free',
   tags: ['compost', 'organic', 'waste', 'soil', 'garden'],
   states: ['empty', 'full'],
   duration: 700,

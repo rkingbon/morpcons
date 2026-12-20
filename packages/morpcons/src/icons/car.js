@@ -18,7 +18,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'car',
   title: 'Car',
   category: 'vehicles',
-  tier: 'free',
   tags: ['car', 'auto', 'drive', 'vehicle', 'sedan'],
   states: ['idle', 'driving'],
   duration: 560,

@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'boombox',
   title: 'Boombox',
   category: 'audio-video',
-  tier: 'paid',
   tags: ['boombox', 'stereo', 'radio', 'music'],
   states: ['off', 'on'],
   duration: 520,

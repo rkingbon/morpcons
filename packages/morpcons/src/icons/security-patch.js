@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'security-patch',
   title: 'Security Patch',
   category: 'privacy',
-  tier: 'paid',
   tags: ['security patch', 'update', 'vulnerability', 'fix', 'hotfix', 'cve'],
   states: ['vulnerable', 'patched'],
   duration: 620,

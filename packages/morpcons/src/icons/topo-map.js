@@ -13,7 +13,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'topo-map',
   title: 'Topo Map',
   category: 'maps',
-  tier: 'paid',
   tags: ['topographic', 'contour', 'terrain', 'relief', 'hiking'],
   states: ['flat', 'raised'],
   duration: 620,

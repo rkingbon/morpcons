@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'pig',
   title: 'Pig',
   category: 'creatures',
-  tier: 'paid',
   tags: ['pig', 'farm', 'piglet', 'hog', 'animal'],
   states: ['idle', 'happy'],
   duration: 620,

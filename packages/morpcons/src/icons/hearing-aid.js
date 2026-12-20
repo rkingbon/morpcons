@@ -18,7 +18,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'hearing-aid',
   title: 'Hearing Aid',
   category: 'inclusive',
-  tier: 'free',
   tags: ['hearing aid', 'hearing', 'deaf', 'ear', 'audio', 'assistive'],
   states: ['off', 'on'],
   duration: 500,

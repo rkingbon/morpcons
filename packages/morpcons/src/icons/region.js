@@ -26,7 +26,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'region',
   title: 'Region',
   category: 'maps',
-  tier: 'paid',
   tags: ['region', 'area', 'zone', 'district', 'select'],
   states: ['idle', 'selected'],
   duration: 560,

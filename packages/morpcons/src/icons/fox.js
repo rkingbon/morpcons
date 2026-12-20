@@ -12,7 +12,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'fox',
   title: 'Fox',
   category: 'creatures',
-  tier: 'paid',
   tags: ['fox', 'wild', 'forest', 'animal', 'sly'],
   states: ['awake', 'sleeping'],
   duration: 520,

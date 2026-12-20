@@ -16,7 +16,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'cpu',
   title: 'CPU',
   category: 'hardware',
-  tier: 'free',
   tags: ['cpu', 'processor', 'chip', 'compute', 'performance', 'silicon'],
   states: ['idle', 'busy'],
   duration: 520,

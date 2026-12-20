@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'screen-time',
   title: 'Screen Time',
   category: 'time',
-  tier: 'paid',
   tags: ['screen time', 'usage', 'digital wellbeing', 'limit', 'phone'],
   states: ['low', 'high'],
   duration: 700,

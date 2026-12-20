@@ -20,7 +20,6 @@ export default registerLoader(defineLoader({
   name: 'dots-swap',
   title: 'Swapping dots',
   category: 'dots',
-  tier: 'paid',
   tags: ['dots', 'swap', 'exchange', 'switch', 'shuffle', 'loading'],
   duration: 1700,
   still: 0.14,

@@ -18,8 +18,7 @@ const handleL = blob([[6.6, 5.6], [3.6, 5.8], [4.2, 9.2], [7.8, 10.8]], { closed
 export default registerMorpCon(defineMorpCon({
   name: 'controller-trophy',
   title: 'Controller to Trophy',
-  category: 'lifestyle',
-  tier: 'paid',
+  category: 'games',
   tags: ['controller', 'gamepad', 'trophy', 'game', 'gaming', 'win', 'victory', 'achievement', 'award', 'esports'],
   states: ['playing', 'won'],
   duration: 700,

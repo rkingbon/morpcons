@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'bag',
   title: 'Add to Bag',
   category: 'retail',
-  tier: 'paid',
   tags: ['bag', 'shopping bag', 'add', 'purchase', 'buy', 'store', 'added', 'tote'],
   states: ['idle', 'added'],
   revert: { added: 1700 },

@@ -19,7 +19,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'face-thinking',
   title: 'Thinking',
   category: 'faces',
-  tier: 'free',
   tags: ['thinking', 'hmm', 'pondering', 'considering', 'idea', 'emoji'],
   states: ['idle', 'thinking'],
   duration: 560,

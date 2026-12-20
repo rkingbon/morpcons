@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'notification-stack',
   title: 'Notification Stack',
   category: 'alerts',
-  tier: 'paid',
   tags: ['notifications', 'stack', 'grouped', 'list', 'center', 'many'],
   states: ['one', 'stacked'],
   duration: 620,

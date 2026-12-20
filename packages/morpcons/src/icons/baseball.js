@@ -19,7 +19,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'baseball',
   title: 'Baseball',
   category: 'fitness',
-  tier: 'paid',
   tags: ['baseball', 'bat', 'ball', 'softball', 'hit'],
   states: ['idle', 'hit'],
   duration: 620,

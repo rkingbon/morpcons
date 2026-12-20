@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'whatsapp',
   title: 'WhatsApp',
   category: 'social',
-  tier: 'free',
   tags: ['social media', 'brand', 'chat', 'messaging'],
   states: ['idle', 'active'],
   duration: 360,

@@ -16,7 +16,6 @@ export default registerLoader(defineLoader({
   name: 'bars-stack',
   title: 'Typing lines',
   category: 'bars',
-  tier: 'paid',
   tags: ['text', 'typing', 'lines', 'skeleton', 'paragraph', 'writing', 'loading'],
   duration: 2200,
   still: 0.5,

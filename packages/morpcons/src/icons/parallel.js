@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'parallel',
   title: 'Parallel / Perpendicular',
   category: 'geometry',
-  tier: 'paid',
   tags: ['parallel', 'perpendicular', 'lines', 'right angle', 'align'],
   states: ['parallel', 'perpendicular'],
   duration: 640,

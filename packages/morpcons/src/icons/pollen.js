@@ -29,7 +29,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'pollen',
   title: 'Pollen Count',
   category: 'sky',
-  tier: 'paid',
   tags: ['pollen', 'allergy', 'hayfever', 'spring', 'count'],
   states: ['low', 'high'],
   duration: 620,

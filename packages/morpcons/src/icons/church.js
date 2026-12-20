@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'church',
   title: 'Church',
   category: 'architecture',
-  tier: 'paid',
   tags: ['church', 'chapel', 'worship', 'religion', 'steeple'],
   states: ['idle', 'ringing'],
   duration: 560,

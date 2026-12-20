@@ -19,8 +19,7 @@ const open = (pts) => blob(pts, { closed: false });
 export default registerMorpCon(defineMorpCon({
   name: 'chip-brain',
   title: 'Chip to Brain',
-  category: 'tech',
-  tier: 'paid',
+  category: 'ai',
   tags: ['chip', 'cpu', 'brain', 'ai', 'artificial intelligence', 'machine learning', 'processor', 'smart', 'neural'],
   states: ['chip', 'ai'],
   duration: 680,

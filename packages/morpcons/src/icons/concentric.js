@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'concentric',
   title: 'Concentric Circles',
   category: 'geometry',
-  tier: 'paid',
   tags: ['concentric', 'rings', 'ripple', 'circles', 'radius'],
   states: ['one', 'three'],
   duration: 700,

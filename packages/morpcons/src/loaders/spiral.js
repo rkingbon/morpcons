@@ -20,7 +20,6 @@ export default registerLoader(defineLoader({
   name: 'spiral',
   title: 'Spiral',
   category: 'spinners',
-  tier: 'paid',
   tags: ['spinner', 'spiral', 'swirl', 'hypnotic', 'vortex', 'loading'],
   duration: 2000,
   still: 0.4,

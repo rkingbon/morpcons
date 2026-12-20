@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'feed',
   title: 'Feed',
   category: 'community',
-  tier: 'paid',
   tags: ['feed', 'timeline', 'posts', 'news feed', 'stream', 'social'],
   states: ['idle', 'refreshed'],
   duration: 700,

@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'food-waste',
   title: 'Food Waste',
   category: 'ecology',
-  tier: 'paid',
   tags: ['food', 'waste', 'leftovers', 'save', 'reduce'],
   states: ['wasted', 'saved'],
   duration: 760,

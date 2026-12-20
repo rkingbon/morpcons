@@ -11,7 +11,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'migration',
   title: 'Migration',
   category: 'developer',
-  tier: 'paid',
   tags: ['migration', 'database', 'migrate', 'schema change', 'upgrade', 'move'],
   states: ['pending', 'applied'],
   duration: 600,

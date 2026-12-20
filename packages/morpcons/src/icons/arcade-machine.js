@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'arcade-machine',
   title: 'Arcade Machine',
   category: 'games',
-  tier: 'paid',
   tags: ['arcade', 'machine', 'cabinet', 'retro', 'coin'],
   states: ['idle', 'playing'],
   duration: 520,

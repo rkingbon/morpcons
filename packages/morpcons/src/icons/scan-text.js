@@ -13,7 +13,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'scan-text',
   title: 'Scan Text',
   category: 'ai',
-  tier: 'paid',
   tags: ['scan', 'ocr', 'text', 'recognize', 'document', 'extract', 'scanning', 'done'],
   states: ['idle', 'scanning', 'done'],
   revert: { done: 1700 },

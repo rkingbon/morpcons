@@ -11,7 +11,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'duration',
   title: 'Duration',
   category: 'time',
-  tier: 'paid',
   tags: ['duration', 'length', 'time spent', 'elapsed', 'span'],
   states: ['short', 'long'],
   duration: 680,

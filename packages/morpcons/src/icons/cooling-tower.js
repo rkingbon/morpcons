@@ -11,7 +11,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'cooling-tower',
   title: 'Cooling Tower',
   category: 'architecture',
-  tier: 'paid',
   tags: ['cooling', 'tower', 'power', 'plant', 'energy', 'industry'],
   states: ['idle', 'steaming'],
   duration: 620,

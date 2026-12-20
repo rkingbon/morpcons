@@ -15,7 +15,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'face-worried',
   title: 'Worried',
   category: 'faces',
-  tier: 'paid',
   tags: ['worried', 'anxious', 'concerned', 'nervous', 'uneasy', 'emoji'],
   states: ['idle', 'worried'],
   duration: 520,

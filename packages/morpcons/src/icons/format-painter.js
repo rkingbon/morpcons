@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'format-painter',
   title: 'Format Painter',
   category: 'text',
-  tier: 'paid',
   tags: ['format painter', 'copy style', 'paint format', 'brush', 'style', 'apply'],
   states: ['idle', 'applied'],
   duration: 700,

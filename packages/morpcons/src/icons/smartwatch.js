@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'smartwatch',
   title: 'Smartwatch',
   category: 'hardware',
-  tier: 'free',
   tags: ['smartwatch', 'watch', 'wearable', 'wrist', 'notification', 'fitness'],
   states: ['idle', 'notified'],
   duration: 500,

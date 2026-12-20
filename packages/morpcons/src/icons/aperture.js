@@ -24,7 +24,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'aperture',
   title: 'Aperture',
   category: 'camera',
-  tier: 'free',
   tags: ['aperture', 'lens', 'iris', 'f-stop', 'photo'],
   states: ['open', 'closed'],
   duration: 560,

@@ -15,7 +15,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'contrast',
   title: 'Contrast',
   category: 'inclusive',
-  tier: 'free',
   tags: ['contrast', 'theme', 'light', 'dark', 'system', 'auto', 'appearance', 'mode'],
   states: ['light', 'dark', 'system'],
   duration: 560,

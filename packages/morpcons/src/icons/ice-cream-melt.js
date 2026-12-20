@@ -17,8 +17,7 @@ const melted = [
 export default registerMorpCon(defineMorpCon({
   name: 'ice-cream-melt',
   title: 'Ice Cream Melt',
-  category: 'lifestyle',
-  tier: 'paid',
+  category: 'food',
   tags: ['ice cream', 'cone', 'melt', 'summer', 'dessert', 'hot', 'sweet', 'drip', 'gelato'],
   states: ['scoop', 'melted'],
   duration: 760,

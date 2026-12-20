@@ -18,7 +18,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'history',
   title: 'History',
   category: 'time',
-  tier: 'free',
   tags: ['history', 'past', 'recent', 'log', 'activity'],
   states: ['idle', 'rewinding'],
   duration: 600,

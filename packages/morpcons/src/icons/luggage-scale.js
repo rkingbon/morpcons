@@ -11,7 +11,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'luggage-scale',
   title: 'Luggage Scale',
   category: 'trips',
-  tier: 'paid',
   tags: ['luggage', 'scale', 'weight', 'overweight', 'bag'],
   states: ['ok', 'overweight'],
   duration: 600,

@@ -19,7 +19,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'ramp',
   title: 'Ramp',
   category: 'inclusive',
-  tier: 'paid',
   tags: ['ramp', 'accessible entrance', 'wheelchair', 'step free', 'access', 'building'],
   states: ['idle', 'accessible'],
   duration: 620,

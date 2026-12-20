@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'brake',
   title: 'Brake',
   category: 'vehicles',
-  tier: 'paid',
   tags: ['brake', 'pedal', 'stop', 'braking'],
   states: ['released', 'pressed'],
   duration: 480,

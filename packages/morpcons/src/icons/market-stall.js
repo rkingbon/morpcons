@@ -11,7 +11,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'market-stall',
   title: 'Market Stall',
   category: 'retail',
-  tier: 'paid',
   tags: ['stall', 'market', 'booth', 'vendor', 'fair', 'shop'],
   states: ['closed', 'open'],
   duration: 720,

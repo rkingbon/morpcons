@@ -9,8 +9,7 @@ const flick = (t, ph) => ({ rotate: 5 * Math.sin(t / 140 + ph), scale: 1 + 0.06 
 export default registerMorpCon(defineMorpCon({
   name: 'cake-candles',
   title: 'Cake Candles Blown',
-  category: 'lifestyle',
-  tier: 'paid',
+  category: 'food',
   tags: ['cake', 'birthday', 'candles', 'party', 'celebration', 'anniversary', 'wish', 'blow out'],
   states: ['lit', 'blown'],
   duration: 680,

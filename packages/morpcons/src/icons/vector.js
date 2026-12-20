@@ -23,7 +23,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'vector',
   title: 'Vector',
   category: 'math',
-  tier: 'paid',
   tags: ['vector', 'direction', 'magnitude', 'arrow', 'physics'],
   states: ['short', 'long'],
   duration: 700,

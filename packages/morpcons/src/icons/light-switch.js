@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'light-switch',
   title: 'Light Switch',
   category: 'household',
-  tier: 'paid',
   tags: ['switch', 'light', 'wall', 'toggle', 'smart-home'],
   states: ['off', 'on'],
   duration: 380,

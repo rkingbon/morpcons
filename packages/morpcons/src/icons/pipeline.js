@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'pipeline',
   title: 'CI Pipeline',
   category: 'developer',
-  tier: 'free',
   tags: ['ci', 'pipeline', 'build', 'checks', 'actions', 'cd'],
   states: ['idle', 'running', 'passed', 'failed'],
   cycle: ['idle', 'running', 'passed', 'idle', 'running', 'failed'],

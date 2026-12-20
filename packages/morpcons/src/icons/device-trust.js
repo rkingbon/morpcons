@@ -14,7 +14,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'device-trust',
   title: 'Trusted Device',
   category: 'identity',
-  tier: 'paid',
   tags: ['trusted device', 'remember device', 'device', 'security', 'known', 'laptop'],
   states: ['untrusted', 'trusted'],
   duration: 540,

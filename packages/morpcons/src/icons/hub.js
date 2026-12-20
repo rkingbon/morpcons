@@ -19,7 +19,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'hub',
   title: 'Network Hub',
   category: 'networks',
-  tier: 'paid',
   tags: ['hub', 'switch', 'center', 'spokes', 'network', 'connect'],
   states: ['idle', 'active'],
   duration: 640,

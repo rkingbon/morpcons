@@ -17,7 +17,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'iris-scan',
   title: 'Iris Scan',
   category: 'identity',
-  tier: 'paid',
   tags: ['iris scan', 'eye scan', 'retina', 'biometric', 'verify', 'unlock'],
   states: ['idle', 'scanning', 'verified'],
   revert: { verified: 1700 },

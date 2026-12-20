@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'message-failed',
   title: 'Failed Message',
   category: 'messaging',
-  tier: 'paid',
   tags: ['failed', 'not sent', 'error', 'retry', 'message', 'undelivered'],
   states: ['sending', 'failed'],
   duration: 560,

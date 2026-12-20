@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'calendar',
   title: 'Add to Calendar',
   category: 'time',
-  tier: 'free',
   tags: ['calendar', 'date', 'schedule', 'event', 'add event', 'booking', 'added', 'plan'],
   states: ['idle', 'added'],
   revert: { added: 1600 },

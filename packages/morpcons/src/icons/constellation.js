@@ -24,7 +24,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'constellation',
   title: 'Constellation',
   category: 'lab',
-  tier: 'paid',
   tags: ['constellation', 'stars', 'zodiac', 'astronomy', 'pattern'],
   states: ['hidden', 'connected'],
   duration: 650,

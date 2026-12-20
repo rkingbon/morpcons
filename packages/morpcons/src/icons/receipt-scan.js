@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'receipt-scan',
   title: 'Scan Receipt',
   category: 'money',
-  tier: 'paid',
   tags: ['scan receipt', 'expense', 'capture', 'ocr', 'reimbursement'],
   states: ['idle', 'scanned'],
   revert: { scanned: 1800 },

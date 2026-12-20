@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'resize-column',
   title: 'Column Resize',
   category: 'cursors',
-  tier: 'paid',
   tags: ['column resize', 'width', 'table', 'drag', 'split', 'col'],
   states: ['idle', 'dragging'],
   duration: 480,

@@ -17,7 +17,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'face-tongue',
   title: 'Tongue Out',
   category: 'faces',
-  tier: 'paid',
   tags: ['tongue', 'silly', 'playful', 'goofy', 'cheeky', 'emoji'],
   states: ['idle', 'tongue-out'],
   duration: 500,

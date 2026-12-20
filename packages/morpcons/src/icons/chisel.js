@@ -15,7 +15,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'chisel',
   title: 'Chisel',
   category: 'workshop',
-  tier: 'paid',
   tags: ['chisel', 'carve', 'wood', 'craft'],
   states: ['idle', 'carving'],
   duration: 480,

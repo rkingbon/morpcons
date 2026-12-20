@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'lyrics',
   title: 'Lyrics',
   category: 'audio-video',
-  tier: 'paid',
   tags: ['lyrics', 'words', 'song', 'text'],
   states: ['hidden', 'shown'],
   duration: 620,

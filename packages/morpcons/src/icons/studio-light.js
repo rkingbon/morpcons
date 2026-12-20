@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'studio-light',
   title: 'Studio Light',
   category: 'camera',
-  tier: 'paid',
   tags: ['studio', 'light', 'softbox', 'lighting'],
   states: ['off', 'on'],
   duration: 600,

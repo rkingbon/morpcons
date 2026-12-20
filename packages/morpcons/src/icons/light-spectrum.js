@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'light-spectrum',
   title: 'Light Spectrum',
   category: 'lab',
-  tier: 'paid',
   tags: ['spectrum', 'light', 'optics', 'refraction', 'rainbow'],
   states: ['idle', 'splitting'],
   duration: 560,

@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'rsvp',
   title: 'RSVP',
   category: 'community',
-  tier: 'paid',
   tags: ['rsvp', 'event', 'attend', 'going', 'invite', 'response'],
   states: ['pending', 'going', 'declined'],
   duration: 700,

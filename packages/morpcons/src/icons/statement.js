@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'statement',
   title: 'Bank Statement',
   category: 'money',
-  tier: 'paid',
   tags: ['statement', 'transactions', 'history', 'account', 'export'],
   states: ['idle', 'downloaded'],
   revert: { downloaded: 1800 },

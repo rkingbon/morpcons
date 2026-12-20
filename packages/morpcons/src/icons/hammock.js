@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'hammock',
   title: 'Hammock',
   category: 'outdoors',
-  tier: 'paid',
   tags: ['hammock', 'relax', 'rest', 'backyard', 'vacation'],
   states: ['still', 'swinging'],
   duration: 560,

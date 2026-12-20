@@ -15,7 +15,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'soldering-iron',
   title: 'Soldering Iron',
   category: 'workshop',
-  tier: 'paid',
   tags: ['solder', 'soldering', 'electronics', 'iron'],
   states: ['cold', 'hot'],
   duration: 520,

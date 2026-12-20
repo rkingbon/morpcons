@@ -17,7 +17,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'watermelon',
   title: 'Watermelon',
   category: 'food',
-  tier: 'paid',
   tags: ['watermelon', 'melon', 'fruit', 'summer', 'slice'],
   states: ['whole', 'slice'],
   duration: 620,

@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 /**
  * Pre-publish checklist for the `morpcons` npm package. `npm run release:npm` runs it, then
- * builds the free-only package (scripts/build-npm.mjs) and publishes dist-npm/.
+ * publishes packages/morpcons.
  * Also runs on demand with `npm run release:check`.
  * Any failed check stops the publish.
  *
@@ -10,7 +10,7 @@
  *   3. Generated indexes list exactly the files on disk.
  *   4. The CLI has a production registry URL (DEFAULT_REGISTRY).
  *   5. The test suite passes.
- *   6. Summary of what will ship (free vs Pro items included).
+ *   6. Summary of what will ship.
  *
  * MORPCONS_SKIP_REGISTRY_CHECK=1 skips check 4 for a release without the CLI registry.
  */
@@ -43,7 +43,7 @@ else if (view.stdout.trim() === pkg.version) fail(`morpcons@${pkg.version} is al
 else ok(`${pkg.version} is not on npm yet`);
 
 /* 3. indexes */
-for (const dir of ['icons', 'unique', 'social', 'loaders', 'effects']) {
+for (const dir of ['icons', 'social', 'loaders', 'effects']) {
   const files = readdirSync(join(pkgDir, 'src', dir)).filter((f) => f.endsWith('.js') && f !== 'index.js').sort();
   const index = read(`packages/morpcons/src/${dir}/index.js`);
   const listed = [...index.matchAll(/from '\.\/([^']+)'/g)].map((m) => m[1]).sort();
@@ -66,11 +66,9 @@ else fail(`Tests fail (${summary}). Run: npm test`);
 
 /* 6. what ships */
 const load = async (dir) => (await import(pathToFileURL(join(pkgDir, 'src', dir, 'index.js')).href)).default;
-const packs = { icons: await load('icons'), unique: await load('unique'), social: await load('social'), loaders: await load('loaders'), effects: await load('effects') };
-const counts = Object.entries(packs).map(([k, list]) => `${k} ${list.length} (${list.filter((i) => i.tier === 'free').length} free)`);
+const packs = { icons: await load('icons'), social: await load('social'), loaders: await load('loaders'), effects: await load('effects') };
+const counts = Object.entries(packs).map(([k, list]) => `${k} ${list.length}`);
 console.log(`\n  Ships: ${counts.join(', ')}`);
-const pro = Object.values(packs).flat().filter((i) => i.tier !== 'free').length;
-console.log(`  The npm package gets only the free items; ${pro} Pro items ship as stubs (no source) and install with a license key.`);
 
 if (problems.length) {
   console.log(`\n✗ ${problems.length} problem${problems.length === 1 ? '' : 's'}. Fix ${problems.length === 1 ? 'it' : 'them'} before publishing.\n`);

@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'temperature-unit',
   title: 'Temperature Unit',
   category: 'sky',
-  tier: 'paid',
   tags: ['temperature', 'celsius', 'fahrenheit', 'unit', 'degrees'],
   states: ['celsius', 'fahrenheit'],
   duration: 560,

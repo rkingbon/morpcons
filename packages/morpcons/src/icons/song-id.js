@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'song-id',
   title: 'Song ID',
   category: 'audio-video',
-  tier: 'paid',
   tags: ['song', 'id', 'identify', 'recognize', 'music'],
   states: ['idle', 'listening', 'found'],
   duration: 620,

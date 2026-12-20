@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'panel-right',
   title: 'Right Panel',
   category: 'layout',
-  tier: 'paid',
   tags: ['panel', 'right panel', 'sidebar', 'inspector', 'drawer', 'layout', 'collapse', 'expand'],
   states: ['open', 'closed'],
   duration: 440,

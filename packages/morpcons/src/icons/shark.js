@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'shark',
   title: 'Shark',
   category: 'creatures',
-  tier: 'paid',
   tags: ['shark', 'ocean', 'fin', 'danger', 'sea'],
   states: ['hidden', 'surfaced'],
   duration: 560,

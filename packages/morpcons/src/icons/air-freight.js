@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'air-freight',
   title: 'Air Freight',
   category: 'shipping',
-  tier: 'paid',
   tags: ['air freight', 'air cargo', 'airmail', 'international', 'plane'],
   states: ['idle', 'flying'],
   duration: 640,

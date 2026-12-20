@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'nas',
   title: 'Network Storage',
   category: 'networks',
-  tier: 'paid',
   tags: ['nas', 'storage', 'network drive', 'backup', 'file server', 'share'],
   states: ['idle', 'syncing'],
   duration: 520,

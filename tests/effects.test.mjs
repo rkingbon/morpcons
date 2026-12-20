@@ -54,11 +54,10 @@ const srText = (host) => host.children.find((c) => c.attributes.class === 'mc-tf
 const vis = (host) => host.children.find((c) => c.attributes.class === 'mc-tfx-vis');
 
 /* ---------- catalog ---------- */
-test('effects pack: 15 unique effects, all registered, 3 free', () => {
+test('effects pack: 15 unique effects, all registered', () => {
   assert.equal(effects.length, 15);
   assert.equal(new Set(effects.map((e) => e.name)).size, 15);
   assert.equal(listTextEffects().length, 15);
-  assert.equal(effects.filter((e) => e.tier === 'free').length, 3);
   for (const e of effects) {
     assert.equal(getTextEffect(e.name), e);
     assert.ok(e.title && e.title !== e.name || e.name === 'blur', `${e.name}: title`);

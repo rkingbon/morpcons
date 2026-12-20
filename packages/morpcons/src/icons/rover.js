@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'rover',
   title: 'Rover',
   category: 'lab',
-  tier: 'paid',
   tags: ['rover', 'mars', 'explore', 'space', 'vehicle'],
   states: ['parked', 'driving'],
   duration: 600,

@@ -18,7 +18,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'earbuds',
   title: 'Earbuds',
   category: 'hardware',
-  tier: 'free',
   tags: ['earbuds', 'airpods', 'wireless', 'earphones', 'audio', 'case'],
   states: ['in-case', 'out'],
   duration: 620,

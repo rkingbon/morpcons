@@ -19,7 +19,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'palette',
   title: 'Palette',
   category: 'creative',
-  tier: 'free',
   tags: ['palette', 'paint', 'color', 'artist'],
   states: ['idle', 'mixing'],
   duration: 600,

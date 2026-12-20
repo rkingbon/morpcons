@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'tire',
   title: 'Tire',
   category: 'vehicles',
-  tier: 'paid',
   tags: ['tire', 'tyre', 'pressure', 'flat', 'wheel'],
   states: ['inflated', 'flat'],
   duration: 560,

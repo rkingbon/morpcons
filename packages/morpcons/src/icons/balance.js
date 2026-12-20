@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'balance',
   title: 'Account Balance',
   category: 'money',
-  tier: 'paid',
   tags: ['balance', 'account', 'hide amount', 'privacy', 'total'],
   states: ['hidden', 'visible'],
   duration: 560,

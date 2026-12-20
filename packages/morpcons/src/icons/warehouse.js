@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'warehouse',
   title: 'Warehouse',
   category: 'shipping',
-  tier: 'free',
   tags: ['warehouse', 'storage', 'depot', 'fulfillment', 'distribution'],
   states: ['closed', 'open'],
   duration: 560,

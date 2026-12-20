@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'lobby',
   title: 'Waiting Room',
   category: 'messaging',
-  tier: 'paid',
   tags: ['waiting room', 'lobby', 'admit', 'meeting', 'join', 'host'],
   states: ['waiting', 'admitted'],
   duration: 640,

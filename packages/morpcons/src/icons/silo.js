@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'silo',
   title: 'Silo',
   category: 'architecture',
-  tier: 'paid',
   tags: ['silo', 'grain', 'farm', 'storage', 'agriculture'],
   states: ['empty', 'full'],
   duration: 650,

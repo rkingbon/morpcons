@@ -36,7 +36,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'circuit-board',
   title: 'Circuit Board',
   category: 'hardware',
-  tier: 'paid',
   tags: ['circuit', 'pcb', 'board', 'electronics', 'hardware', 'motherboard'],
   states: ['idle', 'powered'],
   duration: 560,

@@ -15,7 +15,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'secure-folder',
   title: 'Secure Folder',
   category: 'privacy',
-  tier: 'paid',
   tags: ['secure folder', 'private folder', 'hidden files', 'vault', 'protected', 'files'],
   states: ['visible', 'hidden'],
   duration: 620,

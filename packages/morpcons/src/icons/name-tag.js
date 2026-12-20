@@ -11,7 +11,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'name-tag',
   title: 'Name Tag',
   category: 'identity',
-  tier: 'paid',
   tags: ['name tag', 'hello', 'badge', 'event', 'attendee', 'label'],
   states: ['blank', 'filled'],
   duration: 620,

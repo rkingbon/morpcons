@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'hotspot',
   title: 'Hotspot',
   category: 'networks',
-  tier: 'free',
   tags: ['hotspot', 'tethering', 'share wifi', 'phone', 'internet', 'mobile'],
   states: ['off', 'on'],
   duration: 520,

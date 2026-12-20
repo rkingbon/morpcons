@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'layover',
   title: 'Layover',
   category: 'trips',
-  tier: 'paid',
   tags: ['layover', 'connection', 'transfer', 'stopover', 'flight'],
   states: ['idle', 'connecting'],
   duration: 560,

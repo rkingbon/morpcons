@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'zigzag',
   title: 'Zigzag',
   category: 'geometry',
-  tier: 'paid',
   tags: ['zigzag', 'jagged', 'line', 'pattern', 'chevron'],
   states: ['straight', 'zigzag'],
   duration: 560,

@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'subscript',
   title: 'Subscript',
   category: 'text',
-  tier: 'paid',
   tags: ['subscript', 'chemical', 'index', 'lowered', 'format', 'text'],
   states: ['off', 'on'],
   duration: 560,

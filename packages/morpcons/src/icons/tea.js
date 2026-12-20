@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'tea',
   title: 'Tea',
   category: 'food',
-  tier: 'free',
   tags: ['tea', 'cup', 'teabag', 'drink', 'hot'],
   states: ['dry', 'steeped'],
   duration: 620,

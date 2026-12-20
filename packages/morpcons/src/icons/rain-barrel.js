@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'rain-barrel',
   title: 'Rain Barrel',
   category: 'ecology',
-  tier: 'paid',
   tags: ['rain', 'barrel', 'harvest', 'water', 'collect'],
   states: ['empty', 'full'],
   duration: 700,

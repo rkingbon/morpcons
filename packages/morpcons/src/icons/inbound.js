@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'inbound',
   title: 'Incoming / Outgoing',
   category: 'pointers',
-  tier: 'paid',
   tags: ['incoming', 'outgoing', 'inbound', 'outbound', 'call log', 'transaction'],
   states: ['incoming', 'outgoing'],
   duration: 520,

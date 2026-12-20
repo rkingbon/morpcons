@@ -13,7 +13,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'speakerphone',
   title: 'Speakerphone',
   category: 'messaging',
-  tier: 'paid',
   tags: ['speakerphone', 'loudspeaker', 'hands free', 'speaker', 'phone', 'call audio'],
   states: ['off', 'on'],
   duration: 560,

@@ -19,7 +19,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'face-cowboy',
   title: 'Cowboy',
   category: 'faces',
-  tier: 'paid',
   tags: ['cowboy', 'yeehaw', 'western', 'hat', 'fun', 'emoji'],
   states: ['idle', 'hat-tip'],
   duration: 620,

@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'soda',
   title: 'Soda Can',
   category: 'food',
-  tier: 'paid',
   tags: ['soda', 'can', 'pop', 'fizzy', 'drink'],
   states: ['closed', 'opened'],
   duration: 560,

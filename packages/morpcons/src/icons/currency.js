@@ -39,7 +39,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'currency',
   title: 'Currency',
   category: 'money',
-  tier: 'free',
   tags: ['currency', 'dollar', 'euro', 'pound', 'yen', 'money'],
   states,
   duration: 600,

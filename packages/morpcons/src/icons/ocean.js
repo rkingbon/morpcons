@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'ocean',
   title: 'Ocean Cleanup',
   category: 'ecology',
-  tier: 'paid',
   tags: ['ocean', 'plastic', 'cleanup', 'sea', 'pollution'],
   states: ['polluted', 'clean'],
   duration: 760,

@@ -21,7 +21,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'bounding-box',
   title: 'Object Detection',
   category: 'ai',
-  tier: 'paid',
   tags: ['detect', 'object', 'bounding box', 'recognition', 'vision', 'frame'],
   states: ['idle', 'detected'],
   duration: 520,

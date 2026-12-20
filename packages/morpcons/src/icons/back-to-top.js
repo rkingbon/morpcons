@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'back-to-top',
   title: 'Back to Top',
   category: 'pointers',
-  tier: 'paid',
   tags: ['back to top', 'scroll top', 'top', 'up', 'page', 'return'],
   states: ['hidden', 'shown'],
   duration: 560,

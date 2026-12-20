@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'inline-code',
   title: 'Inline Code',
   category: 'text',
-  tier: 'paid',
   tags: ['inline code', 'code', 'monospace', 'backtick', 'format', 'snippet'],
   states: ['off', 'on'],
   duration: 620,

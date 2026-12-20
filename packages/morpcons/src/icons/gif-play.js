@@ -12,7 +12,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'gif-play',
   title: 'GIF Play',
   category: 'audio-video',
-  tier: 'paid',
   tags: ['gif', 'animated', 'loop', 'meme'],
   states: ['static', 'animated'],
   duration: 620,

@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'workout-plan',
   title: 'Workout Plan',
   category: 'fitness',
-  tier: 'paid',
   tags: ['workout', 'plan', 'routine', 'program', 'training'],
   states: ['todo', 'done'],
   duration: 560,

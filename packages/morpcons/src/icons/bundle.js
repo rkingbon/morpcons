@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'bundle',
   title: 'Bundle',
   category: 'retail',
-  tier: 'paid',
   tags: ['bundle', 'pack', 'combo', 'set', 'multi-buy'],
   states: ['separate', 'bundled'],
   duration: 800,

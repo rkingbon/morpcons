@@ -11,7 +11,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'telemetry',
   title: 'Telemetry',
   category: 'networks',
-  tier: 'paid',
   tags: ['telemetry', 'metrics', 'monitoring', 'stream', 'data', 'observability'],
   states: ['idle', 'streaming'],
   duration: 600,

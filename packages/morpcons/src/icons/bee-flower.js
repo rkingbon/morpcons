@@ -39,8 +39,7 @@ const petals = (cy) => {
 export default registerMorpCon(defineMorpCon({
   name: 'bee-flower',
   title: 'Bee to Flower',
-  category: 'nature',
-  tier: 'paid',
+  category: 'creatures',
   tags: ['bee', 'flower', 'land', 'pollinate', 'busy', 'honey', 'spring', 'arrive', 'nature', 'garden'],
   states: ['flying', 'landed'],
   duration: 760,

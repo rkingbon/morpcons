@@ -19,7 +19,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'dwell-click',
   title: 'Dwell Click',
   category: 'inclusive',
-  tier: 'paid',
   tags: ['dwell click', 'hover click', 'motor', 'assistive', 'pointer', 'timer'],
   states: ['idle', 'dwell'],
   duration: 650,

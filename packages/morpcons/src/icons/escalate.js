@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'escalate',
   title: 'Escalate',
   category: 'alerts',
-  tier: 'paid',
   tags: ['escalate', 'escalation', 'raise', 'priority', 'support', 'urgent'],
   states: ['normal', 'escalated'],
   duration: 720,

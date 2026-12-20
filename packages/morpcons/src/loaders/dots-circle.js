@@ -21,7 +21,6 @@ export default registerLoader(defineLoader({
   name: 'dots-circle',
   title: 'Dot circle',
   category: 'dots',
-  tier: 'paid',
   tags: ['dots', 'circle', 'spinner', 'ring', 'ios', 'loading', 'wait'],
   duration: 1000,
   still: 0.3,

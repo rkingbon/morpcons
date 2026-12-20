@@ -12,7 +12,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'toolbox',
   title: 'Toolbox',
   category: 'workshop',
-  tier: 'free',
   tags: ['toolbox', 'tools', 'kit', 'repair'],
   states: ['closed', 'open'],
   duration: 560,

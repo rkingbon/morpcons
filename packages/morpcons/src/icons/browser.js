@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'browser',
   title: 'Browser',
   category: 'networks',
-  tier: 'free',
   tags: ['browser', 'web', 'window', 'page', 'internet', 'tab'],
   states: ['idle', 'loading'],
   duration: 520,

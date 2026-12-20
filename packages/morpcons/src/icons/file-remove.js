@@ -13,7 +13,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'file-remove',
   title: 'Remove File',
   category: 'documents',
-  tier: 'paid',
   tags: ['remove file', 'delete', 'minus', 'discard', 'unlink'],
   states: ['idle', 'removed'],
   duration: 520,

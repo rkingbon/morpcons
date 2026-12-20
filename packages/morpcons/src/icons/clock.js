@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'clock',
   title: 'Clock',
   category: 'time',
-  tier: 'free',
   tags: ['clock', 'time', 'hours', 'schedule', 'history', 'running', 'watch', 'pending'],
   states: ['idle', 'running'],
   duration: 520,

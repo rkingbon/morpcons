@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'sparkle',
   title: 'AI Generate',
   category: 'ai',
-  tier: 'paid',
   tags: ['ai', 'sparkle', 'magic', 'generate', 'assistant', 'thinking', 'done'],
   states: ['idle', 'generating', 'done'],
   revert: { done: 1800 },

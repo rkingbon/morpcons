@@ -28,7 +28,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'table-pivot',
   title: 'Pivot Table',
   category: 'data-visuals',
-  tier: 'paid',
   tags: ['pivot', 'table', 'transpose', 'group', 'summarize'],
   states: ['rows', 'columns'],
   duration: 600,

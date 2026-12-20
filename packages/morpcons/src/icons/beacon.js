@@ -14,7 +14,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'beacon',
   title: 'Beacon',
   category: 'maps',
-  tier: 'paid',
   tags: ['beacon', 'share', 'location', 'broadcast', 'live'],
   states: ['off', 'broadcasting'],
   duration: 520,

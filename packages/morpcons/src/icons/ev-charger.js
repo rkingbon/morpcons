@@ -11,7 +11,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'ev-charger',
   title: 'EV Charger',
   category: 'ecology',
-  tier: 'free',
   tags: ['ev', 'charger', 'electric', 'car', 'station'],
   states: ['idle', 'charging', 'full'],
   duration: 600,

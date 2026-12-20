@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'user-remove',
   title: 'Remove User',
   category: 'people',
-  tier: 'free',
   tags: ['remove user', 'delete member', 'kick', 'unfriend', 'user minus', 'leave'],
   states: ['idle', 'removed'],
   duration: 560,

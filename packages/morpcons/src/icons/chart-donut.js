@@ -27,7 +27,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'chart-donut',
   title: 'Donut Chart',
   category: 'data-visuals',
-  tier: 'free',
   tags: ['donut', 'ring', 'chart', 'share', 'percentage'],
   states: ['low', 'high'],
   duration: 600,

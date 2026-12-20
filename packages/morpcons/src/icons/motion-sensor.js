@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'motion-sensor',
   title: 'Motion Sensor',
   category: 'privacy',
-  tier: 'paid',
   tags: ['motion sensor', 'pir', 'intrusion', 'detector', 'alarm', 'security'],
   states: ['idle', 'triggered'],
   duration: 680,

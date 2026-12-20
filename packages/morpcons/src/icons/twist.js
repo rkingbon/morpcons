@@ -14,7 +14,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'twist',
   title: 'Rotate Gesture',
   category: 'cursors',
-  tier: 'paid',
   tags: ['rotate gesture', 'twist', 'two fingers', 'touch', 'turn', 'gesture'],
   states: ['idle', 'rotating'],
   duration: 600,

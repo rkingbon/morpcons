@@ -11,7 +11,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'qr-pay',
   title: 'QR Pay',
   category: 'money',
-  tier: 'paid',
   tags: ['qr pay', 'scan to pay', 'mobile payment', 'wallet', 'code'],
   states: ['idle', 'paid'],
   duration: 640,

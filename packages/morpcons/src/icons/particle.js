@@ -12,7 +12,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'particle',
   title: 'Particle Collision',
   category: 'lab',
-  tier: 'paid',
   tags: ['particle', 'collider', 'physics', 'quantum', 'collision'],
   states: ['idle', 'colliding'],
   duration: 560,

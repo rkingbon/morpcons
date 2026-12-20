@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'shortcut-arrow',
   title: 'Shortcut',
   category: 'pointers',
-  tier: 'paid',
   tags: ['shortcut', 'alias', 'link', 'quick access', 'launch', 'overlay'],
   states: ['idle', 'linked'],
   duration: 520,

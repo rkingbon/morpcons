@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'reschedule',
   title: 'Reschedule',
   category: 'time',
-  tier: 'paid',
   tags: ['reschedule', 'move event', 'postpone', 'change date', 'delay'],
   states: ['original', 'moved'],
   duration: 640,

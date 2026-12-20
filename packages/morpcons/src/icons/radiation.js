@@ -18,7 +18,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'radiation',
   title: 'Radiation',
   category: 'lab',
-  tier: 'paid',
   tags: ['radiation', 'radioactive', 'hazard', 'nuclear', 'warning'],
   states: ['off', 'warning'],
   duration: 650,

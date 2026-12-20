@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'puzzle-cube',
   title: 'Puzzle Cube',
   category: 'games',
-  tier: 'paid',
   tags: ['puzzle', 'cube', 'rubik', 'brain', 'twist'],
   states: ['scrambled', 'solved'],
   duration: 560,

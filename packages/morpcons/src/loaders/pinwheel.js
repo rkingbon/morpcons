@@ -15,7 +15,6 @@ export default registerLoader(defineLoader({
   name: 'pinwheel',
   title: 'Pinwheel',
   category: 'spinners',
-  tier: 'paid',
   tags: ['spinner', 'pinwheel', 'blades', 'fan', 'swirl', 'loading'],
   duration: 1500,
   still: 0.1,

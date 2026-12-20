@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'page-break',
   title: 'Page Break',
   category: 'text',
-  tier: 'paid',
   tags: ['page break', 'break', 'new page', 'split', 'document', 'insert'],
   states: ['idle', 'inserted'],
   duration: 600,

@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'story',
   title: 'Story',
   category: 'community',
-  tier: 'free',
   tags: ['story', 'stories', 'status', 'avatar ring', 'instagram', 'ephemeral'],
   states: ['unseen', 'seen'],
   duration: 800,

@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'upcycle',
   title: 'Upcycle',
   category: 'ecology',
-  tier: 'paid',
   tags: ['upcycle', 'reuse', 'repurpose', 'diy', 'craft'],
   states: ['idle', 'upcycled'],
   duration: 900,

@@ -12,7 +12,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'skull',
   title: 'Skull',
   category: 'games',
-  tier: 'paid',
   tags: ['skull', 'game', 'over', 'death', 'defeat'],
   states: ['idle', 'defeated'],
   duration: 500,

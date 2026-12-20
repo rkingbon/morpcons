@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'time-extend',
   title: 'Extend Time',
   category: 'inclusive',
-  tier: 'paid',
   tags: ['extend time', 'timeout', 'time limit', 'more time', 'session', 'wcag'],
   states: ['default', 'extended'],
   duration: 650,

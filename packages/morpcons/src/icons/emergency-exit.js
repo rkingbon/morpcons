@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'emergency-exit',
   title: 'Emergency Exit',
   category: 'alerts',
-  tier: 'paid',
   tags: ['emergency exit', 'exit', 'evacuation', 'fire exit', 'escape', 'safety'],
   states: ['closed', 'open'],
   duration: 720,

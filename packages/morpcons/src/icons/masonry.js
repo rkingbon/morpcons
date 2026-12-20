@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'masonry',
   title: 'Masonry',
   category: 'layout',
-  tier: 'paid',
   tags: ['masonry', 'pinterest', 'grid', 'tiles', 'gallery', 'layout'],
   states: ['idle', 'reflowed'],
   duration: 680,

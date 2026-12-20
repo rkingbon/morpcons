@@ -11,7 +11,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'conversation',
   title: 'Conversation',
   category: 'messaging',
-  tier: 'free',
   tags: ['conversation', 'chat', 'messages', 'dialog', 'talk', 'discussion'],
   states: ['idle', 'new'],
   duration: 560,

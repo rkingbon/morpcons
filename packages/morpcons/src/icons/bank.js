@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'bank',
   title: 'Bank',
   category: 'money',
-  tier: 'free',
   tags: ['bank', 'banking', 'account', 'finance', 'institution'],
   states: ['idle', 'connected'],
   duration: 600,

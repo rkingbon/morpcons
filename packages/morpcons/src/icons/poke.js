@@ -12,7 +12,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'poke',
   title: 'Poke',
   category: 'community',
-  tier: 'paid',
   tags: ['poke', 'nudge', 'ping', 'attention', 'hey', 'tap'],
   states: ['idle', 'poked'],
   duration: 560,

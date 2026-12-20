@@ -21,7 +21,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'carrot',
   title: 'Carrot',
   category: 'food',
-  tier: 'paid',
   tags: ['carrot', 'vegetable', 'veggie', 'harvest', 'produce'],
   states: ['growing', 'pulled'],
   duration: 620,

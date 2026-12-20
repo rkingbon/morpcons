@@ -18,7 +18,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'theme',
   title: 'Light / Dark',
   category: 'sky',
-  tier: 'free',
   tags: ['sun', 'moon', 'dark mode', 'light mode', 'theme', 'appearance'],
   states: ['light', 'dark'],
   duration: 620,

@@ -14,7 +14,6 @@ export default registerLoader(defineLoader({
   name: 'bars-rise',
   title: 'Rising chart',
   category: 'bars',
-  tier: 'paid',
   tags: ['bars', 'chart', 'graph', 'analytics', 'growth', 'stats', 'loading'],
   duration: 2000,
   still: 0.62,

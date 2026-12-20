@@ -12,7 +12,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'fab',
   title: 'Floating Button',
   category: 'layout',
-  tier: 'paid',
   tags: ['fab', 'floating action', 'add', 'speed dial', 'button', 'create'],
   states: ['closed', 'open'],
   duration: 560,

@@ -31,7 +31,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'flower',
   title: 'Flower',
   category: 'outdoors',
-  tier: 'free',
   tags: ['flower', 'bloom', 'garden', 'plant', 'spring'],
   states: ['wilted', 'fresh'],
   duration: 640,

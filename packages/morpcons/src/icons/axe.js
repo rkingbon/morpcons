@@ -16,7 +16,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'axe',
   title: 'Axe',
   category: 'workshop',
-  tier: 'paid',
   tags: ['axe', 'chop', 'wood', 'split'],
   states: ['idle', 'chop'],
   duration: 540,

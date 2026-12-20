@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'app-badge',
   title: 'App Badge',
   category: 'alerts',
-  tier: 'free',
   tags: ['app badge', 'badge count', 'unread', 'icon badge', 'notification dot', 'new'],
   states: ['none', 'new'],
   duration: 620,

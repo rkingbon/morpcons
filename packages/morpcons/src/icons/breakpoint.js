@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'breakpoint',
   title: 'Breakpoint',
   category: 'developer',
-  tier: 'paid',
   tags: ['breakpoint', 'debug', 'pause', 'stop', 'gutter', 'code'],
   states: ['off', 'on'],
   duration: 440,

@@ -19,7 +19,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'encrypt',
   title: 'Encrypt',
   category: 'privacy',
-  tier: 'free',
   tags: ['encrypt', 'encryption', 'cipher', 'secure', 'e2ee', 'data'],
   states: ['plain', 'encrypted'],
   duration: 680,

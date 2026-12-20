@@ -18,7 +18,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'dust-storm',
   title: 'Dust Storm',
   category: 'sky',
-  tier: 'paid',
   tags: ['dust', 'sandstorm', 'haboob', 'wind', 'desert'],
   states: ['calm', 'blowing'],
   duration: 650,

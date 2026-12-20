@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'filing-cabinet',
   title: 'Filing Cabinet',
   category: 'documents',
-  tier: 'paid',
   tags: ['filing cabinet', 'drawer', 'records', 'storage', 'office'],
   states: ['closed', 'open'],
   duration: 560,

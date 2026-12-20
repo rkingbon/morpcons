@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'emergency-call',
   title: 'Emergency Call',
   category: 'health',
-  tier: 'paid',
   tags: ['emergency', 'call', '911', 'sos', 'ambulance'],
   states: ['idle', 'calling'],
   duration: 520,

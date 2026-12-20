@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'theater',
   title: 'Theater',
   category: 'architecture',
-  tier: 'paid',
   tags: ['theater', 'stage', 'curtain', 'show', 'venue'],
   states: ['closed', 'open'],
   duration: 620,

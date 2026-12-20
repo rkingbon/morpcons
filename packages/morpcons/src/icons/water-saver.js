@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'water-saver',
   title: 'Water Saving',
   category: 'ecology',
-  tier: 'free',
   tags: ['water', 'saving', 'conserve', 'drop', 'eco'],
   states: ['off', 'on'],
   duration: 600,

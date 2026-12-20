@@ -14,7 +14,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'world-tour',
   title: 'World Tour',
   category: 'trips',
-  tier: 'paid',
   tags: ['world', 'tour', 'trip', 'travel', 'global'],
   states: ['idle', 'flying'],
   duration: 600,

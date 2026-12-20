@@ -20,7 +20,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'city',
   title: 'City',
   category: 'architecture',
-  tier: 'paid',
   tags: ['city', 'skyline', 'urban', 'downtown', 'town'],
   states: ['day', 'night'],
   duration: 650,

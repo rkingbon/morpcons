@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'wireless-charger',
   title: 'Wireless Charger',
   category: 'hardware',
-  tier: 'paid',
   tags: ['wireless charging', 'qi', 'charger', 'pad', 'phone', 'battery'],
   states: ['idle', 'charging'],
   duration: 560,

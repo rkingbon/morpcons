@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'salt-shaker',
   title: 'Salt Shaker',
   category: 'food',
-  tier: 'paid',
   tags: ['salt', 'shaker', 'seasoning', 'pepper', 'spice'],
   states: ['idle', 'shaking'],
   duration: 560,

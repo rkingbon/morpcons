@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'repeater',
   title: 'Wi-Fi Extender',
   category: 'networks',
-  tier: 'paid',
   tags: ['extender', 'repeater', 'booster', 'range', 'wifi', 'coverage'],
   states: ['off', 'on'],
   duration: 560,

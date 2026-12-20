@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'rocking-chair',
   title: 'Rocking Chair',
   category: 'household',
-  tier: 'paid',
   tags: ['chair', 'rocking', 'armchair', 'relax', 'furniture'],
   states: ['still', 'rocking'],
   duration: 600,

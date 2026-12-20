@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'mortgage',
   title: 'Mortgage',
   category: 'money',
-  tier: 'paid',
   tags: ['mortgage', 'home loan', 'property', 'rate', 'housing'],
   states: ['idle', 'approved'],
   revert: { approved: 1800 },

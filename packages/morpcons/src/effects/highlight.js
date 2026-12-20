@@ -5,7 +5,6 @@ export default registerTextEffect(defineTextEffect({
   name: 'highlight',
   title: 'Marker highlight',
   category: 'text',
-  tier: 'paid',
   tags: ['highlight', 'marker', 'emphasis', 'underline', 'headline', 'callout'],
   duration: 700,
   samples: ['faster', 'simpler', 'delightful', 'yours'],

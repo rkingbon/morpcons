@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'share',
   title: 'Share',
   category: 'community',
-  tier: 'free',
   tags: ['share', 'export', 'send', 'ios', 'social', 'shared', 'done'],
   states: ['idle', 'shared'],
   revert: { shared: 1600 },

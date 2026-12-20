@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'snow-globe',
   title: 'Snow Globe',
   category: 'trips',
-  tier: 'paid',
   tags: ['snow globe', 'souvenir', 'gift', 'winter', 'keepsake'],
   states: ['still', 'shaken'],
   duration: 650,

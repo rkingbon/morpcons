@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'pip',
   title: 'Picture in Picture',
   category: 'audio-video',
-  tier: 'paid',
   tags: ['pip', 'picture in picture', 'mini player', 'float', 'window', 'video', 'overlay', 'minimize'],
   states: ['off', 'on'],
   duration: 520,

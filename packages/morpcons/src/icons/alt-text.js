@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'alt-text',
   title: 'Alt Text',
   category: 'inclusive',
-  tier: 'paid',
   tags: ['alt text', 'image description', 'screen reader', 'accessibility', 'image', 'caption'],
   states: ['missing', 'added'],
   duration: 560,

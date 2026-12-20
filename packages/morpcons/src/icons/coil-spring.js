@@ -11,7 +11,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'coil-spring',
   title: 'Spring',
   category: 'lab',
-  tier: 'paid',
   tags: ['spring', 'coil', 'elastic', 'physics', 'tension'],
   states: ['compressed', 'extended'],
   duration: 560,

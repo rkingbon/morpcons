@@ -14,7 +14,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'oil-can',
   title: 'Oil Can',
   category: 'workshop',
-  tier: 'paid',
   tags: ['oil', 'can', 'lubricate', 'grease'],
   states: ['idle', 'oiling'],
   duration: 560,

@@ -24,7 +24,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'image-sparkle',
   title: 'AI Image',
   category: 'ai',
-  tier: 'free',
   tags: ['ai image', 'generate', 'picture', 'art', 'create', 'image'],
   states: ['idle', 'generating', 'done'],
   revert: { done: 1800 },

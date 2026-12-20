@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'multiply',
   title: 'Multiply',
   category: 'math',
-  tier: 'free',
   tags: ['multiply', 'times', 'product', 'operator', 'x'],
   states: ['idle', 'multiplied'],
   duration: 520,

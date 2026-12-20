@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'mouse',
   title: 'Mouse Click',
   category: 'hardware',
-  tier: 'paid',
   tags: ['mouse', 'click', 'pointer', 'cursor', 'left click', 'input', 'computer', 'clicked'],
   states: ['idle', 'clicked'],
   revert: { clicked: 600 },

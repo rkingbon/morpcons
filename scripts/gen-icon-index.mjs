@@ -2,7 +2,6 @@
 /**
  * Regenerates the index modules from the files on disk:
  *   packages/morpcons/src/icons/index.js    (export `icons`)
- *   packages/morpcons/src/unique/index.js   (export `unique`)
  *   packages/morpcons/src/social/index.js   (export `social`)
  *   packages/morpcons/src/loaders/index.js  (export `loaders`)
  *   packages/morpcons/src/effects/index.js  (export `effects`)
@@ -49,7 +48,6 @@ export default ${listName};
 }
 
 generate('icons', 'icons', 'MorpCon', 'icon');
-generate('unique', 'unique', 'Unique MorpCon', 'unique icon');
 generate('social', 'social', 'social media icon', 'social media icon');
 generate('loaders', 'loaders', 'loader', 'loader');
 generate('effects', 'effects', 'text effect', 'effect');

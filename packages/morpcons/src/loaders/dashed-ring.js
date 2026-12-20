@@ -9,7 +9,6 @@ export default registerLoader(defineLoader({
   name: 'dashed-ring',
   title: 'Dashed ring',
   category: 'spinners',
-  tier: 'paid',
   tags: ['spinner', 'dashed', 'ring', 'wave', 'dashes', 'loading'],
   duration: 2000,
   still: 0.1,

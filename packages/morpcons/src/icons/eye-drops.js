@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'eye-drops',
   title: 'Eye Drops',
   category: 'health',
-  tier: 'paid',
   tags: ['eye', 'drops', 'dropper', 'eye-care', 'contacts'],
   states: ['idle', 'dropping'],
   duration: 560,

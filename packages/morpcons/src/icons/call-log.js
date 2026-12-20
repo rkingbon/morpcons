@@ -11,7 +11,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'call-log',
   title: 'Call Log',
   category: 'messaging',
-  tier: 'paid',
   tags: ['call log', 'call history', 'recent calls', 'phone', 'list', 'calls'],
   states: ['idle', 'updated'],
   revert: { updated: 1800 },

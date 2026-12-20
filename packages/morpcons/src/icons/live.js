@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'live',
   title: 'Live',
   category: 'alerts',
-  tier: 'paid',
   tags: ['live', 'broadcast', 'streaming', 'on air', 'radio', 'signal', 'podcast', 'idle'],
   states: ['idle', 'live'],
   duration: 480,

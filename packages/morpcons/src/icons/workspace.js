@@ -11,7 +11,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'workspace',
   title: 'Workspace',
   category: 'layout',
-  tier: 'paid',
   tags: ['workspace', 'desktop', 'switch', 'spaces', 'virtual desktop', 'project'],
   states: ['first', 'second'],
   duration: 600,

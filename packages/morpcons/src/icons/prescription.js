@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'prescription',
   title: 'Prescription',
   category: 'health',
-  tier: 'paid',
   tags: ['prescription', 'rx', 'doctor', 'pharmacy', 'script'],
   states: ['idle', 'signed'],
   duration: 640,

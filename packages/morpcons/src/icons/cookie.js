@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'cookie',
   title: 'Cookie',
   category: 'food',
-  tier: 'paid',
   tags: ['cookie', 'biscuit', 'snack', 'sweet', 'bake'],
   states: ['whole', 'broken'],
   duration: 560,

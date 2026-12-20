@@ -12,7 +12,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'perimeter',
   title: 'Perimeter',
   category: 'geometry',
-  tier: 'paid',
   tags: ['perimeter', 'boundary', 'edge', 'outline', 'trace'],
   states: ['idle', 'traced'],
   duration: 900,

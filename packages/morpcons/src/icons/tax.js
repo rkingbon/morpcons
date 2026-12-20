@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'tax',
   title: 'Tax',
   category: 'money',
-  tier: 'paid',
   tags: ['tax', 'vat', 'filing', 'return', 'duty'],
   states: ['idle', 'filed'],
   revert: { filed: 1800 },

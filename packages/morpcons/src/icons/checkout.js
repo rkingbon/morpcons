@@ -11,7 +11,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'checkout',
   title: 'Checkout',
   category: 'retail',
-  tier: 'free',
   tags: ['checkout', 'pay', 'purchase', 'order', 'complete'],
   states: ['idle', 'processing', 'done'],
   duration: 600,

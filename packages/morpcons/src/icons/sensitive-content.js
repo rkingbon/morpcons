@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'sensitive-content',
   title: 'Sensitive Content',
   category: 'privacy',
-  tier: 'paid',
   tags: ['sensitive content', 'nsfw', 'content warning', 'blur media', 'spoiler', 'mature'],
   states: ['hidden', 'revealed'],
   duration: 700,

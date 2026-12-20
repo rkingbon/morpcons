@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'bold',
   title: 'Bold',
   category: 'text',
-  tier: 'free',
   tags: ['bold', 'strong', 'format', 'weight', 'text', 'b'],
   states: ['off', 'on'],
   duration: 520,

@@ -11,7 +11,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'section-sign',
   title: 'Section Sign',
   category: 'type',
-  tier: 'paid',
   tags: ['section', 'legal', 'paragraph', 'clause', 'law', 'sign'],
   states: ['hidden', 'shown'],
   duration: 620,

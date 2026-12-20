@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'cash-back',
   title: 'Cash Back',
   category: 'money',
-  tier: 'paid',
   tags: ['cashback', 'rewards', 'rebate', 'earn', 'bonus'],
   states: ['idle', 'earned'],
   revert: { earned: 1800 },

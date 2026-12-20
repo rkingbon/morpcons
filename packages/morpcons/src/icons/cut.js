@@ -21,7 +21,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'cut',
   title: 'Cut',
   category: 'text',
-  tier: 'free',
   tags: ['cut', 'scissors', 'clip', 'ctrl x', 'remove', 'trim'],
   states: ['idle', 'cut'],
   duration: 500,

@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'alarm-panel',
   title: 'Alarm Panel',
   category: 'privacy',
-  tier: 'paid',
   tags: ['alarm panel', 'security system', 'arm', 'disarm', 'home alarm', 'keypad'],
   states: ['disarmed', 'home', 'away'],
   duration: 520,

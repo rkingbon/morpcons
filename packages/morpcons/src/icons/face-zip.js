@@ -16,7 +16,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'face-zip',
   title: 'Zipped Mouth',
   category: 'faces',
-  tier: 'paid',
   tags: ['zip it', 'secret', 'quiet', 'no comment', 'silence', 'emoji'],
   states: ['open', 'zipped'],
   duration: 600,

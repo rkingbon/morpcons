@@ -6,7 +6,6 @@ export default registerLoader(defineLoader({
   name: 'orbit-dual',
   title: 'Dual orbit',
   category: 'orbit',
-  tier: 'paid',
   tags: ['orbit', 'planets', 'double', 'concentric', 'space', 'loading'],
   duration: 2400,
   still: 0.1,

@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'versus',
   title: 'Versus',
   category: 'games',
-  tier: 'paid',
   tags: ['versus', 'vs', 'battle', 'match', 'duel'],
   states: ['idle', 'fight'],
   duration: 520,

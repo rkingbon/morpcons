@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'call-block',
   title: 'Block Number',
   category: 'messaging',
-  tier: 'paid',
   tags: ['block number', 'block caller', 'spam call', 'reject', 'phone', 'blocked'],
   states: ['allowed', 'blocked'],
   duration: 480,

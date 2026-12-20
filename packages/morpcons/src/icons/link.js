@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'link',
   title: 'Link',
   category: 'text',
-  tier: 'free',
   tags: ['link', 'chain', 'url', 'hyperlink', 'unlink', 'connect', 'linked', 'unlinked'],
   states: ['linked', 'unlinked'],
   duration: 480,

@@ -21,7 +21,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'file-annotate',
   title: 'Annotate File',
   category: 'documents',
-  tier: 'paid',
   tags: ['annotate', 'markup', 'comment', 'review', 'notes'],
   states: ['idle', 'annotated'],
   duration: 640,

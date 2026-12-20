@@ -20,7 +20,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'fitting-room',
   title: 'Fitting Room',
   category: 'retail',
-  tier: 'paid',
   tags: ['fitting room', 'changing room', 'try on', 'booth', 'clothes'],
   states: ['open', 'occupied'],
   duration: 760,

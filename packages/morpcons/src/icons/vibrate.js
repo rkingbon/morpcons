@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'vibrate',
   title: 'Vibrate',
   category: 'hardware',
-  tier: 'paid',
   tags: ['vibrate', 'haptics', 'silent', 'buzz', 'phone', 'mode'],
   states: ['off', 'on'],
   duration: 520,

@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'cold-chain',
   title: 'Cold Chain',
   category: 'shipping',
-  tier: 'paid',
   tags: ['cold chain', 'refrigerated', 'frozen', 'temperature', 'perishable'],
   states: ['idle', 'cold'],
   duration: 640,

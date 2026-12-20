@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'self-timer',
   title: 'Self Timer',
   category: 'camera',
-  tier: 'free',
   tags: ['self', 'timer', 'countdown', 'delay'],
   states: ['off', 'counting'],
   duration: 900,

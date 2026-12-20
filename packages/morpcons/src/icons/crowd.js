@@ -17,7 +17,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'crowd',
   title: 'Crowd',
   category: 'people',
-  tier: 'paid',
   tags: ['crowd', 'audience', 'people', 'attendance', 'many', 'event'],
   states: ['sparse', 'full'],
   duration: 640,

@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'remote',
   title: 'Remote',
   category: 'audio-video',
-  tier: 'free',
   tags: ['remote', 'control', 'tv', 'clicker'],
   states: ['idle', 'pressed'],
   duration: 520,

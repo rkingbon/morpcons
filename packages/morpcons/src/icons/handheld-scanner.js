@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'handheld-scanner',
   title: 'Handheld Scanner',
   category: 'shipping',
-  tier: 'paid',
   tags: ['scanner', 'barcode gun', 'warehouse', 'scan', 'logistics'],
   states: ['idle', 'scanned'],
   duration: 520,

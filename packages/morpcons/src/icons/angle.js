@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'angle',
   title: 'Angle',
   category: 'geometry',
-  tier: 'paid',
   tags: ['angle', 'degrees', 'corner', 'arc', 'rotate'],
   states: ['acute', 'obtuse'],
   duration: 620,

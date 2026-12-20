@@ -27,7 +27,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'cube',
   title: 'Cube',
   category: 'geometry',
-  tier: 'free',
   tags: ['cube', '3d', 'box', 'block', 'solid'],
   states: ['front', 'rotated'],
   duration: 680,

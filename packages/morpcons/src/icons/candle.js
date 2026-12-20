@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'candle',
   title: 'Candle',
   category: 'household',
-  tier: 'paid',
   tags: ['candle', 'flame', 'light', 'cozy', 'relax'],
   states: ['unlit', 'lit'],
   duration: 560,

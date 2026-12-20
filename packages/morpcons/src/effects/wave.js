@@ -5,7 +5,6 @@ export default registerTextEffect(defineTextEffect({
   name: 'wave',
   title: 'Letter wave',
   category: 'text',
-  tier: 'paid',
   tags: ['wave', 'bounce', 'letters', 'playful', 'spring', 'celebrate'],
   duration: 650,
   stagger: 28,

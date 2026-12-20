@@ -11,7 +11,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'user-note',
   title: 'Contact Note',
   category: 'people',
-  tier: 'paid',
   tags: ['contact note', 'crm', 'notes', 'customer', 'person', 'log'],
   states: ['idle', 'noted'],
   duration: 680,

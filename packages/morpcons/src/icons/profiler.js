@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'profiler',
   title: 'Profiler',
   category: 'developer',
-  tier: 'paid',
   tags: ['profiler', 'performance', 'flame graph', 'cpu', 'trace', 'optimize'],
   states: ['idle', 'profiling'],
   duration: 560,

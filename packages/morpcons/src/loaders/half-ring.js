@@ -8,7 +8,6 @@ export default registerLoader(defineLoader({
   name: 'half-ring',
   title: 'Half ring',
   category: 'spinners',
-  tier: 'paid',
   tags: ['spinner', 'semicircle', 'half', 'ring', 'ease', 'loading'],
   duration: 1800,
   still: 0.3,

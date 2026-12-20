@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'exam',
   title: 'Exam',
   category: 'learning',
-  tier: 'free',
   tags: ['exam', 'test', 'grade', 'score', 'results'],
   states: ['ungraded', 'graded'],
   duration: 600,

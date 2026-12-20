@@ -14,7 +14,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'thunder',
   title: 'Thunder',
   category: 'sky',
-  tier: 'paid',
   tags: ['thunder', 'storm', 'rumble', 'cloud', 'weather'],
   states: ['idle', 'rumbling'],
   duration: 600,

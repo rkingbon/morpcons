@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'reading-list',
   title: 'Reading List',
   category: 'learning',
-  tier: 'paid',
   tags: ['reading list', 'to read', 'books', 'queue', 'syllabus'],
   states: ['idle', 'added'],
   duration: 540,

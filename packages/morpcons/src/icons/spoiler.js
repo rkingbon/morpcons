@@ -18,7 +18,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'spoiler',
   title: 'Spoiler',
   category: 'messaging',
-  tier: 'paid',
   tags: ['spoiler', 'hidden text', 'reveal', 'blur', 'secret', 'chat'],
   states: ['hidden', 'revealed'],
   duration: 560,

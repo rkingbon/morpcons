@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'footnote',
   title: 'Footnote',
   category: 'text',
-  tier: 'paid',
   tags: ['footnote', 'endnote', 'reference', 'note', 'citation', 'superscript'],
   states: ['hidden', 'shown'],
   duration: 620,

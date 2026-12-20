@@ -17,7 +17,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'bounce',
   title: 'Bounce',
   category: 'pointers',
-  tier: 'paid',
   tags: ['bounce', 'bounce rate', 'rebound', 'return', 'analytics', 'back'],
   states: ['idle', 'bounced'],
   duration: 560,

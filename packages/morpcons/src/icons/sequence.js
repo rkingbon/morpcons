@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'sequence',
   title: 'Sequence',
   category: 'math',
-  tier: 'paid',
   tags: ['sequence', 'series', 'pattern', 'next', 'progression'],
   states: ['idle', 'next'],
   duration: 680,

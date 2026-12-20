@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'human-review',
   title: 'Human Review',
   category: 'ai',
-  tier: 'paid',
   tags: ['human in the loop', 'review', 'approve', 'reject', 'oversight', 'moderation'],
   states: ['pending', 'approved', 'rejected'],
   duration: 480,

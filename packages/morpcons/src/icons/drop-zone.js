@@ -31,7 +31,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'drop-zone',
   title: 'Drop Zone',
   category: 'cursors',
-  tier: 'paid',
   tags: ['drop zone', 'drag and drop', 'upload', 'drop', 'file', 'area'],
   states: ['empty', 'hovered', 'dropped'],
   duration: 560,

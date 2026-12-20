@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'cache',
   title: 'Cache',
   category: 'developer',
-  tier: 'paid',
   tags: ['cache', 'fast', 'memory', 'speed', 'redis', 'store'],
   states: ['cold', 'warm'],
   duration: 560,

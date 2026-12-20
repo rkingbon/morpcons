@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'wiper',
   title: 'Wiper',
   category: 'vehicles',
-  tier: 'paid',
   tags: ['wiper', 'windshield', 'rain', 'wipe', 'car'],
   states: ['idle', 'wiping'],
   duration: 560,

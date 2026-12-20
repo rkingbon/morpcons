@@ -8,7 +8,6 @@ export default registerLoader(defineLoader({
   name: 'bars-wave',
   title: 'Bar wave',
   category: 'bars',
-  tier: 'free',
   tags: ['bars', 'wave', 'equalizer', 'audio', 'loading'],
   duration: 1000,
   still: 0.2,

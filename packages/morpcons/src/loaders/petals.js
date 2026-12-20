@@ -22,7 +22,6 @@ export default registerLoader(defineLoader({
   name: 'petals',
   title: 'Petals',
   category: 'spinners',
-  tier: 'paid',
   tags: ['spinner', 'petals', 'flower', 'radial', 'soft', 'fade'],
   duration: 1600,
   still: 0.3,

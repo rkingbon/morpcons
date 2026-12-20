@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'nib',
   title: 'Nib',
   category: 'creative',
-  tier: 'paid',
   tags: ['nib', 'fountain', 'pen', 'calligraphy'],
   states: ['idle', 'writing'],
   duration: 680,

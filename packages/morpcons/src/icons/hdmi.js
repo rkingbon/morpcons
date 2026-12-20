@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'hdmi',
   title: 'HDMI',
   category: 'hardware',
-  tier: 'paid',
   tags: ['hdmi', 'display cable', 'video out', 'port', 'connect', 'monitor'],
   states: ['unplugged', 'connected'],
   duration: 560,

@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'form',
   title: 'Form',
   category: 'documents',
-  tier: 'paid',
   tags: ['form', 'fields', 'application', 'survey', 'fill in'],
   states: ['empty', 'filled'],
   duration: 760,

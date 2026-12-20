@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'arrange',
   title: 'Arrange',
   category: 'layout',
-  tier: 'paid',
   tags: ['arrange', 'bring to front', 'send to back', 'order', 'stack', 'z-index'],
   states: ['back', 'front'],
   duration: 560,

@@ -14,7 +14,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'clamp',
   title: 'Clamp',
   category: 'workshop',
-  tier: 'paid',
   tags: ['clamp', 'vise', 'grip', 'hold'],
   states: ['open', 'clamped'],
   duration: 560,

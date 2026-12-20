@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'delivery-slot',
   title: 'Delivery Slot',
   category: 'shipping',
-  tier: 'paid',
   tags: ['delivery slot', 'time window', 'booking', 'schedule', 'groceries'],
   states: ['open', 'booked'],
   duration: 560,

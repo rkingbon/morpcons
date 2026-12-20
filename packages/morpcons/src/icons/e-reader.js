@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'e-reader',
   title: 'E-Reader',
   category: 'hardware',
-  tier: 'paid',
   tags: ['e-reader', 'kindle', 'ebook', 'read', 'book', 'device'],
   states: ['idle', 'page-turned'],
   duration: 620,

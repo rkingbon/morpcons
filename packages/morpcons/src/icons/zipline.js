@@ -12,7 +12,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'zipline',
   title: 'Zipline',
   category: 'trips',
-  tier: 'paid',
   tags: ['zipline', 'adventure', 'ride', 'cable'],
   states: ['idle', 'zipping'],
   duration: 700,

@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'binoculars',
   title: 'Binoculars',
   category: 'outdoors',
-  tier: 'free',
   tags: ['binoculars', 'birdwatching', 'look', 'explore', 'spot'],
   states: ['idle', 'looking'],
   duration: 520,

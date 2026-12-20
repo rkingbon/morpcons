@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'noodles',
   title: 'Noodles',
   category: 'food',
-  tier: 'paid',
   tags: ['noodles', 'ramen', 'bowl', 'pasta', 'asian'],
   states: ['idle', 'lifting'],
   duration: 600,

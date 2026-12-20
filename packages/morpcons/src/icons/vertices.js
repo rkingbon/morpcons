@@ -14,7 +14,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'vertices',
   title: 'Vertices',
   category: 'geometry',
-  tier: 'paid',
   tags: ['vertices', 'corners', 'points', 'nodes', 'polygon'],
   states: ['hidden', 'shown'],
   duration: 680,

@@ -27,7 +27,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'chart-slope',
   title: 'Slope Chart',
   category: 'data-visuals',
-  tier: 'paid',
   tags: ['slope', 'before after', 'change', 'comparison', 'rank'],
   states: ['before', 'after'],
   duration: 600,

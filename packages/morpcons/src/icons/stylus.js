@@ -17,7 +17,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'stylus',
   title: 'Stylus',
   category: 'hardware',
-  tier: 'paid',
   tags: ['stylus', 'pen', 'apple pencil', 'draw', 'tablet', 'write'],
   states: ['idle', 'writing'],
   duration: 600,

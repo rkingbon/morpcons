@@ -10,7 +10,6 @@ export default registerLoader(defineLoader({
   name: 'breathe',
   title: 'Breathe',
   category: 'pulse',
-  tier: 'paid',
   tags: ['breathe', 'calm', 'meditation', 'relax', 'pulse', 'mindful', 'wellness'],
   duration: 3200,
   still: 0.4,

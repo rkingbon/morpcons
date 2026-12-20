@@ -15,7 +15,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'penguin',
   title: 'Penguin',
   category: 'creatures',
-  tier: 'paid',
   tags: ['penguin', 'antarctic', 'bird', 'ice', 'cold'],
   states: ['standing', 'sliding'],
   duration: 600,

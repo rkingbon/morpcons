@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'i-beam',
   title: 'Text Cursor',
   category: 'cursors',
-  tier: 'free',
   tags: ['text cursor', 'caret', 'i-beam', 'type', 'insert', 'input'],
   states: ['idle', 'typing'],
   duration: 560,

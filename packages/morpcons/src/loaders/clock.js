@@ -6,7 +6,6 @@ export default registerLoader(defineLoader({
   name: 'clock',
   title: 'Clock',
   category: 'spinners',
-  tier: 'paid',
   tags: ['clock', 'time', 'wait', 'hands', 'watch', 'pending'],
   duration: 4800,
   still: 0.1,

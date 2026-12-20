@@ -34,7 +34,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'wand',
   title: 'Magic Wand',
   category: 'ai',
-  tier: 'paid',
   tags: ['wand', 'magic', 'ai', 'enhance', 'auto', 'generate', 'casting', 'sparkle'],
   states: ['idle', 'casting'],
   duration: 600,

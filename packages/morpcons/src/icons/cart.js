@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'cart',
   title: 'Add to Cart',
   category: 'retail',
-  tier: 'free',
   tags: ['cart', 'shopping', 'basket', 'add to cart', 'checkout', 'store', 'added', 'buy'],
   states: ['empty', 'added'],
   revert: { added: 1800 },

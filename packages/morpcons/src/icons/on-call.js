@@ -13,7 +13,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'on-call',
   title: 'On Call',
   category: 'people',
-  tier: 'paid',
   tags: ['on call', 'pager duty', 'standby', 'rotation', 'incident', 'duty'],
   states: ['off', 'on-call'],
   duration: 560,

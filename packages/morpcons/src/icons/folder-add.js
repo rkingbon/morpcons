@@ -12,7 +12,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'folder-add',
   title: 'New Folder',
   category: 'documents',
-  tier: 'free',
   tags: ['new folder', 'create folder', 'add', 'directory', 'organize'],
   states: ['idle', 'added'],
   revert: { added: 1600 },

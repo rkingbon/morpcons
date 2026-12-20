@@ -15,7 +15,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'treehouse',
   title: 'Treehouse',
   category: 'architecture',
-  tier: 'paid',
   tags: ['treehouse', 'kids', 'tree', 'hideout', 'play'],
   states: ['idle', 'occupied'],
   duration: 620,

@@ -12,7 +12,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'cloud-upload',
   title: 'Cloud Upload',
   category: 'networks',
-  tier: 'paid',
   tags: ['upload', 'cloud', 'sync', 'backup', 'uploading', 'save', 'done', 'storage'],
   states: ['idle', 'uploading', 'done'],
   revert: { done: 1800 },

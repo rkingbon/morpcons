@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'server',
   title: 'Server',
   category: 'networks',
-  tier: 'free',
   tags: ['server', 'host', 'backend', 'rack', 'infrastructure', 'hosting'],
   states: ['idle', 'active', 'error'],
   duration: 460,

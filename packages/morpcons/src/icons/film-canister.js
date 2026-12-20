@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'film-canister',
   title: 'Film Canister',
   category: 'camera',
-  tier: 'paid',
   tags: ['film', 'roll', 'analog', '35mm'],
   states: ['idle', 'winding'],
   duration: 700,

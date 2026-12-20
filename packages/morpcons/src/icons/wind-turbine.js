@@ -13,7 +13,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'wind-turbine',
   title: 'Wind Turbine',
   category: 'ecology',
-  tier: 'free',
   tags: ['wind', 'turbine', 'renewable', 'energy', 'power'],
   states: ['still', 'spinning'],
   duration: 700,

@@ -50,7 +50,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'inspect',
   title: 'Inspect',
   category: 'cursors',
-  tier: 'paid',
   tags: ['inspect', 'devtools', 'element', 'picker', 'select', 'debug'],
   states: ['idle', 'inspecting'],
   duration: 540,

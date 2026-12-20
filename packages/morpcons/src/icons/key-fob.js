@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'key-fob',
   title: 'Key Fob',
   category: 'vehicles',
-  tier: 'paid',
   tags: ['key', 'fob', 'remote', 'car', 'unlock'],
   states: ['idle', 'unlocking'],
   duration: 520,

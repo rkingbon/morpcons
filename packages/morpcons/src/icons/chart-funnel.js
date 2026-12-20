@@ -12,7 +12,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'chart-funnel',
   title: 'Funnel Chart',
   category: 'data-visuals',
-  tier: 'paid',
   tags: ['funnel', 'conversion', 'pipeline', 'sales', 'stages'],
   states: ['idle', 'converting'],
   duration: 520,

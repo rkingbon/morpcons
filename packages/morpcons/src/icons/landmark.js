@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'landmark',
   title: 'Landmark',
   category: 'maps',
-  tier: 'paid',
   tags: ['landmark', 'monument', 'sight', 'attraction', 'visited'],
   states: ['idle', 'visited'],
   duration: 520,

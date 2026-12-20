@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'call-merge',
   title: 'Merge Calls',
   category: 'messaging',
-  tier: 'paid',
   tags: ['merge calls', 'join calls', 'conference', 'three way', 'combine', 'phone'],
   states: ['two', 'merged'],
   duration: 560,

@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'mail-rules',
   title: 'Mail Rules',
   category: 'inbox',
-  tier: 'paid',
   tags: ['mail rules', 'filters', 'sort', 'automation', 'route', 'inbox rules'],
   states: ['idle', 'sorted'],
   duration: 700,

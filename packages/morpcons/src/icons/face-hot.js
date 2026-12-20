@@ -18,7 +18,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'face-hot',
   title: 'Overheated',
   category: 'faces',
-  tier: 'paid',
   tags: ['hot', 'overheated', 'heat', 'sweaty', 'summer', 'emoji'],
   states: ['idle', 'overheated'],
   duration: 560,

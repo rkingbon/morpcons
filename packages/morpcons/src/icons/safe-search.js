@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'safe-search',
   title: 'Safe Search',
   category: 'privacy',
-  tier: 'paid',
   tags: ['safe search', 'content filter', 'family', 'search', 'explicit', 'kids'],
   states: ['off', 'on'],
   duration: 560,

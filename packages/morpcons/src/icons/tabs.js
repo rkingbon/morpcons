@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'tabs',
   title: 'Tabs',
   category: 'layout',
-  tier: 'free',
   tags: ['tabs', 'tab bar', 'switch', 'navigation', 'sections', 'views'],
   states: ['first', 'second'],
   duration: 460,

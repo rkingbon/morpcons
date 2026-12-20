@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'tasks',
   title: 'Tasks',
   category: 'documents',
-  tier: 'paid',
   tags: ['tasks', 'checklist', 'todo', 'clipboard', 'done', 'list', 'complete', 'checked'],
   states: ['todo', 'done'],
   duration: 640,

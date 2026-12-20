@@ -14,7 +14,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'invest',
   title: 'Invest',
   category: 'money',
-  tier: 'paid',
   tags: ['invest', 'growth', 'returns', 'portfolio', 'wealth'],
   states: ['idle', 'growing'],
   duration: 640,

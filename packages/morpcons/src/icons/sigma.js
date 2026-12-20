@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'sigma',
   title: 'Sum',
   category: 'math',
-  tier: 'free',
   tags: ['sigma', 'sum', 'total', 'autosum', 'series'],
   states: ['idle', 'summed'],
   duration: 640,

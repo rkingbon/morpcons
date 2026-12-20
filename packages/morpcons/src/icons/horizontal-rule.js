@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'horizontal-rule',
   title: 'Divider',
   category: 'text',
-  tier: 'paid',
   tags: ['divider', 'horizontal rule', 'separator', 'hr', 'line', 'break'],
   states: ['hidden', 'shown'],
   duration: 600,

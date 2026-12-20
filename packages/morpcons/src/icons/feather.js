@@ -11,7 +11,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'feather',
   title: 'Feather',
   category: 'creatures',
-  tier: 'paid',
   tags: ['feather', 'light', 'bird', 'quill', 'soft'],
   states: ['idle', 'floating'],
   duration: 600,

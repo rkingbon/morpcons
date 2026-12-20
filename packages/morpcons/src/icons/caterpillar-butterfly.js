@@ -31,8 +31,7 @@ const caterpillar = align(
 export default registerMorpCon(defineMorpCon({
   name: 'caterpillar-butterfly',
   title: 'Caterpillar to Butterfly',
-  category: 'nature',
-  tier: 'paid',
+  category: 'creatures',
   tags: ['caterpillar', 'butterfly', 'cocoon', 'metamorphosis', 'transform', 'change', 'growth', 'insect', 'nature'],
   states: ['caterpillar', 'cocoon', 'butterfly'],
   duration: 720,

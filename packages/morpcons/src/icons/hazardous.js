@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'hazardous',
   title: 'Hazardous Goods',
   category: 'shipping',
-  tier: 'paid',
   tags: ['hazmat', 'dangerous goods', 'hazardous', 'flammable', 'warning'],
   states: ['idle', 'warning'],
   duration: 600,

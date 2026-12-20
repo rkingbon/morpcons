@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'ship',
   title: 'Ship',
   category: 'vehicles',
-  tier: 'paid',
   tags: ['ship', 'cruise', 'ferry', 'liner', 'sea'],
   states: ['docked', 'sailing'],
   duration: 620,

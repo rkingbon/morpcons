@@ -16,8 +16,7 @@ const pin = align([
 export default registerMorpCon(defineMorpCon({
   name: 'pin-flag',
   title: 'Pin to Flag',
-  category: 'travel',
-  tier: 'paid',
+  category: 'maps',
   tags: ['pin', 'location', 'marker', 'flag', 'destination', 'arrived', 'goal', 'milestone', 'map'],
   states: ['pin', 'flag'],
   duration: 640,

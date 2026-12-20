@@ -21,7 +21,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'rabbit',
   title: 'Rabbit',
   category: 'creatures',
-  tier: 'paid',
   tags: ['rabbit', 'bunny', 'hare', 'pet', 'easter'],
   states: ['sitting', 'hopping'],
   duration: 600,

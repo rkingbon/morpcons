@@ -15,7 +15,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'border',
   title: 'Border',
   category: 'maps',
-  tier: 'paid',
   tags: ['border', 'boundary', 'country', 'region', 'crossing'],
   states: ['open', 'closed'],
   duration: 560,

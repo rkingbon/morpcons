@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'rss',
   title: 'RSS Feed',
   category: 'networks',
-  tier: 'paid',
   tags: ['rss', 'feed', 'subscribe', 'broadcast', 'podcast', 'blog', 'news', 'on', 'off'],
   states: ['off', 'on'],
   duration: 560,

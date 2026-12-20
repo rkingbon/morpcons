@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'rank-change',
   title: 'Rank Change',
   category: 'pointers',
-  tier: 'paid',
   tags: ['rank', 'leaderboard', 'position', 'change', 'up down', 'delta'],
   states: ['up', 'same', 'down'],
   duration: 440,

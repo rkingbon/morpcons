@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'diacritic',
   title: 'Diacritic',
   category: 'type',
-  tier: 'paid',
   tags: ['accent', 'diacritic', 'special characters', 'umlaut', 'language', 'letter'],
   states: ['plain', 'accented'],
   duration: 560,

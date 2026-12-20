@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'fossil',
   title: 'Fossil',
   category: 'lab',
-  tier: 'paid',
   tags: ['fossil', 'ammonite', 'paleontology', 'dig', 'dinosaur'],
   states: ['buried', 'found'],
   duration: 600,

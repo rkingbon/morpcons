@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'ph-test',
   title: 'pH Test',
   category: 'lab',
-  tier: 'paid',
   tags: ['ph', 'acid', 'base', 'litmus', 'chemistry'],
   states: ['acid', 'neutral', 'base'],
   duration: 560,

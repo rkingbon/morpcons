@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'spin-bike',
   title: 'Exercise Bike',
   category: 'fitness',
-  tier: 'paid',
   tags: ['bike', 'spin', 'cycling', 'indoor', 'cardio'],
   states: ['idle', 'pedaling'],
   duration: 620,

@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'download',
   title: 'Download',
   category: 'pointers',
-  tier: 'paid',
   tags: ['download', 'save', 'export', 'progress', 'loading', 'done'],
   states: ['idle', 'loading', 'done'],
   revert: { done: 1800 },

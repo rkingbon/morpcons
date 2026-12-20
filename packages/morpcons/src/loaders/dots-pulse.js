@@ -9,7 +9,6 @@ export default registerLoader(defineLoader({
   name: 'dots-pulse',
   title: 'Pulsing dots',
   category: 'dots',
-  tier: 'paid',
   tags: ['dots', 'pulse', 'grow', 'scale', 'loading', 'ellipsis'],
   duration: 1200,
   still: 0.3,

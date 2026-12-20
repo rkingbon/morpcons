@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'tip',
   title: 'Tip',
   category: 'money',
-  tier: 'paid',
   tags: ['tip', 'gratuity', 'service', 'thanks', 'jar'],
   states: ['idle', 'added'],
   revert: { added: 1800 },

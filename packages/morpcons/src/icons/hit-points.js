@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'hit-points',
   title: 'Hit Points',
   category: 'games',
-  tier: 'paid',
   tags: ['hearts', 'lives', 'health', 'hp', 'game'],
   states: ['full', 'half', 'empty'],
   duration: 480,

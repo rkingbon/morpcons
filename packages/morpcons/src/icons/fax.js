@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'fax',
   title: 'Fax',
   category: 'documents',
-  tier: 'paid',
   tags: ['fax', 'facsimile', 'office', 'send', 'machine'],
   states: ['idle', 'sending'],
   duration: 640,

@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'bluesky',
   title: 'Bluesky',
   category: 'social',
-  tier: 'free',
   tags: ['social media', 'brand', 'bsky', 'microblogging'],
   states: ['idle', 'active'],
   duration: 360,

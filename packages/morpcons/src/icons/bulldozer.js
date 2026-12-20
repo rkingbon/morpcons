@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'bulldozer',
   title: 'Bulldozer',
   category: 'vehicles',
-  tier: 'paid',
   tags: ['bulldozer', 'dozer', 'construction', 'earthmover'],
   states: ['idle', 'pushing'],
   duration: 620,

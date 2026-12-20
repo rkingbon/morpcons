@@ -18,7 +18,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'salute',
   title: 'Salute',
   category: 'faces',
-  tier: 'paid',
   tags: ['salute', 'respect', 'yes sir', 'acknowledge', 'honor', 'emoji'],
   states: ['idle', 'saluting'],
   duration: 520,

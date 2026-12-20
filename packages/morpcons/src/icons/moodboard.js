@@ -24,7 +24,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'moodboard',
   title: 'Moodboard',
   category: 'creative',
-  tier: 'paid',
   tags: ['moodboard', 'inspiration', 'board', 'collage'],
   states: ['empty', 'pinned'],
   duration: 600,

@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'header',
   title: 'Header',
   category: 'layout',
-  tier: 'paid',
   tags: ['header', 'top bar', 'navbar', 'app bar', 'page', 'sticky'],
   states: ['hidden', 'shown'],
   duration: 560,

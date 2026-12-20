@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'mail-encrypted',
   title: 'Encrypted Email',
   category: 'inbox',
-  tier: 'paid',
   tags: ['encrypted email', 'secure mail', 'pgp', 's/mime', 'private', 'lock'],
   states: ['plain', 'encrypted'],
   duration: 600,

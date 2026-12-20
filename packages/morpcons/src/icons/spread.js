@@ -22,7 +22,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'spread',
   title: 'Spread',
   category: 'pointers',
-  tier: 'paid',
   tags: ['spread', 'distribute', 'radiate', 'broadcast', 'outward', 'expand'],
   states: ['together', 'spread'],
   duration: 520,

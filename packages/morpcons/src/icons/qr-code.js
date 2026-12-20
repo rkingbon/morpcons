@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'qr-code',
   title: 'QR Code',
   category: 'retail',
-  tier: 'free',
   tags: ['qr', 'code', 'scan', 'link', 'mobile'],
   states: ['idle', 'scanned'],
   duration: 600,

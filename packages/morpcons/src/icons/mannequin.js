@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'mannequin',
   title: 'Mannequin',
   category: 'retail',
-  tier: 'paid',
   tags: ['mannequin', 'fashion', 'display', 'outfit', 'boutique'],
   states: ['bare', 'dressed'],
   duration: 700,

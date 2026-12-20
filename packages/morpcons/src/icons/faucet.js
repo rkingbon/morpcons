@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'faucet',
   title: 'Faucet',
   category: 'household',
-  tier: 'free',
   tags: ['faucet', 'tap', 'sink', 'water', 'kitchen'],
   states: ['off', 'on'],
   duration: 560,

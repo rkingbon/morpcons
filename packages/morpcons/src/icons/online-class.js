@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'online-class',
   title: 'Online Class',
   category: 'learning',
-  tier: 'paid',
   tags: ['online class', 'e-learning', 'webinar', 'remote learning', 'virtual classroom'],
   states: ['idle', 'live'],
   duration: 520,

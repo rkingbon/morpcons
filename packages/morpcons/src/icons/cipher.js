@@ -20,7 +20,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'cipher',
   title: 'Cipher',
   category: 'type',
-  tier: 'paid',
   tags: ['cipher', 'encrypt', 'code', 'scramble', 'secret', 'encode'],
   states: ['plain', 'encrypted'],
   duration: 600,

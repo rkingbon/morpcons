@@ -43,7 +43,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'cube-net',
   title: 'Cube Net',
   category: 'geometry',
-  tier: 'paid',
   tags: ['net', 'unfold', 'cube', 'template', 'packaging'],
   states: ['folded', 'unfolded'],
   duration: 820,

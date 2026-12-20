@@ -15,7 +15,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'egg',
   title: 'Egg',
   category: 'food',
-  tier: 'paid',
   tags: ['egg', 'breakfast', 'fried', 'protein', 'cook'],
   states: ['raw', 'fried'],
   duration: 640,

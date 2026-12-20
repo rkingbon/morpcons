@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'crown',
   title: 'Crown',
   category: 'games',
-  tier: 'paid',
   tags: ['crown', 'premium', 'king', 'vip', 'pro', 'royal', 'winner', 'upgrade'],
   states: ['idle', 'premium'],
   duration: 560,

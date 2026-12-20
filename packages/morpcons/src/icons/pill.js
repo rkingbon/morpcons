@@ -11,7 +11,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'pill',
   title: 'Pill',
   category: 'health',
-  tier: 'free',
   tags: ['pill', 'capsule', 'medication', 'medicine', 'dose'],
   states: ['idle', 'taken'],
   duration: 560,

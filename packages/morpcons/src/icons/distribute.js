@@ -14,7 +14,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'distribute',
   title: 'Distribute',
   category: 'creative',
-  tier: 'paid',
   tags: ['distribute', 'spacing', 'even', 'align'],
   states: ['idle', 'distributed'],
   duration: 560,

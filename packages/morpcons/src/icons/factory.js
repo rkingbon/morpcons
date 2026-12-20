@@ -18,7 +18,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'factory',
   title: 'Factory',
   category: 'architecture',
-  tier: 'free',
   tags: ['factory', 'industry', 'manufacturing', 'plant', 'production'],
   states: ['idle', 'running'],
   duration: 620,

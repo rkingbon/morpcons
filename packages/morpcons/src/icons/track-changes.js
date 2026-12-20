@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'track-changes',
   title: 'Track Changes',
   category: 'text',
-  tier: 'paid',
   tags: ['track changes', 'revisions', 'suggest', 'edit mode', 'review', 'markup'],
   states: ['off', 'on'],
   duration: 680,

@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'topology',
   title: 'Topology',
   category: 'networks',
-  tier: 'paid',
   tags: ['topology', 'tree', 'network map', 'hierarchy', 'infrastructure', 'nodes'],
   states: ['collapsed', 'expanded'],
   duration: 560,

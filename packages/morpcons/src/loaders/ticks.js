@@ -9,7 +9,6 @@ export default registerLoader(defineLoader({
   name: 'ticks',
   title: 'Ticks',
   category: 'spinners',
-  tier: 'free',
   tags: ['spinner', 'ios', 'ticks', 'radial', 'activity', 'loading'],
   duration: 1000,
   still: 0.5,

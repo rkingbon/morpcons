@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'call-hold',
   title: 'Call On Hold',
   category: 'messaging',
-  tier: 'free',
   tags: ['on hold', 'hold call', 'pause', 'phone', 'waiting', 'call'],
   states: ['active', 'on-hold'],
   duration: 520,

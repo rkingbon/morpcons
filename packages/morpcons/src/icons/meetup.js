@@ -21,7 +21,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'meetup',
   title: 'Meetup',
   category: 'maps',
-  tier: 'paid',
   tags: ['meetup', 'meet', 'friends', 'rendezvous', 'pins'],
   states: ['apart', 'met'],
   duration: 620,

@@ -15,7 +15,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'whale',
   title: 'Whale',
   category: 'creatures',
-  tier: 'paid',
   tags: ['whale', 'ocean', 'sea', 'marine', 'mammal'],
   states: ['surfaced', 'spouting'],
   duration: 640,

@@ -14,7 +14,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'guides',
   title: 'Guides',
   category: 'creative',
-  tier: 'paid',
   tags: ['guides', 'lines', 'ruler', 'layout'],
   states: ['hidden', 'shown'],
   duration: 560,

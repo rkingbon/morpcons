@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'bandwidth',
   title: 'Bandwidth',
   category: 'networks',
-  tier: 'paid',
   tags: ['bandwidth', 'throughput', 'capacity', 'traffic', 'data', 'pipe'],
   states: ['low', 'high'],
   duration: 560,

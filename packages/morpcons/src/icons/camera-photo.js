@@ -20,8 +20,7 @@ const rays = Object.fromEntries([-60, -20, 20, 200, 240].map((a, i) => {
 export default registerMorpCon(defineMorpCon({
   name: 'camera-photo',
   title: 'Camera to Photo',
-  category: 'lifestyle',
-  tier: 'paid',
+  category: 'camera',
   tags: ['camera', 'photo', 'picture', 'snapshot', 'image', 'gallery', 'capture', 'memory'],
   states: ['camera', 'photo'],
   duration: 680,

@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'facebook',
   title: 'Facebook',
   category: 'social',
-  tier: 'free',
   tags: ['social media', 'brand', 'fb', 'network'],
   states: ['idle', 'active'],
   duration: 360,

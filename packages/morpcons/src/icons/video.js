@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'video',
   title: 'Video Call',
   category: 'camera',
-  tier: 'paid',
   tags: ['video', 'video call', 'meeting', 'conference', 'participant', 'stream', 'on', 'off'],
   states: ['on', 'off'],
   duration: 440,

@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'sort-alpha',
   title: 'Sort A to Z',
   category: 'type',
-  tier: 'free',
   tags: ['sort', 'a to z', 'alphabetical', 'order', 'ascending', 'descending'],
   states: ['asc', 'desc'],
   duration: 520,

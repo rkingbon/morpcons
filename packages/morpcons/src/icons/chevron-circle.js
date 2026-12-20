@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'chevron-circle',
   title: 'Chevron Circle',
   category: 'pointers',
-  tier: 'paid',
   tags: ['chevron', 'circle', 'expand', 'collapse', 'toggle', 'more'],
   states: ['collapsed', 'expanded'],
   duration: 460,

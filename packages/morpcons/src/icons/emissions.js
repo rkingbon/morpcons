@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'emissions',
   title: 'CO2 Emissions',
   category: 'ecology',
-  tier: 'free',
   tags: ['co2', 'emissions', 'carbon', 'pollution', 'climate'],
   states: ['high', 'low'],
   duration: 650,

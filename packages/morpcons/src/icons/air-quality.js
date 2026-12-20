@@ -14,7 +14,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'air-quality',
   title: 'Air Quality',
   category: 'sky',
-  tier: 'paid',
   tags: ['air', 'quality', 'aqi', 'pollution', 'smog'],
   states: ['good', 'poor'],
   duration: 620,

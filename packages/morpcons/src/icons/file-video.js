@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'file-video',
   title: 'Video File',
   category: 'documents',
-  tier: 'paid',
   tags: ['video file', 'mp4', 'movie', 'clip', 'media'],
   states: ['idle', 'playing'],
   duration: 480,

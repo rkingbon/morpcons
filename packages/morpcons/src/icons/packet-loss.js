@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'packet-loss',
   title: 'Packet Loss',
   category: 'networks',
-  tier: 'paid',
   tags: ['packet loss', 'unstable', 'lag', 'connection quality', 'jitter', 'drops'],
   states: ['stable', 'lossy'],
   duration: 600,

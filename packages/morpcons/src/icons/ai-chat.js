@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'ai-chat',
   title: 'AI Chat',
   category: 'ai',
-  tier: 'paid',
   tags: ['ai', 'chat', 'assistant', 'bot', 'message', 'thinking', 'copilot', 'done'],
   states: ['idle', 'thinking', 'done'],
   revert: { done: 1700 },

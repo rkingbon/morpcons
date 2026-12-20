@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'podium',
   title: 'Podium',
   category: 'fitness',
-  tier: 'paid',
   tags: ['podium', 'winner', 'rank', 'first', 'ceremony'],
   states: ['empty', 'first'],
   duration: 600,

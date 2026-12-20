@@ -19,8 +19,7 @@ const lift = { x: 2.8, y: -2.6, rotate: 8 };
 export default registerMorpCon(defineMorpCon({
   name: 'pizza-slice',
   title: 'Pizza Slice',
-  category: 'lifestyle',
-  tier: 'paid',
+  category: 'food',
   tags: ['pizza', 'slice', 'food', 'share', 'portion', 'split', 'italian', 'lunch', 'delivery'],
   states: ['whole', 'sliced'],
   duration: 640,

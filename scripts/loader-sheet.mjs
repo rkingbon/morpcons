@@ -89,8 +89,7 @@ for (const name of names) {
   }
   if (!def || def.kind !== 'loader') { problems.push(`${name}: default export is not a defineLoader() loader`); continue; }
   if (def.name !== name) problems.push(`${name}: file name and loader name ("${def.name}") differ`);
-  for (const k of ['title', 'category', 'tier']) if (!def[k]) problems.push(`${name}: missing ${k}`);
-  if (!['free', 'paid'].includes(def.tier)) problems.push(`${name}: tier must be "free" or "paid"`);
+  for (const k of ['title', 'category']) if (!def[k]) problems.push(`${name}: missing ${k}`);
   if (!def.tags?.length) problems.push(`${name}: add search tags`);
 
   // invalid values over a fine sweep
@@ -115,7 +114,7 @@ for (const name of names) {
   const frames = (grid ? [0, 0.25, 0.5, 0.75] : Array.from({ length: 10 }, (_, i) => i / 10)).map((p) => ({ svg: loaderSVG(def, { progress: p, size: 48 }), label: `p ${p}` }));
   const head = [{ svg: loaderSVG(def, { size: 48 }), label: 'still' }];
   if (!grid) head.push({ svg: loaderSVG(def, { size: 20 }), label: '20px', small: true });
-  rows.push({ title: `${def.name} · ${def.tier} · ${def.category} · ${def.duration}ms`, cells: [...head, ...frames] });
+  rows.push({ title: `${def.name} · ${def.category} · ${def.duration}ms`, cells: [...head, ...frames] });
 }
 
 /* ---------- compose ---------- */

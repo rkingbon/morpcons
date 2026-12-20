@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'roman-numeral',
   title: 'Roman Numeral',
   category: 'type',
-  tier: 'paid',
   tags: ['roman numeral', 'numerals', 'iv', 'classic', 'number', 'chapter'],
   states: ['arabic', 'roman'],
   duration: 600,

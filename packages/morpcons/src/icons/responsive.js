@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'responsive',
   title: 'Responsive',
   category: 'layout',
-  tier: 'paid',
   tags: ['responsive', 'breakpoints', 'mobile', 'device', 'adaptive', 'preview'],
   states: ['desktop', 'tablet', 'mobile'],
   duration: 620,

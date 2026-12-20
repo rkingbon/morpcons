@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'file-search',
   title: 'Search Files',
   category: 'documents',
-  tier: 'free',
   tags: ['search files', 'find', 'lookup', 'document search', 'query'],
   states: ['idle', 'found'],
   duration: 560,

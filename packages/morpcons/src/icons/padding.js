@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'padding',
   title: 'Padding',
   category: 'layout',
-  tier: 'paid',
   tags: ['padding', 'margin', 'spacing', 'inset', 'box model', 'gap'],
   states: ['none', 'padded'],
   duration: 600,

@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'audiobook',
   title: 'Audiobook',
   category: 'audio-video',
-  tier: 'paid',
   tags: ['audiobook', 'listen', 'book', 'story'],
   states: ['closed', 'playing'],
   duration: 680,

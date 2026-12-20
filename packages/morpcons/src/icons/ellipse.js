@@ -11,7 +11,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'ellipse',
   title: 'Ellipse',
   category: 'geometry',
-  tier: 'paid',
   tags: ['ellipse', 'oval', 'orbit', 'shape', 'stretch'],
   states: ['circle', 'ellipse'],
   duration: 600,

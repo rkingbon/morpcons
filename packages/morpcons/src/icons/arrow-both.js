@@ -11,7 +11,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'arrow-both',
   title: 'Two-Way Arrow',
   category: 'pointers',
-  tier: 'paid',
   tags: ['two way', 'bidirectional', 'both', 'horizontal', 'width', 'arrows'],
   states: ['left', 'both', 'right'],
   duration: 420,

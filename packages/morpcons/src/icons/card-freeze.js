@@ -15,7 +15,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'card-freeze',
   title: 'Freeze Card',
   category: 'money',
-  tier: 'paid',
   tags: ['freeze card', 'lock card', 'block', 'lost card', 'security'],
   states: ['active', 'frozen'],
   duration: 620,

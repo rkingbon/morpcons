@@ -15,7 +15,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'gps-fix',
   title: 'GPS Fix',
   category: 'maps',
-  tier: 'free',
   tags: ['gps', 'satellite', 'signal', 'fix', 'positioning'],
   states: ['searching', 'fixed'],
   duration: 480,

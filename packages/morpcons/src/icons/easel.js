@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'easel',
   title: 'Easel',
   category: 'creative',
-  tier: 'paid',
   tags: ['easel', 'canvas', 'painting', 'art'],
   states: ['blank', 'painted'],
   duration: 640,

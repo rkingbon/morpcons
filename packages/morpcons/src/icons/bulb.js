@@ -17,7 +17,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'bulb',
   title: 'Light Bulb',
   category: 'ai',
-  tier: 'free',
   tags: ['bulb', 'idea', 'light', 'lamp', 'tip', 'insight', 'on', 'off', 'suggestion'],
   states: ['off', 'on'],
   duration: 560,

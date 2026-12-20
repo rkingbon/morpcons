@@ -12,7 +12,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'user-role',
   title: 'User Role',
   category: 'people',
-  tier: 'free',
   tags: ['role', 'admin', 'owner', 'permissions', 'member', 'access level'],
   states: ['member', 'admin', 'owner'],
   duration: 560,

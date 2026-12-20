@@ -15,7 +15,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'cc-bcc',
   title: 'CC / BCC',
   category: 'inbox',
-  tier: 'paid',
   tags: ['cc', 'bcc', 'carbon copy', 'recipients', 'email', 'fields'],
   states: ['to', 'cc', 'bcc'],
   duration: 560,

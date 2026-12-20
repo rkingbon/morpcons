@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'reorder',
   title: 'Reorder',
   category: 'cursors',
-  tier: 'paid',
   tags: ['reorder', 'rearrange', 'sort', 'drag', 'move row', 'list'],
   states: ['idle', 'moved'],
   duration: 560,

@@ -14,7 +14,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'folder-shared',
   title: 'Shared Folder',
   category: 'documents',
-  tier: 'paid',
   tags: ['shared folder', 'team drive', 'collaborate', 'access', 'share'],
   states: ['private', 'shared'],
   duration: 560,

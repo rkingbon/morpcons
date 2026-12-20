@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'mail-star',
   title: 'Starred Email',
   category: 'inbox',
-  tier: 'paid',
   tags: ['starred', 'star', 'favorite', 'important', 'email', 'flagged'],
   states: ['idle', 'starred'],
   duration: 520,

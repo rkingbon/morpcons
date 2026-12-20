@@ -5,7 +5,6 @@ export default registerTextEffect(defineTextEffect({
   name: 'blur',
   title: 'Blur swap',
   category: 'text',
-  tier: 'paid',
   tags: ['blur', 'crossfade', 'swap', 'soft', 'status', 'label'],
   duration: 550,
   samples: ['Saving…', 'Saved', 'Syncing…', 'Up to date'],

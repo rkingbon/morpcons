@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'equals',
   title: 'Equals',
   category: 'math',
-  tier: 'free',
   tags: ['equals', 'equal', 'result', 'sum', 'operator'],
   states: ['idle', 'solved'],
   duration: 520,

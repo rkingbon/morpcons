@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'alarm-bell',
   title: 'Alarm Bell',
   category: 'alerts',
-  tier: 'paid',
   tags: ['alarm bell', 'fire alarm', 'school bell', 'ringing', 'emergency', 'alarm'],
   states: ['idle', 'ringing'],
   duration: 600,

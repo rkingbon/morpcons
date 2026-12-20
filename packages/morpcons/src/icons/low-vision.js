@@ -17,7 +17,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'low-vision',
   title: 'Low Vision',
   category: 'inclusive',
-  tier: 'paid',
   tags: ['low vision', 'vision', 'blur', 'sight', 'visual impairment', 'sharpen'],
   states: ['blurred', 'sharp'],
   duration: 520,

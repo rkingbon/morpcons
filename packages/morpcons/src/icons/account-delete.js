@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'account-delete',
   title: 'Delete Account',
   category: 'identity',
-  tier: 'paid',
   tags: ['delete account', 'remove account', 'close account', 'gdpr', 'erase', 'user'],
   states: ['active', 'deleted'],
   duration: 600,

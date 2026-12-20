@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'scrollbar',
   title: 'Scrollbar',
   category: 'layout',
-  tier: 'paid',
   tags: ['scrollbar', 'scroll', 'track', 'thumb', 'overflow', 'page'],
   states: ['idle', 'scrolling'],
   duration: 520,

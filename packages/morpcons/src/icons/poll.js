@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'poll',
   title: 'Poll',
   category: 'community',
-  tier: 'free',
   tags: ['poll', 'survey', 'vote', 'opinion', 'question', 'choices'],
   states: ['idle', 'voted'],
   duration: 680,

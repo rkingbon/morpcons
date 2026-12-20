@@ -23,8 +23,7 @@ const bud = align(
 export default registerMorpCon(defineMorpCon({
   name: 'bud-flower',
   title: 'Bud to Flower',
-  category: 'nature',
-  tier: 'paid',
+  category: 'outdoors',
   tags: ['bud', 'flower', 'bloom', 'blossom', 'spring', 'grow', 'plant', 'open', 'nature'],
   states: ['bud', 'bloom'],
   duration: 680,

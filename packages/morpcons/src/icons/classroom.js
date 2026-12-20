@@ -19,7 +19,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'classroom',
   title: 'Classroom',
   category: 'learning',
-  tier: 'paid',
   tags: ['classroom', 'class', 'school', 'lesson', 'room'],
   states: ['empty', 'in-session'],
   duration: 640,

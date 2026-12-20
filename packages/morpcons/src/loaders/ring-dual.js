@@ -8,7 +8,6 @@ export default registerLoader(defineLoader({
   name: 'ring-dual',
   title: 'Dual ring',
   category: 'spinners',
-  tier: 'paid',
   tags: ['spinner', 'ring', 'arc', 'double', 'circle', 'loading'],
   duration: 1600,
   still: 0.2,

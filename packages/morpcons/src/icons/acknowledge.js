@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'acknowledge',
   title: 'Acknowledge',
   category: 'alerts',
-  tier: 'paid',
   tags: ['acknowledge', 'ack', 'seen', 'confirm', 'alert', 'read'],
   states: ['unread', 'acknowledged'],
   duration: 640,

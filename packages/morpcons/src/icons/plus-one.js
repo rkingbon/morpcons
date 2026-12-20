@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'plus-one',
   title: 'Plus One',
   category: 'type',
-  tier: 'paid',
   tags: ['plus one', '+1', 'increment', 'add', 'count', 'upvote'],
   states: ['idle', 'added'],
   duration: 600,

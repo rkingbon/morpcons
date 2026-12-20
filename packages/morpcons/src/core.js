@@ -143,7 +143,6 @@ export function defineMorpCon(def) {
     }
   }
   return Object.freeze({
-    tier: 'free',
     category: 'general',
     tags: [],
     duration: 450,

@@ -14,7 +14,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'shovel',
   title: 'Shovel',
   category: 'workshop',
-  tier: 'paid',
   tags: ['shovel', 'dig', 'spade', 'garden'],
   states: ['idle', 'digging'],
   duration: 520,

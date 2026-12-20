@@ -18,7 +18,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'tamper-seal',
   title: 'Tamper Seal',
   category: 'privacy',
-  tier: 'paid',
   tags: ['tamper seal', 'tamper evident', 'seal', 'integrity', 'package', 'security'],
   states: ['intact', 'broken'],
   duration: 600,

@@ -8,7 +8,6 @@ export default registerLoader(defineLoader({
   name: 'dots-bounce',
   title: 'Bouncing dots',
   category: 'dots',
-  tier: 'free',
   tags: ['dots', 'bounce', 'typing', 'ellipsis', 'loading', 'wait'],
   duration: 1100,
   still: 0.1,

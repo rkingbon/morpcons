@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'swap',
   title: 'Swap',
   category: 'pointers',
-  tier: 'free',
   tags: ['swap', 'switch', 'exchange', 'reverse', 'toggle', 'trade'],
   states: ['idle', 'swapped'],
   duration: 520,

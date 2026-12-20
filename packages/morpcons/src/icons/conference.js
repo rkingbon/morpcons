@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'conference',
   title: 'Conference Call',
   category: 'messaging',
-  tier: 'paid',
   tags: ['conference call', 'group call', 'meeting', 'dial in', 'multi party', 'bridge'],
   states: ['idle', 'live'],
   duration: 600,

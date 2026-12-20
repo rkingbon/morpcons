@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'tip-jar',
   title: 'Tip Jar',
   category: 'community',
-  tier: 'paid',
   tags: ['tip', 'tip jar', 'donation', 'support creator', 'coins', 'gratuity'],
   states: ['idle', 'tipped'],
   duration: 760,

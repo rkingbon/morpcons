@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'member-card',
   title: 'Membership Card',
   category: 'identity',
-  tier: 'paid',
   tags: ['membership', 'member card', 'loyalty', 'pro', 'tier', 'subscription'],
   states: ['basic', 'pro'],
   duration: 620,

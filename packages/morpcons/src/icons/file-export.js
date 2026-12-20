@@ -11,7 +11,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'file-export',
   title: 'Export File',
   category: 'documents',
-  tier: 'free',
   tags: ['export', 'save as', 'output', 'download file', 'send out'],
   states: ['idle', 'exported'],
   duration: 520,

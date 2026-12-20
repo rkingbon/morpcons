@@ -13,7 +13,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'review',
   title: 'Review',
   category: 'community',
-  tier: 'free',
   tags: ['review', 'feedback', 'testimonial', 'rating', 'comment', 'opinion'],
   states: ['idle', 'written'],
   duration: 680,

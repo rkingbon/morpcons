@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'waypoint',
   title: 'Waypoint',
   category: 'maps',
-  tier: 'free',
   tags: ['waypoint', 'stop', 'marker', 'checkpoint', 'route'],
   states: ['idle', 'reached'],
   duration: 520,

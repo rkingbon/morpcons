@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'tooltip',
   title: 'Tooltip',
   category: 'layout',
-  tier: 'free',
   tags: ['tooltip', 'hint', 'popover', 'help', 'info', 'hover'],
   states: ['hidden', 'shown'],
   duration: 600,

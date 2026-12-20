@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'knob',
   title: 'Knob',
   category: 'audio-video',
-  tier: 'paid',
   tags: ['knob', 'dial', 'gain', 'level'],
   states: ['low', 'high'],
   duration: 600,

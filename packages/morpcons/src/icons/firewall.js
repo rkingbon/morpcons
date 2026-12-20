@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'firewall',
   title: 'Firewall',
   category: 'privacy',
-  tier: 'free',
   tags: ['firewall', 'network security', 'block', 'wall', 'protection', 'traffic'],
   states: ['off', 'on'],
   duration: 720,

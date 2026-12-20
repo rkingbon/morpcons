@@ -17,7 +17,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'place-favorite',
   title: 'Favorite Place',
   category: 'maps',
-  tier: 'paid',
   tags: ['favorite', 'place', 'saved', 'spot', 'heart'],
   states: ['idle', 'saved'],
   duration: 480,

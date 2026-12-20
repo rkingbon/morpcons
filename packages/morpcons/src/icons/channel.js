@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'channel',
   title: 'Channel',
   category: 'messaging',
-  tier: 'paid',
   tags: ['channel', 'room', 'topic', 'slack', 'discord', 'group'],
   states: ['idle', 'joined'],
   duration: 540,

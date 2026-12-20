@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'user-block',
   title: 'Block User',
   category: 'people',
-  tier: 'paid',
   tags: ['block', 'ban', 'blocked user', 'restrict', 'mute user', 'report'],
   states: ['idle', 'blocked'],
   duration: 600,

@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'certificate',
   title: 'Certificate',
   category: 'learning',
-  tier: 'free',
   tags: ['certificate', 'diploma', 'credential', 'award', 'completion'],
   states: ['idle', 'awarded'],
   duration: 560,

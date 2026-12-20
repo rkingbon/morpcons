@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'beach-ball',
   title: 'Beach Ball',
   category: 'trips',
-  tier: 'paid',
   tags: ['beach', 'ball', 'summer', 'play', 'pool'],
   states: ['still', 'bouncing'],
   duration: 520,

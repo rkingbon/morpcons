@@ -12,7 +12,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'ordinal',
   title: 'Ordinal',
   category: 'type',
-  tier: 'paid',
   tags: ['ordinal', '1st', 'rank', 'position', 'place', 'number'],
   states: ['plain', 'ordinal'],
   duration: 560,

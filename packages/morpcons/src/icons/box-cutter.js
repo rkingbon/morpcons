@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'box-cutter',
   title: 'Box Cutter',
   category: 'workshop',
-  tier: 'paid',
   tags: ['box', 'cutter', 'knife', 'utility', 'blade'],
   states: ['retracted', 'extended'],
   duration: 480,

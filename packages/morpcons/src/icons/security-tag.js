@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'security-tag',
   title: 'Security Tag',
   category: 'retail',
-  tier: 'paid',
   tags: ['security tag', 'anti-theft', 'eas', 'store security', 'tag'],
   states: ['attached', 'removed'],
   duration: 760,

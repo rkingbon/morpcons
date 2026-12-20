@@ -16,7 +16,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'semicircle',
   title: 'Semicircle',
   category: 'geometry',
-  tier: 'paid',
   tags: ['semicircle', 'half circle', 'dome', 'arc', 'shape'],
   states: ['half', 'full'],
   duration: 620,

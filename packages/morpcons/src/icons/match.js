@@ -13,7 +13,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'match',
   title: 'Match',
   category: 'community',
-  tier: 'paid',
   tags: ['match', 'dating', 'connection', 'pair', 'love', 'compatible'],
   states: ['idle', 'matched'],
   duration: 680,

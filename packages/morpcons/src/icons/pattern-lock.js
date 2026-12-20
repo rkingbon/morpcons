@@ -29,7 +29,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'pattern-lock',
   title: 'Pattern Lock',
   category: 'identity',
-  tier: 'paid',
   tags: ['pattern lock', 'unlock', 'android', 'gesture', 'dots', 'swipe'],
   states: ['idle', 'drawn'],
   duration: 620,

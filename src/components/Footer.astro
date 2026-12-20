@@ -8,24 +8,24 @@ import { icons } from 'morpcons/icons';
     <div class="foot-brand">
       <Logo />
       <p>{site.tagline}</p>
-      <p class="mono ver">v{site.version} · {icons.length} icons (preview)</p>
+      <p class="mono ver">v{site.version} · {icons.length} icons · MIT</p>
     </div>
     <nav aria-label="Product">
       <h2>Product</h2>
       <a href="/library">Library</a>
-      <a href="/#pricing">Pricing</a>
       <a href="/docs">Docs</a>
+      <a href="/icons">All icons</a>
     </nav>
-    <nav aria-label="Owner">
-      <h2>Setup</h2>
-      <a href="/docs/polar-setup">Polar setup</a>
-      <a href="/docs/unlock">License keys</a>
+    <nav aria-label="Open source">
+      <h2>Open source</h2>
+      <a href={site.github} rel="noopener">GitHub</a>
+      <a href={`${site.github}/blob/main/CONTRIBUTING.md`} rel="noopener">Contributing</a>
+      <a href={`${site.github}/issues`} rel="noopener">Report an issue</a>
     </nav>
     <nav aria-label="Legal">
       <h2>Legal</h2>
-      <a href="/license">License terms</a>
-      <a href="/docs/license">Commercial use</a>
-      {site.portalUrl && <a href={site.portalUrl} rel="noopener">Customer portal</a>}
+      <a href="/docs/license">MIT license</a>
+      <a href={site.npm} rel="noopener">npm package</a>
     </nav>
   </div>
 </footer>

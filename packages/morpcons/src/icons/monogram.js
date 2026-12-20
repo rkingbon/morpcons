@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'monogram',
   title: 'Monogram',
   category: 'type',
-  tier: 'free',
   tags: ['monogram', 'initials', 'logo', 'brand', 'letters', 'avatar'],
   states: ['idle', 'framed'],
   duration: 560,

@@ -11,7 +11,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'speed-dial',
   title: 'Speed Dial',
   category: 'messaging',
-  tier: 'paid',
   tags: ['speed dial', 'favorite', 'shortcut', 'quick call', 'phone', 'contact'],
   states: ['idle', 'dialing'],
   duration: 620,

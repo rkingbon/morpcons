@@ -13,7 +13,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'component',
   title: 'Component',
   category: 'creative',
-  tier: 'paid',
   tags: ['component', 'instance', 'symbol', 'design', 'system'],
   states: ['main', 'instance'],
   duration: 600,

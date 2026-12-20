@@ -13,8 +13,7 @@ const rock = align([
 export default registerMorpCon(defineMorpCon({
   name: 'rock-diamond',
   title: 'Rock to Diamond',
-  category: 'commerce',
-  tier: 'paid',
+  category: 'money',
   tags: ['rock', 'stone', 'diamond', 'gem', 'jewel', 'premium', 'value', 'luxury', 'refine'],
   states: ['rock', 'diamond'],
   duration: 720,

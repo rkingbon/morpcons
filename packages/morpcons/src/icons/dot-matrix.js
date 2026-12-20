@@ -33,7 +33,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'dot-matrix',
   title: 'Dot Matrix',
   category: 'type',
-  tier: 'paid',
   tags: ['dot matrix', 'led sign', 'marquee', 'display', 'ticker', 'scrolling text'],
   states: ['idle', 'scrolling'],
   duration: 400,

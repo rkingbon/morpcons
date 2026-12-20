@@ -16,7 +16,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'focus',
   title: 'Focus',
   category: 'camera',
-  tier: 'free',
   tags: ['focus', 'autofocus', 'sharp', 'lens'],
   states: ['blurred', 'focused'],
   duration: 480,

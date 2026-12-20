@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'kanban',
   title: 'Kanban',
   category: 'layout',
-  tier: 'paid',
   tags: ['kanban', 'board', 'columns', 'cards', 'trello', 'workflow'],
   states: ['idle', 'moved'],
   duration: 640,

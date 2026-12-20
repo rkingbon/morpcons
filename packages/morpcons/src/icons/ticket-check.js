@@ -13,8 +13,7 @@ const dashes = 'M 15 8.4 L 15 9.4 M 15 11.5 L 15 12.5 M 15 14.6 L 15 15.6';
 export default registerMorpCon(defineMorpCon({
   name: 'ticket-check',
   title: 'Ticket Scanned',
-  category: 'commerce',
-  tier: 'paid',
+  category: 'trips',
   tags: ['ticket', 'scan', 'check in', 'admission', 'event', 'pass', 'verified', 'booking', 'valid'],
   states: ['ticket', 'scanned'],
   duration: 760,

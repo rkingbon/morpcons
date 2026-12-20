@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'dumbbell',
   title: 'Dumbbell',
   category: 'fitness',
-  tier: 'free',
   tags: ['dumbbell', 'weights', 'gym', 'workout', 'strength'],
   states: ['idle', 'lifting'],
   duration: 560,

@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'plumb-bob',
   title: 'Plumb Bob',
   category: 'workshop',
-  tier: 'paid',
   tags: ['plumb', 'bob', 'vertical', 'line'],
   states: ['swinging', 'still'],
   duration: 900,

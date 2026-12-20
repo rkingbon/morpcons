@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'selfie-check',
   title: 'Selfie Check',
   category: 'identity',
-  tier: 'paid',
   tags: ['selfie', 'liveness', 'kyc', 'face match', 'identity check', 'verify'],
   states: ['idle', 'matching', 'matched'],
   revert: { matched: 1700 },

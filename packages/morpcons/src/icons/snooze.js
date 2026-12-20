@@ -12,7 +12,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'snooze',
   title: 'Snooze',
   category: 'time',
-  tier: 'free',
   tags: ['snooze', 'later', 'remind later', 'zzz', 'alarm'],
   states: ['ringing', 'snoozed'],
   duration: 680,

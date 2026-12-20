@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'modal',
   title: 'Modal',
   category: 'layout',
-  tier: 'free',
   tags: ['modal', 'dialog', 'popup', 'overlay', 'window', 'lightbox'],
   states: ['closed', 'open'],
   duration: 520,

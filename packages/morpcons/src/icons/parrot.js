@@ -13,7 +13,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'parrot',
   title: 'Parrot',
   category: 'creatures',
-  tier: 'paid',
   tags: ['parrot', 'bird', 'talk', 'tropical', 'pet'],
   states: ['idle', 'talking'],
   duration: 520,

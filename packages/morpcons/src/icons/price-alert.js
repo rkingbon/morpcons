@@ -11,7 +11,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'price-alert',
   title: 'Price Alert',
   category: 'retail',
-  tier: 'paid',
   tags: ['price alert', 'watch price', 'notify', 'deal alert', 'tracker'],
   states: ['off', 'on'],
   duration: 800,

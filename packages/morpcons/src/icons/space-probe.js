@@ -14,7 +14,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'space-probe',
   title: 'Space Probe',
   category: 'lab',
-  tier: 'paid',
   tags: ['probe', 'satellite', 'voyager', 'space', 'signal'],
   states: ['idle', 'transmitting'],
   duration: 600,

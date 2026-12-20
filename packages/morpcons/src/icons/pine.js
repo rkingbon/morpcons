@@ -21,7 +21,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'pine',
   title: 'Pine Tree',
   category: 'outdoors',
-  tier: 'paid',
   tags: ['pine', 'fir', 'evergreen', 'christmas', 'forest'],
   states: ['bare', 'snowy'],
   duration: 600,

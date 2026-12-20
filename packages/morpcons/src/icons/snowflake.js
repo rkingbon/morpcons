@@ -23,7 +23,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'snowflake',
   title: 'Snowflake',
   category: 'sky',
-  tier: 'paid',
   tags: ['snowflake', 'winter', 'freeze', 'cold', 'frost'],
   states: ['idle', 'spinning'],
   duration: 650,

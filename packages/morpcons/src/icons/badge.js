@@ -18,7 +18,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'badge',
   title: 'Badge',
   category: 'community',
-  tier: 'free',
   tags: ['badge', 'achievement', 'earned', 'reward', 'gamification', 'profile'],
   states: ['locked', 'earned'],
   duration: 640,

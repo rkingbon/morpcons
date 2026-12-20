@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'buy-again',
   title: 'Buy Again',
   category: 'retail',
-  tier: 'paid',
   tags: ['buy again', 'reorder', 'repeat order', 'replenish', 'frequently bought'],
   states: ['idle', 'reordered'],
   duration: 760,

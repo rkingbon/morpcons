@@ -11,7 +11,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'mesh',
   title: 'Mesh Network',
   category: 'networks',
-  tier: 'paid',
   tags: ['mesh', 'network', 'nodes', 'reroute', 'iot', 'coverage'],
   states: ['idle', 'rerouting'],
   duration: 560,

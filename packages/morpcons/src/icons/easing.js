@@ -14,7 +14,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'easing',
   title: 'Easing',
   category: 'creative',
-  tier: 'paid',
   tags: ['easing', 'curve', 'animation', 'timing'],
   states: ['linear', 'ease'],
   duration: 560,

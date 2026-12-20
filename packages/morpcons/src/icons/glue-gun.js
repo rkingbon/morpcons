@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'glue-gun',
   title: 'Glue Gun',
   category: 'workshop',
-  tier: 'paid',
   tags: ['glue', 'glue gun', 'craft', 'diy', 'hot glue'],
   states: ['idle', 'dispensing'],
   duration: 520,

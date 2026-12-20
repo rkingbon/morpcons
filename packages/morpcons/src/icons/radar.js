@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'radar',
   title: 'Radar',
   category: 'networks',
-  tier: 'paid',
   tags: ['radar', 'scan', 'detect', 'nearby', 'sweep', 'search'],
   states: ['idle', 'scanning'],
   duration: 520,

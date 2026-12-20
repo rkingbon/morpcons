@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'age-check',
   title: 'Age Verification',
   category: 'identity',
-  tier: 'paid',
   tags: ['age verification', '18+', 'adult', 'restricted', 'age gate', 'verify'],
   states: ['unverified', 'verified'],
   duration: 560,

@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'schema',
   title: 'Schema',
   category: 'developer',
-  tier: 'paid',
   tags: ['schema', 'erd', 'tables', 'relations', 'model', 'database'],
   states: ['collapsed', 'expanded'],
   duration: 560,

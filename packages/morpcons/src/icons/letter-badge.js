@@ -12,7 +12,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'letter-badge',
   title: 'Letter Badge',
   category: 'type',
-  tier: 'paid',
   tags: ['letter badge', 'option', 'choice', 'a b', 'circle letter', 'label'],
   states: ['a', 'b'],
   duration: 520,

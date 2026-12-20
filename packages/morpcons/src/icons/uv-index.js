@@ -16,7 +16,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'uv-index',
   title: 'UV Index',
   category: 'sky',
-  tier: 'paid',
   tags: ['uv', 'ultraviolet', 'sunburn', 'index', 'sun'],
   states: ['low', 'high'],
   duration: 620,

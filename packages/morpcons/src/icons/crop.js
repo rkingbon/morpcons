@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'crop',
   title: 'Crop',
   category: 'creative',
-  tier: 'paid',
   tags: ['crop', 'trim', 'cut', 'resize', 'image', 'frame', 'edit', 'cropping'],
   states: ['idle', 'cropping'],
   duration: 460,

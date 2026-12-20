@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'bus-stop',
   title: 'Bus Stop',
   category: 'vehicles',
-  tier: 'paid',
   tags: ['bus', 'stop', 'station', 'shelter', 'transit'],
   states: ['waiting', 'arriving'],
   duration: 700,

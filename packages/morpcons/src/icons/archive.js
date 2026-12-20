@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'archive',
   title: 'Archive',
   category: 'documents',
-  tier: 'paid',
   tags: ['archive', 'box', 'store', 'file away', 'archived', 'storage', 'inbox'],
   states: ['idle', 'archived'],
   duration: 640,

@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'handle',
   title: 'Username',
   category: 'identity',
-  tier: 'paid',
   tags: ['username', 'handle', 'at', 'available', 'taken', 'profile name'],
   states: ['available', 'taken'],
   duration: 500,

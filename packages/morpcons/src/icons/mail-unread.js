@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'mail-unread',
   title: 'Unread Mail',
   category: 'inbox',
-  tier: 'free',
   tags: ['unread', 'mark unread', 'new mail', 'email', 'badge', 'notification'],
   states: ['read', 'unread'],
   duration: 560,

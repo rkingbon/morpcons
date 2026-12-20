@@ -24,7 +24,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'voice-message',
   title: 'Voice Message',
   category: 'messaging',
-  tier: 'free',
   tags: ['voice message', 'voice note', 'audio message', 'record', 'chat', 'walkie'],
   states: ['idle', 'recording', 'sent'],
   revert: { sent: 1600 },

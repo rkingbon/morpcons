@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'north-up',
   title: 'North Up',
   category: 'maps',
-  tier: 'paid',
   tags: ['orientation', 'north', 'heading', 'rotate', 'map'],
   states: ['north-up', 'heading-up'],
   duration: 620,

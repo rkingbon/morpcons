@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'citation',
   title: 'Citation',
   category: 'ai',
-  tier: 'paid',
   tags: ['citation', 'source', 'reference', 'footnote', 'cite', 'ai answer'],
   states: ['hidden', 'shown'],
   duration: 560,

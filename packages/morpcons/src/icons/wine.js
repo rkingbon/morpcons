@@ -12,7 +12,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'wine',
   title: 'Wine Glass',
   category: 'food',
-  tier: 'free',
   tags: ['wine', 'glass', 'drink', 'bar', 'red'],
   states: ['empty', 'full'],
   duration: 600,

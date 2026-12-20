@@ -12,7 +12,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'heat-gun',
   title: 'Heat Gun',
   category: 'workshop',
-  tier: 'paid',
   tags: ['heat gun', 'hot air', 'diy', 'strip paint', 'tool'],
   states: ['off', 'on'],
   duration: 560,

@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'unfold',
   title: 'Unfold',
   category: 'pointers',
-  tier: 'paid',
   tags: ['unfold', 'fold', 'expand vertical', 'collapse', 'space', 'arrows'],
   states: ['folded', 'unfolded'],
   duration: 480,

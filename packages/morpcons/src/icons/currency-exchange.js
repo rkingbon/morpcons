@@ -22,7 +22,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'currency-exchange',
   title: 'Currency Exchange',
   category: 'money',
-  tier: 'paid',
   tags: ['exchange', 'forex', 'convert', 'fx', 'rate'],
   states: ['a', 'b'],
   duration: 650,

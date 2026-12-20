@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'drill',
   title: 'Drill',
   category: 'workshop',
-  tier: 'free',
   tags: ['drill', 'power', 'tool', 'bore'],
   states: ['idle', 'drilling'],
   duration: 460,

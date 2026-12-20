@@ -16,7 +16,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'viewpoint',
   title: 'Viewpoint',
   category: 'trips',
-  tier: 'paid',
   tags: ['viewpoint', 'scenic', 'lookout', 'vista', 'photo'],
   states: ['idle', 'scenic'],
   duration: 520,

@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'wind-direction',
   title: 'Wind Direction',
   category: 'sky',
-  tier: 'free',
   tags: ['wind', 'direction', 'bearing', 'compass', 'forecast'],
   states: ['north', 'east', 'south', 'west'],
   duration: 560,

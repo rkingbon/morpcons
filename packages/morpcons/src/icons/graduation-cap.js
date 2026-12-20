@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'graduation-cap',
   title: 'Graduation Cap',
   category: 'learning',
-  tier: 'free',
   tags: ['graduation', 'cap', 'degree', 'graduate', 'education'],
   states: ['idle', 'tossed'],
   duration: 640,

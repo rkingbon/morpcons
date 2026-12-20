@@ -22,7 +22,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'grab',
   title: 'Grab',
   category: 'cursors',
-  tier: 'free',
   tags: ['grab', 'grabbing', 'hand', 'hold', 'drag', 'pick up'],
   states: ['open', 'grabbing'],
   duration: 520,

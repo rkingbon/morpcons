@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'hashtag',
   title: 'Hashtag',
   category: 'community',
-  tier: 'free',
   tags: ['hashtag', 'topic', 'tag', 'trending', 'social', 'keyword'],
   states: ['idle', 'trending'],
   duration: 640,

@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'doorstep',
   title: 'Doorstep Delivery',
   category: 'shipping',
-  tier: 'paid',
   tags: ['doorstep', 'delivered', 'home delivery', 'porch', 'drop'],
   states: ['idle', 'delivered'],
   revert: { delivered: 1800 },

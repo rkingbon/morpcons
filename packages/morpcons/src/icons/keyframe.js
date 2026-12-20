@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'keyframe',
   title: 'Keyframe',
   category: 'audio-video',
-  tier: 'paid',
   tags: ['keyframe', 'animation', 'timeline', 'motion'],
   states: ['idle', 'set'],
   duration: 480,

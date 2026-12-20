@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'bubble-wrap',
   title: 'Bubble Wrap',
   category: 'shipping',
-  tier: 'paid',
   tags: ['bubble wrap', 'packing', 'padding', 'protect', 'fragile'],
   states: ['idle', 'popped'],
   duration: 700,

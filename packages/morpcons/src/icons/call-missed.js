@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'call-missed',
   title: 'Missed Call',
   category: 'messaging',
-  tier: 'free',
   tags: ['missed call', 'call log', 'unanswered', 'phone', 'notification', 'calls'],
   states: ['idle', 'missed'],
   duration: 520,

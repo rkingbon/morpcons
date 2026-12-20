@@ -13,7 +13,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'fit-screen',
   title: 'Fit to Screen',
   category: 'layout',
-  tier: 'paid',
   tags: ['fit', 'fit to screen', 'zoom to fit', 'frame', 'actual size', 'view'],
   states: ['fitted', 'actual'],
   duration: 500,

@@ -32,7 +32,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'mind-map',
   title: 'Mind Map',
   category: 'learning',
-  tier: 'paid',
   tags: ['mind map', 'brainstorm', 'ideas', 'concept map', 'diagram'],
   states: ['collapsed', 'expanded'],
   duration: 620,

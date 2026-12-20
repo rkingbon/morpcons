@@ -14,7 +14,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'avatar',
   title: 'Avatar',
   category: 'identity',
-  tier: 'free',
   tags: ['avatar', 'profile picture', 'photo', 'user', 'account', 'upload'],
   states: ['empty', 'set'],
   duration: 560,

@@ -19,7 +19,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'screenshot',
   title: 'Screenshot',
   category: 'camera',
-  tier: 'free',
   tags: ['screenshot', 'capture', 'screen', 'grab'],
   states: ['idle', 'captured'],
   duration: 700,

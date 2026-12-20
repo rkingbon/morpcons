@@ -12,7 +12,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'handoff',
   title: 'Agent Handoff',
   category: 'ai',
-  tier: 'paid',
   tags: ['handoff', 'agent', 'transfer', 'escalate', 'relay', 'pass'],
   states: ['idle', 'handed-off'],
   duration: 600,

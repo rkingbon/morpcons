@@ -11,7 +11,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'stopwatch',
   title: 'Stopwatch',
   category: 'time',
-  tier: 'free',
   tags: ['stopwatch', 'chronometer', 'lap', 'race', 'timing'],
   states: ['reset', 'running', 'paused'],
   duration: 520,

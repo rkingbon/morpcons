@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'cutlery',
   title: 'Cutlery',
   category: 'food',
-  tier: 'free',
   tags: ['cutlery', 'fork', 'knife', 'restaurant', 'dining'],
   states: ['closed', 'open'],
   duration: 520,

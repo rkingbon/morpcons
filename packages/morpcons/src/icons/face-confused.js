@@ -17,7 +17,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'face-confused',
   title: 'Confused',
   category: 'faces',
-  tier: 'paid',
   tags: ['confused', 'puzzled', 'unsure', 'huh', 'question', 'emoji'],
   states: ['idle', 'confused'],
   duration: 560,

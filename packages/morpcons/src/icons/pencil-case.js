@@ -17,7 +17,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'pencil-case',
   title: 'Pencil Case',
   category: 'learning',
-  tier: 'paid',
   tags: ['pencil case', 'stationery', 'pouch', 'school supplies', 'pens'],
   states: ['closed', 'open'],
   duration: 600,

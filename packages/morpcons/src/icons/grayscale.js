@@ -12,7 +12,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'grayscale',
   title: 'Grayscale',
   category: 'inclusive',
-  tier: 'paid',
   tags: ['grayscale', 'monochrome', 'display', 'color filter', 'focus', 'digital wellbeing'],
   states: ['color', 'gray'],
   duration: 600,

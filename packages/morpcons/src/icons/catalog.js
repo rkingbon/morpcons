@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'catalog',
   title: 'Catalog',
   category: 'retail',
-  tier: 'paid',
   tags: ['catalog', 'brochure', 'products', 'collection', 'browse'],
   states: ['closed', 'open'],
   duration: 720,

@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'grapes',
   title: 'Grapes',
   category: 'food',
-  tier: 'paid',
   tags: ['grapes', 'fruit', 'vine', 'wine', 'bunch'],
   states: ['full', 'picked'],
   duration: 600,

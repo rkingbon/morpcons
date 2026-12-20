@@ -8,7 +8,6 @@ export default registerLoader(defineLoader({
   name: 'arc-swing',
   title: 'Arc swing',
   category: 'spinners',
-  tier: 'paid',
   tags: ['spinner', 'pendulum', 'swing', 'arc', 'rock', 'loading'],
   duration: 1600,
   still: 0.2,

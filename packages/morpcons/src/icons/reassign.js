@@ -16,7 +16,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'reassign',
   title: 'Reassign',
   category: 'people',
-  tier: 'paid',
   tags: ['reassign', 'transfer', 'hand over', 'owner change', 'escalate', 'delegate'],
   states: ['a', 'b'],
   duration: 700,

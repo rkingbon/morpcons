@@ -12,7 +12,6 @@ export default registerLoader(defineLoader({
   name: 'triangle',
   title: 'Triangle chase',
   category: 'shapes',
-  tier: 'paid',
   tags: ['triangle', 'chase', 'shape', 'path', 'geometric', 'loading'],
   duration: 3600,
   still: 0.08,

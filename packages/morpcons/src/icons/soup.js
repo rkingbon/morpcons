@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'soup',
   title: 'Soup',
   category: 'food',
-  tier: 'paid',
   tags: ['soup', 'bowl', 'stew', 'broth', 'warm'],
   states: ['cold', 'hot'],
   duration: 600,

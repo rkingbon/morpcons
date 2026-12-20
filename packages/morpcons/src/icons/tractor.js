@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'tractor',
   title: 'Tractor',
   category: 'vehicles',
-  tier: 'paid',
   tags: ['tractor', 'farm', 'agriculture', 'plow'],
   states: ['idle', 'plowing'],
   duration: 600,

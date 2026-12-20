@@ -12,7 +12,6 @@ export default registerLoader(defineLoader({
   name: 'dots-typing',
   title: 'Typing bubble',
   category: 'dots',
-  tier: 'paid',
   tags: ['dots', 'typing', 'chat', 'message', 'bubble', 'conversation', 'ellipsis'],
   duration: 1200,
   still: 0.12,

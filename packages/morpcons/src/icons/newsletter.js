@@ -23,7 +23,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'newsletter',
   title: 'Newsletter',
   category: 'inbox',
-  tier: 'free',
   tags: ['newsletter', 'subscribe', 'email list', 'digest', 'news', 'updates'],
   states: ['unsubscribed', 'subscribed'],
   duration: 680,

@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'panel-bottom',
   title: 'Bottom Panel',
   category: 'layout',
-  tier: 'paid',
   tags: ['panel', 'bottom panel', 'terminal', 'console', 'drawer', 'layout', 'collapse', 'expand'],
   states: ['open', 'closed'],
   duration: 440,

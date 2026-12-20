@@ -15,7 +15,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'drawing-tablet',
   title: 'Drawing Tablet',
   category: 'hardware',
-  tier: 'paid',
   tags: ['drawing tablet', 'pen tablet', 'wacom', 'design', 'draw', 'input'],
   states: ['idle', 'drawing'],
   duration: 600,

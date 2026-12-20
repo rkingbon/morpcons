@@ -11,7 +11,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'ghost',
   title: 'Ghost',
   category: 'games',
-  tier: 'paid',
   tags: ['ghost', 'spooky', 'halloween', 'phantom'],
   states: ['idle', 'scared'],
   duration: 520,

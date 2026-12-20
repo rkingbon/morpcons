@@ -13,7 +13,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'ram',
   title: 'Memory',
   category: 'hardware',
-  tier: 'paid',
   tags: ['ram', 'memory', 'stick', 'dimm', 'upgrade', 'module'],
   states: ['idle', 'active'],
   duration: 560,

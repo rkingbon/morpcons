@@ -15,7 +15,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'swipe-card',
   title: 'Swipe',
   category: 'community',
-  tier: 'paid',
   tags: ['swipe', 'dating', 'match', 'like', 'pass', 'tinder'],
   states: ['left', 'right'],
   duration: 680,

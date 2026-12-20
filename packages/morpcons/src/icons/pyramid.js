@@ -46,7 +46,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'pyramid',
   title: 'Pyramid',
   category: 'geometry',
-  tier: 'paid',
   tags: ['pyramid', '3d', 'tetrahedron', 'solid', 'apex'],
   states: ['front', 'rotated'],
   duration: 720,

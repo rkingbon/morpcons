@@ -13,7 +13,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'tennis',
   title: 'Tennis',
   category: 'fitness',
-  tier: 'paid',
   tags: ['tennis', 'racket', 'ball', 'court', 'serve'],
   states: ['idle', 'serving'],
   duration: 560,

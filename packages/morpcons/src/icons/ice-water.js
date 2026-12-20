@@ -27,8 +27,7 @@ const melt = align([
 export default registerMorpCon(defineMorpCon({
   name: 'ice-water',
   title: 'Ice to Water',
-  category: 'weather',
-  tier: 'free',
+  category: 'sky',
   tags: ['ice', 'water', 'melt', 'drop', 'cube', 'temperature', 'thaw', 'liquid', 'cold', 'warm'],
   states: ['ice', 'melting', 'drop'],
   duration: 700,

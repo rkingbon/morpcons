@@ -23,7 +23,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'mean',
   title: 'Average',
   category: 'math',
-  tier: 'paid',
   tags: ['average', 'mean', 'median', 'statistics', 'level'],
   states: ['scattered', 'averaged'],
   duration: 720,

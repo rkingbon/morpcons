@@ -27,8 +27,7 @@ for (let i = 0; i < 8; i++) {
 export default registerMorpCon(defineMorpCon({
   name: 'sun-cloud',
   title: 'Sun to Cloud',
-  category: 'weather',
-  tier: 'paid',
+  category: 'sky',
   tags: ['sun', 'cloud', 'weather', 'cloudy', 'overcast', 'forecast', 'partly cloudy', 'sky'],
   states: ['sunny', 'cloudy'],
   duration: 680,

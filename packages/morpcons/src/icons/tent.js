@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'tent',
   title: 'Tent',
   category: 'trips',
-  tier: 'free',
   tags: ['tent', 'camping', 'camp', 'outdoors', 'shelter'],
   states: ['closed', 'open'],
   duration: 560,

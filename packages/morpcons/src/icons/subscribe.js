@@ -11,7 +11,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'subscribe',
   title: 'Subscribe',
   category: 'community',
-  tier: 'free',
   tags: ['subscribe', 'channel', 'youtube', 'notifications', 'follow', 'creator'],
   states: ['idle', 'subscribed'],
   duration: 900,

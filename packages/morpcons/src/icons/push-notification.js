@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'push-notification',
   title: 'Push Notification',
   category: 'alerts',
-  tier: 'free',
   tags: ['push notification', 'mobile alert', 'phone', 'banner', 'notify', 'app'],
   states: ['idle', 'received'],
   duration: 640,

@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'crowdfund',
   title: 'Crowdfund',
   category: 'community',
-  tier: 'paid',
   tags: ['crowdfunding', 'kickstarter', 'backers', 'funding goal', 'campaign', 'pledge'],
   states: ['funding', 'funded'],
   duration: 800,

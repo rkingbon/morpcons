@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'castle',
   title: 'Castle',
   category: 'architecture',
-  tier: 'paid',
   tags: ['castle', 'fortress', 'palace', 'medieval', 'kingdom'],
   states: ['closed', 'open'],
   duration: 620,

@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'dining-table',
   title: 'Table Reservation',
   category: 'food',
-  tier: 'paid',
   tags: ['table', 'reservation', 'booking', 'restaurant', 'dining'],
   states: ['free', 'reserved'],
   duration: 560,

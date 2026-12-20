@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'sticky-note',
   title: 'Sticky Note',
   category: 'documents',
-  tier: 'free',
   tags: ['sticky note', 'post-it', 'memo', 'reminder', 'note'],
   states: ['idle', 'peeled'],
   duration: 560,

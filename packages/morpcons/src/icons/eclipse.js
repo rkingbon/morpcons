@@ -14,7 +14,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'eclipse',
   title: 'Eclipse',
   category: 'sky',
-  tier: 'paid',
   tags: ['eclipse', 'solar', 'sun', 'moon', 'astronomy'],
   states: ['none', 'total'],
   duration: 650,

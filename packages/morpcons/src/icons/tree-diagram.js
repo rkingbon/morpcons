@@ -19,7 +19,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'tree-diagram',
   title: 'Probability Tree',
   category: 'math',
-  tier: 'paid',
   tags: ['probability', 'tree', 'outcomes', 'branches', 'chance'],
   states: ['collapsed', 'expanded'],
   duration: 760,

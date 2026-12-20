@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'twitch',
   title: 'Twitch',
   category: 'social',
-  tier: 'free',
   tags: ['social media', 'brand', 'streaming', 'gaming'],
   states: ['idle', 'active'],
   duration: 360,

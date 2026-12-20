@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'underline',
   title: 'Underline',
   category: 'text',
-  tier: 'free',
   tags: ['underline', 'format', 'text', 'u', 'emphasis', 'line'],
   states: ['off', 'on'],
   duration: 480,

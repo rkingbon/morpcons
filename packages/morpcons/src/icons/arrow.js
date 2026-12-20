@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'arrow',
   title: 'Arrow',
   category: 'pointers',
-  tier: 'paid',
   tags: ['arrow', 'direction', 'left', 'up', 'right', 'down', 'rotate', 'pointer'],
   states: ['left', 'up', 'right', 'down'],
   duration: 420,

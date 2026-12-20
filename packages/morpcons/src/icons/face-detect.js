@@ -20,7 +20,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'face-detect',
   title: 'Face Detect',
   category: 'camera',
-  tier: 'paid',
   tags: ['face', 'detect', 'recognition', 'portrait'],
   states: ['idle', 'detected'],
   duration: 520,

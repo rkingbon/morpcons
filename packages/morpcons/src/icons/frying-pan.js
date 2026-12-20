@@ -11,7 +11,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'frying-pan',
   title: 'Frying Pan',
   category: 'food',
-  tier: 'paid',
   tags: ['pan', 'frying', 'skillet', 'cook', 'sizzle'],
   states: ['idle', 'sizzling'],
   duration: 560,

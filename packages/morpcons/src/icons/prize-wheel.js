@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'prize-wheel',
   title: 'Prize Wheel',
   category: 'games',
-  tier: 'paid',
   tags: ['prize', 'wheel', 'spin', 'fortune', 'reward'],
   states: ['idle', 'spinning'],
   duration: 700,

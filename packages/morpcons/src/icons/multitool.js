@@ -12,7 +12,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'multitool',
   title: 'Multitool',
   category: 'workshop',
-  tier: 'paid',
   tags: ['multitool', 'swiss', 'army', 'knife'],
   states: ['closed', 'open'],
   duration: 600,

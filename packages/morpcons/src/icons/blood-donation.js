@@ -13,7 +13,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'blood-donation',
   title: 'Blood Donation',
   category: 'health',
-  tier: 'paid',
   tags: ['blood', 'donate', 'donor', 'drop', 'transfusion'],
   states: ['idle', 'donated'],
   duration: 640,

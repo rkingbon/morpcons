@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'cash-register',
   title: 'Cash Register',
   category: 'retail',
-  tier: 'paid',
   tags: ['cash register', 'till', 'checkout', 'cashier', 'sale'],
   states: ['closed', 'open'],
   duration: 680,

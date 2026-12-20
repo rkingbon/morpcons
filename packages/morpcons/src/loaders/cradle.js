@@ -20,7 +20,6 @@ export default registerLoader(defineLoader({
   name: 'cradle',
   title: "Newton's cradle",
   category: 'orbit',
-  tier: 'paid',
   tags: ['newton', 'cradle', 'pendulum', 'physics', 'swing', 'balls'],
   duration: 1400,
   still: 0.25,

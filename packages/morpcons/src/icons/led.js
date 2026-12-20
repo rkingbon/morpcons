@@ -17,7 +17,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'led',
   title: 'LED',
   category: 'hardware',
-  tier: 'paid',
   tags: ['led', 'light', 'indicator', 'diode', 'status', 'lamp'],
   states: ['off', 'on'],
   duration: 480,

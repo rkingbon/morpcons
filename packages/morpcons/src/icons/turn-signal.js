@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'turn-signal',
   title: 'Turn Signal',
   category: 'vehicles',
-  tier: 'paid',
   tags: ['turn', 'signal', 'indicator', 'blinker', 'direction'],
   states: ['off', 'left', 'right'],
   duration: 360,

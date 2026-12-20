@@ -15,7 +15,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'scheduled-payment',
   title: 'Scheduled Payment',
   category: 'money',
-  tier: 'paid',
   tags: ['scheduled', 'autopay', 'future payment', 'standing order', 'due'],
   states: ['idle', 'scheduled'],
   duration: 700,

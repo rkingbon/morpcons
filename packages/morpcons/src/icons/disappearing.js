@@ -14,7 +14,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'disappearing',
   title: 'Disappearing Messages',
   category: 'messaging',
-  tier: 'paid',
   tags: ['disappearing messages', 'ephemeral', 'self destruct', 'timer', 'privacy', 'chat'],
   states: ['off', 'on'],
   duration: 600,

@@ -14,7 +14,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'cave',
   title: 'Cave',
   category: 'outdoors',
-  tier: 'paid',
   tags: ['cave', 'cavern', 'explore', 'rock', 'spelunk'],
   states: ['dark', 'lit'],
   duration: 600,

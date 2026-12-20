@@ -15,7 +15,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'flip-clock',
   title: 'Flip Clock',
   category: 'time',
-  tier: 'paid',
   tags: ['flip clock', 'digital', 'retro', 'split flap', 'time'],
   states: ['idle', 'flipping'],
   duration: 680,

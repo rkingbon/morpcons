@@ -5,8 +5,7 @@ import { circle, line, rect } from '../shapes.js';
 export default registerMorpCon(defineMorpCon({
   name: 'phone-laptop',
   title: 'Phone to Laptop',
-  category: 'tech',
-  tier: 'paid',
+  category: 'hardware',
   tags: ['phone', 'tablet', 'laptop', 'devices', 'responsive', 'mobile', 'desktop', 'screen', 'breakpoint'],
   states: ['phone', 'tablet', 'laptop'],
   duration: 620,

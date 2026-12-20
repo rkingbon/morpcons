@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'whisk',
   title: 'Whisk',
   category: 'food',
-  tier: 'paid',
   tags: ['whisk', 'baking', 'mix', 'beat', 'kitchen'],
   states: ['idle', 'whisking'],
   duration: 560,

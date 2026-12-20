@@ -12,8 +12,7 @@ const awning = (dip) => blob([
 export default registerMorpCon(defineMorpCon({
   name: 'store-open',
   title: 'Store Open',
-  category: 'commerce',
-  tier: 'paid',
+  category: 'retail',
   tags: ['store', 'shop', 'storefront', 'open', 'closed', 'business', 'market', 'retail'],
   states: ['closed', 'open'],
   duration: 700,

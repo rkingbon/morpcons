@@ -21,7 +21,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'drone',
   title: 'Drone',
   category: 'vehicles',
-  tier: 'paid',
   tags: ['drone', 'quadcopter', 'aerial', 'uav'],
   states: ['grounded', 'flying'],
   duration: 620,

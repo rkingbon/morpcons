@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'calendar-remove',
   title: 'Remove Event',
   category: 'time',
-  tier: 'paid',
   tags: ['remove event', 'cancel', 'delete event', 'unschedule', 'calendar'],
   states: ['idle', 'removed'],
   duration: 620,

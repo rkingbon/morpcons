@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'smart-glasses',
   title: 'Smart Glasses',
   category: 'hardware',
-  tier: 'paid',
   tags: ['smart glasses', 'ar', 'augmented reality', 'wearable', 'glasses', 'display'],
   states: ['off', 'on'],
   duration: 520,

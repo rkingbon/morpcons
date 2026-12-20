@@ -19,7 +19,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'blizzard',
   title: 'Blizzard',
   category: 'sky',
-  tier: 'paid',
   tags: ['blizzard', 'snowstorm', 'wind', 'winter', 'storm'],
   states: ['calm', 'blowing'],
   duration: 650,

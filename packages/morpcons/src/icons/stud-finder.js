@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'stud-finder',
   title: 'Stud Finder',
   category: 'workshop',
-  tier: 'paid',
   tags: ['stud', 'finder', 'wall', 'detect', 'beam'],
   states: ['idle', 'found'],
   duration: 620,

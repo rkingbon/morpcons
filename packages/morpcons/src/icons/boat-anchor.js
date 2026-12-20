@@ -10,8 +10,7 @@ const ring = align(ellipsePts(12, 4.7, 2.2, 2.2, 9), sail);
 export default registerMorpCon(defineMorpCon({
   name: 'boat-anchor',
   title: 'Boat to Anchor',
-  category: 'travel',
-  tier: 'paid',
+  category: 'vehicles',
   tags: ['boat', 'sailboat', 'anchor', 'harbor', 'sea', 'sailing', 'cruise', 'dock', 'stop', 'nautical'],
   states: ['sailing', 'anchored'],
   duration: 680,

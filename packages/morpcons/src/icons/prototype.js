@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'prototype',
   title: 'Prototype',
   category: 'creative',
-  tier: 'paid',
   tags: ['prototype', 'link', 'flow', 'interaction'],
   states: ['idle', 'linked'],
   duration: 560,

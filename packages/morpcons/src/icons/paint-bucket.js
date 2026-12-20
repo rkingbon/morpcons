@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'paint-bucket',
   title: 'Paint Bucket',
   category: 'creative',
-  tier: 'free',
   tags: ['paint', 'bucket', 'fill', 'color'],
   states: ['empty', 'filled'],
   duration: 620,

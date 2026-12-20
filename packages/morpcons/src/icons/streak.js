@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'streak',
   title: 'Streak',
   category: 'community',
-  tier: 'paid',
   tags: ['streak', 'daily', 'habit', 'consecutive', 'keep going', 'fire'],
   states: ['broken', 'active'],
   duration: 640,

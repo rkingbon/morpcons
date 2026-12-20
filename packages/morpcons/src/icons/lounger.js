@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'lounger',
   title: 'Lounger',
   category: 'trips',
-  tier: 'paid',
   tags: ['lounger', 'sunbed', 'deck', 'chair', 'beach'],
   states: ['upright', 'reclined'],
   duration: 600,

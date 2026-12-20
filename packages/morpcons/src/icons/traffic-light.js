@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'traffic-light',
   title: 'Traffic Light',
   category: 'vehicles',
-  tier: 'free',
   tags: ['traffic', 'light', 'signal', 'stop', 'go'],
   states: ['red', 'amber', 'green'],
   duration: 480,

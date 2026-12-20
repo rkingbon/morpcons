@@ -26,7 +26,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'satellite',
   title: 'Satellite',
   category: 'networks',
-  tier: 'paid',
   tags: ['satellite', 'orbit', 'space', 'gps', 'transmit', 'uplink'],
   states: ['idle', 'transmitting'],
   duration: 560,

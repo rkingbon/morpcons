@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'solar-panel',
   title: 'Solar Panel',
   category: 'ecology',
-  tier: 'free',
   tags: ['solar', 'panel', 'renewable', 'energy', 'sun'],
   states: ['idle', 'charging'],
   duration: 650,

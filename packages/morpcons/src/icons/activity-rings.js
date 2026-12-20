@@ -20,7 +20,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'activity-rings',
   title: 'Activity Rings',
   category: 'fitness',
-  tier: 'free',
   tags: ['activity', 'rings', 'goals', 'move', 'progress'],
   states: ['empty', 'closed'],
   duration: 650,

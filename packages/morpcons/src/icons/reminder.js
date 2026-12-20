@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'reminder',
   title: 'Reminder',
   category: 'alerts',
-  tier: 'paid',
   tags: ['reminder', 'remind me', 'alert', 'set reminder', 'todo', 'notify'],
   states: ['idle', 'set'],
   duration: 620,

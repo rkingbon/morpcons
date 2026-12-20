@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'sports-bottle',
   title: 'Sports Bottle',
   category: 'fitness',
-  tier: 'paid',
   tags: ['bottle', 'water', 'hydration', 'sport', 'sipper'],
   states: ['empty', 'full'],
   duration: 600,

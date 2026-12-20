@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'luggage-cart',
   title: 'Luggage Cart',
   category: 'trips',
-  tier: 'paid',
   tags: ['luggage', 'cart', 'trolley', 'airport', 'bags'],
   states: ['empty', 'loaded'],
   duration: 640,

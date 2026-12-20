@@ -14,7 +14,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'automation',
   title: 'Automation',
   category: 'ai',
-  tier: 'free',
   tags: ['automation', 'auto', 'gear', 'bolt', 'rules', 'zap'],
   states: ['off', 'on'],
   duration: 520,

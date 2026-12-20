@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'greeting-card',
   title: 'Greeting Card',
   category: 'inbox',
-  tier: 'paid',
   tags: ['greeting card', 'card', 'birthday', 'holiday', 'ecard', 'wishes'],
   states: ['closed', 'open'],
   duration: 680,

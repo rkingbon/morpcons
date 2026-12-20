@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'segmented',
   title: 'Segmented Control',
   category: 'layout',
-  tier: 'paid',
   tags: ['segmented control', 'toggle group', 'switch', 'options', 'tabs', 'pill'],
   states: ['left', 'right'],
   duration: 460,

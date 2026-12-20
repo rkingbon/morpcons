@@ -8,7 +8,6 @@ export default registerLoader(defineLoader({
   name: 'orbit',
   title: 'Orbit',
   category: 'orbit',
-  tier: 'free',
   tags: ['orbit', 'planet', 'satellite', 'circle', 'space', 'loading'],
   duration: 1400,
   still: 0.15,

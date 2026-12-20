@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'step-over',
   title: 'Step Over',
   category: 'developer',
-  tier: 'paid',
   tags: ['step over', 'debugger', 'next', 'step', 'debug', 'continue'],
   states: ['idle', 'stepped'],
   duration: 520,

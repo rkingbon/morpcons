@@ -12,7 +12,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'guitar',
   title: 'Guitar',
   category: 'audio-video',
-  tier: 'paid',
   tags: ['guitar', 'music', 'instrument', 'strum'],
   states: ['idle', 'strumming'],
   duration: 560,

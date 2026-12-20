@@ -23,7 +23,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'thermostat',
   title: 'Thermostat',
   category: 'household',
-  tier: 'free',
   tags: ['thermostat', 'heating', 'cooling', 'climate', 'nest'],
   states: ['cool', 'off', 'heat'],
   duration: 560,

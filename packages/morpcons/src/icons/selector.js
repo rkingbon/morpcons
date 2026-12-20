@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'selector',
   title: 'Selector',
   category: 'pointers',
-  tier: 'free',
   tags: ['selector', 'select', 'up down', 'combobox', 'picker', 'chevrons'],
   states: ['idle', 'open'],
   duration: 400,

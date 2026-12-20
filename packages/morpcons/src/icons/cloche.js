@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'cloche',
   title: 'Serving Cloche',
   category: 'food',
-  tier: 'paid',
   tags: ['cloche', 'serve', 'dish', 'restaurant', 'dinner'],
   states: ['covered', 'revealed'],
   duration: 600,

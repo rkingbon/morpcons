@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'phishing',
   title: 'Phishing',
   category: 'privacy',
-  tier: 'paid',
   tags: ['phishing', 'scam', 'fraud', 'email scam', 'hook', 'security awareness'],
   states: ['idle', 'caught'],
   duration: 560,

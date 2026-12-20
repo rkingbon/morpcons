@@ -14,7 +14,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'coral',
   title: 'Coral Reef',
   category: 'ecology',
-  tier: 'paid',
   tags: ['coral', 'reef', 'ocean', 'bleaching', 'marine'],
   states: ['healthy', 'bleached'],
   duration: 760,

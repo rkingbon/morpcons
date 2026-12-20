@@ -16,7 +16,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'spellcheck',
   title: 'Spellcheck',
   category: 'text',
-  tier: 'paid',
   tags: ['spellcheck', 'spelling', 'typo', 'proofread', 'grammar', 'check'],
   states: ['idle', 'checking', 'correct'],
   duration: 560,

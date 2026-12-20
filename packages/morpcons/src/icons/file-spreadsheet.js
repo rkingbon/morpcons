@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'file-spreadsheet',
   title: 'Spreadsheet File',
   category: 'documents',
-  tier: 'paid',
   tags: ['spreadsheet', 'xlsx', 'csv', 'sheet', 'table'],
   states: ['empty', 'filled'],
   duration: 600,

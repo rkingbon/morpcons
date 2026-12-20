@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'microscope',
   title: 'Microscope',
   category: 'lab',
-  tier: 'free',
   tags: ['microscope', 'biology', 'lab', 'zoom', 'research'],
   states: ['idle', 'focusing'],
   duration: 520,

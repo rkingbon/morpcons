@@ -25,7 +25,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'abc-blocks',
   title: 'ABC Blocks',
   category: 'learning',
-  tier: 'paid',
   tags: ['abc', 'blocks', 'kids', 'alphabet', 'preschool'],
   states: ['scattered', 'stacked'],
   duration: 620,

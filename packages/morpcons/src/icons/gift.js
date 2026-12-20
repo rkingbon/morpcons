@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'gift',
   title: 'Gift',
   category: 'retail',
-  tier: 'paid',
   tags: ['gift', 'present', 'reward', 'surprise', 'birthday', 'bonus', 'open', 'box'],
   states: ['closed', 'open'],
   duration: 600,

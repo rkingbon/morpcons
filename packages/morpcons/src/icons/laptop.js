@@ -27,7 +27,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'laptop',
   title: 'Laptop',
   category: 'hardware',
-  tier: 'paid',
   tags: ['laptop', 'notebook', 'computer', 'macbook', 'device', 'open', 'closed', 'sleep'],
   states: ['open', 'closed'],
   duration: 560,

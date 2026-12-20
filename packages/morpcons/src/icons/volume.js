@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'volume',
   title: 'Volume',
   category: 'audio-video',
-  tier: 'paid',
   tags: ['volume', 'sound', 'mute', 'speaker', 'audio', 'unmute'],
   states: ['on', 'muted'],
   duration: 460,

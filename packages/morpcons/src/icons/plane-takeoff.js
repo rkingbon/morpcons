@@ -11,7 +11,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'plane-takeoff',
   title: 'Plane Takeoff',
   category: 'vehicles',
-  tier: 'free',
   tags: ['plane', 'takeoff', 'departure', 'flight', 'airport'],
   states: ['ground', 'airborne'],
   duration: 640,

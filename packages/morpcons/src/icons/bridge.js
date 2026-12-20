@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'bridge',
   title: 'Bridge',
   category: 'architecture',
-  tier: 'free',
   tags: ['bridge', 'drawbridge', 'river', 'crossing', 'structure'],
   states: ['closed', 'raised'],
   duration: 650,

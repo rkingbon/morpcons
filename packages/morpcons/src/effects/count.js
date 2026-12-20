@@ -8,7 +8,6 @@ export default registerTextEffect(defineTextEffect({
   name: 'count',
   title: 'Count up',
   category: 'numbers',
-  tier: 'free',
   tags: ['counter', 'count up', 'number', 'stats', 'tween', 'kpi'],
   duration: 900,
   samples: [1284, 2950, 742, 12030],

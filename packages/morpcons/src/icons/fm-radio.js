@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'fm-radio',
   title: 'Radio',
   category: 'hardware',
-  tier: 'paid',
   tags: ['radio', 'fm', 'am', 'tuner', 'broadcast', 'station'],
   states: ['off', 'on'],
   duration: 560,

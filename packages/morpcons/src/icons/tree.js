@@ -20,7 +20,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'tree',
   title: 'Tree',
   category: 'outdoors',
-  tier: 'free',
   tags: ['tree', 'nature', 'park', 'forest', 'plant'],
   states: ['still', 'swaying'],
   duration: 560,

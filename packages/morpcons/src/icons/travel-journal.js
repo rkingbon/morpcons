@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'travel-journal',
   title: 'Travel Journal',
   category: 'trips',
-  tier: 'paid',
   tags: ['travel', 'journal', 'diary', 'notes', 'memories'],
   states: ['closed', 'written'],
   duration: 650,

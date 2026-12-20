@@ -7,8 +7,7 @@ const body = 'M 3 18 L 3 10.75 A 3.75 3.75 0 0 1 6.75 7 L 18 7 A 3 3 0 0 1 21 10
 export default registerMorpCon(defineMorpCon({
   name: 'mailbox-letter',
   title: 'Mailbox to Delivered',
-  category: 'communication',
-  tier: 'paid',
+  category: 'inbox',
   tags: ['mailbox', 'letter', 'mail', 'inbox', 'delivered', 'new message', 'post', 'received'],
   states: ['empty', 'delivered'],
   duration: 700,

@@ -23,7 +23,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'model',
   title: 'AI Model',
   category: 'ai',
-  tier: 'paid',
   tags: ['model', 'llm', 'cube', 'ai', 'weights', 'load'],
   states: ['unloaded', 'loading', 'ready'],
   duration: 640,

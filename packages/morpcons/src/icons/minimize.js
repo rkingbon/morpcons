@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'minimize',
   title: 'Minimize',
   category: 'layout',
-  tier: 'paid',
   tags: ['minimize', 'window', 'collapse', 'hide', 'shrink', 'dock'],
   states: ['normal', 'minimized'],
   duration: 600,

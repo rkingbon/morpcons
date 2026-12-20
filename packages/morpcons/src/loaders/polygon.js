@@ -30,7 +30,6 @@ export default registerLoader(defineLoader({
   name: 'polygon',
   title: 'Polygon morph',
   category: 'shapes',
-  tier: 'paid',
   tags: ['polygon', 'morph', 'triangle', 'square', 'pentagon', 'geometric', 'shape'],
   duration: 3000,
   still: 0.74,

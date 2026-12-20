@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'sofa',
   title: 'Sofa',
   category: 'household',
-  tier: 'free',
   tags: ['sofa', 'couch', 'living-room', 'furniture', 'lounge'],
   states: ['empty', 'seated'],
   duration: 560,

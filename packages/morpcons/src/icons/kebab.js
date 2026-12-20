@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'kebab',
   title: 'More (Vertical)',
   category: 'layout',
-  tier: 'paid',
   tags: ['kebab', 'more', 'dots', 'vertical ellipsis', 'options', 'menu', 'overflow', 'close'],
   states: ['more', 'close'],
   duration: 480,

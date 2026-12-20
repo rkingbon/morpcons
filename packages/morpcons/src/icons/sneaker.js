@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'sneaker',
   title: 'Sneaker',
   category: 'fitness',
-  tier: 'paid',
   tags: ['sneaker', 'shoe', 'trainer', 'running', 'laces'],
   states: ['untied', 'tied'],
   duration: 560,

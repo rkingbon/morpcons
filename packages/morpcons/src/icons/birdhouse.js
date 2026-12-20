@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'birdhouse',
   title: 'Birdhouse',
   category: 'creatures',
-  tier: 'paid',
   tags: ['birdhouse', 'nest', 'box', 'garden', 'bird'],
   states: ['empty', 'occupied'],
   duration: 480,

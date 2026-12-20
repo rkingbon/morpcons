@@ -19,7 +19,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'spider',
   title: 'Spider',
   category: 'creatures',
-  tier: 'paid',
   tags: ['spider', 'web', 'insect', 'halloween', 'arachnid'],
   states: ['hanging', 'descending'],
   duration: 640,

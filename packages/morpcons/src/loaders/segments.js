@@ -8,7 +8,6 @@ export default registerLoader(defineLoader({
   name: 'segments',
   title: 'Segments',
   category: 'spinners',
-  tier: 'paid',
   tags: ['spinner', 'segments', 'ring', 'quarters', 'step', 'loading'],
   duration: 3600,
   still: 0.07,

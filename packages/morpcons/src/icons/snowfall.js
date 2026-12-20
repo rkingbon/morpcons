@@ -19,7 +19,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'snowfall',
   title: 'Snowfall',
   category: 'sky',
-  tier: 'free',
   tags: ['snow', 'snowfall', 'winter', 'cold', 'weather'],
   states: ['light', 'heavy'],
   duration: 600,

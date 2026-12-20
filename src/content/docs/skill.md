@@ -36,7 +36,6 @@ curl -o docs/morpcons.md https://morpcons.example/skill.md
 - How to install and import items, with React, Vue, web component and plain JavaScript examples.
 - Rules: drive icons with `state`, use only names that exist, label icon-only buttons and loaders.
 - Every icon with its states (the first one is the default), and every loader and text effect with a one-line description.
-- Which items are Pro, so an agent working in a project without a license picks a free one.
 
 The skill is generated from the catalog, so it always matches the current release. Run `npx morpcons skill` again after updating MorpCons.
 

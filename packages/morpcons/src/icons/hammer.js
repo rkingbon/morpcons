@@ -37,7 +37,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'hammer',
   title: 'Hammer',
   category: 'workshop',
-  tier: 'free',
   tags: ['hammer', 'nail', 'build', 'tool'],
   states: ['idle', 'striking'],
   duration: 480,

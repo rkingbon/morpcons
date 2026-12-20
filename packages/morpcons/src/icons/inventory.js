@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'inventory',
   title: 'Inventory',
   category: 'shipping',
-  tier: 'paid',
   tags: ['inventory', 'stock', 'stocktake', 'count', 'sku'],
   states: ['idle', 'counted'],
   duration: 600,

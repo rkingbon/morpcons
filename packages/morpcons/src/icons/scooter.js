@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'scooter',
   title: 'Scooter',
   category: 'vehicles',
-  tier: 'free',
   tags: ['scooter', 'e-scooter', 'kick', 'rental', 'micromobility'],
   states: ['locked', 'unlocked'],
   duration: 540,

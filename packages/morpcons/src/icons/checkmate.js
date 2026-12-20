@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'checkmate',
   title: 'Checkmate',
   category: 'games',
-  tier: 'paid',
   tags: ['checkmate', 'chess', 'king', 'win', 'defeat'],
   states: ['check', 'mate'],
   duration: 640,

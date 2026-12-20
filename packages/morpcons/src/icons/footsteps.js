@@ -12,7 +12,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'footsteps',
   title: 'Steps',
   category: 'fitness',
-  tier: 'free',
   tags: ['steps', 'pedometer', 'walk', 'footprints', 'count'],
   states: ['idle', 'walking'],
   duration: 560,

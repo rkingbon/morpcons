@@ -12,7 +12,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'lemon',
   title: 'Lemon',
   category: 'food',
-  tier: 'paid',
   tags: ['lemon', 'citrus', 'sour', 'fruit', 'lime'],
   states: ['whole', 'squeezed'],
   duration: 620,

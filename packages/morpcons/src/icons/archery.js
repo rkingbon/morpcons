@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'archery',
   title: 'Archery',
   category: 'fitness',
-  tier: 'paid',
   tags: ['archery', 'bow', 'arrow', 'aim', 'shoot'],
   states: ['drawn', 'released'],
   duration: 560,

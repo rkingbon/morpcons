@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'scanner',
   title: 'Scanner',
   category: 'hardware',
-  tier: 'paid',
   tags: ['scanner', 'flatbed', 'scan document', 'digitize', 'copy', 'office'],
   states: ['idle', 'scanning'],
   duration: 560,

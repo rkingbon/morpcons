@@ -18,7 +18,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'braille',
   title: 'Braille',
   category: 'inclusive',
-  tier: 'free',
   tags: ['braille', 'blind', 'tactile', 'reading', 'dots', 'low vision'],
   states: ['idle', 'reading'],
   duration: 640,

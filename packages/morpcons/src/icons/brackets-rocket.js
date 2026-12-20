@@ -15,8 +15,7 @@ const slash = [at(0), at(0.2), at(0.4), at(0.6), at(0.8), at(1), at(0.8), at(0.6
 export default registerMorpCon(defineMorpCon({
   name: 'brackets-rocket',
   title: 'Code to Rocket',
-  category: 'tech',
-  tier: 'paid',
+  category: 'developer',
   tags: ['code', 'rocket', 'deploy', 'launch', 'ship', 'release', 'developer', 'brackets', 'build'],
   states: ['code', 'deploy'],
   duration: 680,

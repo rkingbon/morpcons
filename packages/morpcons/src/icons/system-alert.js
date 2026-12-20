@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'system-alert',
   title: 'System Alert',
   category: 'alerts',
-  tier: 'paid',
   tags: ['system alert', 'critical', 'os warning', 'error', 'computer', 'security'],
   states: ['idle', 'critical'],
   duration: 600,

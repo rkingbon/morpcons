@@ -18,7 +18,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'shift-schedule',
   title: 'Shift Schedule',
   category: 'time',
-  tier: 'paid',
   tags: ['shift', 'roster', 'rota', 'schedule', 'work hours'],
   states: ['day', 'night'],
   duration: 760,

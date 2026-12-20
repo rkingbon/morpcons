@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'yoyo',
   title: 'Yo-Yo',
   category: 'games',
-  tier: 'paid',
   tags: ['yo-yo', 'toy', 'string', 'trick'],
   states: ['up', 'down'],
   duration: 600,

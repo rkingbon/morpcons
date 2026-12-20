@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'octopus',
   title: 'Octopus',
   category: 'creatures',
-  tier: 'paid',
   tags: ['octopus', 'squid', 'sea', 'tentacle', 'ocean'],
   states: ['curled', 'waving'],
   duration: 600,

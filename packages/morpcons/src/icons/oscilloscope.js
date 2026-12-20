@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'oscilloscope',
   title: 'Oscilloscope',
   category: 'lab',
-  tier: 'paid',
   tags: ['oscilloscope', 'signal', 'waveform', 'frequency', 'electronics'],
   states: ['flat', 'wave'],
   duration: 560,

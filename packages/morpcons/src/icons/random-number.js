@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'random-number',
   title: 'Random Number',
   category: 'math',
-  tier: 'paid',
   tags: ['random', 'generate', 'number', 'chance', 'lottery'],
   states: ['idle', 'generated'],
   duration: 820,

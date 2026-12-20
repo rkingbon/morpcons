@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'travel-adapter',
   title: 'Travel Adapter',
   category: 'trips',
-  tier: 'paid',
   tags: ['adapter', 'plug', 'travel', 'power', 'socket', 'abroad'],
   states: ['unplugged', 'plugged'],
   duration: 560,

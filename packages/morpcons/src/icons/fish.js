@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'fish',
   title: 'Fish',
   category: 'creatures',
-  tier: 'free',
   tags: ['fish', 'aquarium', 'sea', 'swim', 'animal'],
   states: ['idle', 'swimming'],
   duration: 520,

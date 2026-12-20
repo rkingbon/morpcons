@@ -12,7 +12,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'bus',
   title: 'Bus',
   category: 'vehicles',
-  tier: 'free',
   tags: ['bus', 'coach', 'public', 'transport', 'commute'],
   states: ['waiting', 'departing'],
   duration: 600,

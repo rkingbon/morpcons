@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'text-field',
   title: 'Text Field',
   category: 'layout',
-  tier: 'free',
   tags: ['text field', 'input', 'textbox', 'field', 'form', 'entry'],
   states: ['empty', 'focused', 'filled'],
   duration: 520,

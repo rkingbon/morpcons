@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'location-privacy',
   title: 'Location Privacy',
   category: 'privacy',
-  tier: 'paid',
   tags: ['location privacy', 'hide location', 'gps off', 'tracking', 'precise location', 'privacy'],
   states: ['shared', 'hidden'],
   duration: 600,

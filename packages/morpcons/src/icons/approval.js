@@ -23,7 +23,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'approval',
   title: 'Approval',
   category: 'alerts',
-  tier: 'paid',
   tags: ['approval', 'approve', 'reject', 'review', 'pending', 'status'],
   states: ['pending', 'approved', 'rejected'],
   duration: 640,

@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'move-into',
   title: 'Move Into',
   category: 'pointers',
-  tier: 'paid',
   tags: ['move to', 'move into', 'transfer', 'put', 'place', 'file'],
   states: ['idle', 'moved'],
   duration: 640,

@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'file-broken',
   title: 'Broken File',
   category: 'documents',
-  tier: 'paid',
   tags: ['broken file', 'corrupted', 'missing', 'error', 'unreadable'],
   states: ['ok', 'broken'],
   duration: 640,

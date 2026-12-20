@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'board-game',
   title: 'Board Game',
   category: 'games',
-  tier: 'paid',
   tags: ['board', 'game', 'pawn', 'tabletop', 'family'],
   states: ['idle', 'moving'],
   duration: 620,

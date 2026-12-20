@@ -11,7 +11,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'study',
   title: 'Study',
   category: 'learning',
-  tier: 'paid',
   tags: ['study', 'revise', 'homework', 'desk', 'focus'],
   states: ['idle', 'studying'],
   duration: 560,

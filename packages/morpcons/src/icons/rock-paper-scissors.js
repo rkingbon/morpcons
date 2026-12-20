@@ -13,7 +13,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'rock-paper-scissors',
   title: 'Rock Paper Scissors',
   category: 'games',
-  tier: 'paid',
   tags: ['rock', 'paper', 'scissors', 'hand', 'game'],
   states: ['rock', 'paper', 'scissors'],
   duration: 600,

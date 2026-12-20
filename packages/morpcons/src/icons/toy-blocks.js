@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'toy-blocks',
   title: 'Toy Blocks',
   category: 'games',
-  tier: 'paid',
   tags: ['blocks', 'toy', 'building', 'kids', 'stack'],
   states: ['loose', 'stacked'],
   duration: 640,

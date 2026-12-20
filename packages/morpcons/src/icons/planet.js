@@ -13,7 +13,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'planet',
   title: 'Planet',
   category: 'lab',
-  tier: 'free',
   tags: ['planet', 'saturn', 'space', 'ring', 'astronomy'],
   states: ['idle', 'spinning'],
   duration: 600,

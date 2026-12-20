@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'hydrogen-tank',
   title: 'Hydrogen',
   category: 'ecology',
-  tier: 'paid',
   tags: ['hydrogen', 'h2', 'fuel', 'tank', 'clean'],
   states: ['empty', 'full'],
   duration: 800,

@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'lens-switch',
   title: 'Switch Lens',
   category: 'camera',
-  tier: 'free',
   tags: ['switch', 'camera', 'selfie', 'front', 'rear'],
   states: ['rear', 'front'],
   duration: 640,

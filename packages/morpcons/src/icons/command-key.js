@@ -14,7 +14,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'command-key',
   title: 'Command Key',
   category: 'hardware',
-  tier: 'paid',
   tags: ['command', 'cmd', 'shortcut', 'keyboard', 'mac', 'hotkey'],
   states: ['idle', 'pressed'],
   revert: { pressed: 700 },

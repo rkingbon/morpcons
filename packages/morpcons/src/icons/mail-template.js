@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'mail-template',
   title: 'Email Template',
   category: 'inbox',
-  tier: 'paid',
   tags: ['email template', 'layout', 'design', 'reusable', 'marketing', 'newsletter'],
   states: ['blank', 'filled'],
   duration: 620,

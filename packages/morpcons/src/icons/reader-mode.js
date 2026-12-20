@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'reader-mode',
   title: 'Reader Mode',
   category: 'inclusive',
-  tier: 'paid',
   tags: ['reader mode', 'reader view', 'simplify', 'reading', 'clean', 'focus'],
   states: ['off', 'on'],
   duration: 600,

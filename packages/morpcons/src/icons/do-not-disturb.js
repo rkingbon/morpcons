@@ -12,7 +12,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'do-not-disturb',
   title: 'Do Not Disturb',
   category: 'alerts',
-  tier: 'free',
   tags: ['do not disturb', 'dnd', 'focus', 'silence', 'quiet', 'mute notifications'],
   states: ['off', 'on'],
   duration: 600,

@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'backpack',
   title: 'Backpack',
   category: 'learning',
-  tier: 'free',
   tags: ['backpack', 'school bag', 'rucksack', 'student', 'bag'],
   states: ['closed', 'open'],
   duration: 540,

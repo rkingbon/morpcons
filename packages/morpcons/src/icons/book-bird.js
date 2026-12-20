@@ -12,8 +12,7 @@ const flap = (t) => 7 * Math.sin(t / 160);
 export default registerMorpCon(defineMorpCon({
   name: 'book-bird',
   title: 'Book to Bird',
-  category: 'lifestyle',
-  tier: 'paid',
+  category: 'learning',
   tags: ['book', 'bird', 'reading', 'story', 'imagination', 'freedom', 'learn', 'library', 'fly'],
   states: ['book', 'bird'],
   duration: 720,

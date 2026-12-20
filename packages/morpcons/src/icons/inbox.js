@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'inbox',
   title: 'Inbox',
   category: 'inbox',
-  tier: 'paid',
   tags: ['inbox', 'mail', 'new message', 'tray', 'unread', 'notification', 'badge', 'email'],
   states: ['empty', 'new'],
   duration: 600,

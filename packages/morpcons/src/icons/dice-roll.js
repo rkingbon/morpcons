@@ -31,8 +31,7 @@ const tumble = (span) => ({ body: { span, ease: 'spring', hop: 2.5 }, ...Object.
 export default registerMorpCon(defineMorpCon({
   name: 'dice-roll',
   title: 'Dice Roll',
-  category: 'lifestyle',
-  tier: 'free',
+  category: 'games',
   tags: ['dice', 'die', 'roll', 'random', 'game', 'chance', 'luck', 'shuffle', 'board game'],
   states: ['one', 'three', 'six'],
   duration: 680,

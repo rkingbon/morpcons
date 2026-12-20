@@ -29,7 +29,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'wrench',
   title: 'Wrench',
   category: 'workshop',
-  tier: 'free',
   tags: ['wrench', 'spanner', 'fix', 'repair', 'tool'],
   states: ['idle', 'turning'],
   duration: 520,

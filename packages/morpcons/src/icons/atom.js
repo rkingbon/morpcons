@@ -28,7 +28,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'atom',
   title: 'Atom',
   category: 'lab',
-  tier: 'free',
   tags: ['atom', 'physics', 'nuclear', 'science', 'electron'],
   states: ['idle', 'spinning'],
   duration: 560,

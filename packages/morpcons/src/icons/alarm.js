@@ -11,7 +11,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'alarm',
   title: 'Alarm',
   category: 'time',
-  tier: 'paid',
   tags: ['alarm', 'alarm clock', 'wake up', 'reminder', 'ringing', 'snooze', 'off', 'time'],
   states: ['off', 'ringing'],
   duration: 600,

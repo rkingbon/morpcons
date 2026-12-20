@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'tiktok',
   title: 'TikTok',
   category: 'social',
-  tier: 'free',
   tags: ['social media', 'brand', 'video', 'shorts'],
   states: ['idle', 'active'],
   duration: 360,

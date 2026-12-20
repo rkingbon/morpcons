@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'tag',
   title: 'Price Tag',
   category: 'retail',
-  tier: 'paid',
   tags: ['tag', 'price', 'discount', 'coupon', 'sale', 'label', 'promo', 'applied'],
   states: ['idle', 'applied'],
   duration: 600,

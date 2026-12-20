@@ -16,7 +16,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'night-sky',
   title: 'Night Sky',
   category: 'sky',
-  tier: 'paid',
   tags: ['night', 'stars', 'sky', 'starry', 'evening'],
   states: ['clear', 'starry'],
   duration: 650,

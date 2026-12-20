@@ -18,7 +18,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'braces',
   title: 'Braces',
   category: 'developer',
-  tier: 'free',
   tags: ['braces', 'json', 'object', 'code', 'curly', 'data'],
   states: ['collapsed', 'expanded'],
   duration: 560,

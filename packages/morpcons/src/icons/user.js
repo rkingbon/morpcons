@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'user',
   title: 'User',
   category: 'people',
-  tier: 'free',
   tags: ['user', 'person', 'account', 'profile', 'member', 'avatar'],
   states: ['idle', 'active'],
   duration: 560,

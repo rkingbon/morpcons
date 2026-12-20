@@ -18,7 +18,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'endangered',
   title: 'Endangered Species',
   category: 'ecology',
-  tier: 'paid',
   tags: ['endangered', 'species', 'wildlife', 'conservation', 'protect'],
   states: ['safe', 'at-risk'],
   duration: 560,

@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'photo-add',
   title: 'Add Photo',
   category: 'camera',
-  tier: 'free',
   tags: ['add', 'photo', 'upload', 'image', 'new'],
   states: ['idle', 'added'],
   duration: 520,

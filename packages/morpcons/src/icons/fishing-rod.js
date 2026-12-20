@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'fishing-rod',
   title: 'Fishing Rod',
   category: 'outdoors',
-  tier: 'free',
   tags: ['fishing', 'rod', 'angling', 'catch', 'hook'],
   states: ['idle', 'bite'],
   duration: 560,

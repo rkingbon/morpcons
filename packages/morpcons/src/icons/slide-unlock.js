@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'slide-unlock',
   title: 'Slide to Unlock',
   category: 'cursors',
-  tier: 'paid',
   tags: ['slide to unlock', 'slider', 'swipe', 'confirm', 'unlock', 'track'],
   states: ['idle', 'slid'],
   duration: 560,

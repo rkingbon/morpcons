@@ -11,7 +11,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'blob',
   title: 'Blob',
   category: 'geometry',
-  tier: 'paid',
   tags: ['blob', 'organic', 'fluid', 'shape', 'amoeba'],
   states: ['idle', 'morphing'],
   duration: 800,

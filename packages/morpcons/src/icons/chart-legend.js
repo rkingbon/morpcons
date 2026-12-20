@@ -21,7 +21,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'chart-legend',
   title: 'Chart Legend',
   category: 'data-visuals',
-  tier: 'paid',
   tags: ['legend', 'key', 'labels', 'series', 'chart'],
   states: ['hidden', 'shown'],
   duration: 600,

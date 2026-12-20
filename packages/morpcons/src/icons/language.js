@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'language',
   title: 'Language Learning',
   category: 'learning',
-  tier: 'paid',
   tags: ['language', 'learn language', 'translate', 'vocabulary', 'linguistics'],
   states: ['source', 'target'],
   duration: 560,

@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'burger',
   title: 'Burger',
   category: 'food',
-  tier: 'free',
   tags: ['burger', 'hamburger', 'fast-food', 'meal', 'sandwich'],
   states: ['apart', 'stacked'],
   duration: 600,

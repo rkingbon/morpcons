@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'hangar',
   title: 'Hangar',
   category: 'architecture',
-  tier: 'paid',
   tags: ['hangar', 'aircraft', 'shed', 'airport', 'storage'],
   states: ['closed', 'open'],
   duration: 620,

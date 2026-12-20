@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'file-lock',
   title: 'Locked File',
   category: 'documents',
-  tier: 'free',
   tags: ['locked file', 'protected', 'encrypted', 'private', 'secure document'],
   states: ['unlocked', 'locked'],
   duration: 520,

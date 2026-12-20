@@ -13,7 +13,6 @@ export default registerLoader(defineLoader({
   name: 'beacon',
   title: 'Beacon',
   category: 'pulse',
-  tier: 'paid',
   tags: ['beacon', 'broadcast', 'signal', 'live', 'radio', 'airdrop', 'transmit'],
   duration: 1500,
   still: 0.3,

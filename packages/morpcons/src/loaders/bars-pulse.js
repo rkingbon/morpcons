@@ -14,7 +14,6 @@ export default registerLoader(defineLoader({
   name: 'bars-pulse',
   title: 'Pulsing bars',
   category: 'bars',
-  tier: 'paid',
   tags: ['bars', 'pulse', 'spring', 'bounce', 'audio', 'loading'],
   duration: 1300,
   still: 0.36,

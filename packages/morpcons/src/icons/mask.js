@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'mask',
   title: 'Mask',
   category: 'creative',
-  tier: 'paid',
   tags: ['mask', 'clip', 'hide', 'crop'],
   states: ['off', 'on'],
   duration: 560,

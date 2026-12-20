@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'homework',
   title: 'Homework',
   category: 'learning',
-  tier: 'paid',
   tags: ['homework', 'assignment', 'study at home', 'task', 'school'],
   states: ['todo', 'done'],
   duration: 540,

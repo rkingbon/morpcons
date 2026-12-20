@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'lab-scale',
   title: 'Lab Scale',
   category: 'lab',
-  tier: 'paid',
   tags: ['scale', 'weigh', 'balance', 'mass', 'lab'],
   states: ['empty', 'weighing'],
   duration: 520,

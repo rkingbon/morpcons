@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'paint-roller',
   title: 'Paint Roller',
   category: 'creative',
-  tier: 'paid',
   tags: ['paint', 'roller', 'wall', 'decorate'],
   states: ['idle', 'rolling'],
   duration: 640,

@@ -15,7 +15,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'mushroom',
   title: 'Mushroom',
   category: 'outdoors',
-  tier: 'paid',
   tags: ['mushroom', 'fungi', 'forest', 'toadstool', 'forage'],
   states: ['small', 'grown'],
   duration: 620,

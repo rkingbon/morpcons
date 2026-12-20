@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'undo-send',
   title: 'Undo Send',
   category: 'inbox',
-  tier: 'paid',
   tags: ['undo send', 'recall', 'unsend', 'cancel', 'email', 'mistake'],
   states: ['sent', 'recalled'],
   duration: 680,

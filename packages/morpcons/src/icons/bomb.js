@@ -18,7 +18,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'bomb',
   title: 'Bomb',
   category: 'games',
-  tier: 'paid',
   tags: ['bomb', 'explosive', 'fuse', 'blast'],
   states: ['idle', 'lit', 'boom'],
   revert: { boom: 1600 },

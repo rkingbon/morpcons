@@ -5,7 +5,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'bookmark',
   title: 'Bookmark',
   category: 'documents',
-  tier: 'paid',
   tags: ['bookmark', 'save', 'saved', 'favorite', 'read later', 'flag'],
   states: ['idle', 'saved'],
   duration: 440,

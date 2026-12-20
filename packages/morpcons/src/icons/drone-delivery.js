@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'drone-delivery',
   title: 'Drone Delivery',
   category: 'shipping',
-  tier: 'paid',
   tags: ['drone', 'delivery', 'aerial', 'air drop', 'fast'],
   states: ['idle', 'flying', 'dropped'],
   revert: { dropped: 2000 },

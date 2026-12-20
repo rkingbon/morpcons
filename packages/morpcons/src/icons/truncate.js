@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'truncate',
   title: 'Truncate',
   category: 'text',
-  tier: 'paid',
   tags: ['truncate', 'ellipsis', 'shorten', 'overflow', 'clip', 'text'],
   states: ['full', 'truncated'],
   duration: 600,

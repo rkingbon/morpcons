@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'slow-motion',
   title: 'Slow Motion',
   category: 'camera',
-  tier: 'paid',
   tags: ['slow', 'motion', 'slomo', 'video'],
   states: ['normal', 'slow'],
   duration: 700,

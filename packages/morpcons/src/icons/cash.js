@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'cash',
   title: 'Cash',
   category: 'money',
-  tier: 'paid',
   tags: ['cash', 'money', 'banknote', 'bill', 'payment', 'pay', 'paid', 'currency'],
   states: ['idle', 'paid'],
   revert: { paid: 1700 },

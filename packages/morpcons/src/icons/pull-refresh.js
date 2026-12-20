@@ -34,7 +34,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'pull-refresh',
   title: 'Pull to Refresh',
   category: 'cursors',
-  tier: 'paid',
   tags: ['pull to refresh', 'refresh', 'pull down', 'mobile', 'update', 'gesture'],
   states: ['idle', 'pulling', 'refreshing'],
   duration: 520,

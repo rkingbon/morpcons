@@ -33,7 +33,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'area',
   title: 'Area',
   category: 'geometry',
-  tier: 'paid',
   tags: ['area', 'surface', 'fill', 'measure', 'region'],
   states: ['outline', 'filled'],
   duration: 760,

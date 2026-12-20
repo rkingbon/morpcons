@@ -17,7 +17,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'home-battery',
   title: 'Home Battery',
   category: 'ecology',
-  tier: 'paid',
   tags: ['battery', 'storage', 'home', 'powerwall', 'energy'],
   states,
   duration: 560,

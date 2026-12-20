@@ -13,7 +13,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'apple',
   title: 'Apple',
   category: 'food',
-  tier: 'free',
   tags: ['apple', 'fruit', 'healthy', 'snack', 'produce'],
   states: ['whole', 'halved'],
   duration: 560,

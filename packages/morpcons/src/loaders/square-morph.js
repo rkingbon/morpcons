@@ -13,7 +13,6 @@ export default registerLoader(defineLoader({
   name: 'square-morph',
   title: 'Square morph',
   category: 'shapes',
-  tier: 'free',
   tags: ['square', 'circle', 'morph', 'shape', 'rotate', 'loading'],
   duration: 2400,
   still: 0.09,

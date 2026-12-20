@@ -21,7 +21,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'hedge',
   title: 'Hedge',
   category: 'outdoors',
-  tier: 'paid',
   tags: ['hedge', 'trim', 'garden', 'yard', 'landscaping'],
   states: ['overgrown', 'trimmed'],
   duration: 560,

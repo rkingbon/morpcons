@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'luggage-tag',
   title: 'Luggage Tag',
   category: 'trips',
-  tier: 'paid',
   tags: ['luggage', 'tag', 'label', 'bag', 'name'],
   states: ['blank', 'tagged'],
   duration: 600,

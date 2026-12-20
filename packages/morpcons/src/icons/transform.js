@@ -28,7 +28,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'transform',
   title: 'Transform',
   category: 'creative',
-  tier: 'paid',
   tags: ['transform', 'scale', 'resize', 'handles'],
   states: ['small', 'large'],
   duration: 520,

@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'mail-done',
   title: 'Mark Done',
   category: 'inbox',
-  tier: 'paid',
   tags: ['done', 'mark done', 'complete', 'processed', 'email', 'archive'],
   states: ['idle', 'done'],
   duration: 600,

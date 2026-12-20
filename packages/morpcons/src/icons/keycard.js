@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'keycard',
   title: 'Keycard',
   category: 'trips',
-  tier: 'free',
   tags: ['keycard', 'room', 'key', 'hotel', 'access'],
   states: ['idle', 'tapped'],
   duration: 520,

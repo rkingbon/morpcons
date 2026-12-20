@@ -11,7 +11,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'audio-description',
   title: 'Audio Description',
   category: 'inclusive',
-  tier: 'paid',
   tags: ['audio description', 'ad', 'blind', 'narration', 'video', 'described'],
   states: ['off', 'on'],
   duration: 560,

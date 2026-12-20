@@ -24,7 +24,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'mail-move',
   title: 'Move Email',
   category: 'inbox',
-  tier: 'paid',
   tags: ['move email', 'move to folder', 'file', 'organize', 'folder', 'archive'],
   states: ['idle', 'moved'],
   duration: 680,

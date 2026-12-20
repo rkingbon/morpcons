@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'eject',
   title: 'Eject',
   category: 'audio-video',
-  tier: 'free',
   tags: ['eject', 'disc', 'remove', 'media'],
   states: ['idle', 'ejected'],
   duration: 520,

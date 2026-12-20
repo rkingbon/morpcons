@@ -20,7 +20,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'resolution',
   title: 'Resolution',
   category: 'audio-video',
-  tier: 'free',
   tags: ['resolution', 'quality', 'hd', '4k'],
   states: ['sd', 'hd', '4k'],
   duration: 560,

@@ -18,7 +18,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'tide',
   title: 'Tide',
   category: 'sky',
-  tier: 'paid',
   tags: ['tide', 'sea', 'ocean', 'coast', 'level'],
   states: ['low', 'high'],
   duration: 750,

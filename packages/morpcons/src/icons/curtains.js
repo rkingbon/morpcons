@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'curtains',
   title: 'Curtains',
   category: 'household',
-  tier: 'paid',
   tags: ['curtains', 'drapes', 'window', 'blinds', 'privacy'],
   states: ['closed', 'open'],
   duration: 620,

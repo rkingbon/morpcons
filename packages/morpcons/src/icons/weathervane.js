@@ -12,7 +12,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'weathervane',
   title: 'Weathervane',
   category: 'sky',
-  tier: 'paid',
   tags: ['weathervane', 'wind', 'direction', 'rooster', 'roof'],
   states: ['still', 'turning'],
   duration: 650,

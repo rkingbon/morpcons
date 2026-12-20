@@ -26,7 +26,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'boolean',
   title: 'Boolean',
   category: 'creative',
-  tier: 'paid',
   tags: ['boolean', 'union', 'subtract', 'intersect'],
   states: ['union', 'subtract', 'intersect'],
   duration: 560,

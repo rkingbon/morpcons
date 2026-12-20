@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'robot',
   title: 'Robot',
   category: 'ai',
-  tier: 'paid',
   tags: ['robot', 'bot', 'ai', 'assistant', 'chatbot', 'speaking', 'agent', 'automation'],
   states: ['idle', 'speaking'],
   duration: 460,

@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'not-equal',
   title: 'Not Equal',
   category: 'math',
-  tier: 'paid',
   tags: ['not equal', 'different', 'inequality', 'compare', 'operator'],
   states: ['equal', 'not-equal'],
   duration: 520,

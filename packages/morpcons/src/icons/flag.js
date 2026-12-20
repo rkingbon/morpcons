@@ -12,7 +12,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'flag',
   title: 'Flag',
   category: 'alerts',
-  tier: 'paid',
   tags: ['flag', 'report', 'mark', 'milestone', 'flagged', 'important', 'priority'],
   states: ['idle', 'flagged'],
   duration: 600,

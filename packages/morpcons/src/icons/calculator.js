@@ -16,7 +16,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'calculator',
   title: 'Calculator',
   category: 'math',
-  tier: 'free',
   tags: ['calculator', 'calculate', 'compute', 'arithmetic', 'numbers'],
   states: ['idle', 'calculating'],
   duration: 760,

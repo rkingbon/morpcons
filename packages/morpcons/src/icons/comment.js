@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'comment',
   title: 'Comment',
   category: 'messaging',
-  tier: 'paid',
   tags: ['comment', 'reply', 'feedback', 'discussion', 'speech bubble', 'chat', 'added', 'note'],
   states: ['idle', 'added'],
   revert: { added: 1600 },

@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'bumper-car',
   title: 'Bumper Car',
   category: 'trips',
-  tier: 'paid',
   tags: ['bumper', 'car', 'fair', 'amusement', 'ride', 'dodgem'],
   states: ['idle', 'bump'],
   duration: 560,

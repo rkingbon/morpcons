@@ -22,7 +22,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'fence',
   title: 'Fence',
   category: 'architecture',
-  tier: 'paid',
   tags: ['fence', 'picket', 'yard', 'boundary', 'garden'],
   states: ['idle', 'built'],
   duration: 650,

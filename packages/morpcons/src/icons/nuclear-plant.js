@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'nuclear-plant',
   title: 'Nuclear Plant',
   category: 'ecology',
-  tier: 'paid',
   tags: ['nuclear', 'plant', 'power', 'reactor', 'energy'],
   states: ['idle', 'active'],
   duration: 760,

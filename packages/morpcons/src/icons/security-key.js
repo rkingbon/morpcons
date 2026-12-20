@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'security-key',
   title: 'Security Key',
   category: 'identity',
-  tier: 'paid',
   tags: ['security key', 'yubikey', 'hardware key', 'fido', 'u2f', 'usb'],
   states: ['idle', 'tapped'],
   revert: { tapped: 1500 },

@@ -24,7 +24,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'morse',
   title: 'Morse Code',
   category: 'type',
-  tier: 'paid',
   tags: ['morse', 'code', 'dots', 'dashes', 'signal', 'telegraph'],
   states: ['idle', 'transmitting'],
   duration: 420,

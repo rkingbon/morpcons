@@ -13,7 +13,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'arrow-corner',
   title: 'Corner Arrow',
   category: 'pointers',
-  tier: 'paid',
   tags: ['corner', 'turn', 'arrow', 'elbow', 'bend', 'direction'],
   states: ['down-right', 'up-right'],
   duration: 520,

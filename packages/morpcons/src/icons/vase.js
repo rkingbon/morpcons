@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'vase',
   title: 'Vase',
   category: 'household',
-  tier: 'paid',
   tags: ['vase', 'flowers', 'bouquet', 'decor', 'table'],
   states: ['empty', 'flowers'],
   duration: 720,

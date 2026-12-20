@@ -45,7 +45,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'seasons',
   title: 'Seasons',
   category: 'sky',
-  tier: 'paid',
   tags: ['seasons', 'spring', 'summer', 'autumn', 'winter'],
   states: STATES,
   duration: 700,

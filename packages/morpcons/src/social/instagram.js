@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'instagram',
   title: 'Instagram',
   category: 'social',
-  tier: 'free',
   tags: ['social media', 'brand', 'ig', 'photos', 'reels'],
   states: ['idle', 'active'],
   duration: 360,

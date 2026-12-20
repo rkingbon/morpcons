@@ -22,7 +22,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'text-case',
   title: 'Text Case',
   category: 'text',
-  tier: 'paid',
   tags: ['text case', 'uppercase', 'lowercase', 'capitalize', 'title case', 'caps'],
   states: ['lower', 'upper', 'title'],
   duration: 620,

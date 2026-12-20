@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'file-image',
   title: 'Image File',
   category: 'documents',
-  tier: 'free',
   tags: ['image file', 'photo', 'jpg', 'png', 'picture'],
   states: ['empty', 'loaded'],
   duration: 560,

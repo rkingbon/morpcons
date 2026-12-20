@@ -16,7 +16,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'face-angry',
   title: 'Angry',
   category: 'faces',
-  tier: 'free',
   tags: ['angry', 'mad', 'annoyed', 'rage', 'frustrated', 'emoji'],
   states: ['calm', 'angry'],
   duration: 440,

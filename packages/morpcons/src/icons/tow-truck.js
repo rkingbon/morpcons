@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'tow-truck',
   title: 'Tow Truck',
   category: 'vehicles',
-  tier: 'paid',
   tags: ['tow', 'truck', 'roadside', 'breakdown', 'recovery'],
   states: ['idle', 'towing'],
   duration: 650,

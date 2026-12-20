@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'user-merge',
   title: 'Merge Contacts',
   category: 'people',
-  tier: 'paid',
   tags: ['merge', 'duplicate', 'contacts', 'deduplicate', 'combine', 'crm'],
   states: ['two', 'merged'],
   duration: 640,

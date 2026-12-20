@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'phone',
   title: 'Phone',
   category: 'messaging',
-  tier: 'paid',
   tags: ['phone', 'call', 'ringing', 'hang up', 'end call', 'telephone', 'incoming', 'contact'],
   states: ['idle', 'ringing', 'ended'],
   duration: 520,

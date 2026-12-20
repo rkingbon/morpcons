@@ -17,7 +17,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'highlight',
   title: 'Highlight',
   category: 'text',
-  tier: 'free',
   tags: ['highlight', 'marker', 'highlighter', 'emphasis', 'mark', 'text'],
   states: ['off', 'on'],
   duration: 640,

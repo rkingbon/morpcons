@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'chat-mute',
   title: 'Mute Chat',
   category: 'messaging',
-  tier: 'paid',
   tags: ['mute chat', 'silence', 'notifications off', 'conversation', 'quiet', 'group'],
   states: ['unmuted', 'muted'],
   duration: 560,

@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'heat-pump',
   title: 'Heat Pump',
   category: 'ecology',
-  tier: 'paid',
   tags: ['heat', 'pump', 'hvac', 'efficient', 'heating'],
   states: ['off', 'on'],
   duration: 600,

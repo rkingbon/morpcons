@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'school-bell',
   title: 'School Bell',
   category: 'learning',
-  tier: 'paid',
   tags: ['school bell', 'handbell', 'class start', 'recess', 'ring'],
   states: ['idle', 'ringing'],
   duration: 620,

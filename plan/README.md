@@ -3,7 +3,7 @@
 The concepts, states and motion for **2017 new MorpCons** (404 free) across the 45 categories in [`src/lib/categories.js`](../src/lib/categories.js). This is a plan only: none of these icons is drawn yet. Each entry becomes one file in `packages/morpcons/src/icons/` when it's drawn.
 
 - `icons/<category>.json`: one file per category. Each entry has `name`, `title`, `states`, `motion` (what moves), `tags` and `tier`.
-- `existing.txt`: the 288 icons that already exist (200 icons and 88 unique icons). The plan never repeats them.
+- `existing.txt`: the 288 icons that already exist (200 icons and 88 unique icons, since merged into the icon categories). The plan never repeats them.
 - `BRIEF.md`: the rules the plan was written to.
 
 Check the plan after any edit:

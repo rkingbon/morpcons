@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'cassette',
   title: 'Cassette',
   category: 'audio-video',
-  tier: 'paid',
   tags: ['cassette', 'tape', 'mixtape', 'retro'],
   states: ['stopped', 'playing'],
   duration: 520,

@@ -12,7 +12,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'logarithm',
   title: 'Logarithm',
   category: 'math',
-  tier: 'paid',
   tags: ['logarithm', 'log', 'scale', 'growth', 'curve'],
   states: ['idle', 'plotted'],
   duration: 720,

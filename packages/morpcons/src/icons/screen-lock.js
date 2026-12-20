@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'screen-lock',
   title: 'Screen Lock',
   category: 'privacy',
-  tier: 'free',
   tags: ['screen lock', 'lock screen', 'auto lock', 'device', 'phone', 'idle'],
   states: ['unlocked', 'locked'],
   duration: 620,

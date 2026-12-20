@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'mail-bounce',
   title: 'Bounced Email',
   category: 'inbox',
-  tier: 'paid',
   tags: ['bounce', 'undeliverable', 'failed delivery', 'returned', 'email', 'error'],
   states: ['sent', 'bounced'],
   duration: 600,

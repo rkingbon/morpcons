@@ -26,7 +26,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'cohort',
   title: 'Cohort Table',
   category: 'data-visuals',
-  tier: 'paid',
   tags: ['cohort', 'retention', 'triangle', 'grid', 'users'],
   states: ['idle', 'filled'],
   duration: 640,

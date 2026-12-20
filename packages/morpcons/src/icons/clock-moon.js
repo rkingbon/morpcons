@@ -12,8 +12,7 @@ const face = align(ellipsePts(12, 12, 9, 9, 12), moon).map((p, i) => [p[0], p[1]
 export default registerMorpCon(defineMorpCon({
   name: 'clock-moon',
   title: 'Clock to Moon',
-  category: 'work',
-  tier: 'paid',
+  category: 'time',
   tags: ['clock', 'time', 'moon', 'night', 'day', 'after hours', 'sleep', 'schedule', 'end of day'],
   states: ['day', 'night'],
   duration: 700,

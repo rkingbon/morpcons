@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'karaoke',
   title: 'Karaoke',
   category: 'audio-video',
-  tier: 'paid',
   tags: ['karaoke', 'sing', 'mic', 'party'],
   states: ['idle', 'singing'],
   duration: 640,

@@ -20,7 +20,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'waste-bins',
   title: 'Sorting Bins',
   category: 'ecology',
-  tier: 'paid',
   tags: ['bins', 'sorting', 'waste', 'recycling', 'trash'],
   states: ['idle', 'sorted'],
   duration: 720,

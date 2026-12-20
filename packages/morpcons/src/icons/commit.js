@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'commit',
   title: 'Commit',
   category: 'developer',
-  tier: 'free',
   tags: ['commit', 'git', 'save', 'change', 'history', 'version'],
   states: ['idle', 'committed'],
   duration: 480,

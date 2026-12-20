@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'session',
   title: 'Session',
   category: 'identity',
-  tier: 'paid',
   tags: ['session', 'expired', 'timeout', 'signed out', 'login', 'activity'],
   states: ['active', 'expired'],
   duration: 620,

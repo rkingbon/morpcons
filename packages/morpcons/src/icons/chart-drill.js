@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'chart-drill',
   title: 'Drill Down',
   category: 'data-visuals',
-  tier: 'paid',
   tags: ['drill down', 'detail', 'breakdown', 'expand', 'explore'],
   states: ['overview', 'detail'],
   duration: 620,

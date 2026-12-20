@@ -14,7 +14,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'sleet',
   title: 'Sleet',
   category: 'sky',
-  tier: 'paid',
   tags: ['sleet', 'mixed', 'freezing', 'rain', 'snow'],
   states: ['idle', 'falling'],
   duration: 600,

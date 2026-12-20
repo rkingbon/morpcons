@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'layers',
   title: 'Layers',
   category: 'creative',
-  tier: 'paid',
   tags: ['layers', 'stack', 'levels', 'arrange', 'depth', 'expand', 'sheets', 'z-index'],
   states: ['stacked', 'expanded'],
   duration: 520,

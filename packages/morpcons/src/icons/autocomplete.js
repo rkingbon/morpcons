@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'autocomplete',
   title: 'Autocomplete',
   category: 'ai',
-  tier: 'free',
   tags: ['autocomplete', 'suggest', 'complete', 'ghost text', 'copilot', 'inline'],
   states: ['idle', 'suggesting', 'accepted'],
   revert: { accepted: 1800 },

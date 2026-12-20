@@ -15,7 +15,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'people-graph',
   title: 'Social Graph',
   category: 'people',
-  tier: 'paid',
   tags: ['connections', 'network', 'contacts', 'relationships', 'linked', 'graph'],
   states: ['idle', 'linked'],
   duration: 760,

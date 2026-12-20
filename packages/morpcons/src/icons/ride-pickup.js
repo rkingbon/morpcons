@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'ride-pickup',
   title: 'Ride Pickup',
   category: 'maps',
-  tier: 'paid',
   tags: ['pickup', 'ride', 'share', 'meet', 'driver'],
   states: ['waiting', 'arrived'],
   duration: 700,

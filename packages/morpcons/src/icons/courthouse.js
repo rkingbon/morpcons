@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'courthouse',
   title: 'Courthouse',
   category: 'architecture',
-  tier: 'paid',
   tags: ['courthouse', 'court', 'law', 'justice', 'legal'],
   states: ['idle', 'session'],
   duration: 560,

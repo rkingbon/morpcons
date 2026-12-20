@@ -19,7 +19,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'brain',
   title: 'Brain',
   category: 'ai',
-  tier: 'paid',
   tags: ['brain', 'ai', 'thinking', 'mind', 'intelligence', 'reasoning', 'idea', 'smart'],
   states: ['idle', 'thinking'],
   duration: 520,

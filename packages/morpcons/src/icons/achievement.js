@@ -12,7 +12,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'achievement',
   title: 'Achievement',
   category: 'games',
-  tier: 'free',
   tags: ['achievement', 'badge', 'unlock', 'reward'],
   states: ['locked', 'earned'],
   duration: 600,

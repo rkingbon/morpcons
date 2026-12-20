@@ -17,7 +17,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'roaming',
   title: 'Roaming',
   category: 'networks',
-  tier: 'paid',
   tags: ['roaming', 'travel', 'carrier', 'international', 'cellular', 'abroad'],
   states: ['off', 'on'],
   duration: 560,

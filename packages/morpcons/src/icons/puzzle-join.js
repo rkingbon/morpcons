@@ -10,8 +10,7 @@ const right = [[12, 5, 0], [20, 5, 0], [20, 19, 0], [12, 19, 0], ...knob.slice()
 export default registerMorpCon(defineMorpCon({
   name: 'puzzle-join',
   title: 'Puzzle to Joined',
-  category: 'work',
-  tier: 'paid',
+  category: 'games',
   tags: ['puzzle', 'piece', 'join', 'connect', 'fit', 'teamwork', 'integration', 'match', 'solution'],
   states: ['apart', 'joined'],
   duration: 620,

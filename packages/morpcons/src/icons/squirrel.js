@@ -22,7 +22,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'squirrel',
   title: 'Squirrel',
   category: 'creatures',
-  tier: 'paid',
   tags: ['squirrel', 'acorn', 'forest', 'rodent', 'autumn'],
   states: ['idle', 'eating'],
   duration: 560,

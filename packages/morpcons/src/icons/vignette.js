@@ -14,7 +14,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'vignette',
   title: 'Vignette',
   category: 'camera',
-  tier: 'paid',
   tags: ['vignette', 'edge', 'darken', 'effect'],
   states: ['off', 'on'],
   duration: 640,

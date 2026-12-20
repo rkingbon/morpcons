@@ -22,7 +22,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'toc',
   title: 'Table of Contents',
   category: 'text',
-  tier: 'paid',
   tags: ['table of contents', 'toc', 'outline', 'chapters', 'index', 'navigation'],
   states: ['collapsed', 'expanded'],
   duration: 560,

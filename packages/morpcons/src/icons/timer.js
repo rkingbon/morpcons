@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'timer',
   title: 'Timer',
   category: 'time',
-  tier: 'paid',
   tags: ['timer', 'stopwatch', 'countdown', 'time', 'running', 'done', 'duration', 'lap'],
   states: ['idle', 'running', 'done'],
   revert: { done: 1800 },

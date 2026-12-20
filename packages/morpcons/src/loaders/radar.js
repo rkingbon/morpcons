@@ -28,7 +28,6 @@ export default registerLoader(defineLoader({
   name: 'radar',
   title: 'Radar',
   category: 'pulse',
-  tier: 'paid',
   tags: ['radar', 'sweep', 'scan', 'search', 'sonar', 'detect', 'locate'],
   duration: 2000,
   still: 0.2,

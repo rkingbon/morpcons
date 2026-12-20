@@ -16,7 +16,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'flow',
   title: 'Flow',
   category: 'pointers',
-  tier: 'paid',
   tags: ['flow', 'process', 'sequence', 'next', 'steps', 'progress'],
   states: ['idle', 'flowing'],
   duration: 480,

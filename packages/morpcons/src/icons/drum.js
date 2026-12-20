@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'drum',
   title: 'Drum',
   category: 'audio-video',
-  tier: 'paid',
   tags: ['drum', 'beat', 'percussion', 'rhythm'],
   states: ['idle', 'hit'],
   duration: 520,

@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'gas-cylinder',
   title: 'Gas Cylinder',
   category: 'lab',
-  tier: 'paid',
   tags: ['gas', 'cylinder', 'tank', 'oxygen', 'pressure'],
   states: ['full', 'empty'],
   duration: 560,

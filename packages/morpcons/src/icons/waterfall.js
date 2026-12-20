@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'waterfall',
   title: 'Waterfall',
   category: 'outdoors',
-  tier: 'paid',
   tags: ['waterfall', 'falls', 'cascade', 'water', 'cliff'],
   states: ['idle', 'flowing'],
   duration: 600,

@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'pickup-point',
   title: 'Pickup Point',
   category: 'shipping',
-  tier: 'paid',
   tags: ['pickup', 'click and collect', 'collection point', 'store pickup', 'parcel shop'],
   states: ['ready', 'collected'],
   revert: { collected: 1800 },

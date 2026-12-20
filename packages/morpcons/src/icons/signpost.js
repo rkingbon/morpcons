@@ -13,7 +13,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'signpost',
   title: 'Signpost',
   category: 'outdoors',
-  tier: 'paid',
   tags: ['signpost', 'direction', 'trail', 'sign', 'way'],
   states: ['idle', 'pointing'],
   duration: 600,

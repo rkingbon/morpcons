@@ -21,7 +21,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'vending-machine',
   title: 'Vending Machine',
   category: 'retail',
-  tier: 'paid',
   tags: ['vending', 'machine', 'snacks', 'kiosk', 'automatic'],
   states: ['idle', 'dispensing'],
   duration: 700,

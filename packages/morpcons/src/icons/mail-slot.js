@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'mail-slot',
   title: 'Mail Slot',
   category: 'inbox',
-  tier: 'paid',
   tags: ['mail slot', 'letterbox', 'door', 'delivery', 'post', 'letter'],
   states: ['idle', 'delivered'],
   duration: 680,

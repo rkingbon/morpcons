@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'step-up',
   title: 'Step Up',
   category: 'pointers',
-  tier: 'paid',
   tags: ['step up', 'progress', 'growth', 'climb', 'stairs', 'improve'],
   states: ['idle', 'climbing'],
   duration: 560,

@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'shredder',
   title: 'Shredder',
   category: 'documents',
-  tier: 'paid',
   tags: ['shredder', 'destroy', 'shred', 'secure delete', 'confidential'],
   states: ['idle', 'shredding'],
   duration: 600,

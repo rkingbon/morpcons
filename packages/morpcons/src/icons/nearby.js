@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'nearby',
   title: 'Nearby',
   category: 'maps',
-  tier: 'free',
   tags: ['nearby', 'around', 'radar', 'discover', 'local'],
   states: ['idle', 'scanning'],
   duration: 520,

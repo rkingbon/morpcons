@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'drafting-compass',
   title: 'Drafting Compass',
   category: 'geometry',
-  tier: 'paid',
   tags: ['compass', 'draw circle', 'drafting', 'geometry', 'tool'],
   states: ['closed', 'drawing'],
   duration: 780,

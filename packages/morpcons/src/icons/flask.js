@@ -15,7 +15,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'flask',
   title: 'Flask',
   category: 'lab',
-  tier: 'free',
   tags: ['flask', 'chemistry', 'experiment', 'lab', 'science'],
   states: ['idle', 'bubbling'],
   duration: 520,

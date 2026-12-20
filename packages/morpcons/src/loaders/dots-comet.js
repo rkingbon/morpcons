@@ -12,7 +12,6 @@ export default registerLoader(defineLoader({
   name: 'dots-comet',
   title: 'Dot comet',
   category: 'dots',
-  tier: 'paid',
   tags: ['dots', 'comet', 'trail', 'spinner', 'orbit', 'loading'],
   duration: 1200,
   still: 0.3,

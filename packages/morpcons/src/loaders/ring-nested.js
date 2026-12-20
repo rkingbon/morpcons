@@ -8,7 +8,6 @@ export default registerLoader(defineLoader({
   name: 'ring-nested',
   title: 'Nested rings',
   category: 'spinners',
-  tier: 'paid',
   tags: ['spinner', 'ring', 'concentric', 'nested', 'counter-rotate', 'loading'],
   duration: 1800,
   still: 0.15,

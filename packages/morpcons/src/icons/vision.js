@@ -11,7 +11,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'vision',
   title: 'AI Vision',
   category: 'ai',
-  tier: 'paid',
   tags: ['vision', 'image analysis', 'computer vision', 'see', 'recognize', 'ai'],
   states: ['idle', 'analyzing'],
   duration: 500,

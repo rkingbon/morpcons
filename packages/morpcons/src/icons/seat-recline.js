@@ -17,7 +17,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'seat-recline',
   title: 'Seat Recline',
   category: 'trips',
-  tier: 'paid',
   tags: ['seat', 'recline', 'airplane', 'cabin', 'comfort'],
   states: ['upright', 'reclined'],
   duration: 620,

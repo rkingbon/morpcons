@@ -18,7 +18,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'cdn',
   title: 'CDN',
   category: 'networks',
-  tier: 'paid',
   tags: ['cdn', 'edge', 'content delivery', 'cache', 'global', 'fast'],
   states: ['idle', 'serving'],
   duration: 600,

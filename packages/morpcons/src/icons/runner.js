@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'runner',
   title: 'Running',
   category: 'fitness',
-  tier: 'free',
   tags: ['running', 'run', 'jog', 'cardio', 'runner'],
   states: ['idle', 'running'],
   duration: 560,

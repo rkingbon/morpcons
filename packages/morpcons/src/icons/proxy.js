@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'proxy',
   title: 'Proxy',
   category: 'networks',
-  tier: 'paid',
   tags: ['proxy', 'gateway', 'forward', 'relay', 'tunnel', 'middle'],
   states: ['off', 'on'],
   duration: 560,

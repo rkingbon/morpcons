@@ -5,7 +5,6 @@ export default registerTextEffect(defineTextEffect({
   name: 'rotate',
   title: 'Word rotator',
   category: 'text',
-  tier: 'paid',
   tags: ['rotate', 'word', 'carousel', 'headline', 'rolling', 'cycle'],
   duration: 600,
   samples: ['designers', 'developers', 'founders', 'teams'],

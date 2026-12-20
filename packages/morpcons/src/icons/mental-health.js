@@ -11,7 +11,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'mental-health',
   title: 'Mental Health',
   category: 'health',
-  tier: 'paid',
   tags: ['mental', 'health', 'mind', 'wellbeing', 'stress'],
   states: ['stressed', 'calm'],
   duration: 600,

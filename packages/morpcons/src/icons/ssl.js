@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'ssl',
   title: 'SSL Certificate',
   category: 'privacy',
-  tier: 'paid',
   tags: ['ssl', 'https', 'tls', 'certificate', 'secure site', 'browser'],
   states: ['insecure', 'secure'],
   duration: 600,

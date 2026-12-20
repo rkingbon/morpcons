@@ -16,7 +16,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'puddle',
   title: 'Puddle',
   category: 'sky',
-  tier: 'paid',
   tags: ['puddle', 'splash', 'rain', 'wet', 'ground'],
   states: ['still', 'splash'],
   duration: 650,

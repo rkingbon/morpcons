@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'auto-reply',
   title: 'Auto Reply',
   category: 'inbox',
-  tier: 'paid',
   tags: ['auto reply', 'out of office', 'vacation responder', 'away', 'automatic', 'email'],
   states: ['off', 'on'],
   duration: 680,

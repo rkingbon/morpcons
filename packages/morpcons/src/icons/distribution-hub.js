@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'distribution-hub',
   title: 'Distribution Hub',
   category: 'shipping',
-  tier: 'paid',
   tags: ['hub', 'network', 'spokes', 'logistics', 'distribution'],
   states: ['idle', 'routing'],
   duration: 600,

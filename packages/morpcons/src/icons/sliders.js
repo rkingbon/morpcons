@@ -23,7 +23,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'sliders',
   title: 'Sliders',
   category: 'workshop',
-  tier: 'paid',
   tags: ['sliders', 'settings', 'adjust', 'filters', 'controls', 'preferences', 'equalizer', 'tune'],
   states: ['a', 'b'],
   duration: 560,

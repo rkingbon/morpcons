@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'vote',
   title: 'Vote',
   category: 'community',
-  tier: 'paid',
   tags: ['vote', 'upvote', 'downvote', 'arrow', 'rate', 'up', 'down', 'karma'],
   states: ['none', 'up', 'down'],
   duration: 460,

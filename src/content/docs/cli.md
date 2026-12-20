@@ -33,12 +33,11 @@ The copied files import the engine from the `morpcons` package, so keep it insta
 
 ## Names
 
-Icons and unique icons use their own name. Loaders and text effects have a prefix:
+Icons use their own name. Loaders and text effects have a prefix:
 
 | Kind | Name | Example |
 | --- | --- | --- |
 | Icon | `<name>` | `copy` |
-| Unique icon | `<name>` | `egg-chick` |
 | Loader | `loader-<name>` | `loader-ring` |
 | Text effect | `effect-<name>` | `effect-roll` |
 
@@ -47,7 +46,7 @@ Icons and unique icons use their own name. Loaders and text effects have a prefi
 | Command | What it does |
 | --- | --- |
 | `npx morpcons add <name…>` | Copy items into your project |
-| `npx morpcons list [icons\|unique\|loaders\|effects]` | List items. Add `--free` or `--pro` to filter |
+| `npx morpcons list [icons\|loaders\|effects]` | List items |
 | `npx morpcons search <words…>` | Find items by name, title, category or tag |
 | `npx morpcons skill` | Install the [agent skill](/docs/skill) |
 | `npx morpcons mcp` | Run the [MCP server](/docs/mcp) |
@@ -60,16 +59,6 @@ Icons and unique icons use their own name. Loaders and text effects have a prefi
 | `--overwrite` | off | Replace files that already exist. Otherwise they're skipped |
 | `--registry <url>` | `https://morpcons.example` | Registry to install from. Also read from `MORPCONS_REGISTRY` |
 
-## Pro items
-
-Pro items need your license key in the `MORPCONS_LICENSE_KEY` environment variable:
-
-```bash
-MORPCONS_LICENSE_KEY=your-license-key npx morpcons add ai-chat
-```
-
-The CLI sends the key only to this site, in an `Authorization` header over HTTPS, and never prints or saves it. See [License keys](/docs/unlock) for where to find yours and how to store it.
-
 ## Exit codes
 
-`0` when everything was added, `1` when an item failed (not found, needs a key, network error), and `2` for a usage error. Use them in scripts and CI.
+`0` when everything was added, `1` when an item failed (not found, network error), and `2` for a usage error. Use them in scripts and CI.

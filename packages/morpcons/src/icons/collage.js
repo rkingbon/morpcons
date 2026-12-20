@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'collage',
   title: 'Collage',
   category: 'camera',
-  tier: 'paid',
   tags: ['collage', 'layout', 'photos', 'grid'],
   states: ['single', 'collage'],
   duration: 640,

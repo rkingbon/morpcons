@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'speed-limit',
   title: 'Speed Limit',
   category: 'vehicles',
-  tier: 'paid',
   tags: ['speed', 'limit', 'sign', 'road', 'warning'],
   states: ['normal', 'exceeded'],
   duration: 520,

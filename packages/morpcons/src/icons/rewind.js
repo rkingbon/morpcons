@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'rewind',
   title: 'Rewind',
   category: 'audio-video',
-  tier: 'free',
   tags: ['rewind', 'seek', 'back', 'reverse'],
   states: ['idle', 'seeking'],
   duration: 460,

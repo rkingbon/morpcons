@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'bell-badge',
   title: 'Notification Badge',
   category: 'alerts',
-  tier: 'paid',
   tags: ['bell', 'notification', 'badge', 'unread', 'new', 'alert', 'inbox', 'dot'],
   states: ['idle', 'new'],
   duration: 640,

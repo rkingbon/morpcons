@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'test-tube',
   title: 'Test Tube',
   category: 'lab',
-  tier: 'free',
   tags: ['test', 'tube', 'sample', 'chemistry', 'lab'],
   states: ['empty', 'filled'],
   duration: 560,

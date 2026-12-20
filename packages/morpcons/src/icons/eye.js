@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'eye',
   title: 'Show / Hide',
   category: 'privacy',
-  tier: 'free',
   tags: ['eye', 'visible', 'hidden', 'password', 'show', 'hide', 'visibility'],
   states: ['visible', 'hidden'],
   duration: 420,

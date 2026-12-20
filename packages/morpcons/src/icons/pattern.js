@@ -14,7 +14,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'pattern',
   title: 'Pattern',
   category: 'creative',
-  tier: 'paid',
   tags: ['pattern', 'tile', 'repeat', 'texture'],
   states: ['off', 'tiled'],
   duration: 600,

@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'letter-blanks',
   title: 'Letter Blanks',
   category: 'type',
-  tier: 'paid',
   tags: ['word puzzle', 'blanks', 'spell', 'guess', 'hangman', 'letters'],
   states: ['empty', 'spelled'],
   duration: 640,

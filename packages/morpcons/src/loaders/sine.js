@@ -30,7 +30,6 @@ export default registerLoader(defineLoader({
   name: 'sine',
   title: 'Sine wave',
   category: 'pulse',
-  tier: 'paid',
   tags: ['sine', 'wave', 'oscillate', 'signal', 'audio', 'frequency', 'flow'],
   duration: 1400,
   still: 0.1,

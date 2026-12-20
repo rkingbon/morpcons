@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'macro',
   title: 'Macro',
   category: 'camera',
-  tier: 'paid',
   tags: ['macro', 'close', 'up', 'detail'],
   states: ['off', 'on'],
   duration: 620,

@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'chart-goal',
   title: 'Goal Line',
   category: 'data-visuals',
-  tier: 'paid',
   tags: ['goal', 'target', 'threshold', 'quota', 'benchmark'],
   states: ['below', 'reached'],
   duration: 620,

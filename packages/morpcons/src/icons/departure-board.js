@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'departure-board',
   title: 'Departure Board',
   category: 'trips',
-  tier: 'free',
   tags: ['departures', 'board', 'flights', 'schedule', 'delay'],
   states: ['on-time', 'delayed'],
   duration: 620,

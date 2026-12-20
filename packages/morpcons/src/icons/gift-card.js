@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'gift-card',
   title: 'Gift Card',
   category: 'retail',
-  tier: 'free',
   tags: ['gift card', 'voucher', 'store credit', 'redeem', 'present'],
   states: ['idle', 'redeemed'],
   duration: 700,

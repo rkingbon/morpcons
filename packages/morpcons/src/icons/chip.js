@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'chip',
   title: 'Chip',
   category: 'layout',
-  tier: 'paid',
   tags: ['chip', 'tag', 'pill', 'filter chip', 'token', 'label'],
   states: ['idle', 'removed'],
   duration: 640,

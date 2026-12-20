@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'find-replace',
   title: 'Find and Replace',
   category: 'text',
-  tier: 'paid',
   tags: ['find', 'replace', 'search', 'substitute', 'edit', 'text'],
   states: ['idle', 'replaced'],
   duration: 560,

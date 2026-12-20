@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'note',
   title: 'Note',
   category: 'documents',
-  tier: 'paid',
   tags: ['note', 'sticky note', 'memo', 'write', 'text', 'notes', 'written', 'jot'],
   states: ['empty', 'written'],
   duration: 680,

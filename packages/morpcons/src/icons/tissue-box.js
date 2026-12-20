@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'tissue-box',
   title: 'Tissues',
   category: 'health',
-  tier: 'paid',
   tags: ['tissue', 'box', 'cold', 'allergy', 'sneeze'],
   states: ['idle', 'pulled'],
   duration: 560,

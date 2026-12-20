@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'truck-load',
   title: 'Truck Load',
   category: 'shipping',
-  tier: 'paid',
   tags: ['load', 'capacity', 'freight', 'full truckload', 'ltl'],
   states: ['empty', 'half', 'full'],
   duration: 560,

@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'security-question',
   title: 'Security Question',
   category: 'identity',
-  tier: 'paid',
   tags: ['security question', 'recovery', 'question', 'verify', 'account', 'answer'],
   states: ['unanswered', 'answered'],
   duration: 600,

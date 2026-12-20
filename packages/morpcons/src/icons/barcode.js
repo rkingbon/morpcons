@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'barcode',
   title: 'Barcode',
   category: 'retail',
-  tier: 'free',
   tags: ['barcode', 'scan', 'upc', 'product', 'sku'],
   states: ['idle', 'scanned'],
   duration: 640,

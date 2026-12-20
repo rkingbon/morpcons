@@ -16,7 +16,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'binary',
   title: 'Binary',
   category: 'developer',
-  tier: 'paid',
   tags: ['binary', 'bits', 'data', 'machine code', 'digital', 'bytes'],
   states: ['idle', 'streaming'],
   duration: 520,

@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'mic',
   title: 'Microphone',
   category: 'audio-video',
-  tier: 'paid',
   tags: ['microphone', 'mic', 'mute', 'audio', 'voice', 'record', 'call'],
   states: ['on', 'off'],
   duration: 420,

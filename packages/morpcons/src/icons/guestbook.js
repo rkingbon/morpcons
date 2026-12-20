@@ -12,7 +12,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'guestbook',
   title: 'Guestbook',
   category: 'community',
-  tier: 'paid',
   tags: ['guestbook', 'sign', 'visitors', 'messages', 'wall', 'notes'],
   states: ['idle', 'signed'],
   duration: 900,

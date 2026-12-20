@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'map',
   title: 'Map',
   category: 'maps',
-  tier: 'paid',
   tags: ['map', 'folded map', 'directions', 'atlas', 'travel', 'unfold', 'open', 'explore'],
   states: ['folded', 'open'],
   duration: 560,

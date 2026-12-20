@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'wishlist',
   title: 'Wishlist',
   category: 'retail',
-  tier: 'free',
   tags: ['wishlist', 'favorites', 'save for later', 'want', 'list'],
   states: ['idle', 'added'],
   duration: 640,

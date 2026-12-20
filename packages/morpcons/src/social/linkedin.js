@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'linkedin',
   title: 'LinkedIn',
   category: 'social',
-  tier: 'free',
   tags: ['social media', 'brand', 'professional', 'jobs', 'network'],
   states: ['idle', 'active'],
   duration: 360,

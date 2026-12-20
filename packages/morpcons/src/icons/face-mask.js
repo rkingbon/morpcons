@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'face-mask',
   title: 'Face Mask',
   category: 'health',
-  tier: 'paid',
   tags: ['mask', 'face', 'protection', 'surgical', 'covid'],
   states: ['off', 'on'],
   duration: 560,

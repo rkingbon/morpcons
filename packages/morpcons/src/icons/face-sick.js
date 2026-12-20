@@ -19,7 +19,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'face-sick',
   title: 'Sick',
   category: 'faces',
-  tier: 'paid',
   tags: ['sick', 'ill', 'fever', 'unwell', 'flu', 'emoji'],
   states: ['well', 'sick'],
   duration: 560,

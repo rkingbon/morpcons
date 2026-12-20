@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'print',
   title: 'Print',
   category: 'hardware',
-  tier: 'paid',
   tags: ['print', 'printer', 'paper', 'document', 'printing', 'done', 'output'],
   states: ['idle', 'printing', 'done'],
   revert: { done: 1800 },

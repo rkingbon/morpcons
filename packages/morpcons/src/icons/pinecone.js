@@ -14,7 +14,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'pinecone',
   title: 'Pinecone',
   category: 'outdoors',
-  tier: 'paid',
   tags: ['pinecone', 'cone', 'forest', 'autumn', 'seed'],
   states: ['closed', 'open'],
   duration: 600,

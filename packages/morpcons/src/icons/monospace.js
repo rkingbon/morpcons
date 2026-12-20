@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'monospace',
   title: 'Monospace',
   category: 'type',
-  tier: 'paid',
   tags: ['monospace', 'fixed width', 'code font', 'mono', 'typewriter font', 'grid'],
   states: ['proportional', 'monospace'],
   duration: 560,

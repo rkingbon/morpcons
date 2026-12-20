@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'fuel-gauge',
   title: 'Fuel Gauge',
   category: 'vehicles',
-  tier: 'paid',
   tags: ['fuel', 'gauge', 'tank', 'level', 'gas'],
   states: ['empty', 'half', 'full'],
   duration: 620,

@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'chart-step',
   title: 'Step Chart',
   category: 'data-visuals',
-  tier: 'paid',
   tags: ['step', 'stairs', 'discrete', 'levels', 'chart'],
   states: ['low', 'high'],
   duration: 600,

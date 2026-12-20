@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'command-palette',
   title: 'Command Palette',
   category: 'layout',
-  tier: 'paid',
   tags: ['command palette', 'quick open', 'search', 'shortcut', 'spotlight', 'actions'],
   states: ['closed', 'open'],
   duration: 580,

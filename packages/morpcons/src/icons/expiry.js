@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'expiry',
   title: 'Expiry',
   category: 'time',
-  tier: 'paid',
   tags: ['expiry', 'expired', 'expiration', 'valid until', 'lapsed'],
   states: ['valid', 'expired'],
   duration: 680,

@@ -13,7 +13,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'shooting-star',
   title: 'Shooting Star',
   category: 'sky',
-  tier: 'paid',
   tags: ['shooting', 'star', 'meteor', 'wish', 'night'],
   states: ['idle', 'streaking'],
   duration: 600,

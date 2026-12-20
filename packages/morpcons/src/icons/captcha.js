@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'captcha',
   title: 'Captcha',
   category: 'identity',
-  tier: 'free',
   tags: ['captcha', 'recaptcha', 'human check', 'bot', 'verify', 'robot'],
   states: ['unchecked', 'verifying', 'verified'],
   duration: 520,

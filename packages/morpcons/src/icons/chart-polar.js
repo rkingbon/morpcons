@@ -22,7 +22,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'chart-polar',
   title: 'Polar Area Chart',
   category: 'data-visuals',
-  tier: 'paid',
   tags: ['polar', 'rose', 'wedges', 'radial', 'chart'],
   states: ['small', 'large'],
   duration: 600,

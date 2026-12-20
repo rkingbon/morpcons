@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'artboard',
   title: 'Artboard',
   category: 'creative',
-  tier: 'paid',
   tags: ['artboard', 'frame', 'canvas', 'page'],
   states: ['empty', 'framed'],
   duration: 560,

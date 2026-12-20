@@ -12,7 +12,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'sine-wave',
   title: 'Sine Wave',
   category: 'math',
-  tier: 'paid',
   tags: ['sine', 'wave', 'trigonometry', 'frequency', 'oscillation'],
   states: ['idle', 'oscillating'],
   duration: 720,

@@ -12,7 +12,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'reflector',
   title: 'Reflector',
   category: 'camera',
-  tier: 'paid',
   tags: ['reflector', 'bounce', 'light', 'photo', 'studio'],
   states: ['folded', 'open'],
   duration: 760,

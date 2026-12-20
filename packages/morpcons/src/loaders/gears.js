@@ -28,7 +28,6 @@ export default registerLoader(defineLoader({
   name: 'gears',
   title: 'Gears',
   category: 'orbit',
-  tier: 'paid',
   tags: ['gears', 'cog', 'settings', 'machine', 'processing', 'mechanism'],
   duration: 5400,
   still: 0,

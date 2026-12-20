@@ -16,7 +16,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'ping-pong',
   title: 'Table Tennis',
   category: 'fitness',
-  tier: 'paid',
   tags: ['ping-pong', 'table', 'tennis', 'paddle', 'game'],
   states: ['idle', 'rally'],
   duration: 560,

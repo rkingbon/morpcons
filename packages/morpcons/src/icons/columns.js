@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'columns',
   title: 'Columns',
   category: 'layout',
-  tier: 'paid',
   tags: ['columns', 'layout', 'grid', 'split', 'panes', 'one column', 'two columns', 'three columns'],
   states: ['one', 'two', 'three'],
   duration: 480,

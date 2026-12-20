@@ -16,7 +16,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'app-grid',
   title: 'App Launcher',
   category: 'layout',
-  tier: 'paid',
   tags: ['apps', 'launcher', 'grid', 'waffle', 'switcher', 'menu'],
   states: ['closed', 'open'],
   duration: 600,

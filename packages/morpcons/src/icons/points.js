@@ -11,7 +11,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'points',
   title: 'Points',
   category: 'community',
-  tier: 'paid',
   tags: ['points', 'xp', 'karma', 'reward', 'score', 'earn'],
   states: ['idle', 'earned'],
   duration: 760,

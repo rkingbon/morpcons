@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'forbidden',
   title: 'Forbidden',
   category: 'alerts',
-  tier: 'paid',
   tags: ['forbidden', 'denied', '403', 'no access', 'prohibited', 'not allowed'],
   states: ['allowed', 'forbidden'],
   duration: 600,

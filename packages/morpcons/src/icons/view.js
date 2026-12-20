@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'view',
   title: 'Grid / List',
   category: 'layout',
-  tier: 'free',
   tags: ['view', 'grid', 'list', 'layout', 'tiles', 'rows', 'gallery', 'display'],
   states: ['grid', 'list'],
   duration: 520,

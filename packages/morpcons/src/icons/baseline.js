@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'baseline',
   title: 'Baseline',
   category: 'type',
-  tier: 'paid',
   tags: ['baseline', 'alignment', 'typography', 'line', 'grid', 'letters'],
   states: ['idle', 'aligned'],
   duration: 620,

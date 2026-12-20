@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'well',
   title: 'Well',
   category: 'architecture',
-  tier: 'paid',
   tags: ['well', 'water', 'village', 'rural', 'bucket'],
   states: ['idle', 'drawing'],
   duration: 650,

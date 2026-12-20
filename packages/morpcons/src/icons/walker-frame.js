@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'walker-frame',
   title: 'Walking Frame',
   category: 'inclusive',
-  tier: 'paid',
   tags: ['walker', 'walking frame', 'elderly', 'mobility', 'zimmer', 'aid'],
   states: ['idle', 'stepping'],
   duration: 560,

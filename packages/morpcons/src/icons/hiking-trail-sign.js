@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'hiking-trail-sign',
   title: 'Trail Sign',
   category: 'trips',
-  tier: 'paid',
   tags: ['signpost', 'trail', 'direction', 'hike', 'sightseeing'],
   states: ['closed', 'open'],
   duration: 620,

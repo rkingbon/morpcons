@@ -11,7 +11,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'reaction-add',
   title: 'Add Reaction',
   category: 'community',
-  tier: 'free',
   tags: ['reaction', 'emoji reaction', 'react', 'add emoji', 'feedback', 'social'],
   states: ['idle', 'picking'],
   duration: 640,

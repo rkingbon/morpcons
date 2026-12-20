@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'podcast',
   title: 'Podcast',
   category: 'audio-video',
-  tier: 'free',
   tags: ['podcast', 'show', 'episode', 'audio'],
   states: ['paused', 'streaming'],
   duration: 560,

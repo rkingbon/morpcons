@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'syrup',
   title: 'Cough Syrup',
   category: 'health',
-  tier: 'paid',
   tags: ['syrup', 'cough', 'medicine', 'liquid', 'dose'],
   states: ['empty', 'full'],
   duration: 640,

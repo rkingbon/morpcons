@@ -14,7 +14,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'frequency',
   title: 'Frequency',
   category: 'networks',
-  tier: 'paid',
   tags: ['frequency', 'band', 'radio', 'wave', 'hz', 'channel'],
   states: ['low', 'high'],
   duration: 600,

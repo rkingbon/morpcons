@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'reading-guide',
   title: 'Reading Guide',
   category: 'inclusive',
-  tier: 'free',
   tags: ['reading', 'guide', 'ruler', 'dyslexia', 'focus', 'accessibility'],
   states: ['off', 'on'],
   duration: 560,

@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'lens-filter',
   title: 'Lens Filter',
   category: 'camera',
-  tier: 'paid',
   tags: ['lens', 'filter', 'polarizer', 'nd'],
   states: ['clear', 'polarized'],
   duration: 720,

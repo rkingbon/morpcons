@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'retouch',
   title: 'Retouch',
   category: 'camera',
-  tier: 'paid',
   tags: ['retouch', 'edit', 'enhance', 'beauty'],
   states: ['idle', 'retouched'],
   duration: 640,

@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'ratio',
   title: 'Ratio',
   category: 'math',
-  tier: 'paid',
   tags: ['ratio', 'proportion', 'scale', 'compare', 'colon'],
   states: ['even', 'weighted'],
   duration: 680,

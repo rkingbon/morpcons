@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'mortar-pestle',
   title: 'Mortar and Pestle',
   category: 'lab',
-  tier: 'paid',
   tags: ['mortar', 'pestle', 'grind', 'pharmacy', 'herbs'],
   states: ['idle', 'grinding'],
   duration: 520,

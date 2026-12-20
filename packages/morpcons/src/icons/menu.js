@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'menu',
   title: 'Menu',
   category: 'layout',
-  tier: 'free',
   tags: ['hamburger', 'close', 'x', 'navigation', 'drawer'],
   states: ['menu', 'close'],
   duration: 420,

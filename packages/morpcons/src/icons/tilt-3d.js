@@ -25,7 +25,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'tilt-3d',
   title: '3D Tilt',
   category: 'maps',
-  tier: 'paid',
   tags: ['tilt', '3d', 'perspective', 'view', 'buildings'],
   states: ['2d', '3d'],
   duration: 650,

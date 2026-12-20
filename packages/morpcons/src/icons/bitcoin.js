@@ -27,7 +27,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'bitcoin',
   title: 'Bitcoin',
   category: 'money',
-  tier: 'paid',
   tags: ['bitcoin', 'crypto', 'btc', 'blockchain', 'coin'],
   states: ['idle', 'mined'],
   duration: 620,

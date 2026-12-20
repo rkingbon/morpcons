@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'trigger',
   title: 'Trigger',
   category: 'ai',
-  tier: 'paid',
   tags: ['trigger', 'event', 'fire', 'start', 'automation', 'webhook'],
   states: ['idle', 'fired'],
   duration: 560,

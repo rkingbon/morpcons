@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'music-player',
   title: 'Music Player',
   category: 'hardware',
-  tier: 'paid',
   tags: ['music player', 'mp3', 'ipod', 'portable', 'audio', 'device'],
   states: ['idle', 'playing'],
   duration: 540,

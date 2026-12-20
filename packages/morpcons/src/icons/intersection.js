@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'intersection',
   title: 'Intersection',
   category: 'math',
-  tier: 'paid',
   tags: ['intersection', 'solve', 'crossing', 'lines', 'system'],
   states: ['apart', 'intersecting'],
   duration: 680,

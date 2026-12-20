@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'split-button',
   title: 'Split Button',
   category: 'layout',
-  tier: 'paid',
   tags: ['split button', 'button menu', 'more actions', 'dropdown button', 'options', 'action'],
   states: ['closed', 'open'],
   duration: 640,

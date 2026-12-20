@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'eraser',
   title: 'Eraser',
   category: 'creative',
-  tier: 'paid',
   tags: ['eraser', 'erase', 'rubber', 'clear', 'remove', 'delete', 'clean', 'erasing'],
   states: ['idle', 'erasing'],
   duration: 560,

@@ -15,7 +15,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'shrug',
   title: 'Shrug',
   category: 'faces',
-  tier: 'paid',
   tags: ['shrug', 'dunno', 'whatever', 'unsure', 'idk', 'emoji'],
   states: ['idle', 'shrugging'],
   duration: 560,

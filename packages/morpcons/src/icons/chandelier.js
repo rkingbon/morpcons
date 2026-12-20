@@ -13,7 +13,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'chandelier',
   title: 'Ceiling Light',
   category: 'household',
-  tier: 'paid',
   tags: ['ceiling', 'light', 'chandelier', 'pendant', 'lighting'],
   states: ['off', 'on'],
   duration: 640,

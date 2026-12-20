@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'contactless',
   title: 'Contactless',
   category: 'money',
-  tier: 'free',
   tags: ['contactless', 'tap to pay', 'nfc', 'wave', 'payment'],
   states: ['idle', 'paid'],
   revert: { paid: 1800 },

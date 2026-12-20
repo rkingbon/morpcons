@@ -11,7 +11,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'claw-machine',
   title: 'Claw Machine',
   category: 'games',
-  tier: 'paid',
   tags: ['claw', 'machine', 'prize', 'grab', 'arcade'],
   states: ['idle', 'grabbing'],
   duration: 680,

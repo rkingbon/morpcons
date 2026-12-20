@@ -14,7 +14,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'roller-coaster',
   title: 'Roller Coaster',
   category: 'trips',
-  tier: 'paid',
   tags: ['roller', 'coaster', 'theme', 'park', 'ride', 'thrill'],
   states: ['idle', 'riding'],
   duration: 600,

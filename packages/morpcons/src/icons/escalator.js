@@ -16,7 +16,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'escalator',
   title: 'Escalator',
   category: 'architecture',
-  tier: 'paid',
   tags: ['escalator', 'moving', 'stairs', 'mall', 'station'],
   states: ['idle', 'moving'],
   duration: 520,

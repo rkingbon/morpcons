@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'spotlight',
   title: 'Spotlight',
   category: 'people',
-  tier: 'paid',
   tags: ['spotlight', 'feature', 'pin speaker', 'highlight', 'focus', 'stage'],
   states: ['off', 'on'],
   duration: 620,

@@ -16,7 +16,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'nfc',
   title: 'NFC',
   category: 'networks',
-  tier: 'free',
   tags: ['nfc', 'tap', 'contactless', 'pay', 'near field', 'rfid'],
   states: ['idle', 'tapping'],
   duration: 480,

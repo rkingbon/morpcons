@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'multimeter',
   title: 'Multimeter',
   category: 'workshop',
-  tier: 'paid',
   tags: ['multimeter', 'voltage', 'test', 'electric'],
   states: ['off', 'reading'],
   duration: 560,

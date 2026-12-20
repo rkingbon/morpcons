@@ -34,7 +34,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'select-all',
   title: 'Select All',
   category: 'cursors',
-  tier: 'paid',
   tags: ['select all', 'all', 'selection', 'everything', 'check all', 'bulk'],
   states: ['none', 'all'],
   duration: 560,

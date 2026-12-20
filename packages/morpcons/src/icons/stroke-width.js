@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'stroke-width',
   title: 'Stroke Width',
   category: 'creative',
-  tier: 'paid',
   tags: ['stroke', 'width', 'weight', 'border'],
   states: ['thin', 'thick'],
   duration: 520,

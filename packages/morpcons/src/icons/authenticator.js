@@ -16,7 +16,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'authenticator',
   title: 'Authenticator App',
   category: 'identity',
-  tier: 'paid',
   tags: ['authenticator', 'totp', 'code generator', '2fa', 'app', 'mfa'],
   states: ['idle', 'code'],
   duration: 560,

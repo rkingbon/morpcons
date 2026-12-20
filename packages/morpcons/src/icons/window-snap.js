@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'window-snap',
   title: 'Window Snap',
   category: 'layout',
-  tier: 'paid',
   tags: ['snap', 'window', 'tile', 'split screen', 'arrange', 'zones'],
   states: ['idle', 'snapped'],
   duration: 620,

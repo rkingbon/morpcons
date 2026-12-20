@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'on-air',
   title: 'On Air',
   category: 'audio-video',
-  tier: 'paid',
   tags: ['on', 'air', 'live', 'broadcast', 'studio'],
   states: ['off', 'on'],
   duration: 560,

@@ -21,7 +21,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'pin-cluster',
   title: 'Pin Cluster',
   category: 'maps',
-  tier: 'paid',
   tags: ['pins', 'cluster', 'markers', 'map', 'group', 'locations'],
   states: ['collapsed', 'expanded'],
   duration: 600,

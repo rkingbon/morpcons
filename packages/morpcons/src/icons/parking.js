@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'parking',
   title: 'Parking',
   category: 'vehicles',
-  tier: 'free',
   tags: ['parking', 'lot', 'space', 'spot', 'garage'],
   states: ['free', 'occupied'],
   duration: 600,

@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'kpi',
   title: 'KPI Card',
   category: 'data-visuals',
-  tier: 'free',
   tags: ['kpi', 'metric', 'stat', 'scorecard', 'delta'],
   states: ['idle', 'up', 'down'],
   duration: 520,

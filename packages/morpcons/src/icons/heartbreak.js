@@ -16,7 +16,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'heartbreak',
   title: 'Heartbreak',
   category: 'community',
-  tier: 'paid',
   tags: ['heartbreak', 'unlike', 'breakup', 'sad', 'broken heart', 'unfollow'],
   states: ['whole', 'broken'],
   duration: 680,

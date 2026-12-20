@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'toilet',
   title: 'Toilet',
   category: 'household',
-  tier: 'paid',
   tags: ['toilet', 'restroom', 'wc', 'bathroom', 'flush'],
   states: ['idle', 'flushing'],
   duration: 600,

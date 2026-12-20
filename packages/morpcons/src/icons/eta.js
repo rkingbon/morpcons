@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'eta',
   title: 'Delivery ETA',
   category: 'shipping',
-  tier: 'paid',
   tags: ['eta', 'arrival', 'estimated', 'delivery time', 'on time'],
   states: ['estimating', 'on-time'],
   duration: 560,

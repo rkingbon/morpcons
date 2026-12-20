@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'colorblind-mode',
   title: 'Colorblind Mode',
   category: 'inclusive',
-  tier: 'paid',
   tags: ['colorblind', 'color vision', 'deuteranopia', 'filters', 'palette', 'vision'],
   states: ['off', 'on'],
   duration: 560,

@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'horn',
   title: 'Horn',
   category: 'vehicles',
-  tier: 'paid',
   tags: ['horn', 'honk', 'beep', 'sound', 'car'],
   states: ['idle', 'honking'],
   duration: 480,

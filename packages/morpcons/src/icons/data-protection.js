@@ -24,7 +24,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'data-protection',
   title: 'Data Protection',
   category: 'privacy',
-  tier: 'free',
   tags: ['data protection', 'gdpr', 'database security', 'protect data', 'privacy', 'backup'],
   states: ['exposed', 'protected'],
   duration: 680,

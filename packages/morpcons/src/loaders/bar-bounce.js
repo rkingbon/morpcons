@@ -11,7 +11,6 @@ export default registerLoader(defineLoader({
   name: 'bar-bounce',
   title: 'Bouncing bar',
   category: 'bars',
-  tier: 'paid',
   tags: ['bounce', 'ping-pong', 'progress', 'bar', 'squash', 'loading'],
   duration: 1400,
   still: 0.12,

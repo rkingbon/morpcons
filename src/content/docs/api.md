@@ -59,7 +59,6 @@ Each icon module's default export is a read-only object:
   name: 'download',
   title: 'Download',
   category: 'pointers',
-  tier: 'free' | 'paid',
   tags: string[],
   states: ['idle', 'loading', 'done'],
   duration: 460,

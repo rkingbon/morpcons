@@ -20,7 +20,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'pan',
   title: 'Pan',
   category: 'cursors',
-  tier: 'paid',
   tags: ['pan', 'hand tool', 'move canvas', 'navigate', 'scroll', 'hand'],
   states: ['idle', 'panning'],
   duration: 520,

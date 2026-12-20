@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'loading-dock',
   title: 'Loading Dock',
   category: 'shipping',
-  tier: 'paid',
   tags: ['loading dock', 'bay', 'warehouse', 'unload', 'shipping'],
   states: ['empty', 'loading'],
   duration: 640,

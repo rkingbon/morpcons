@@ -20,8 +20,7 @@ const spiral = blob(
 export default registerMorpCon(defineMorpCon({
   name: 'snail-shell',
   title: 'Snail to Shell',
-  category: 'nature',
-  tier: 'paid',
+  category: 'creatures',
   tags: ['snail', 'shell', 'hide', 'shy', 'slow', 'retreat', 'privacy', 'away', 'nature'],
   states: ['out', 'hidden'],
   duration: 640,

@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'extrude',
   title: 'Extrude',
   category: 'creative',
-  tier: 'paid',
   tags: ['extrude', '3d', 'depth', 'model'],
   states: ['flat', 'extruded'],
   duration: 600,

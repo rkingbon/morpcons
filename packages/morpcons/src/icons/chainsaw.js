@@ -13,7 +13,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'chainsaw',
   title: 'Chainsaw',
   category: 'workshop',
-  tier: 'paid',
   tags: ['chainsaw', 'cut', 'tree', 'saw'],
   states: ['idle', 'running'],
   duration: 480,

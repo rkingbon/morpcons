@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'consent',
   title: 'Consent',
   category: 'privacy',
-  tier: 'paid',
   tags: ['consent', 'opt in', 'agree', 'permission', 'gdpr', 'preferences'],
   states: ['pending', 'given'],
   duration: 650,

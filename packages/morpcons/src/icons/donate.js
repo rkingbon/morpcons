@@ -15,7 +15,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'donate',
   title: 'Donate',
   category: 'money',
-  tier: 'paid',
   tags: ['donate', 'charity', 'give', 'contribution', 'support'],
   states: ['idle', 'donated'],
   revert: { donated: 1800 },

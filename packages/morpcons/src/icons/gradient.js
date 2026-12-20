@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'gradient',
   title: 'Gradient',
   category: 'creative',
-  tier: 'free',
   tags: ['gradient', 'blend', 'fill', 'color'],
   states: ['linear', 'radial'],
   duration: 620,

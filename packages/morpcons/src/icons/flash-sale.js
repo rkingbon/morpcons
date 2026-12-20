@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'flash-sale',
   title: 'Flash Sale',
   category: 'retail',
-  tier: 'paid',
   tags: ['flash sale', 'limited time', 'deal', 'lightning', 'hurry'],
   states: ['idle', 'active'],
   duration: 800,

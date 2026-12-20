@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'schoolhouse',
   title: 'Schoolhouse',
   category: 'architecture',
-  tier: 'paid',
   tags: ['school', 'education', 'building', 'classroom', 'bell'],
   states: ['idle', 'ringing'],
   duration: 560,

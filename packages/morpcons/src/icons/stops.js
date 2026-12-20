@@ -15,7 +15,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'stops',
   title: 'Stops',
   category: 'maps',
-  tier: 'paid',
   tags: ['stops', 'multi', 'stop', 'route', 'add', 'waypoints'],
   states: ['one', 'two', 'three'],
   duration: 520,

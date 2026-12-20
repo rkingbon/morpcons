@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'bokeh',
   title: 'Bokeh',
   category: 'camera',
-  tier: 'paid',
   tags: ['bokeh', 'portrait', 'blur', 'background'],
   states: ['off', 'on'],
   duration: 680,

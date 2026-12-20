@@ -11,7 +11,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'user-suspend',
   title: 'Suspend User',
   category: 'people',
-  tier: 'paid',
   tags: ['suspend', 'deactivate', 'pause account', 'disable user', 'ban temporary', 'inactive'],
   states: ['active', 'suspended'],
   duration: 620,

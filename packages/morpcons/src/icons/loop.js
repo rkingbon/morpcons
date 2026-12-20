@@ -25,7 +25,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'loop',
   title: 'Loop',
   category: 'pointers',
-  tier: 'paid',
   tags: ['loop', 'iteration', 'repeat', 'cycle', 'go around', 'curl'],
   states: ['idle', 'looping'],
   duration: 600,

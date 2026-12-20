@@ -17,7 +17,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'cluster',
   title: 'Cluster',
   category: 'developer',
-  tier: 'paid',
   tags: ['cluster', 'kubernetes', 'nodes', 'scale', 'orchestration', 'infra'],
   states: ['idle', 'scaling'],
   duration: 620,

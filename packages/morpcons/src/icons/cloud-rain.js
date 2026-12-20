@@ -22,8 +22,7 @@ const rain = Object.fromEntries(drops.map(([x, y], i) => [
 export default registerMorpCon(defineMorpCon({
   name: 'cloud-rain',
   title: 'Cloud to Rain',
-  category: 'weather',
-  tier: 'paid',
+  category: 'sky',
   tags: ['cloud', 'rain', 'raining', 'weather', 'shower', 'drizzle', 'forecast', 'wet'],
   states: ['cloud', 'raining'],
   duration: 640,

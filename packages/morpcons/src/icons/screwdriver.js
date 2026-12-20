@@ -11,7 +11,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'screwdriver',
   title: 'Screwdriver',
   category: 'workshop',
-  tier: 'free',
   tags: ['screwdriver', 'screw', 'fix', 'tool'],
   states: ['idle', 'turning'],
   duration: 560,

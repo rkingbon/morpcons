@@ -20,7 +20,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'swimmer',
   title: 'Swimming',
   category: 'fitness',
-  tier: 'free',
   tags: ['swimming', 'swim', 'pool', 'laps', 'water'],
   states: ['idle', 'swimming'],
   duration: 600,

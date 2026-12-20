@@ -18,7 +18,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'care',
   title: 'Care',
   category: 'health',
-  tier: 'paid',
   tags: ['care', 'hands', 'support', 'charity', 'kindness'],
   states: ['idle', 'caring'],
   duration: 600,

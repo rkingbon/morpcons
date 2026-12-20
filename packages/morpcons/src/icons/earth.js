@@ -11,7 +11,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'earth',
   title: 'Planet Earth',
   category: 'ecology',
-  tier: 'free',
   tags: ['earth', 'planet', 'climate', 'warming', 'world'],
   states: ['healthy', 'warming'],
   duration: 700,

@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'post-office',
   title: 'Post Office',
   category: 'architecture',
-  tier: 'free',
   tags: ['post', 'office', 'mail', 'postal', 'letters', 'service'],
   states: ['closed', 'open'],
   duration: 620,

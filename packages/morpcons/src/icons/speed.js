@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'speed',
   title: 'Speed',
   category: 'audio-video',
-  tier: 'paid',
   tags: ['speed', 'playback rate', 'gauge', 'speedometer', 'slow', 'normal', 'fast', 'tempo'],
   states: ['slow', 'normal', 'fast'],
   duration: 560,

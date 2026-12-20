@@ -17,7 +17,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'ant',
   title: 'Ant',
   category: 'creatures',
-  tier: 'paid',
   tags: ['ant', 'insect', 'colony', 'work', 'carry'],
   states: ['idle', 'carrying'],
   duration: 560,

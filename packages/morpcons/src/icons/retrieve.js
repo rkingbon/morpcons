@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'retrieve',
   title: 'Retrieve',
   category: 'ai',
-  tier: 'paid',
   tags: ['retrieve', 'search', 'rag', 'find', 'sources', 'lookup'],
   states: ['idle', 'searching', 'found'],
   revert: { found: 1800 },

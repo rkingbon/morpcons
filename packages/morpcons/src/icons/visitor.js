@@ -13,7 +13,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'visitor',
   title: 'Visitor',
   category: 'people',
-  tier: 'paid',
   tags: ['visitor', 'guest', 'reception', 'check in', 'front desk', 'arrival'],
   states: ['expected', 'arrived'],
   duration: 700,

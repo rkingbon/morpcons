@@ -18,7 +18,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'germ',
   title: 'Germ',
   category: 'health',
-  tier: 'paid',
   tags: ['germ', 'virus', 'bacteria', 'infection', 'contagious'],
   states: ['idle', 'spreading'],
   duration: 600,

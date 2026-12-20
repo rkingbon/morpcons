@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'push-approve',
   title: 'Push Approval',
   category: 'identity',
-  tier: 'paid',
   tags: ['push approval', 'mfa prompt', 'approve login', '2fa', 'phone', 'confirm'],
   states: ['pending', 'approved'],
   duration: 600,

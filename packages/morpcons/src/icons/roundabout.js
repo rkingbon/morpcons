@@ -13,7 +13,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'roundabout',
   title: 'Roundabout',
   category: 'maps',
-  tier: 'paid',
   tags: ['roundabout', 'rotary', 'circle', 'exit', 'navigate'],
   states: ['idle', 'exiting'],
   duration: 680,

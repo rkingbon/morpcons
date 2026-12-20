@@ -16,7 +16,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'gavel',
   title: 'Moderation',
   category: 'community',
-  tier: 'paid',
   tags: ['moderation', 'gavel', 'ruling', 'ban', 'judge', 'decision'],
   states: ['idle', 'struck'],
   duration: 640,

@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'file-pdf',
   title: 'PDF File',
   category: 'documents',
-  tier: 'free',
   tags: ['pdf', 'file', 'document', 'export', 'acrobat'],
   states: ['idle', 'exported'],
   duration: 520,

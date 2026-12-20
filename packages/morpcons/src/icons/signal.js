@@ -34,7 +34,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'signal',
   title: 'Signal',
   category: 'networks',
-  tier: 'paid',
   tags: ['signal', 'cellular', 'bars', 'reception', 'strength', 'network', 'mobile', 'coverage'],
   states,
   duration: 520,

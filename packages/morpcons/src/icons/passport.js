@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'passport',
   title: 'Passport',
   category: 'trips',
-  tier: 'free',
   tags: ['passport', 'travel', 'document', 'id', 'border'],
   states: ['closed', 'open'],
   duration: 600,

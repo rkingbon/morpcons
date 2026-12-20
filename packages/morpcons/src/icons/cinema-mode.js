@@ -12,7 +12,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'cinema-mode',
   title: 'Cinema Mode',
   category: 'audio-video',
-  tier: 'paid',
   tags: ['cinema', 'mode', 'theater', 'wide'],
   states: ['off', 'on'],
   duration: 560,

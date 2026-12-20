@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'health-record',
   title: 'Health Record',
   category: 'health',
-  tier: 'paid',
   tags: ['record', 'chart', 'medical', 'history', 'file'],
   states: ['idle', 'updated'],
   duration: 560,

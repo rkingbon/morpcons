@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'file-move',
   title: 'Move File',
   category: 'documents',
-  tier: 'paid',
   tags: ['move', 'relocate', 'transfer file', 'organize', 'drag to folder'],
   states: ['idle', 'moved'],
   duration: 620,

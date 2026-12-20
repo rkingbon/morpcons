@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'wheelchair',
   title: 'Wheelchair',
   category: 'inclusive',
-  tier: 'free',
   tags: ['wheelchair', 'mobility', 'accessible', 'disability', 'access', 'ramp'],
   states: ['idle', 'moving'],
   duration: 560,

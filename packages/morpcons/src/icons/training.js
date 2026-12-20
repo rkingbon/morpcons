@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'training',
   title: 'Model Training',
   category: 'ai',
-  tier: 'paid',
   tags: ['training', 'learn', 'loss', 'curve', 'model', 'fit'],
   states: ['idle', 'training', 'trained'],
   duration: 620,

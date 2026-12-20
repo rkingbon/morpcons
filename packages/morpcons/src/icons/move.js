@@ -23,7 +23,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'move',
   title: 'Move',
   category: 'cursors',
-  tier: 'free',
   tags: ['move', 'drag', 'reposition', 'arrows', 'cursor', 'pan'],
   states: ['idle', 'moving'],
   duration: 480,

@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'leaf',
   title: 'Eco',
   category: 'ecology',
-  tier: 'paid',
   tags: ['leaf', 'eco', 'green', 'nature', 'sustainable', 'environment', 'plant', 'energy saving'],
   states: ['off', 'eco'],
   duration: 560,

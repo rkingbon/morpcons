@@ -17,7 +17,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'isometric',
   title: 'Isometric',
   category: 'geometry',
-  tier: 'paid',
   tags: ['isometric', '3d', 'projection', 'axonometric', 'grid'],
   states: ['flat', 'isometric'],
   duration: 760,

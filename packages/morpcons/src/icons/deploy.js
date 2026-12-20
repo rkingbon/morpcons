@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'deploy',
   title: 'Deploy',
   category: 'developer',
-  tier: 'free',
   tags: ['deploy', 'ship', 'release', 'publish', 'production', 'launch'],
   states: ['idle', 'deploying', 'deployed'],
   revert: { deployed: 1800 },

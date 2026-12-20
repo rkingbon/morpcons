@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'lockdown',
   title: 'Lockdown',
   category: 'privacy',
-  tier: 'paid',
   tags: ['lockdown', 'shelter in place', 'secure building', 'emergency', 'lock all', 'campus'],
   states: ['normal', 'lockdown'],
   duration: 800,

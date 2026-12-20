@@ -20,7 +20,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'bookshelf',
   title: 'Bookshelf',
   category: 'learning',
-  tier: 'paid',
   tags: ['bookshelf', 'library', 'books', 'collection', 'reading list'],
   states: ['sparse', 'full'],
   duration: 600,

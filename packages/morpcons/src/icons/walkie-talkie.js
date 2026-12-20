@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'walkie-talkie',
   title: 'Walkie-Talkie',
   category: 'hardware',
-  tier: 'paid',
   tags: ['walkie-talkie', 'radio', 'push to talk', 'ptt', 'intercom', 'handheld'],
   states: ['idle', 'talking'],
   duration: 520,

@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'laser-pointer',
   title: 'Laser Pointer',
   category: 'cursors',
-  tier: 'paid',
   tags: ['laser', 'pointer', 'presentation', 'highlight', 'present', 'beam'],
   states: ['off', 'on'],
   duration: 520,

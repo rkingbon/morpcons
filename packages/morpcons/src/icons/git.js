@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'git',
   title: 'Branch / Merge',
   category: 'developer',
-  tier: 'paid',
   tags: ['git', 'branch', 'merge', 'merged', 'version control', 'pull request', 'commit', 'fork'],
   states: ['branch', 'merged'],
   duration: 620,

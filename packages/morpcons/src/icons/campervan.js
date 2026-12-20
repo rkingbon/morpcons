@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'campervan',
   title: 'Campervan',
   category: 'trips',
-  tier: 'paid',
   tags: ['campervan', 'rv', 'camper', 'motorhome', 'road', 'trip'],
   states: ['parked', 'camping'],
   duration: 620,

@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'glucose',
   title: 'Blood Glucose',
   category: 'health',
-  tier: 'paid',
   tags: ['glucose', 'sugar', 'diabetes', 'meter', 'insulin'],
   states: ['low', 'normal', 'high'],
   duration: 520,

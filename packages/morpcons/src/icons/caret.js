@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'caret',
   title: 'Caret',
   category: 'pointers',
-  tier: 'free',
   tags: ['caret', 'triangle', 'disclosure', 'toggle', 'tree', 'expand'],
   states: ['right', 'down'],
   duration: 360,

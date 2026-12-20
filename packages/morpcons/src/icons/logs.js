@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'logs',
   title: 'Logs',
   category: 'developer',
-  tier: 'free',
   tags: ['logs', 'console', 'output', 'events', 'stream', 'debug'],
   states: ['idle', 'streaming'],
   duration: 560,

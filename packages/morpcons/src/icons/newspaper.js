@@ -12,7 +12,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'newspaper',
   title: 'Newspaper',
   category: 'documents',
-  tier: 'paid',
   tags: ['newspaper', 'news', 'articles', 'press', 'daily'],
   states: ['folded', 'open'],
   duration: 620,

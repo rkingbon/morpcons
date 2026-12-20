@@ -14,7 +14,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'igloo',
   title: 'Igloo',
   category: 'architecture',
-  tier: 'paid',
   tags: ['igloo', 'snow', 'ice', 'shelter', 'arctic'],
   states: ['idle', 'lit'],
   duration: 600,

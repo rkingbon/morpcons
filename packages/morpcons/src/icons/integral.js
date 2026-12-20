@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'integral',
   title: 'Integral',
   category: 'math',
-  tier: 'paid',
   tags: ['integral', 'calculus', 'area', 'antiderivative', 'math'],
   states: ['idle', 'evaluated'],
   duration: 760,

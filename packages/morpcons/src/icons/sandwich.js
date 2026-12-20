@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'sandwich',
   title: 'Sandwich',
   category: 'food',
-  tier: 'paid',
   tags: ['sandwich', 'lunch', 'sub', 'deli', 'bread'],
   states: ['open', 'closed'],
   duration: 600,

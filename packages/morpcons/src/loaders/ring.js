@@ -9,7 +9,6 @@ export default registerLoader(defineLoader({
   name: 'ring',
   title: 'Ring',
   category: 'spinners',
-  tier: 'free',
   tags: ['spinner', 'circle', 'arc', 'material', 'loading', 'progress'],
   duration: 1400,
   still: 0.35,

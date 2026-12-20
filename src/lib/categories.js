@@ -1,7 +1,6 @@
 /**
  * The MorpCons icon taxonomy: 45 categories for the main icon set.
  * `covers` describes what belongs in each one (used by the icon plan and its agents).
- * The Unique pack keeps its own 8 story categories (see pages/library/unique.astro).
  */
 export const categories = [
   { id: 'inclusive', label: 'Inclusive design', covers: 'accessibility aids: captions, contrast, text size, screen readers, sign language, wheelchair, hearing, braille' },

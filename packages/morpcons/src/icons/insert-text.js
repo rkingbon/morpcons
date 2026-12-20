@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'insert-text',
   title: 'Insert Text',
   category: 'text',
-  tier: 'paid',
   tags: ['insert', 'caret', 'add text', 'proofreading', 'edit', 'insertion'],
   states: ['idle', 'inserted'],
   duration: 600,

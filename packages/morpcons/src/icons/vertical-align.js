@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'vertical-align',
   title: 'Vertical Align',
   category: 'text',
-  tier: 'paid',
   tags: ['vertical align', 'valign', 'top', 'middle', 'bottom', 'position'],
   states: ['top', 'middle', 'bottom'],
   duration: 500,

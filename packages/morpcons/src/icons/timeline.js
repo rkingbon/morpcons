@@ -11,7 +11,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'timeline',
   title: 'Timeline',
   category: 'layout',
-  tier: 'paid',
   tags: ['timeline', 'history', 'activity', 'events', 'feed', 'log'],
   states: ['collapsed', 'expanded'],
   duration: 560,

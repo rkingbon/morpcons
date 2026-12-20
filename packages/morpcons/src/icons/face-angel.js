@@ -16,7 +16,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'face-angel',
   title: 'Angel',
   category: 'faces',
-  tier: 'paid',
   tags: ['angel', 'halo', 'innocent', 'good', 'blessed', 'emoji'],
   states: ['idle', 'halo'],
   duration: 620,

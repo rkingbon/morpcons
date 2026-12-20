@@ -11,7 +11,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'persona',
   title: 'Persona',
   category: 'ai',
-  tier: 'paid',
   tags: ['persona', 'role', 'character', 'mask', 'voice', 'style'],
   states: ['idle', 'switched'],
   duration: 620,

@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'skyscraper',
   title: 'Skyscraper',
   category: 'architecture',
-  tier: 'paid',
   tags: ['skyscraper', 'tower', 'highrise', 'city', 'construction'],
   states: ['building', 'complete'],
   duration: 650,

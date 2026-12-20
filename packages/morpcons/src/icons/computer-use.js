@@ -11,7 +11,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'computer-use',
   title: 'Computer Use',
   category: 'ai',
-  tier: 'paid',
   tags: ['computer use', 'agent', 'automation', 'browser', 'click', 'operate'],
   states: ['idle', 'acting'],
   duration: 560,

@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'screen-magnifier',
   title: 'Screen Magnifier',
   category: 'inclusive',
-  tier: 'paid',
   tags: ['magnifier', 'screen zoom', 'low vision', 'enlarge', 'magnify', 'display'],
   states: ['off', 'on'],
   duration: 600,

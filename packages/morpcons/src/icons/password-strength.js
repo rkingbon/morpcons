@@ -26,7 +26,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'password-strength',
   title: 'Password Strength',
   category: 'identity',
-  tier: 'paid',
   tags: ['password strength', 'meter', 'weak', 'strong', 'security', 'signup'],
   states: ['weak', 'medium', 'strong'],
   duration: 520,

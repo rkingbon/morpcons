@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'hazard-lights',
   title: 'Hazard Lights',
   category: 'vehicles',
-  tier: 'paid',
   tags: ['hazard', 'lights', 'warning', 'emergency', 'flashers'],
   states: ['off', 'on'],
   duration: 420,

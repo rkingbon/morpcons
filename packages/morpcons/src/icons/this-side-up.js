@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'this-side-up',
   title: 'This Side Up',
   category: 'shipping',
-  tier: 'paid',
   tags: ['this side up', 'orientation', 'handling', 'arrows', 'upright'],
   states: ['tipped', 'upright'],
   duration: 640,

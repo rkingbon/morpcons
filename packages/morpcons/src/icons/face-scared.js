@@ -16,7 +16,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'face-scared',
   title: 'Scared',
   category: 'faces',
-  tier: 'paid',
   tags: ['scared', 'fear', 'afraid', 'horror', 'frightened', 'emoji'],
   states: ['idle', 'scared'],
   duration: 480,

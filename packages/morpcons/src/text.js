@@ -17,7 +17,6 @@ export function defineTextEffect(def) {
   }
   if (typeof def.set !== 'function') throw new Error(`[morpcons] Text effect "${def.name}": "set" must be a function.`);
   return Object.freeze({
-    tier: 'free',
     category: 'text',
     tags: [],
     duration: 700,

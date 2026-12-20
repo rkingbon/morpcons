@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'seismograph',
   title: 'Seismograph',
   category: 'lab',
-  tier: 'paid',
   tags: ['seismograph', 'earthquake', 'seismic', 'tremor', 'geology'],
   states: ['calm', 'quake'],
   duration: 520,

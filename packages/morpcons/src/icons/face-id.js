@@ -15,7 +15,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'face-id',
   title: 'Face ID',
   category: 'identity',
-  tier: 'paid',
   tags: ['face id', 'face', 'biometric', 'scan', 'recognition', 'identity', 'auth', 'verified'],
   states: ['idle', 'scanning', 'verified'],
   revert: { verified: 1600 },

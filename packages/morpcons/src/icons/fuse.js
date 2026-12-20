@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'fuse',
   title: 'Fuse',
   category: 'workshop',
-  tier: 'paid',
   tags: ['fuse', 'electric', 'circuit', 'blown'],
   states: ['ok', 'blown'],
   duration: 520,

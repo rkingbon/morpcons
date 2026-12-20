@@ -23,7 +23,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'target',
   title: 'Target',
   category: 'geometry',
-  tier: 'paid',
   tags: ['target', 'focus', 'crosshair', 'aim', 'lock on', 'goal', 'locked', 'scope'],
   states: ['idle', 'locked'],
   duration: 500,

@@ -5,8 +5,7 @@ import { circle, line, poly } from '../shapes.js';
 export default registerMorpCon(defineMorpCon({
   name: 'target-hit',
   title: 'Target to Hit',
-  category: 'work',
-  tier: 'paid',
+  category: 'games',
   tags: ['target', 'aim', 'crosshair', 'bullseye', 'arrow', 'goal', 'hit', 'focus', 'success'],
   states: ['aim', 'hit'],
   duration: 640,

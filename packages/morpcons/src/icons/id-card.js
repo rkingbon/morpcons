@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'id-card',
   title: 'ID Card',
   category: 'identity',
-  tier: 'free',
   tags: ['id card', 'identity', 'license', 'kyc', 'badge', 'verification'],
   states: ['idle', 'verified'],
   revert: { verified: 1700 },

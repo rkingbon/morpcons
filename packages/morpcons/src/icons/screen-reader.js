@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'screen-reader',
   title: 'Screen Reader',
   category: 'inclusive',
-  tier: 'free',
   tags: ['screen reader', 'voiceover', 'narrator', 'blind', 'assistive', 'talkback'],
   states: ['off', 'reading'],
   duration: 520,

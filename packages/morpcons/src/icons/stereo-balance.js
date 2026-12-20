@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'stereo-balance',
   title: 'Stereo Balance',
   category: 'audio-video',
-  tier: 'paid',
   tags: ['balance', 'stereo', 'pan', 'left', 'right'],
   states: ['left', 'center', 'right'],
   duration: 560,

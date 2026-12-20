@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'access-badge',
   title: 'Access Badge',
   category: 'identity',
-  tier: 'paid',
   tags: ['access badge', 'keycard', 'lanyard', 'employee', 'door access', 'nfc'],
   states: ['idle', 'tapped'],
   revert: { tapped: 1600 },

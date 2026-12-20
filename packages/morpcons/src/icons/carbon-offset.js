@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'carbon-offset',
   title: 'Carbon Offset',
   category: 'ecology',
-  tier: 'paid',
   tags: ['offset', 'carbon', 'credits', 'neutral', 'trees'],
   states: ['idle', 'offset'],
   duration: 750,

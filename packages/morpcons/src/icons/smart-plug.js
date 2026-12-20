@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'smart-plug',
   title: 'Smart Plug',
   category: 'household',
-  tier: 'paid',
   tags: ['smart', 'plug', 'outlet', 'socket', 'automation'],
   states: ['off', 'on'],
   duration: 520,

@@ -20,7 +20,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'storage',
   title: 'Storage',
   category: 'hardware',
-  tier: 'paid',
   tags: ['storage', 'disk space', 'capacity', 'usage', 'quota', 'drive'],
   states,
   duration: 520,

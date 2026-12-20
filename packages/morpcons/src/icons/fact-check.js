@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'fact-check',
   title: 'Fact Check',
   category: 'ai',
-  tier: 'paid',
   tags: ['fact check', 'verify', 'hallucination', 'truth', 'source', 'accuracy'],
   states: ['unchecked', 'verified', 'flagged'],
   duration: 520,

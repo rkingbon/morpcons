@@ -11,7 +11,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'clothesline',
   title: 'Clothesline',
   category: 'household',
-  tier: 'paid',
   tags: ['clothesline', 'laundry', 'dry', 'pegs', 'outdoor'],
   states: ['empty', 'hung'],
   duration: 680,

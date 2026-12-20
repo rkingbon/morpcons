@@ -13,7 +13,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'file-convert',
   title: 'Convert File',
   category: 'documents',
-  tier: 'paid',
   tags: ['convert', 'format', 'transform', 'pdf to doc', 'change type'],
   states: ['a', 'b'],
   duration: 680,

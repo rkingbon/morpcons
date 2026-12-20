@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'hover',
   title: 'Hover',
   category: 'cursors',
-  tier: 'paid',
   tags: ['hover', 'mouseover', 'highlight', 'preview', 'pointer', 'card'],
   states: ['idle', 'hovering'],
   duration: 520,

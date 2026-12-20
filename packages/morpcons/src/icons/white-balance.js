@@ -11,7 +11,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'white-balance',
   title: 'White Balance',
   category: 'camera',
-  tier: 'paid',
   tags: ['white', 'balance', 'temperature', 'color'],
   states: ['cool', 'warm'],
   duration: 620,

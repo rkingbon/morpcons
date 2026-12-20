@@ -19,7 +19,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'compile',
   title: 'Compile',
   category: 'developer',
-  tier: 'paid',
   tags: ['compile', 'build', 'transpile', 'bundle', 'source', 'binary'],
   states: ['source', 'compiled'],
   duration: 600,

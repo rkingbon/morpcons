@@ -11,7 +11,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'moon',
   title: 'Moon',
   category: 'sky',
-  tier: 'free',
   tags: ['moon', 'night', 'crescent', 'sleep', 'evening'],
   states: ['idle', 'starry'],
   duration: 600,

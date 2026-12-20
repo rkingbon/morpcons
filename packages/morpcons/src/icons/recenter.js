@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'recenter',
   title: 'Recenter',
   category: 'maps',
-  tier: 'free',
   tags: ['recenter', 'my', 'position', 'focus', 'crosshair'],
   states: ['off-center', 'centered'],
   duration: 520,

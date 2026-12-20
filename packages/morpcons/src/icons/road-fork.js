@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'road-fork',
   title: 'Road Fork',
   category: 'maps',
-  tier: 'paid',
   tags: ['fork', 'junction', 'split', 'road', 'keep'],
   states: ['left', 'right'],
   duration: 480,

@@ -11,7 +11,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'alias',
   title: 'Alias',
   category: 'identity',
-  tier: 'paid',
   tags: ['alias', 'pseudonym', 'mask', 'anonymous profile', 'persona', 'hide identity'],
   states: ['real', 'masked'],
   duration: 560,

@@ -11,7 +11,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'chili',
   title: 'Chili',
   category: 'food',
-  tier: 'paid',
   tags: ['chili', 'pepper', 'spicy', 'hot', 'jalapeno'],
   states: ['mild', 'hot'],
   duration: 600,

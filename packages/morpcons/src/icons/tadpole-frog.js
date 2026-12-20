@@ -19,8 +19,7 @@ const tadpole = align(
 export default registerMorpCon(defineMorpCon({
   name: 'tadpole-frog',
   title: 'Tadpole to Frog',
-  category: 'nature',
-  tier: 'paid',
+  category: 'creatures',
   tags: ['tadpole', 'frog', 'toad', 'pond', 'grow', 'change', 'metamorphosis', 'transform', 'animal'],
   states: ['tadpole', 'frog'],
   duration: 680,

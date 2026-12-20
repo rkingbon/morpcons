@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'piano',
   title: 'Piano',
   category: 'audio-video',
-  tier: 'paid',
   tags: ['piano', 'keys', 'keyboard', 'music'],
   states: ['idle', 'playing'],
   duration: 640,

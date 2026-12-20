@@ -15,7 +15,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'face-pleading',
   title: 'Pleading',
   category: 'faces',
-  tier: 'paid',
   tags: ['pleading', 'puppy eyes', 'please', 'beg', 'cute', 'emoji'],
   states: ['idle', 'pleading'],
   duration: 600,

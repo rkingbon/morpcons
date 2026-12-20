@@ -12,7 +12,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'refund',
   title: 'Refund',
   category: 'money',
-  tier: 'free',
   tags: ['refund', 'return money', 'reimburse', 'chargeback', 'credit'],
   states: ['idle', 'refunded'],
   revert: { refunded: 1800 },

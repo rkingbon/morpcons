@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'transcript',
   title: 'Transcript',
   category: 'audio-video',
-  tier: 'paid',
   tags: ['transcript', 'text', 'speech', 'captions'],
   states: ['hidden', 'shown'],
   duration: 640,

@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'museum',
   title: 'Museum',
   category: 'architecture',
-  tier: 'free',
   tags: ['museum', 'gallery', 'exhibition', 'culture', 'columns'],
   states: ['closed', 'open'],
   duration: 600,

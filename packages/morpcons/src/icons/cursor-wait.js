@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'cursor-wait',
   title: 'Busy Cursor',
   category: 'cursors',
-  tier: 'paid',
   tags: ['busy', 'wait', 'loading', 'cursor', 'progress', 'working'],
   states: ['idle', 'busy'],
   duration: 520,

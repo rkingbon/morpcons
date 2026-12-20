@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'jet-lag',
   title: 'Jet Lag',
   category: 'trips',
-  tier: 'paid',
   tags: ['jet', 'lag', 'time', 'zone', 'travel', 'sleep'],
   states: ['rested', 'jet-lagged'],
   duration: 650,

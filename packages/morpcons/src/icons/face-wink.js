@@ -15,7 +15,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'face-wink',
   title: 'Wink',
   category: 'faces',
-  tier: 'free',
   tags: ['wink', 'flirt', 'joke', 'playful', 'cheeky', 'emoji'],
   states: ['open', 'wink'],
   duration: 420,

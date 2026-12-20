@@ -13,7 +13,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'deadline',
   title: 'Deadline',
   category: 'time',
-  tier: 'paid',
   tags: ['deadline', 'due date', 'overdue', 'late', 'cutoff'],
   states: ['upcoming', 'overdue'],
   duration: 620,

@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'lion',
   title: 'Lion',
   category: 'creatures',
-  tier: 'paid',
   tags: ['lion', 'safari', 'king', 'roar', 'wild'],
   states: ['idle', 'roaring'],
   duration: 520,

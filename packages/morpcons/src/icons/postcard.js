@@ -17,7 +17,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'postcard',
   title: 'Postcard',
   category: 'inbox',
-  tier: 'paid',
   tags: ['postcard', 'greeting', 'travel', 'mail', 'post', 'card'],
   states: ['front', 'back'],
   duration: 720,

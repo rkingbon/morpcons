@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'eco-house',
   title: 'Eco House',
   category: 'ecology',
-  tier: 'paid',
   tags: ['eco', 'house', 'green', 'efficient', 'home'],
   states: ['idle', 'efficient'],
   duration: 580,

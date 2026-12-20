@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'test',
   title: 'Run Tests',
   category: 'developer',
-  tier: 'paid',
   tags: ['test', 'unit test', 'spec', 'qa', 'passing', 'failing'],
   states: ['idle', 'running', 'passed', 'failed'],
   cycle: ['idle', 'running', 'passed', 'idle', 'running', 'failed'],

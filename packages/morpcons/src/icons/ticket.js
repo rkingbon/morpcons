@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'ticket',
   title: 'Ticket',
   category: 'trips',
-  tier: 'paid',
   tags: ['ticket', 'admission', 'event', 'pass', 'coupon', 'voucher', 'used', 'redeemed'],
   states: ['idle', 'used'],
   duration: 520,

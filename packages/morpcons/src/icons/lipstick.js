@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'lipstick',
   title: 'Lipstick',
   category: 'retail',
-  tier: 'paid',
   tags: ['lipstick', 'makeup', 'beauty', 'cosmetics', 'lip'],
   states: ['closed', 'open'],
   duration: 760,

@@ -15,7 +15,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'qr-login',
   title: 'QR Login',
   category: 'identity',
-  tier: 'paid',
   tags: ['qr login', 'scan to sign in', 'qr code', 'device link', 'pair', 'web login'],
   states: ['idle', 'scanned'],
   revert: { scanned: 1700 },

@@ -18,7 +18,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'island',
   title: 'Island',
   category: 'outdoors',
-  tier: 'paid',
   tags: ['island', 'palm', 'tropical', 'beach', 'ocean'],
   states: ['calm', 'breezy'],
   duration: 600,

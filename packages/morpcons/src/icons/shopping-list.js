@@ -25,7 +25,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'shopping-list',
   title: 'Shopping List',
   category: 'retail',
-  tier: 'paid',
   tags: ['shopping list', 'grocery list', 'to buy', 'checklist', 'errands'],
   states: ['idle', 'checked'],
   duration: 720,

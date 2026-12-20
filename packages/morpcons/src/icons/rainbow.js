@@ -15,7 +15,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'rainbow',
   title: 'Rainbow',
   category: 'sky',
-  tier: 'paid',
   tags: ['rainbow', 'arc', 'colors', 'pride', 'weather'],
   states: ['hidden', 'visible'],
   duration: 650,

@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'mail-mute',
   title: 'Mute Thread',
   category: 'inbox',
-  tier: 'paid',
   tags: ['mute thread', 'ignore', 'silence', 'email', 'conversation', 'quiet'],
   states: ['unmuted', 'muted'],
   duration: 600,

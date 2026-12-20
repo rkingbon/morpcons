@@ -34,7 +34,6 @@ export interface TextEffectDefinitionInput {
   name: string;
   title?: string;
   category?: 'numbers' | 'text' | string;
-  tier?: 'free' | 'paid';
   tags?: string[];
   duration?: number;
   stagger?: number;

@@ -11,7 +11,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'hdr',
   title: 'HDR',
   category: 'camera',
-  tier: 'paid',
   tags: ['hdr', 'high', 'dynamic', 'range'],
   states: ['off', 'on'],
   duration: 600,

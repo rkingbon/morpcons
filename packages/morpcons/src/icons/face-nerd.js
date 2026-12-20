@@ -17,7 +17,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'face-nerd',
   title: 'Nerd',
   category: 'faces',
-  tier: 'paid',
   tags: ['nerd', 'geek', 'smart', 'glasses', 'study', 'emoji'],
   states: ['idle', 'glasses'],
   duration: 600,

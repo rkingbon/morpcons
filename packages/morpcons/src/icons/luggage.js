@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'luggage',
   title: 'Luggage',
   category: 'trips',
-  tier: 'free',
   tags: ['luggage', 'suitcase', 'travel', 'trolley', 'bag'],
   states: ['idle', 'rolling'],
   duration: 560,

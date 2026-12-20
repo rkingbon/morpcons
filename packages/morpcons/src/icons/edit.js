@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'edit',
   title: 'Edit',
   category: 'text',
-  tier: 'free',
   tags: ['edit', 'pencil', 'write', 'rename', 'compose', 'modify', 'done', 'check'],
   states: ['idle', 'done'],
   revert: { done: 1600 },

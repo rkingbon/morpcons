@@ -13,7 +13,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'baby',
   title: 'Baby',
   category: 'people',
-  tier: 'paid',
   tags: ['baby', 'infant', 'child', 'newborn', 'parenting', 'nursery'],
   states: ['calm', 'crying'],
   duration: 560,

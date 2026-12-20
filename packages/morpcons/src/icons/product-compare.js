@@ -15,7 +15,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'product-compare',
   title: 'Compare Products',
   category: 'retail',
-  tier: 'paid',
   tags: ['compare', 'versus', 'products', 'side by side', 'specs'],
   states: ['idle', 'comparing'],
   duration: 800,

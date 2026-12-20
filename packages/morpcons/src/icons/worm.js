@@ -25,7 +25,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'worm',
   title: 'Worm',
   category: 'creatures',
-  tier: 'paid',
   tags: ['worm', 'earthworm', 'soil', 'garden', 'bait'],
   states: ['idle', 'wriggling'],
   duration: 560,

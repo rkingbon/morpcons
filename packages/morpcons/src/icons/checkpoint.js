@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'checkpoint',
   title: 'Checkpoint',
   category: 'games',
-  tier: 'paid',
   tags: ['checkpoint', 'save', 'point', 'flag', 'progress'],
   states: ['idle', 'reached'],
   duration: 640,

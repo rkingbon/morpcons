@@ -14,7 +14,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'honey',
   title: 'Honey',
   category: 'food',
-  tier: 'paid',
   tags: ['honey', 'jar', 'dipper', 'sweet', 'bee'],
   states: ['idle', 'dripping'],
   duration: 620,

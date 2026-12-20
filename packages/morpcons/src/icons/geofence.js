@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'geofence',
   title: 'Geofence',
   category: 'maps',
-  tier: 'paid',
   tags: ['geofence', 'radius', 'area', 'zone', 'boundary'],
   states: ['off', 'on'],
   duration: 560,

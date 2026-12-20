@@ -16,7 +16,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'flash-alert',
   title: 'Flash Alert',
   category: 'inclusive',
-  tier: 'paid',
   tags: ['flash alert', 'led', 'deaf', 'notification light', 'visual alert', 'flash'],
   states: ['off', 'flashing'],
   duration: 480,

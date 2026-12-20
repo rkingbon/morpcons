@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'beehive',
   title: 'Beehive',
   category: 'outdoors',
-  tier: 'paid',
   tags: ['beehive', 'hive', 'honey', 'bees', 'apiary'],
   states: ['quiet', 'buzzing'],
   duration: 600,

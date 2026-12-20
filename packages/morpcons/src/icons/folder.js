@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'folder',
   title: 'Folder',
   category: 'documents',
-  tier: 'free',
   tags: ['folder', 'directory', 'files', 'open', 'closed', 'browse', 'archive', 'project'],
   states: ['closed', 'open'],
   duration: 480,

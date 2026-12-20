@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'paste',
   title: 'Paste',
   category: 'text',
-  tier: 'free',
   tags: ['paste', 'clipboard', 'insert', 'ctrl v', 'text', 'put'],
   states: ['idle', 'pasted'],
   duration: 600,

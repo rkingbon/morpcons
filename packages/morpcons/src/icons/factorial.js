@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'factorial',
   title: 'Factorial',
   category: 'math',
-  tier: 'paid',
   tags: ['factorial', 'permutations', 'exclamation', 'combinatorics', 'n!'],
   states: ['idle', 'expanded'],
   duration: 680,

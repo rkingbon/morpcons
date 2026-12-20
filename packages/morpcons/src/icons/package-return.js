@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'package-return',
   title: 'Return Package',
   category: 'shipping',
-  tier: 'free',
   tags: ['return', 'send back', 'rma', 'exchange', 'parcel'],
   states: ['idle', 'returned'],
   duration: 600,

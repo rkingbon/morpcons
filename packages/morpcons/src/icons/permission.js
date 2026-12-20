@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'permission',
   title: 'Permission',
   category: 'privacy',
-  tier: 'free',
   tags: ['permission', 'access', 'allow', 'deny', 'grant', 'consent'],
   states: ['denied', 'granted'],
   duration: 680,

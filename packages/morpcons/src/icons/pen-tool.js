@@ -23,7 +23,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'pen-tool',
   title: 'Pen Tool',
   category: 'creative',
-  tier: 'free',
   tags: ['pen', 'tool', 'vector', 'path', 'bezier'],
   states: ['idle', 'drawing'],
   duration: 560,

@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'holiday',
   title: 'Holiday',
   category: 'time',
-  tier: 'paid',
   tags: ['holiday', 'day off', 'public holiday', 'celebration', 'leave'],
   states: ['workday', 'holiday'],
   duration: 620,

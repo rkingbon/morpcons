@@ -27,7 +27,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'warp',
   title: 'Warp',
   category: 'creative',
-  tier: 'paid',
   tags: ['warp', 'distort', 'mesh', 'bend'],
   states: ['flat', 'warped'],
   duration: 600,

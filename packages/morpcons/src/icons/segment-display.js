@@ -29,7 +29,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'segment-display',
   title: 'Digital Digit',
   category: 'type',
-  tier: 'paid',
   tags: ['seven segment', 'digital', 'digit', 'led display', 'clock digits', 'counter'],
   states: ['idle', 'counting'],
   duration: 450,

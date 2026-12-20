@@ -18,7 +18,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'digest',
   title: 'Digest',
   category: 'inbox',
-  tier: 'paid',
   tags: ['digest', 'summary', 'daily digest', 'weekly', 'roundup', 'recap'],
   states: ['idle', 'compiled'],
   duration: 640,

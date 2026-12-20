@@ -14,7 +14,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'elephant',
   title: 'Elephant',
   category: 'creatures',
-  tier: 'paid',
   tags: ['elephant', 'safari', 'zoo', 'trunk', 'animal'],
   states: ['idle', 'trumpeting'],
   duration: 560,

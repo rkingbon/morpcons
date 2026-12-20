@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'not-found',
   title: 'Not Found',
   category: 'alerts',
-  tier: 'paid',
   tags: ['not found', '404', 'no results', 'missing', 'empty search', 'lost'],
   states: ['searching', 'empty'],
   duration: 620,

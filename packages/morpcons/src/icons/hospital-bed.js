@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'hospital-bed',
   title: 'Hospital Bed',
   category: 'health',
-  tier: 'paid',
   tags: ['bed', 'hospital', 'patient', 'ward', 'admission'],
   states: ['flat', 'raised'],
   duration: 560,

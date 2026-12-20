@@ -10,7 +10,6 @@ export default registerLoader(defineLoader({
   name: 'dots-grid',
   title: 'Dot grid',
   category: 'dots',
-  tier: 'paid',
   tags: ['dots', 'grid', 'matrix', 'wave', 'diagonal', 'loading'],
   duration: 1400,
   still: 0.3,

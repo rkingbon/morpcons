@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'fast-forward',
   title: 'Fast Forward',
   category: 'audio-video',
-  tier: 'free',
   tags: ['fast', 'forward', 'seek', 'speed'],
   states: ['idle', 'seeking'],
   duration: 460,

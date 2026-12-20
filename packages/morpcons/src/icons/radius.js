@@ -11,7 +11,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'radius',
   title: 'Radius',
   category: 'geometry',
-  tier: 'paid',
   tags: ['radius', 'diameter', 'circle', 'measure', 'centre'],
   states: ['radius', 'diameter'],
   duration: 620,

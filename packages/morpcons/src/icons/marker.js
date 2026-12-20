@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'marker',
   title: 'Marker',
   category: 'creative',
-  tier: 'paid',
   tags: ['marker', 'highlighter', 'pen', 'draw'],
   states: ['capped', 'uncapped'],
   duration: 560,

@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'train',
   title: 'Train',
   category: 'vehicles',
-  tier: 'free',
   tags: ['train', 'rail', 'railway', 'locomotive', 'commute'],
   states: ['idle', 'moving'],
   duration: 520,

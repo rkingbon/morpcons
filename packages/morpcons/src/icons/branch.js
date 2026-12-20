@@ -16,7 +16,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'branch',
   title: 'Branch',
   category: 'outdoors',
-  tier: 'paid',
   tags: ['branch', 'twig', 'leaves', 'spring', 'tree'],
   states: ['bare', 'leafy'],
   duration: 650,

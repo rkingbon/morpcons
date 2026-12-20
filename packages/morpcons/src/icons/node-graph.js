@@ -44,7 +44,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'node-graph',
   title: 'Node Graph',
   category: 'data-visuals',
-  tier: 'paid',
   tags: ['graph', 'nodes', 'network', 'relations', 'links'],
   states: ['sparse', 'connected'],
   duration: 650,

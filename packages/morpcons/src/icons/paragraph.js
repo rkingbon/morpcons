@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'paragraph',
   title: 'Paragraph Mark',
   category: 'text',
-  tier: 'paid',
   tags: ['paragraph', 'pilcrow', 'formatting marks', 'invisible', 'show marks', 'text'],
   states: ['hidden', 'shown'],
   duration: 640,

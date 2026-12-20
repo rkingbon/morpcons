@@ -17,7 +17,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'cairn',
   title: 'Cairn',
   category: 'outdoors',
-  tier: 'paid',
   tags: ['cairn', 'stones', 'balance', 'zen', 'trail'],
   states: ['fallen', 'stacked'],
   duration: 650,

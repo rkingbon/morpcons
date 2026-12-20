@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'stethoscope',
   title: 'Stethoscope',
   category: 'health',
-  tier: 'free',
   tags: ['stethoscope', 'doctor', 'checkup', 'exam', 'medical'],
   states: ['idle', 'listening'],
   duration: 600,

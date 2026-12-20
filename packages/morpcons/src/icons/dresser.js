@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'dresser',
   title: 'Dresser',
   category: 'household',
-  tier: 'paid',
   tags: ['dresser', 'drawers', 'chest', 'storage', 'furniture'],
   states: ['closed', 'open'],
   duration: 560,

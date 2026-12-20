@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'jump-rope',
   title: 'Jump Rope',
   category: 'fitness',
-  tier: 'paid',
   tags: ['jump', 'rope', 'skipping', 'cardio', 'warmup'],
   states: ['idle', 'jumping'],
   duration: 620,

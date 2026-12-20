@@ -1,25 +1,17 @@
 ---
-/** Icon library: the 200 icons. */
+/** Icon library: every icon. */
 import IconLibrary from '../components/IconLibrary.astro';
 import { icons } from 'morpcons/icons';
-import { loaders } from 'morpcons/loaders';
-import { effects } from 'morpcons/effects';
-import { unique } from 'morpcons/unique';
 import { categoryLabels } from '../lib/categories.js';
-
-export const prerender = false;
-Astro.response.headers.set('Cache-Control', 'private, no-store');
 
 // The 45-category taxonomy (src/lib/categories.js), in display order.
 const catLabels: Record<string, string> = categoryLabels;
-const free = icons.filter((i) => i.tier === 'free').length;
 ---
 <IconLibrary
   pack="icons"
   list={icons}
   catLabels={catLabels}
   title="Library"
-  description={`Browse ${icons.length} MorpCons: icons that morph between states. ${free} are free.`}
+  description={`Browse ${icons.length} free, open-source MorpCons: icons that morph between states.`}
   noun="icons"
-  fullsetText={`Get every icon's install code and source, plus ${unique.length} unique icons, ${loaders.length} loaders and ${effects.length} text effects. One payment covers everything added\u00a0later.`}
 />

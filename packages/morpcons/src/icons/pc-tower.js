@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'pc-tower',
   title: 'PC Tower',
   category: 'hardware',
-  tier: 'paid',
   tags: ['pc', 'desktop', 'tower', 'computer', 'workstation', 'case'],
   states: ['off', 'on'],
   duration: 520,

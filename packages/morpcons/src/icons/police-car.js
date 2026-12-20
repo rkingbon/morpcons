@@ -14,7 +14,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'police-car',
   title: 'Police Car',
   category: 'vehicles',
-  tier: 'paid',
   tags: ['police', 'car', 'patrol', 'siren', 'emergency', 'cop'],
   states: ['idle', 'siren'],
   duration: 500,

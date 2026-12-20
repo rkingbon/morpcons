@@ -5,7 +5,6 @@ export default registerTextEffect(defineTextEffect({
   name: 'split',
   title: 'Split reveal',
   category: 'text',
-  tier: 'paid',
   tags: ['split', 'mask', 'slide', 'reveal', 'headline', 'per character'],
   duration: 650,
   stagger: 22,

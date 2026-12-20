@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'direct-message',
   title: 'Direct Message',
   category: 'messaging',
-  tier: 'paid',
   tags: ['direct message', 'dm', 'private message', 'pm', 'inbox', 'chat'],
   states: ['idle', 'sent'],
   revert: { sent: 1600 },

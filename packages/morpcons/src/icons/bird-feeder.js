@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'bird-feeder',
   title: 'Bird Feeder',
   category: 'outdoors',
-  tier: 'paid',
   tags: ['bird', 'feeder', 'seeds', 'garden', 'wildlife'],
   states: ['empty', 'full'],
   duration: 560,

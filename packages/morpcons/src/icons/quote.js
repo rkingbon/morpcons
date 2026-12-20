@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'quote',
   title: 'Quote',
   category: 'text',
-  tier: 'free',
   tags: ['quote', 'blockquote', 'citation', 'quotation', 'testimonial', 'text'],
   states: ['idle', 'quoted'],
   duration: 560,

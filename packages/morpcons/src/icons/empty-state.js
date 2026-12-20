@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'empty-state',
   title: 'Empty State',
   category: 'alerts',
-  tier: 'paid',
   tags: ['empty', 'empty state', 'nothing here', 'no data', 'box', 'placeholder'],
   states: ['empty', 'filled'],
   duration: 680,

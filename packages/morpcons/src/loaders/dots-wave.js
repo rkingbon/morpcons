@@ -9,7 +9,6 @@ export default registerLoader(defineLoader({
   name: 'dots-wave',
   title: 'Dot wave',
   category: 'dots',
-  tier: 'paid',
   tags: ['dots', 'wave', 'sine', 'flow', 'loading', 'ripple'],
   duration: 1300,
   still: 0.15,

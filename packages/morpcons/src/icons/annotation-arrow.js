@@ -12,7 +12,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'annotation-arrow',
   title: 'Annotation Arrow',
   category: 'pointers',
-  tier: 'paid',
   tags: ['annotation', 'callout', 'arrow', 'note', 'point out', 'markup'],
   states: ['idle', 'drawn'],
   duration: 560,

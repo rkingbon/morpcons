@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'decimal',
   title: 'Decimal Places',
   category: 'math',
-  tier: 'paid',
   tags: ['decimal', 'precision', 'places', 'round', 'spreadsheet'],
   states: ['fewer', 'more'],
   duration: 640,

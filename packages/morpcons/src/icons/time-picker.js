@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'time-picker',
   title: 'Time Picker',
   category: 'time',
-  tier: 'paid',
   tags: ['time picker', 'select time', 'input', 'hour', 'minute'],
   states: ['hour', 'minute'],
   duration: 640,

@@ -40,7 +40,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'playing-cards',
   title: 'Playing Cards',
   category: 'games',
-  tier: 'free',
   tags: ['cards', 'playing', 'poker', 'deck', 'card', 'game'],
   states: ['stacked', 'fanned'],
   duration: 560,

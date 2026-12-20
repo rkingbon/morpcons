@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'boxes',
   title: 'Boxes',
   category: 'shipping',
-  tier: 'paid',
   tags: ['boxes', 'stack', 'inventory', 'moving', 'storage'],
   states: ['few', 'many'],
   duration: 620,

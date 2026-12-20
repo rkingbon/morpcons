@@ -12,7 +12,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'password-reset',
   title: 'Password Reset',
   category: 'identity',
-  tier: 'free',
   tags: ['reset password', 'forgot password', 'recover', 'credentials', 'change', 'account'],
   states: ['forgot', 'reset'],
   revert: { reset: 1700 },

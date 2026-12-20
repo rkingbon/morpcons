@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'coffee',
   title: 'Coffee',
   category: 'food',
-  tier: 'free',
   tags: ['coffee', 'mug', 'cafe', 'espresso', 'break'],
   states: ['empty', 'full'],
   duration: 560,

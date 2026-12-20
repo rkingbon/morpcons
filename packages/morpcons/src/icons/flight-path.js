@@ -23,7 +23,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'flight-path',
   title: 'Flight Path',
   category: 'maps',
-  tier: 'paid',
   tags: ['flight', 'path', 'route', 'arc', 'plane', 'air'],
   states: ['idle', 'flying'],
   duration: 520,

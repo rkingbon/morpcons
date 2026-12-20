@@ -15,8 +15,7 @@ const frond = (pts) => blob(pts, { closed: false });
 export default registerMorpCon(defineMorpCon({
   name: 'briefcase-palm',
   title: 'Briefcase to Palm',
-  category: 'work',
-  tier: 'paid',
+  category: 'trips',
   tags: ['briefcase', 'work', 'job', 'palm', 'vacation', 'holiday', 'beach', 'time off', 'leave', 'island'],
   states: ['work', 'vacation'],
   duration: 700,

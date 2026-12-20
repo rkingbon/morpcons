@@ -20,7 +20,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'text-box',
   title: 'Text Box',
   category: 'text',
-  tier: 'paid',
   tags: ['text box', 'text frame', 'textbox', 'insert text', 'type tool', 'area'],
   states: ['empty', 'filled'],
   duration: 660,

@@ -11,7 +11,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'device-sync',
   title: 'Device Sync',
   category: 'networks',
-  tier: 'paid',
   tags: ['sync', 'devices', 'handoff', 'continuity', 'phone', 'laptop'],
   states: ['idle', 'syncing'],
   duration: 520,

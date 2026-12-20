@@ -15,7 +15,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'palm-scan',
   title: 'Palm Scan',
   category: 'identity',
-  tier: 'paid',
   tags: ['palm scan', 'palm vein', 'biometric', 'hand', 'verify', 'access'],
   states: ['idle', 'scanning', 'verified'],
   revert: { verified: 1700 },

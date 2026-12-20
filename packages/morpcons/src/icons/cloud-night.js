@@ -14,7 +14,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'cloud-night',
   title: 'Cloudy Night',
   category: 'sky',
-  tier: 'paid',
   tags: ['night', 'cloud', 'moon', 'cloudy', 'weather'],
   states: ['clear', 'cloudy'],
   duration: 620,

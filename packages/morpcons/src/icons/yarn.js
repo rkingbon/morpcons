@@ -25,7 +25,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'yarn',
   title: 'Yarn',
   category: 'creative',
-  tier: 'paid',
   tags: ['yarn', 'knitting', 'wool', 'craft'],
   states: ['ball', 'unraveling'],
   duration: 640,

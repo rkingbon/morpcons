@@ -18,8 +18,7 @@ const flapUp = [[3, 9.4, 0], [3, 7, 0.6], [6, 5.6, 0], [18, 5.6, 0], [21, 7, 0.6
 export default registerMorpCon(defineMorpCon({
   name: 'wallet-open',
   title: 'Wallet Open',
-  category: 'commerce',
-  tier: 'paid',
+  category: 'money',
   tags: ['wallet', 'money', 'cash', 'payment', 'pay', 'open', 'finance', 'purse'],
   states: ['closed', 'open'],
   duration: 660,

@@ -18,7 +18,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'peer',
   title: 'Peer to Peer',
   category: 'networks',
-  tier: 'paid',
   tags: ['p2p', 'peer to peer', 'direct', 'transfer', 'share', 'torrent'],
   states: ['idle', 'transferring'],
   duration: 520,

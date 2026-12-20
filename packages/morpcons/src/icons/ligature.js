@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'ligature',
   title: 'Ligature',
   category: 'type',
-  tier: 'paid',
   tags: ['ligature', 'fi', 'typography', 'joined', 'font', 'letters'],
   states: ['separate', 'joined'],
   duration: 560,

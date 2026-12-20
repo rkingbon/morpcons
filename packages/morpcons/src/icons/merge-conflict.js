@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'merge-conflict',
   title: 'Merge Conflict',
   category: 'developer',
-  tier: 'paid',
   tags: ['conflict', 'merge', 'resolve', 'git', 'clash', 'rebase'],
   states: ['conflicted', 'resolved'],
   duration: 600,

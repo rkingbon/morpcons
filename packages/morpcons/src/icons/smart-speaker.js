@@ -12,7 +12,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'smart-speaker',
   title: 'Smart Speaker',
   category: 'audio-video',
-  tier: 'paid',
   tags: ['smart', 'speaker', 'assistant', 'voice'],
   states: ['idle', 'listening'],
   duration: 560,

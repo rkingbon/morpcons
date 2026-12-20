@@ -17,7 +17,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'face-laugh',
   title: 'Laugh',
   category: 'faces',
-  tier: 'free',
   tags: ['laugh', 'lol', 'funny', 'haha', 'joy', 'emoji'],
   states: ['idle', 'laughing'],
   duration: 460,

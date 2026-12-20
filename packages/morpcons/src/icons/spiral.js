@@ -16,7 +16,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'spiral',
   title: 'Spiral',
   category: 'geometry',
-  tier: 'free',
   tags: ['spiral', 'swirl', 'coil', 'hypnotic', 'loop'],
   states: ['idle', 'spinning'],
   duration: 760,

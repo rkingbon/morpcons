@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'reddit',
   title: 'Reddit',
   category: 'social',
-  tier: 'free',
   tags: ['social media', 'brand', 'community', 'forum', 'snoo'],
   states: ['idle', 'active'],
   duration: 360,

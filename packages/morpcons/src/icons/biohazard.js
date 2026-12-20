@@ -13,7 +13,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'biohazard',
   title: 'Biohazard',
   category: 'lab',
-  tier: 'paid',
   tags: ['biohazard', 'hazard', 'danger', 'virus', 'warning'],
   states: ['idle', 'warning'],
   duration: 600,

@@ -11,7 +11,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'chart-live',
   title: 'Live Chart',
   category: 'data-visuals',
-  tier: 'paid',
   tags: ['live', 'realtime', 'streaming', 'monitor', 'ticker'],
   states: ['paused', 'live'],
   duration: 560,

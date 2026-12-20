@@ -13,7 +13,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'size',
   title: 'Size',
   category: 'retail',
-  tier: 'paid',
   tags: ['size', 'fit', 'size guide', 'small medium large', 'measurements'],
   states: ['small', 'medium', 'large'],
   duration: 600,

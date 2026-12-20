@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'surround',
   title: 'Surround',
   category: 'audio-video',
-  tier: 'paid',
   tags: ['surround', 'sound', 'spatial', 'audio'],
   states: ['stereo', 'surround'],
   duration: 620,

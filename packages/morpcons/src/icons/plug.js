@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'plug',
   title: 'Plug',
   category: 'hardware',
-  tier: 'paid',
   tags: ['plug', 'unplug', 'power', 'connect', 'disconnect', 'socket', 'outlet', 'plugged'],
   states: ['unplugged', 'plugged'],
   duration: 520,

@@ -19,7 +19,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'chart-gantt',
   title: 'Gantt Chart',
   category: 'data-visuals',
-  tier: 'paid',
   tags: ['gantt', 'project', 'schedule', 'tasks', 'roadmap'],
   states: ['planned', 'in-progress'],
   duration: 640,

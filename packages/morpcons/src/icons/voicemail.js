@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'voicemail',
   title: 'Voicemail',
   category: 'messaging',
-  tier: 'free',
   tags: ['voicemail', 'voice message', 'answering machine', 'phone', 'missed', 'listen'],
   states: ['empty', 'new'],
   duration: 520,

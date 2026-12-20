@@ -18,7 +18,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'clap',
   title: 'Clap',
   category: 'community',
-  tier: 'free',
   tags: ['clap', 'applause', 'kudos', 'bravo', 'praise', 'cheer'],
   states: ['idle', 'clapping'],
   duration: 600,

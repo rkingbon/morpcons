@@ -21,7 +21,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'face-dizzy',
   title: 'Dizzy',
   category: 'faces',
-  tier: 'paid',
   tags: ['dizzy', 'spinning', 'woozy', 'confused', 'stunned', 'emoji'],
   states: ['idle', 'dizzy'],
   duration: 600,

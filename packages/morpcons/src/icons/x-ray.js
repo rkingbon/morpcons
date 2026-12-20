@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'x-ray',
   title: 'X-Ray',
   category: 'health',
-  tier: 'paid',
   tags: ['xray', 'scan', 'radiology', 'imaging', 'ribs'],
   states: ['idle', 'scanning'],
   duration: 520,

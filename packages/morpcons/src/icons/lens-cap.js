@@ -16,7 +16,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'lens-cap',
   title: 'Lens Cap',
   category: 'camera',
-  tier: 'paid',
   tags: ['lens', 'cap', 'cover', 'protect'],
   states: ['capped', 'uncapped'],
   duration: 640,

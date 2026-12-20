@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'mail',
   title: 'Mail',
   category: 'inbox',
-  tier: 'free',
   tags: ['mail', 'email', 'envelope', 'inbox', 'letter', 'open', 'closed', 'message'],
   states: ['closed', 'open'],
   duration: 520,

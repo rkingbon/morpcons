@@ -14,7 +14,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'quiet-hours',
   title: 'Quiet Hours',
   category: 'alerts',
-  tier: 'paid',
   tags: ['quiet hours', 'bedtime', 'schedule', 'notifications', 'downtime', 'sleep'],
   states: ['off', 'scheduled'],
   duration: 640,

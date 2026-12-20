@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'watch-later',
   title: 'Watch Later',
   category: 'audio-video',
-  tier: 'paid',
   tags: ['watch', 'later', 'save', 'queue'],
   states: ['idle', 'added'],
   duration: 640,

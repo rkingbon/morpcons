@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'restart',
   title: 'Restart Required',
   category: 'alerts',
-  tier: 'paid',
   tags: ['restart', 'reboot', 'restart required', 'update', 'power', 'reload'],
   states: ['idle', 'restart'],
   duration: 720,

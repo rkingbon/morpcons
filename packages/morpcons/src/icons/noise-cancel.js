@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'noise-cancel',
   title: 'Noise Cancelling',
   category: 'audio-video',
-  tier: 'paid',
   tags: ['noise', 'cancelling', 'anc', 'quiet'],
   states: ['off', 'on'],
   duration: 600,

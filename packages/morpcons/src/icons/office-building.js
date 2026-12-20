@@ -20,7 +20,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'office-building',
   title: 'Office Building',
   category: 'architecture',
-  tier: 'free',
   tags: ['office', 'building', 'workplace', 'company', 'business', 'headquarters'],
   states: ['closed', 'open'],
   duration: 600,

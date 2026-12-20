@@ -14,7 +14,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'gauge',
   title: 'Gauge',
   category: 'data-visuals',
-  tier: 'free',
   tags: ['gauge', 'meter', 'speedometer', 'performance', 'dial'],
   states: ['low', 'mid', 'high'],
   duration: 560,

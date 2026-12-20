@@ -7,7 +7,6 @@ export default registerTextEffect(defineTextEffect({
   name: 'slot',
   title: 'Slot machine',
   category: 'numbers',
-  tier: 'paid',
   tags: ['slot machine', 'spin', 'jackpot', 'random', 'digits', 'reveal'],
   duration: 1100,
   stagger: 120,

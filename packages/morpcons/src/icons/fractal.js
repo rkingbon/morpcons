@@ -27,7 +27,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'fractal',
   title: 'Fractal',
   category: 'geometry',
-  tier: 'paid',
   tags: ['fractal', 'sierpinski', 'recursive', 'pattern', 'self-similar'],
   states: ['simple', 'subdivided'],
   duration: 820,

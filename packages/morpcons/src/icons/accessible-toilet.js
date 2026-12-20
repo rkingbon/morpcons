@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'accessible-toilet',
   title: 'Accessible Toilet',
   category: 'inclusive',
-  tier: 'paid',
   tags: ['accessible toilet', 'restroom', 'wc', 'wheelchair', 'disabled toilet', 'facilities'],
   states: ['vacant', 'occupied'],
   duration: 520,

@@ -12,7 +12,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'segment',
   title: 'Segment',
   category: 'people',
-  tier: 'paid',
   tags: ['segment', 'audience', 'cohort', 'targeting', 'filter users', 'marketing'],
   states: ['all', 'segmented'],
   duration: 680,

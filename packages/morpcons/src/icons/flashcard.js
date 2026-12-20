@@ -14,7 +14,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'flashcard',
   title: 'Flashcard',
   category: 'learning',
-  tier: 'paid',
   tags: ['flashcard', 'memorize', 'study cards', 'vocabulary', 'revise'],
   states: ['front', 'back'],
   duration: 560,

@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'sign-up',
   title: 'Sign Up',
   category: 'identity',
-  tier: 'free',
   tags: ['sign up', 'register', 'create account', 'join', 'onboarding', 'form'],
   states: ['idle', 'registered'],
   revert: { registered: 1700 },

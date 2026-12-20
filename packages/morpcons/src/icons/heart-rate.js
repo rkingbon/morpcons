@@ -12,7 +12,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'heart-rate',
   title: 'Heart Rate',
   category: 'health',
-  tier: 'free',
   tags: ['heart', 'rate', 'pulse', 'ecg', 'bpm', 'cardio'],
   states: ['resting', 'active'],
   duration: 520,

@@ -11,7 +11,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'gamepad',
   title: 'Gamepad',
   category: 'games',
-  tier: 'free',
   tags: ['gamepad', 'controller', 'console', 'gaming', 'play'],
   states: ['disconnected', 'connected'],
   duration: 560,

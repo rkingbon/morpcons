@@ -15,7 +15,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'neon-text',
   title: 'Neon Sign',
   category: 'type',
-  tier: 'paid',
   tags: ['neon', 'sign', 'glow', 'night', 'open sign', 'lettering'],
   states: ['off', 'on'],
   duration: 700,

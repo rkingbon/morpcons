@@ -17,7 +17,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'reset',
   title: 'Reset',
   category: 'pointers',
-  tier: 'paid',
   tags: ['reset', 'restart', 'default', 'start over', 'clear', 'initial'],
   states: ['idle', 'reset'],
   duration: 560,

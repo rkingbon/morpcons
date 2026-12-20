@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'first-aid',
   title: 'First Aid Kit',
   category: 'health',
-  tier: 'free',
   tags: ['first-aid', 'kit', 'emergency', 'medical', 'help'],
   states: ['closed', 'open'],
   duration: 560,

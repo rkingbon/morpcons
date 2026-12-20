@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'headphones',
   title: 'Headphones',
   category: 'audio-video',
-  tier: 'paid',
   tags: ['headphones', 'headset', 'audio', 'music', 'listen', 'sound', 'on', 'off'],
   states: ['off', 'on'],
   duration: 500,

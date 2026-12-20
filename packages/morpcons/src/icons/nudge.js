@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'nudge',
   title: 'Nudge',
   category: 'pointers',
-  tier: 'paid',
   tags: ['nudge', 'shift', 'move by one', 'step', 'keyboard move', 'offset'],
   states: ['idle', 'nudged'],
   duration: 560,

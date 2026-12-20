@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'ring-gem',
   title: 'Jewelry',
   category: 'retail',
-  tier: 'paid',
   tags: ['jewelry', 'ring', 'diamond', 'engagement', 'luxury'],
   states: ['idle', 'sparkling'],
   duration: 680,

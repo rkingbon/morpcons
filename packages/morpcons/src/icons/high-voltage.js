@@ -12,7 +12,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'high-voltage',
   title: 'High Voltage',
   category: 'alerts',
-  tier: 'paid',
   tags: ['high voltage', 'electric hazard', 'danger', 'shock', 'warning', 'power'],
   states: ['idle', 'hazard'],
   duration: 640,

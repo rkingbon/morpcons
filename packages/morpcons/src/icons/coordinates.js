@@ -12,7 +12,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'coordinates',
   title: 'Coordinates',
   category: 'maps',
-  tier: 'paid',
   tags: ['coordinates', 'latitude', 'longitude', 'position', 'gps'],
   states: ['idle', 'copied'],
   duration: 520,

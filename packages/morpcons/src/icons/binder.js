@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'binder',
   title: 'Ring Binder',
   category: 'documents',
-  tier: 'paid',
   tags: ['binder', 'ring binder', 'portfolio', 'files', 'office'],
   states: ['closed', 'open'],
   duration: 620,

@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'pulley',
   title: 'Pulley',
   category: 'lab',
-  tier: 'paid',
   tags: ['pulley', 'lift', 'mechanics', 'rope', 'physics'],
   states: ['idle', 'lifting'],
   duration: 580,

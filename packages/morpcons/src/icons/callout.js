@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'callout',
   title: 'Callout',
   category: 'text',
-  tier: 'paid',
   tags: ['callout', 'admonition', 'note box', 'tip', 'warning box', 'info'],
   states: ['idle', 'shown'],
   duration: 620,

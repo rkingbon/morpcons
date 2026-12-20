@@ -12,7 +12,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'aqueduct',
   title: 'Aqueduct',
   category: 'architecture',
-  tier: 'paid',
   tags: ['aqueduct', 'arches', 'water', 'channel', 'roman'],
   states: ['dry', 'flowing'],
   duration: 620,

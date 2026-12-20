@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'headset',
   title: 'Headset',
   category: 'hardware',
-  tier: 'paid',
   tags: ['headset', 'support', 'call center', 'mic', 'gaming', 'headphones'],
   states: ['idle', 'talking'],
   duration: 560,

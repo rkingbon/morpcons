@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'helicopter',
   title: 'Helicopter',
   category: 'vehicles',
-  tier: 'paid',
   tags: ['helicopter', 'chopper', 'rotor', 'air', 'flight'],
   states: ['idle', 'flying'],
   duration: 640,

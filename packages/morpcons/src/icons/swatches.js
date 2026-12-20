@@ -18,7 +18,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'swatches',
   title: 'Swatches',
   category: 'creative',
-  tier: 'paid',
   tags: ['swatches', 'colors', 'samples', 'palette'],
   states: ['stacked', 'fanned'],
   duration: 600,

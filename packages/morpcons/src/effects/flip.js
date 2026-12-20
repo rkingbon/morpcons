@@ -5,7 +5,6 @@ export default registerTextEffect(defineTextEffect({
   name: 'flip',
   title: 'Split flap',
   category: 'numbers',
-  tier: 'paid',
   tags: ['flip', 'split flap', 'departure board', 'clock', 'countdown', 'tiles'],
   duration: 600,
   stagger: 60,

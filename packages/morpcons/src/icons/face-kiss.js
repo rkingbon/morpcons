@@ -21,7 +21,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'face-kiss',
   title: 'Kiss',
   category: 'faces',
-  tier: 'paid',
   tags: ['kiss', 'love', 'smooch', 'affection', 'blow kiss', 'emoji'],
   states: ['idle', 'kissing'],
   duration: 620,

@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'nut-bolt',
   title: 'Nut and Bolt',
   category: 'workshop',
-  tier: 'paid',
   tags: ['nut', 'bolt', 'fasten', 'hardware'],
   states: ['loose', 'tight'],
   duration: 640,

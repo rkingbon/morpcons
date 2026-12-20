@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'bicycle',
   title: 'Bicycle',
   category: 'vehicles',
-  tier: 'free',
   tags: ['bicycle', 'bike', 'cycle', 'ride', 'cycling'],
   states: ['idle', 'riding'],
   duration: 560,

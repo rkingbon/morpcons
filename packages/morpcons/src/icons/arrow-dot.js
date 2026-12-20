@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'arrow-dot',
   title: 'Arrow to Dot',
   category: 'pointers',
-  tier: 'paid',
   tags: ['arrive', 'destination', 'land', 'arrow to dot', 'target', 'end'],
   states: ['idle', 'arrived'],
   duration: 600,

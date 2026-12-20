@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'pocket-watch',
   title: 'Pocket Watch',
   category: 'time',
-  tier: 'paid',
   tags: ['pocket watch', 'vintage', 'antique', 'time', 'chain'],
   states: ['closed', 'open'],
   duration: 700,

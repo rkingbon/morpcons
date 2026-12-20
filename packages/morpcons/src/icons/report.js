@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'report',
   title: 'Report',
   category: 'data-visuals',
-  tier: 'free',
   tags: ['report', 'summary', 'document', 'chart', 'export'],
   states: ['draft', 'ready'],
   duration: 600,

@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'eavesdrop',
   title: 'Eavesdrop Guard',
   category: 'privacy',
-  tier: 'paid',
   tags: ['eavesdropping', 'wiretap', 'listening', 'surveillance', 'privacy', 'audio'],
   states: ['exposed', 'blocked'],
   duration: 520,

@@ -22,7 +22,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'health-insurance',
   title: 'Health Insurance',
   category: 'health',
-  tier: 'paid',
   tags: ['insurance', 'health', 'coverage', 'plan', 'policy'],
   states: ['idle', 'covered'],
   duration: 580,

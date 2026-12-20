@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'glance',
   title: 'Glance',
   category: 'community',
-  tier: 'paid',
   tags: ['eyes', 'looking', 'watching', 'glance', 'attention', 'reaction'],
   states: ['idle', 'looking'],
   duration: 480,

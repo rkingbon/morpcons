@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'mail-sync',
   title: 'Sync Mail',
   category: 'inbox',
-  tier: 'paid',
   tags: ['sync mail', 'fetch', 'refresh', 'check mail', 'imap', 'update'],
   states: ['idle', 'syncing'],
   duration: 640,

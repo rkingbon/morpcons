@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'menu-bar',
   title: 'Menu Bar',
   category: 'layout',
-  tier: 'paid',
   tags: ['menu bar', 'menubar', 'top menu', 'app menu', 'desktop', 'navigation'],
   states: ['closed', 'open'],
   duration: 620,

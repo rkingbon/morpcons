@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'cabin',
   title: 'Cabin',
   category: 'architecture',
-  tier: 'paid',
   tags: ['cabin', 'hut', 'lodge', 'cottage', 'woods'],
   states: ['cold', 'warm'],
   duration: 620,

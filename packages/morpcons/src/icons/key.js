@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'key',
   title: 'Key',
   category: 'privacy',
-  tier: 'paid',
   tags: ['key', 'access', 'password', 'unlock', 'credentials', 'auth', 'turn', 'login'],
   states: ['idle', 'turned'],
   duration: 560,

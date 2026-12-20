@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'photo-frame',
   title: 'Photo Frame',
   category: 'camera',
-  tier: 'paid',
   tags: ['photo', 'frame', 'picture', 'wall'],
   states: ['empty', 'framed'],
   duration: 700,

@@ -10,28 +10,22 @@
     "build": "astro build",
     "preview": "astro preview",
     "astro": "astro",
-    "start": "node ./dist/server/entry.mjs",
     "test": "node --test \"tests/*.test.mjs\"",
     "build:site": "astro build",
     "check": "astro check",
-    "test:e2e": "node scripts/e2e-license.mjs",
-    "demo:mock-polar": "node scripts/e2e-license.mjs --serve",
     "version:set": "node scripts/set-version.mjs",
     "release:check": "node scripts/check-release.mjs",
-    "release:npm": "node scripts/check-release.mjs && node scripts/build-npm.mjs && npm publish ./dist-npm",
-    "release:polar": "node scripts/release-polar.mjs",
-    "plan:check": "node scripts/check-plan.mjs --summary",
-    "build:npm": "node scripts/build-npm.mjs"
+    "release:npm": "node scripts/check-release.mjs && npm publish ./packages/morpcons",
+    "plan:check": "node scripts/check-plan.mjs --summary"
   },
   "dependencies": {
-    "@astrojs/node": "^11.1.14",
     "@astrojs/react": "^7.1.9",
     "@astrojs/vue": "^7.1.6",
     "astro": "^7.4.13",
+    "morpcons": "0.4.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
-    "vue": "^3.5.46",
-    "morpcons": "0.4.0"
+    "vue": "^3.5.46"
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.12",

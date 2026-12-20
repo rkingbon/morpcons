@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'sanitizer',
   title: 'Hand Sanitizer',
   category: 'health',
-  tier: 'paid',
   tags: ['sanitizer', 'gel', 'hygiene', 'pump', 'clean'],
   states: ['idle', 'pumped'],
   duration: 520,

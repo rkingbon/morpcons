@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'jukebox',
   title: 'Jukebox',
   category: 'audio-video',
-  tier: 'paid',
   tags: ['jukebox', 'retro', 'music', 'diner'],
   states: ['idle', 'playing'],
   duration: 620,

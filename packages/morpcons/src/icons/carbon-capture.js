@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'carbon-capture',
   title: 'Carbon Capture',
   category: 'ecology',
-  tier: 'paid',
   tags: ['carbon', 'capture', 'co2', 'removal', 'climate'],
   states: ['idle', 'capturing'],
   duration: 620,

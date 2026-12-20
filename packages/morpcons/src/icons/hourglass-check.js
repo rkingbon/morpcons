@@ -12,8 +12,7 @@ const ring = align(ellipsePts(12, 12, 9, 9, 10, -63), glass);
 export default registerMorpCon(defineMorpCon({
   name: 'hourglass-check',
   title: 'Hourglass to Check',
-  category: 'work',
-  tier: 'paid',
+  category: 'time',
   tags: ['hourglass', 'check', 'done', 'waiting', 'loading', 'pending', 'complete', 'time', 'success'],
   states: ['waiting', 'done'],
   duration: 680,

@@ -13,7 +13,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'file-split',
   title: 'Split File',
   category: 'documents',
-  tier: 'paid',
   tags: ['split', 'separate', 'extract pages', 'divide', 'pdf'],
   states: ['whole', 'split'],
   duration: 680,

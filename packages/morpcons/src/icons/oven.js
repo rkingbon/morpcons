@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'oven',
   title: 'Oven',
   category: 'household',
-  tier: 'paid',
   tags: ['oven', 'bake', 'kitchen', 'appliance', 'roast'],
   states: ['off', 'heating'],
   duration: 600,

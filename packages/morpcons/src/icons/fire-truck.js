@@ -13,7 +13,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'fire-truck',
   title: 'Fire Truck',
   category: 'vehicles',
-  tier: 'paid',
   tags: ['fire', 'truck', 'engine', 'ladder', 'emergency'],
   states: ['idle', 'extended'],
   duration: 640,

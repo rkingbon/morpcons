@@ -5,7 +5,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'pie',
   title: 'Pie Chart',
   category: 'data-visuals',
-  tier: 'paid',
   tags: ['pie chart', 'chart', 'analytics', 'share', 'segment', 'stats', 'breakdown', 'expanded'],
   states: ['closed', 'expanded'],
   duration: 480,

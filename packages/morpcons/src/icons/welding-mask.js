@@ -13,7 +13,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'welding-mask',
   title: 'Welding Mask',
   category: 'workshop',
-  tier: 'paid',
   tags: ['welding', 'mask', 'helmet', 'safety', 'weld'],
   states: ['up', 'down'],
   duration: 560,

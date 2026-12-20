@@ -17,7 +17,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'undo',
   title: 'Undo / Redo',
   category: 'text',
-  tier: 'paid',
   tags: ['undo', 'redo', 'back', 'revert', 'history', 'restore', 'repeat'],
   states: ['undo', 'redo'],
   duration: 480,

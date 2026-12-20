@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'message-quote',
   title: 'Quote Message',
   category: 'messaging',
-  tier: 'paid',
   tags: ['quote', 'quote message', 'cite', 'reply', 'blockquote', 'chat'],
   states: ['idle', 'quoted'],
   duration: 540,

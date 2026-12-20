@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'new-label',
   title: 'New Label',
   category: 'alerts',
-  tier: 'paid',
   tags: ['new', 'label', 'badge', 'fresh', 'feature', 'release'],
   states: ['idle', 'new'],
   duration: 640,

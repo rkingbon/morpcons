@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'video-message',
   title: 'Video Message',
   category: 'messaging',
-  tier: 'paid',
   tags: ['video message', 'video note', 'record', 'circle video', 'chat', 'clip'],
   states: ['idle', 'recording'],
   duration: 650,

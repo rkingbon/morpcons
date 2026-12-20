@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'budget',
   title: 'Budget',
   category: 'money',
-  tier: 'paid',
   tags: ['budget', 'spending', 'limit', 'plan', 'expenses'],
   states: ['under', 'over'],
   duration: 600,

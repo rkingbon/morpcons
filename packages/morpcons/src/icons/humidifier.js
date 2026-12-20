@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'humidifier',
   title: 'Humidifier',
   category: 'household',
-  tier: 'paid',
   tags: ['humidifier', 'mist', 'moisture', 'air', 'diffuser'],
   states: ['off', 'on'],
   duration: 600,

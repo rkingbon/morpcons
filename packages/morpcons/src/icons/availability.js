@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'availability',
   title: 'Availability',
   category: 'time',
-  tier: 'paid',
   tags: ['availability', 'free busy', 'open slots', 'schedule', 'booking'],
   states: ['free', 'busy'],
   duration: 640,

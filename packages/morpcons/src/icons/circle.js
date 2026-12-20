@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'circle',
   title: 'Circle',
   category: 'geometry',
-  tier: 'free',
   tags: ['circle', 'round', 'shape', 'ring', 'dot'],
   states: ['outline', 'filled'],
   duration: 620,

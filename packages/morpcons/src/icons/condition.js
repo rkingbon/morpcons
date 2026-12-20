@@ -12,7 +12,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'condition',
   title: 'Condition',
   category: 'ai',
-  tier: 'paid',
   tags: ['condition', 'if', 'branch', 'decision', 'logic', 'rule'],
   states: ['idle', 'yes', 'no'],
   duration: 520,

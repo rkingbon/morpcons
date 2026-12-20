@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'account-link',
   title: 'Linked Account',
   category: 'identity',
-  tier: 'paid',
   tags: ['link account', 'connected accounts', 'social login', 'oauth', 'connect', 'linked'],
   states: ['unlinked', 'linked'],
   duration: 540,

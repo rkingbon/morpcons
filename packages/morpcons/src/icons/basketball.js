@@ -27,7 +27,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'basketball',
   title: 'Basketball',
   category: 'fitness',
-  tier: 'free',
   tags: ['basketball', 'ball', 'hoop', 'nba', 'sport'],
   states: ['idle', 'bouncing'],
   duration: 560,

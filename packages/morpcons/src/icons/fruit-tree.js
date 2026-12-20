@@ -13,7 +13,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'fruit-tree',
   title: 'Fruit Tree',
   category: 'outdoors',
-  tier: 'paid',
   tags: ['fruit', 'tree', 'orchard', 'harvest', 'apple'],
   states: ['bare', 'fruiting'],
   duration: 600,

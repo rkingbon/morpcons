@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'pod',
   title: 'Container',
   category: 'developer',
-  tier: 'paid',
   tags: ['container', 'docker', 'pod', 'image', 'runtime', 'service'],
   states: ['stopped', 'running'],
   duration: 560,

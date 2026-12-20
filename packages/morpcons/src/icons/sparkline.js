@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'sparkline',
   title: 'Sparkline',
   category: 'data-visuals',
-  tier: 'paid',
   tags: ['sparkline', 'mini chart', 'trend', 'inline', 'metric'],
   states: ['flat', 'rising'],
   duration: 560,

@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'circuit-breaker',
   title: 'Circuit Breaker',
   category: 'workshop',
-  tier: 'paid',
   tags: ['breaker', 'switch', 'electric', 'panel'],
   states: ['off', 'on'],
   duration: 420,

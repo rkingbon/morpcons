@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'pin',
   title: 'Pin',
   category: 'maps',
-  tier: 'paid',
   tags: ['pin', 'pushpin', 'stick', 'fix', 'keep', 'pinned', 'unpinned', 'favorite'],
   states: ['unpinned', 'pinned'],
   duration: 520,

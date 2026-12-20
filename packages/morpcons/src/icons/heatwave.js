@@ -19,7 +19,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'heatwave',
   title: 'Heatwave',
   category: 'sky',
-  tier: 'paid',
   tags: ['heat', 'heatwave', 'hot', 'summer', 'temperature'],
   states: ['normal', 'hot'],
   duration: 650,

@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'text-wrap',
   title: 'Text Wrap',
   category: 'text',
-  tier: 'paid',
   tags: ['text wrap', 'wrap', 'word wrap', 'overflow', 'line', 'break'],
   states: ['nowrap', 'wrap'],
   duration: 640,

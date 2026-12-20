@@ -14,7 +14,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'cycle',
   title: 'Cycle',
   category: 'pointers',
-  tier: 'paid',
   tags: ['cycle', 'loop', 'iterate', 'process', 'lifecycle', 'rotate'],
   states: ['idle', 'cycling'],
   duration: 480,

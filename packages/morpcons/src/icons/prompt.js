@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'prompt',
   title: 'Prompt',
   category: 'ai',
-  tier: 'free',
   tags: ['prompt', 'input', 'ai', 'ask', 'instruction', 'query'],
   states: ['empty', 'typing'],
   duration: 560,

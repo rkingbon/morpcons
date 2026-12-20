@@ -50,8 +50,7 @@ const V = (o) => vein(o.base, o.tip, o.bend);
 export default registerMorpCon(defineMorpCon({
   name: 'leaf-fall',
   title: 'Leaf to Fallen',
-  category: 'nature',
-  tier: 'paid',
+  category: 'outdoors',
   tags: ['leaf', 'autumn', 'fall', 'season', 'drop', 'tree', 'change', 'nature', 'archive'],
   states: ['summer', 'autumn', 'fallen'],
   duration: 760,

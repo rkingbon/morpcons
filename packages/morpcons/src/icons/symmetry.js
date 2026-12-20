@@ -24,7 +24,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'symmetry',
   title: 'Symmetry',
   category: 'geometry',
-  tier: 'paid',
   tags: ['symmetry', 'mirror', 'axis', 'reflect', 'balance'],
   states: ['asymmetric', 'symmetric'],
   duration: 760,

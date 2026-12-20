@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'candy',
   title: 'Candy',
   category: 'food',
-  tier: 'paid',
   tags: ['candy', 'sweet', 'treat', 'sugar', 'halloween'],
   states: ['wrapped', 'unwrapped'],
   duration: 560,

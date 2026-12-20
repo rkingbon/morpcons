@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'diary',
   title: 'Diary',
   category: 'learning',
-  tier: 'paid',
   tags: ['diary', 'journal', 'private', 'personal', 'log'],
   states: ['locked', 'unlocked'],
   duration: 560,

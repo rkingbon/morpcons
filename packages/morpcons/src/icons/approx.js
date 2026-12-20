@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'approx',
   title: 'Approximately',
   category: 'math',
-  tier: 'paid',
   tags: ['approximately', 'about', 'estimate', 'tilde', 'roughly'],
   states: ['exact', 'approximate'],
   duration: 560,

@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'mop',
   title: 'Mop',
   category: 'household',
-  tier: 'paid',
   tags: ['mop', 'floor', 'clean', 'wet', 'chores'],
   states: ['idle', 'mopping'],
   duration: 600,

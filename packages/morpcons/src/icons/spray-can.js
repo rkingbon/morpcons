@@ -13,7 +13,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'spray-can',
   title: 'Spray Can',
   category: 'creative',
-  tier: 'paid',
   tags: ['spray', 'can', 'paint', 'graffiti'],
   states: ['idle', 'spraying'],
   duration: 520,

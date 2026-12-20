@@ -50,7 +50,6 @@ export function defineLoader(def) {
   const duration = def.duration ?? 1000;
   if (!(duration > 0)) throw new Error(`[morpcons] Loader "${def.name}": duration must be a positive number of ms.`);
   return Object.freeze({
-    tier: 'free',
     category: 'spinners',
     tags: [],
     still: 0.3,

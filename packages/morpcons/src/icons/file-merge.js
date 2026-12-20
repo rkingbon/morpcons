@@ -16,7 +16,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'file-merge',
   title: 'Merge Files',
   category: 'documents',
-  tier: 'paid',
   tags: ['merge', 'combine', 'join pdf', 'consolidate', 'pages'],
   states: ['separate', 'merged'],
   duration: 680,

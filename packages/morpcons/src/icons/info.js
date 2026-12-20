@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'info',
   title: 'Info',
   category: 'alerts',
-  tier: 'free',
   tags: ['info', 'information', 'about', 'details', 'help', 'close', 'dismiss', 'tooltip'],
   states: ['info', 'close'],
   duration: 460,

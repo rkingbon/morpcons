@@ -27,8 +27,7 @@ const signature = [[3, 15.6], [4.4, 11.4], [5.6, 16.2], [7.4, 12.2], [8.6, 15.8]
 export default registerMorpCon(defineMorpCon({
   name: 'pen-signature',
   title: 'Pen to Signature',
-  category: 'communication',
-  tier: 'paid',
+  category: 'documents',
   tags: ['pen', 'signature', 'sign', 'contract', 'agreement', 'approve', 'write', 'autograph', 'e-sign'],
   states: ['pen', 'signed'],
   duration: 760,

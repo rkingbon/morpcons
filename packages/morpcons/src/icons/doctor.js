@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'doctor',
   title: 'Doctor',
   category: 'health',
-  tier: 'paid',
   tags: ['doctor', 'physician', 'medic', 'nurse', 'staff'],
   states: ['idle', 'on-call'],
   duration: 560,

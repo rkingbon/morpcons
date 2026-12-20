@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'pull-up',
   title: 'Pull-Up',
   category: 'fitness',
-  tier: 'paid',
   tags: ['pull-up', 'chin-up', 'bar', 'strength', 'calisthenics'],
   states: ['hanging', 'up'],
   duration: 600,

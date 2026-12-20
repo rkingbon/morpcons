@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'redirect',
   title: 'Redirect',
   category: 'pointers',
-  tier: 'paid',
   tags: ['redirect', 'reroute', 'forward', 'divert', 'curve', 'arrow'],
   states: ['idle', 'redirected'],
   duration: 560,

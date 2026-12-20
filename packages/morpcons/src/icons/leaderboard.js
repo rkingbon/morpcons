@@ -12,7 +12,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'leaderboard',
   title: 'Leaderboard',
   category: 'games',
-  tier: 'free',
   tags: ['leaderboard', 'ranking', 'scores', 'top'],
   states: ['idle', 'climbed'],
   duration: 560,

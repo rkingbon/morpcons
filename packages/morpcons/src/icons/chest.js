@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'chest',
   title: 'Chest',
   category: 'games',
-  tier: 'free',
   tags: ['treasure', 'chest', 'loot', 'reward', 'box'],
   states: ['closed', 'open'],
   duration: 620,

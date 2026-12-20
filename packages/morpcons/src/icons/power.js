@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'power',
   title: 'Power',
   category: 'hardware',
-  tier: 'paid',
   tags: ['power', 'on', 'off', 'shutdown', 'turn off', 'switch', 'standby', 'disable'],
   states: ['on', 'off'],
   duration: 460,

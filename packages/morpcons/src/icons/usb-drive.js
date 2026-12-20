@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'usb-drive',
   title: 'USB Drive',
   category: 'hardware',
-  tier: 'free',
   tags: ['usb', 'flash drive', 'thumb drive', 'stick', 'storage', 'pen drive'],
   states: ['ejected', 'inserted'],
   duration: 560,

@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'recent-files',
   title: 'Recent Files',
   category: 'documents',
-  tier: 'paid',
   tags: ['recent', 'recently opened', 'last edited', 'history', 'files'],
   states: ['idle', 'updated'],
   duration: 760,

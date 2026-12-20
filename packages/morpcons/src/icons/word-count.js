@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'word-count',
   title: 'Word Count',
   category: 'text',
-  tier: 'paid',
   tags: ['word count', 'characters', 'count', 'length', 'stats', 'words'],
   states: ['idle', 'counting'],
   duration: 680,

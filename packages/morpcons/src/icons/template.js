@@ -15,7 +15,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'template',
   title: 'Template',
   category: 'documents',
-  tier: 'paid',
   tags: ['template', 'layout', 'boilerplate', 'starter', 'preset'],
   states: ['blank', 'filled'],
   duration: 620,

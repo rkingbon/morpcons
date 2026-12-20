@@ -20,7 +20,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'split-flap',
   title: 'Split-Flap Display',
   category: 'type',
-  tier: 'paid',
   tags: ['split flap', 'flip board', 'departure board', 'letters', 'display', 'solari'],
   states: ['idle', 'flipping'],
   duration: 640,

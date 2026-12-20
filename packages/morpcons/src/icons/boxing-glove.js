@@ -11,7 +11,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'boxing-glove',
   title: 'Boxing Glove',
   category: 'fitness',
-  tier: 'paid',
   tags: ['boxing', 'glove', 'punch', 'fight', 'mma'],
   states: ['idle', 'punching'],
   duration: 460,

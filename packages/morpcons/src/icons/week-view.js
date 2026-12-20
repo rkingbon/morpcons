@@ -15,7 +15,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'week-view',
   title: 'Week View',
   category: 'time',
-  tier: 'free',
   tags: ['week', 'calendar', 'view', 'schedule', 'planner'],
   states: ['week', 'day'],
   duration: 600,

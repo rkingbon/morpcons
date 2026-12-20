@@ -16,7 +16,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'face-sigh',
   title: 'Sigh',
   category: 'faces',
-  tier: 'paid',
   tags: ['sigh', 'exhale', 'tired', 'relief', 'frustrated', 'emoji'],
   states: ['idle', 'sighing'],
   duration: 620,

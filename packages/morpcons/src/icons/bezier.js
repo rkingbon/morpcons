@@ -12,7 +12,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'bezier',
   title: 'Bezier',
   category: 'creative',
-  tier: 'free',
   tags: ['bezier', 'curve', 'vector', 'handles'],
   states: ['straight', 'curved'],
   duration: 600,

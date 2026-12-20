@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'cargo-container',
   title: 'Shipping Container',
   category: 'shipping',
-  tier: 'paid',
   tags: ['container', 'intermodal', 'freight', 'cargo', 'port'],
   states: ['closed', 'open'],
   duration: 620,

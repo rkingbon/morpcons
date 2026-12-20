@@ -16,7 +16,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'chart-waterfall',
   title: 'Waterfall Chart',
   category: 'data-visuals',
-  tier: 'paid',
   tags: ['waterfall', 'bridge', 'cumulative', 'finance', 'variance'],
   states: ['start', 'end'],
   duration: 640,

@@ -18,7 +18,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'face-shush',
   title: 'Shush',
   category: 'faces',
-  tier: 'paid',
   tags: ['shush', 'quiet', 'hush', 'secret', 'silence', 'emoji'],
   states: ['idle', 'shush'],
   duration: 540,

@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'double-click',
   title: 'Double Click',
   category: 'cursors',
-  tier: 'paid',
   tags: ['double click', 'open', 'click', 'mouse', 'activate', 'twice'],
   states: ['idle', 'double-clicked'],
   duration: 600,

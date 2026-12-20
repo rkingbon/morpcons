@@ -17,7 +17,6 @@ import { fileURLToPath, pathToFileURL } from 'node:url';
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const { categories, categoryIds } = await import(pathToFileURL(join(root, 'src/lib/categories.js')).href);
 const { icons } = await import(pathToFileURL(join(root, 'packages/morpcons/src/icons/index.js')).href);
-const { unique } = await import(pathToFileURL(join(root, 'packages/morpcons/src/unique/index.js')).href);
 
 const MIN = 40, MAX = 60, TOTAL = 2000;
 const errors = [];
@@ -32,7 +31,6 @@ const concepts = new Map(); // normalised -> name
 // Planned entries whose icon now exists in the same category count as drawn (progress), not duplicates.
 const drawn = new Map(icons.map((i) => [i.name, i.category]));
 for (const i of icons) { owner.set(i.name, `existing icon (${i.category})`); concepts.set(concept(i.name), i.name); }
-for (const u of unique) { owner.set(u.name, 'unique pack'); concepts.set(concept(u.name), u.name); }
 
 const dir = join(root, 'plan/icons');
 const files = existsSync(dir) ? readdirSync(dir).filter((f) => f.endsWith('.json')).sort() : [];

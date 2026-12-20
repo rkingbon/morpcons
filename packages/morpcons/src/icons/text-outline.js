@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'text-outline',
   title: 'Outline Text',
   category: 'type',
-  tier: 'paid',
   tags: ['outline text', 'hollow', 'stroke', 'typography', 'letter', 'style'],
   states: ['solid', 'outline'],
   duration: 560,

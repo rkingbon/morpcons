@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'flash',
   title: 'Flash',
   category: 'camera',
-  tier: 'free',
   tags: ['flash', 'flashlight', 'photo', 'lighting'],
   states: ['off', 'auto', 'on'],
   duration: 520,

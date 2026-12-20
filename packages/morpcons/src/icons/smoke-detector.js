@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'smoke-detector',
   title: 'Smoke Detector',
   category: 'household',
-  tier: 'paid',
   tags: ['smoke', 'detector', 'alarm', 'fire', 'safety'],
   states: ['idle', 'alarm'],
   duration: 520,

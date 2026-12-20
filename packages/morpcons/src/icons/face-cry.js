@@ -20,7 +20,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'face-cry',
   title: 'Crying',
   category: 'faces',
-  tier: 'free',
   tags: ['cry', 'crying', 'tears', 'sad', 'upset', 'emoji'],
   states: ['sad', 'crying'],
   duration: 520,

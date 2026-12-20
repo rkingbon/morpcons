@@ -11,7 +11,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'mic-guard',
   title: 'Mic Guard',
   category: 'privacy',
-  tier: 'paid',
   tags: ['mic permission', 'microphone privacy', 'mic access', 'block mic', 'recording', 'guard'],
   states: ['open', 'blocked'],
   duration: 560,

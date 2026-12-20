@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'baby-bottle',
   title: 'Baby Bottle',
   category: 'health',
-  tier: 'paid',
   tags: ['baby', 'bottle', 'feeding', 'milk', 'infant'],
   states: ['empty', 'full'],
   duration: 620,

@@ -11,7 +11,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'aspect-ratio',
   title: 'Aspect Ratio',
   category: 'geometry',
-  tier: 'paid',
   tags: ['aspect ratio', '16:9', 'frame', 'proportion', 'resize'],
   states: ['square', 'wide'],
   duration: 620,

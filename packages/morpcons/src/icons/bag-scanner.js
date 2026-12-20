@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'bag-scanner',
   title: 'Bag Scanner',
   category: 'trips',
-  tier: 'paid',
   tags: ['security', 'scanner', 'airport', 'bag', 'xray', 'screening'],
   states: ['idle', 'scanned'],
   duration: 650,

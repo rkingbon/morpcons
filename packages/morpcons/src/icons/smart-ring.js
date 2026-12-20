@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'smart-ring',
   title: 'Smart Ring',
   category: 'hardware',
-  tier: 'paid',
   tags: ['smart ring', 'wearable', 'ring', 'health', 'tracker', 'sleep'],
   states: ['idle', 'tracking'],
   duration: 560,

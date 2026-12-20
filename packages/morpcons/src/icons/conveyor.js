@@ -13,7 +13,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'conveyor',
   title: 'Conveyor Belt',
   category: 'shipping',
-  tier: 'paid',
   tags: ['conveyor', 'belt', 'sorting', 'factory', 'automation'],
   states: ['stopped', 'running'],
   duration: 480,

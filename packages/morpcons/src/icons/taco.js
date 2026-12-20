@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'taco',
   title: 'Taco',
   category: 'food',
-  tier: 'paid',
   tags: ['taco', 'mexican', 'tortilla', 'street-food', 'meal'],
   states: ['empty', 'filled'],
   duration: 560,

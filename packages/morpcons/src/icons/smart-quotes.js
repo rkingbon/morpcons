@@ -15,7 +15,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'smart-quotes',
   title: 'Smart Quotes',
   category: 'text',
-  tier: 'paid',
   tags: ['smart quotes', 'curly quotes', 'typography', 'autoformat', 'quotes', 'punctuation'],
   states: ['straight', 'curly'],
   duration: 600,

@@ -12,7 +12,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'syringe',
   title: 'Syringe',
   category: 'health',
-  tier: 'free',
   tags: ['syringe', 'injection', 'vaccine', 'shot', 'needle'],
   states: ['filled', 'injected'],
   duration: 600,

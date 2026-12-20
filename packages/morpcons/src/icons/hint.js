@@ -11,7 +11,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'hint',
   title: 'Hint',
   category: 'learning',
-  tier: 'paid',
   tags: ['hint', 'tip', 'clue', 'help', 'reveal'],
   states: ['hidden', 'revealed'],
   duration: 600,

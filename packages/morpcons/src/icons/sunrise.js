@@ -73,8 +73,7 @@ for (let i = 0; i < 8; i++) {
 export default registerMorpCon(defineMorpCon({
   name: 'sunrise',
   title: 'Night to Day',
-  category: 'weather',
-  tier: 'paid',
+  category: 'sky',
   tags: ['sunrise', 'sun', 'moon', 'night', 'dawn', 'day', 'morning', 'wake up', 'dark mode', 'light mode'],
   states: ['night', 'dawn', 'day'],
   duration: 720,

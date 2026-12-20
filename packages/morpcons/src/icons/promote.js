@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'promote',
   title: 'Promote',
   category: 'community',
-  tier: 'paid',
   tags: ['boost', 'promote', 'amplify', 'sponsored', 'reach', 'growth'],
   states: ['idle', 'boosted'],
   duration: 700,

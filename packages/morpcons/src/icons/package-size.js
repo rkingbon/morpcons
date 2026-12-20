@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'package-size',
   title: 'Package Size',
   category: 'shipping',
-  tier: 'paid',
   tags: ['size', 'dimensions', 'box size', 'volume', 'parcel'],
   states: ['small', 'large'],
   duration: 600,

@@ -16,8 +16,7 @@ const bars = { c: [3, 21], l: [7, 17], r: [6, 18], ll: [10, 14], rr: [9.5, 14.5]
 export default registerMorpCon(defineMorpCon({
   name: 'mic-wave',
   title: 'Mic to Sound Wave',
-  category: 'communication',
-  tier: 'paid',
+  category: 'audio-video',
   tags: ['microphone', 'mic', 'sound wave', 'audio', 'voice', 'record', 'speaking', 'podcast', 'equalizer'],
   states: ['mic', 'speaking'],
   duration: 660,

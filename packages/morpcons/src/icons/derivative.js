@@ -18,7 +18,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'derivative',
   title: 'Derivative',
   category: 'math',
-  tier: 'paid',
   tags: ['derivative', 'slope', 'tangent', 'calculus', 'rate'],
   states: ['curve', 'tangent'],
   duration: 700,

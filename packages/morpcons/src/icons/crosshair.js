@@ -14,7 +14,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'crosshair',
   title: 'Crosshair',
   category: 'cursors',
-  tier: 'free',
   tags: ['crosshair', 'precision', 'aim', 'cursor', 'select', 'pick'],
   states: ['idle', 'locked'],
   duration: 480,

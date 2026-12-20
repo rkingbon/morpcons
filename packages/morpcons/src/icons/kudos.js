@@ -13,7 +13,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'kudos',
   title: 'Kudos',
   category: 'community',
-  tier: 'paid',
   tags: ['kudos', 'shoutout', 'recognition', 'appreciation', 'praise', 'team'],
   states: ['idle', 'sent'],
   duration: 680,

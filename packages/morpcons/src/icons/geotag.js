@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'geotag',
   title: 'Geotag',
   category: 'maps',
-  tier: 'paid',
   tags: ['geotag', 'photo', 'location', 'tag', 'place'],
   states: ['idle', 'tagged'],
   duration: 600,

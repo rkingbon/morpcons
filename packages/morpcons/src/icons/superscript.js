@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'superscript',
   title: 'Superscript',
   category: 'text',
-  tier: 'paid',
   tags: ['superscript', 'exponent', 'power', 'raised', 'format', 'math'],
   states: ['off', 'on'],
   duration: 560,

@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'graduated-cylinder',
   title: 'Measuring Cylinder',
   category: 'lab',
-  tier: 'paid',
   tags: ['cylinder', 'measure', 'volume', 'graduated', 'lab'],
   states: ['low', 'high'],
   duration: 560,

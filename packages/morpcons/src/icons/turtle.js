@@ -14,7 +14,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'turtle',
   title: 'Turtle',
   category: 'creatures',
-  tier: 'paid',
   tags: ['turtle', 'tortoise', 'slow', 'reptile', 'sea'],
   states: ['idle', 'swimming'],
   duration: 560,

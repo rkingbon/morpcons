@@ -12,8 +12,7 @@ const bow = align(ellipsePts(6.5, 12, 4, 4, 10), house);
 export default registerMorpCon(defineMorpCon({
   name: 'key-house',
   title: 'Key to Home',
-  category: 'travel',
-  tier: 'paid',
+  category: 'household',
   tags: ['key', 'house', 'home', 'rental', 'real estate', 'check-in', 'stay', 'move in', 'access'],
   states: ['key', 'home'],
   duration: 680,

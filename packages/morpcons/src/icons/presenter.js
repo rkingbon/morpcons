@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'presenter',
   title: 'Presenter',
   category: 'people',
-  tier: 'paid',
   tags: ['presenter', 'presentation', 'speaker', 'teacher', 'webinar', 'talk'],
   states: ['idle', 'presenting'],
   duration: 640,

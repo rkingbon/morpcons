@@ -24,7 +24,6 @@ export default registerLoader(defineLoader({
   name: 'dots-chase',
   title: 'Chasing dots',
   category: 'dots',
-  tier: 'paid',
   tags: ['dots', 'chase', 'square', 'corners', 'follow', 'loading'],
   duration: 2400,
   still: 0.06,

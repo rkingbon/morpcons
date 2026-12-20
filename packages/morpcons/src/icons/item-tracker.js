@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'item-tracker',
   title: 'Item Tracker',
   category: 'hardware',
-  tier: 'paid',
   tags: ['tracker', 'airtag', 'find item', 'tag', 'lost', 'locate'],
   states: ['idle', 'ringing'],
   duration: 560,

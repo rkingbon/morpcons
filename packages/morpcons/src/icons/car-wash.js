@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'car-wash',
   title: 'Car Wash',
   category: 'vehicles',
-  tier: 'paid',
   tags: ['car', 'wash', 'clean', 'bay', 'detailing'],
   states: ['idle', 'washing'],
   duration: 560,

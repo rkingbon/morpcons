@@ -36,11 +36,10 @@ const bad = (host) => {
 };
 
 /* ---------- catalog ---------- */
-test('loaders pack: 60 unique loaders, all registered, 10 free', () => {
+test('loaders pack: 60 unique loaders, all registered', () => {
   assert.equal(loaders.length, 60);
   assert.equal(new Set(loaders.map((l) => l.name)).size, 60);
   assert.equal(listLoaders().length, 60);
-  assert.equal(loaders.filter((l) => l.tier === 'free').length, 10);
   for (const l of loaders) {
     assert.equal(getLoader(l.name), l);
     assert.ok(l.title && l.title !== l.name, `${l.name}: human title`);

@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'equation',
   title: 'Equation',
   category: 'math',
-  tier: 'paid',
   tags: ['equation', 'solve', 'algebra', 'answer', 'balance'],
   states: ['unsolved', 'solved'],
   duration: 680,

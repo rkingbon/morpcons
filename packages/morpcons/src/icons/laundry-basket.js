@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'laundry-basket',
   title: 'Laundry Basket',
   category: 'household',
-  tier: 'paid',
   tags: ['laundry', 'basket', 'hamper', 'clothes', 'chores'],
   states: ['empty', 'full'],
   duration: 560,

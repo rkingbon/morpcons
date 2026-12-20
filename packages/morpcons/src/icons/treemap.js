@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'treemap',
   title: 'Treemap',
   category: 'data-visuals',
-  tier: 'paid',
   tags: ['treemap', 'hierarchy', 'proportion', 'blocks', 'storage'],
   states: ['split', 'merged'],
   duration: 600,

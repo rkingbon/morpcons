@@ -17,8 +17,7 @@ const wheels = (r) => circle(7, 18.2, r) + ' ' + circle(17.2, 18.2, r);
 export default registerMorpCon(defineMorpCon({
   name: 'box-truck',
   title: 'Box to Truck',
-  category: 'commerce',
-  tier: 'paid',
+  category: 'shipping',
   tags: ['box', 'package', 'parcel', 'truck', 'delivery', 'shipping', 'order', 'logistics'],
   states: ['packed', 'shipping'],
   duration: 680,

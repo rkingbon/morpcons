@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'divide',
   title: 'Divide',
   category: 'math',
-  tier: 'free',
   tags: ['divide', 'division', 'obelus', 'operator', 'split'],
   states: ['idle', 'divided'],
   duration: 560,

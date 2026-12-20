@@ -29,7 +29,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'stomach',
   title: 'Stomach',
   category: 'health',
-  tier: 'paid',
   tags: ['stomach', 'digestion', 'nausea', 'gut', 'belly'],
   states: ['calm', 'upset'],
   duration: 600,

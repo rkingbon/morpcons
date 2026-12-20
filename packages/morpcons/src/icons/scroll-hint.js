@@ -14,7 +14,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'scroll-hint',
   title: 'Scroll Hint',
   category: 'pointers',
-  tier: 'paid',
   tags: ['scroll down', 'more', 'below', 'hint', 'landing page', 'chevron'],
   states: ['idle', 'bouncing'],
   duration: 420,

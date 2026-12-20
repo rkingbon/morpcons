@@ -26,7 +26,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'face-money',
   title: 'Money Face',
   category: 'faces',
-  tier: 'paid',
   tags: ['money', 'rich', 'greedy', 'dollar', 'profit', 'emoji'],
   states: ['idle', 'money-eyes'],
   duration: 600,

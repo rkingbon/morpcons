@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'dryer',
   title: 'Dryer',
   category: 'household',
-  tier: 'paid',
   tags: ['dryer', 'laundry', 'tumble', 'dry', 'appliance'],
   states: ['idle', 'tumbling'],
   duration: 600,

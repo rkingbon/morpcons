@@ -17,7 +17,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'face-sleepy',
   title: 'Sleepy',
   category: 'faces',
-  tier: 'free',
   tags: ['sleepy', 'tired', 'asleep', 'zzz', 'bored', 'emoji'],
   states: ['awake', 'asleep'],
   duration: 600,

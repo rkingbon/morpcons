@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'file-code',
   title: 'Code File',
   category: 'documents',
-  tier: 'paid',
   tags: ['code file', 'source', 'script', 'html', 'json'],
   states: ['idle', 'compiled'],
   duration: 520,

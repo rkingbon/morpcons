@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'fireplace',
   title: 'Fireplace',
   category: 'household',
-  tier: 'paid',
   tags: ['fireplace', 'hearth', 'fire', 'cozy', 'chimney'],
   states: ['unlit', 'lit'],
   duration: 600,

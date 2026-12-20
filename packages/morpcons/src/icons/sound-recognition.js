@@ -22,7 +22,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'sound-recognition',
   title: 'Sound Recognition',
   category: 'inclusive',
-  tier: 'paid',
   tags: ['sound recognition', 'alerts', 'deaf', 'doorbell', 'detect', 'hearing'],
   states: ['listening', 'detected'],
   duration: 620,

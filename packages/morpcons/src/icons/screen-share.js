@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'screen-share',
   title: 'Screen Share',
   category: 'messaging',
-  tier: 'paid',
   tags: ['screen share', 'share screen', 'present', 'presentation', 'monitor', 'meeting', 'sharing', 'cast'],
   states: ['idle', 'sharing'],
   duration: 480,

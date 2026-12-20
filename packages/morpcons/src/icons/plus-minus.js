@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'plus-minus',
   title: 'Plus / Minus',
   category: 'math',
-  tier: 'free',
   tags: ['plus', 'minus', 'expand', 'collapse', 'add', 'remove', 'accordion', 'toggle'],
   states: ['plus', 'minus'],
   duration: 420,

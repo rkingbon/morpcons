@@ -11,7 +11,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'breach',
   title: 'Data Breach',
   category: 'privacy',
-  tier: 'paid',
   tags: ['breach', 'data leak', 'hacked', 'compromised', 'incident', 'leak'],
   states: ['secure', 'breached'],
   duration: 640,

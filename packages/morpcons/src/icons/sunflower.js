@@ -23,7 +23,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'sunflower',
   title: 'Sunflower',
   category: 'outdoors',
-  tier: 'paid',
   tags: ['sunflower', 'flower', 'summer', 'garden', 'bloom'],
   states: ['down', 'facing-sun'],
   duration: 650,

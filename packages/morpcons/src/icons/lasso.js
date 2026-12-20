@@ -26,7 +26,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'lasso',
   title: 'Lasso Select',
   category: 'cursors',
-  tier: 'free',
   tags: ['lasso', 'select', 'freehand', 'selection', 'loop', 'tool'],
   states: ['idle', 'selecting', 'selected'],
   duration: 560,

@@ -26,7 +26,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'workflow',
   title: 'Workflow',
   category: 'ai',
-  tier: 'free',
   tags: ['workflow', 'automation', 'flow', 'nodes', 'process', 'pipeline'],
   states: ['idle', 'running'],
   duration: 480,

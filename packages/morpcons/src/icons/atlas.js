@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'atlas',
   title: 'Atlas',
   category: 'maps',
-  tier: 'paid',
   tags: ['atlas', 'book', 'maps', 'world', 'geography'],
   states: ['closed', 'open'],
   duration: 650,

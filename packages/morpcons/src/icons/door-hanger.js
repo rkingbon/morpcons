@@ -30,7 +30,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'door-hanger',
   title: 'Door Hanger',
   category: 'trips',
-  tier: 'paid',
   tags: ['door', 'hanger', 'privacy', 'hotel', 'housekeeping'],
   states: ['clean-room', 'do-not-disturb'],
   duration: 600,

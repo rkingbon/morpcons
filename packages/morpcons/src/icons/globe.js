@@ -16,7 +16,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'globe',
   title: 'Globe',
   category: 'maps',
-  tier: 'paid',
   tags: ['globe', 'language', 'translate', 'translating', 'world', 'internet', 'international', 'locale'],
   states: ['idle', 'translating'],
   duration: 600,

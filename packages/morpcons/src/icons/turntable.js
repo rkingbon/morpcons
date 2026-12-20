@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'turntable',
   title: 'Turntable',
   category: 'audio-video',
-  tier: 'paid',
   tags: ['turntable', 'vinyl', 'record', 'player'],
   states: ['stopped', 'spinning'],
   duration: 620,

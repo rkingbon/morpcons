@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'external',
   title: 'External Link',
   category: 'pointers',
-  tier: 'paid',
   tags: ['external', 'external link', 'open', 'new tab', 'new window', 'launch', 'link', 'opened'],
   states: ['idle', 'opened'],
   revert: { opened: 1600 },

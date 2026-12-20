@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'protractor',
   title: 'Protractor',
   category: 'geometry',
-  tier: 'paid',
   tags: ['protractor', 'angle', 'degrees', 'measure', 'school'],
   states: ['idle', 'measuring'],
   duration: 760,

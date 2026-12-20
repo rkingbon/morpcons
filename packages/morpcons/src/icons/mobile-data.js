@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'mobile-data',
   title: 'Mobile Data',
   category: 'networks',
-  tier: 'paid',
   tags: ['mobile data', 'cellular', '4g', '5g', 'data', 'lte'],
   states: ['off', 'on'],
   duration: 480,

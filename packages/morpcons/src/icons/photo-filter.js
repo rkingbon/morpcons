@@ -16,7 +16,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'photo-filter',
   title: 'Photo Filter',
   category: 'camera',
-  tier: 'paid',
   tags: ['filter', 'preset', 'photo', 'look'],
   states: ['none', 'applied'],
   duration: 600,

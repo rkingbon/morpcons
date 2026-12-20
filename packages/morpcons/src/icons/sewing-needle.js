@@ -16,7 +16,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'sewing-needle',
   title: 'Sewing Needle',
   category: 'creative',
-  tier: 'paid',
   tags: ['sewing', 'needle', 'thread', 'stitch', 'craft'],
   states: ['idle', 'stitching'],
   duration: 600,

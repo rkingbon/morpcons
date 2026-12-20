@@ -7,7 +7,6 @@ export default registerTextEffect(defineTextEffect({
   name: 'roll',
   title: 'Odometer roll',
   category: 'numbers',
-  tier: 'free',
   tags: ['odometer', 'roll', 'counter', 'digits', 'number', 'price'],
   duration: 800,
   stagger: 45,

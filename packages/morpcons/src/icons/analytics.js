@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'analytics',
   title: 'Analytics',
   category: 'data-visuals',
-  tier: 'free',
   tags: ['analytics', 'insights', 'analysis', 'report', 'stats'],
   states: ['idle', 'analyzing'],
   duration: 600,

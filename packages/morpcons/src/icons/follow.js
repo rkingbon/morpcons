@@ -11,7 +11,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'follow',
   title: 'Follow',
   category: 'community',
-  tier: 'free',
   tags: ['follow', 'following', 'subscribe', 'social', 'creator', 'connect'],
   states: ['follow', 'following'],
   duration: 620,

@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'blur',
   title: 'Blur',
   category: 'creative',
-  tier: 'paid',
   tags: ['blur', 'soften', 'effect', 'focus'],
   states: ['sharp', 'blurred'],
   duration: 560,

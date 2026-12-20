@@ -11,7 +11,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'ufo',
   title: 'UFO',
   category: 'games',
-  tier: 'paid',
   tags: ['ufo', 'saucer', 'space', 'alien', 'abduction'],
   states: ['idle', 'beaming'],
   duration: 600,

@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'package-protection',
   title: 'Package Protection',
   category: 'shipping',
-  tier: 'paid',
   tags: ['protection', 'shipping insurance', 'secure', 'guarantee', 'covered'],
   states: ['unprotected', 'protected'],
   duration: 680,

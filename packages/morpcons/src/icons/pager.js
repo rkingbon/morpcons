@@ -13,7 +13,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'pager',
   title: 'Pager',
   category: 'hardware',
-  tier: 'paid',
   tags: ['pager', 'beeper', 'restaurant buzzer', 'notify', 'alert', 'device'],
   states: ['idle', 'buzzing'],
   duration: 520,

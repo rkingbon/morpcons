@@ -17,7 +17,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'mountain',
   title: 'Mountain',
   category: 'outdoors',
-  tier: 'free',
   tags: ['mountain', 'peak', 'hike', 'landscape', 'alps'],
   states: ['clear', 'snowcapped'],
   duration: 620,

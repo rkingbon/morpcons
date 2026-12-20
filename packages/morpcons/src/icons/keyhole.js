@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'keyhole',
   title: 'Keyhole',
   category: 'privacy',
-  tier: 'paid',
   tags: ['keyhole', 'lock', 'peek', 'door', 'access', 'escutcheon'],
   states: ['covered', 'uncovered'],
   duration: 700,

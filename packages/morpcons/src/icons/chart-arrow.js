@@ -8,8 +8,7 @@ const P = [[6.5, 17], [10.5, 12], [14, 15], [20, 9]];
 export default registerMorpCon(defineMorpCon({
   name: 'chart-arrow',
   title: 'Chart to Arrow',
-  category: 'work',
-  tier: 'paid',
+  category: 'data-visuals',
   tags: ['chart', 'bar chart', 'graph', 'growth', 'trend', 'arrow', 'analytics', 'increase', 'stats', 'revenue'],
   states: ['bars', 'growth'],
   duration: 660,

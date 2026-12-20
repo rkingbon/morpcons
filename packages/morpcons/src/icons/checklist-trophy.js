@@ -18,8 +18,7 @@ const check = (y) => poly([7.8, y], [9.2, y + 1.4], [11.4, y - 1]);
 export default registerMorpCon(defineMorpCon({
   name: 'checklist-trophy',
   title: 'Checklist to Trophy',
-  category: 'work',
-  tier: 'paid',
+  category: 'games',
   tags: ['checklist', 'tasks', 'todo', 'clipboard', 'trophy', 'win', 'award', 'achievement', 'goal', 'complete'],
   states: ['tasks', 'won'],
   duration: 700,

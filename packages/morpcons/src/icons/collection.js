@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'collection',
   title: 'Collection',
   category: 'community',
-  tier: 'paid',
   tags: ['collection', 'save to board', 'saved', 'curate', 'pinboard', 'favorites'],
   states: ['idle', 'added'],
   duration: 700,

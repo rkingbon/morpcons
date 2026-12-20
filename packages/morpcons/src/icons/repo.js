@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'repo',
   title: 'Repository',
   category: 'developer',
-  tier: 'paid',
   tags: ['repository', 'repo', 'project', 'source', 'git', 'codebase'],
   states: ['private', 'public'],
   duration: 560,

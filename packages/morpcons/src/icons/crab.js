@@ -14,7 +14,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'crab',
   title: 'Crab',
   category: 'creatures',
-  tier: 'paid',
   tags: ['crab', 'beach', 'claw', 'seafood', 'sea'],
   states: ['idle', 'pinching'],
   duration: 480,

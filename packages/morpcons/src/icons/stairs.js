@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'stairs',
   title: 'Stairs',
   category: 'architecture',
-  tier: 'paid',
   tags: ['stairs', 'steps', 'staircase', 'climb', 'floor'],
   states: ['idle', 'climbing'],
   duration: 560,

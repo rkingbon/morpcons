@@ -15,7 +15,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'timelapse',
   title: 'Timelapse',
   category: 'camera',
-  tier: 'paid',
   tags: ['timelapse', 'interval', 'video', 'hyperlapse'],
   states: ['idle', 'recording'],
   duration: 800,

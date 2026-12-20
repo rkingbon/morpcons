@@ -16,7 +16,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'roster',
   title: 'Roster',
   category: 'people',
-  tier: 'paid',
   tags: ['roster', 'team list', 'members', 'attendance list', 'squad', 'directory'],
   states: ['idle', 'checked'],
   duration: 760,

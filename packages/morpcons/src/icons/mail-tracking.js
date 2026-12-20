@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'mail-tracking',
   title: 'Open Tracking',
   category: 'inbox',
-  tier: 'paid',
   tags: ['open tracking', 'read tracking', 'email analytics', 'pixel', 'opens', 'sales'],
   states: ['off', 'on'],
   duration: 480,

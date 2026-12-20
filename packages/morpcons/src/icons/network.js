@@ -29,7 +29,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'network',
   title: 'Network',
   category: 'networks',
-  tier: 'free',
   tags: ['network', 'nodes', 'connections', 'topology', 'graph', 'links'],
   states: ['idle', 'active'],
   duration: 560,

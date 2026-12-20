@@ -22,7 +22,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'time-format',
   title: '12 / 24 Hour',
   category: 'time',
-  tier: 'paid',
   tags: ['24 hour', '12 hour', 'time format', 'am pm', 'clock setting'],
   states: ['twelve-hour', 'twenty-four-hour'],
   duration: 680,

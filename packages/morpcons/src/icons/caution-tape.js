@@ -17,7 +17,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'caution-tape',
   title: 'Caution Tape',
   category: 'alerts',
-  tier: 'paid',
   tags: ['caution', 'warning', 'construction', 'do not cross', 'danger', 'restricted'],
   states: ['idle', 'stretched'],
   duration: 680,

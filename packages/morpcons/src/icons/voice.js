@@ -19,7 +19,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'voice',
   title: 'Voice',
   category: 'ai',
-  tier: 'paid',
   tags: ['voice', 'audio', 'waveform', 'speech', 'dictation', 'listening', 'microphone', 'sound'],
   states: ['idle', 'listening'],
   duration: 420,

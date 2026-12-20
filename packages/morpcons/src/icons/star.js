@@ -22,7 +22,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'star',
   title: 'Star',
   category: 'community',
-  tier: 'free',
   tags: ['star', 'favorite', 'rate', 'rating', 'starred', 'bookmark', 'like'],
   states: ['idle', 'starred'],
   duration: 540,

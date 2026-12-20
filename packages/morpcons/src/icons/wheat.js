@@ -19,7 +19,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'wheat',
   title: 'Wheat',
   category: 'outdoors',
-  tier: 'paid',
   tags: ['wheat', 'grain', 'harvest', 'farm', 'crop'],
   states: ['growing', 'harvested'],
   duration: 650,

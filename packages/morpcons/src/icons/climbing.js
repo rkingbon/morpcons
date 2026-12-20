@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'climbing',
   title: 'Climbing',
   category: 'fitness',
-  tier: 'paid',
   tags: ['climbing', 'bouldering', 'wall', 'holds', 'sport'],
   states: ['idle', 'reaching'],
   duration: 600,

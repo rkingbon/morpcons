@@ -20,7 +20,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'api',
   title: 'API',
   category: 'developer',
-  tier: 'free',
   tags: ['api', 'endpoint', 'request', 'response', 'rest', 'integration'],
   states: ['idle', 'requesting', 'responded'],
   revert: { responded: 1800 },

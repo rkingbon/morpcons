@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'explain',
   title: 'Explain',
   category: 'ai',
-  tier: 'paid',
   tags: ['explain', 'why', 'answer', 'clarify', 'bubble', 'help'],
   states: ['idle', 'explaining'],
   duration: 560,

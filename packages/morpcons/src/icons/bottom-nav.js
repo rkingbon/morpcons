@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'bottom-nav',
   title: 'Bottom Navigation',
   category: 'layout',
-  tier: 'free',
   tags: ['bottom navigation', 'tab bar', 'mobile nav', 'app bar', 'navigation', 'tabs'],
   states: ['first', 'second'],
   duration: 560,

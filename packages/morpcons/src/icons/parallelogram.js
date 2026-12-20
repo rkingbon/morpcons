@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'parallelogram',
   title: 'Parallelogram',
   category: 'geometry',
-  tier: 'paid',
   tags: ['parallelogram', 'skew', 'shear', 'slant', 'shape'],
   states: ['rectangle', 'slanted'],
   duration: 560,

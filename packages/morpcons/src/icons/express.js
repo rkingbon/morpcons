@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'express',
   title: 'Express Shipping',
   category: 'shipping',
-  tier: 'free',
   tags: ['express', 'fast', 'next day', 'priority', 'rush'],
   states: ['idle', 'express'],
   duration: 520,

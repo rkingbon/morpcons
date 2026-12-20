@@ -13,7 +13,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'ladder',
   title: 'Ladder',
   category: 'workshop',
-  tier: 'paid',
   tags: ['ladder', 'climb', 'step', 'reach'],
   states: ['folded', 'open'],
   duration: 560,

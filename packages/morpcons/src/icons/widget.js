@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'widget',
   title: 'Widget',
   category: 'layout',
-  tier: 'paid',
   tags: ['widget', 'add widget', 'tile', 'card', 'home screen', 'block'],
   states: ['idle', 'added'],
   duration: 620,

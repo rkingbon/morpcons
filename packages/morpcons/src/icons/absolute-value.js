@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'absolute-value',
   title: 'Absolute Value',
   category: 'math',
-  tier: 'paid',
   tags: ['absolute', 'modulus', 'magnitude', 'positive', 'bars'],
   states: ['negative', 'positive'],
   duration: 640,

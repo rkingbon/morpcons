@@ -17,7 +17,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'file-compressed',
   title: 'Compressed File',
   category: 'documents',
-  tier: 'paid',
   tags: ['zip', 'compressed', 'archive file', 'rar', 'extract'],
   states: ['packed', 'extracted'],
   duration: 600,

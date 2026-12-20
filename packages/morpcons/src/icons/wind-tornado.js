@@ -27,8 +27,7 @@ const seed = (pts) => {
 export default registerMorpCon(defineMorpCon({
   name: 'wind-tornado',
   title: 'Wind to Tornado',
-  category: 'weather',
-  tier: 'paid',
+  category: 'sky',
   tags: ['wind', 'tornado', 'breeze', 'storm', 'twister', 'cyclone', 'weather', 'gust', 'chaos', 'alert'],
   states: ['breeze', 'tornado'],
   duration: 740,

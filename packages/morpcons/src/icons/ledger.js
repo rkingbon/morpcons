@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'ledger',
   title: 'Ledger',
   category: 'money',
-  tier: 'paid',
   tags: ['ledger', 'accounting', 'bookkeeping', 'books', 'journal'],
   states: ['open', 'balanced'],
   duration: 600,

@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'tracking',
   title: 'Tracking',
   category: 'shipping',
-  tier: 'free',
   tags: ['tracking', 'track order', 'shipment', 'where is my order', 'status'],
   states: ['idle', 'in-transit', 'delivered'],
   revert: { delivered: 1800 },

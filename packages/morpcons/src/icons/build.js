@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'build',
   title: 'Build',
   category: 'developer',
-  tier: 'paid',
   tags: ['build', 'compile', 'bundle', 'make', 'artifact', 'assemble'],
   states: ['idle', 'building', 'built'],
   revert: { built: 1800 },

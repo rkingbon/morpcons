@@ -25,8 +25,7 @@ const slide = (delay, ease) => Object.fromEntries(Object.keys({ ...L, ...Rt }).m
 export default registerMorpCon(defineMorpCon({
   name: 'glass-cheers',
   title: 'Glass to Cheers',
-  category: 'lifestyle',
-  tier: 'paid',
+  category: 'food',
   tags: ['glass', 'cheers', 'toast', 'wine', 'celebrate', 'party', 'drinks', 'congrats', 'clink'],
   states: ['glass', 'cheers'],
   duration: 680,

@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'sketch',
   title: 'Sketch',
   category: 'creative',
-  tier: 'paid',
   tags: ['sketch', 'draw', 'doodle', 'pad'],
   states: ['blank', 'sketched'],
   duration: 560,

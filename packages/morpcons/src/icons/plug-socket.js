@@ -16,8 +16,7 @@ const ray = (x1, y1, x2, y2) => ({ d: line(x1, y1, x2, y2), rotate: R, origin: O
 export default registerMorpCon(defineMorpCon({
   name: 'plug-socket',
   title: 'Plug to Socket',
-  category: 'tech',
-  tier: 'paid',
+  category: 'hardware',
   tags: ['plug', 'socket', 'connect', 'connected', 'power', 'integration', 'unplug', 'cable', 'online'],
   states: ['unplugged', 'connected'],
   duration: 620,

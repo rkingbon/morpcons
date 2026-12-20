@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'issue',
   title: 'Issue',
   category: 'developer',
-  tier: 'free',
   tags: ['issue', 'ticket', 'task', 'bug report', 'open', 'closed'],
   states: ['open', 'closed'],
   duration: 480,

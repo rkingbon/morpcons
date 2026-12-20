@@ -25,7 +25,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'laurel',
   title: 'Laurel',
   category: 'community',
-  tier: 'paid',
   tags: ['laurel', 'award', 'winner', 'honor', 'featured', 'prize'],
   states: ['idle', 'awarded'],
   duration: 900,

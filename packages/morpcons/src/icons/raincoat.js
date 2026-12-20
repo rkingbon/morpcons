@@ -11,7 +11,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'raincoat',
   title: 'Raincoat',
   category: 'sky',
-  tier: 'paid',
   tags: ['raincoat', 'jacket', 'rain', 'wet', 'wear'],
   states: ['dry', 'wet'],
   duration: 650,

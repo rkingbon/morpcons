@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'submarine',
   title: 'Submarine',
   category: 'vehicles',
-  tier: 'paid',
   tags: ['submarine', 'underwater', 'dive', 'sub', 'navy'],
   states: ['surfaced', 'diving'],
   duration: 680,

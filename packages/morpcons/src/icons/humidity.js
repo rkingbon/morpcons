@@ -16,7 +16,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'humidity',
   title: 'Humidity',
   category: 'sky',
-  tier: 'free',
   tags: ['humidity', 'moisture', 'dew', 'percent', 'weather'],
   states: ['low', 'high'],
   duration: 620,

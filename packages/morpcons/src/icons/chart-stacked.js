@@ -17,7 +17,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'chart-stacked',
   title: 'Stacked Bar Chart',
   category: 'data-visuals',
-  tier: 'paid',
   tags: ['stacked', 'bars', 'columns', 'segments', 'chart'],
   states: ['low', 'high'],
   duration: 620,

@@ -13,7 +13,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'shelf',
   title: 'Shelf Stock',
   category: 'retail',
-  tier: 'paid',
   tags: ['stock', 'in stock', 'out of stock', 'shelf', 'availability'],
   states: ['empty', 'half', 'stocked'],
   duration: 700,

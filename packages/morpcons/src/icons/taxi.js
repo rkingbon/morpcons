@@ -14,7 +14,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'taxi',
   title: 'Taxi',
   category: 'vehicles',
-  tier: 'free',
   tags: ['taxi', 'cab', 'ride', 'hail', 'available'],
   states: ['busy', 'available'],
   duration: 520,

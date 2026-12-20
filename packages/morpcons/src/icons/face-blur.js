@@ -27,7 +27,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'face-blur',
   title: 'Face Blur',
   category: 'privacy',
-  tier: 'paid',
   tags: ['blur face', 'pixelate', 'anonymize', 'photo privacy', 'censor', 'redact'],
   states: ['sharp', 'blurred'],
   duration: 680,

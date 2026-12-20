@@ -17,7 +17,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'tunnel',
   title: 'Tunnel',
   category: 'architecture',
-  tier: 'paid',
   tags: ['tunnel', 'underpass', 'passage', 'road', 'mountain'],
   states: ['idle', 'lit'],
   duration: 620,

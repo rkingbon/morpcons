@@ -21,7 +21,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'face-love',
   title: 'Love',
   category: 'faces',
-  tier: 'free',
   tags: ['love', 'heart eyes', 'adore', 'crush', 'in love', 'emoji'],
   states: ['idle', 'heart-eyes'],
   duration: 480,

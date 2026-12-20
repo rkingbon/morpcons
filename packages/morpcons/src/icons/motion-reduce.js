@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'motion-reduce',
   title: 'Reduce Motion',
   category: 'inclusive',
-  tier: 'free',
   tags: ['reduce motion', 'animation', 'vestibular', 'motion sensitivity', 'settings', 'calm'],
   states: ['full', 'reduced'],
   duration: 560,

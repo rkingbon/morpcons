@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'cupcake',
   title: 'Cupcake',
   category: 'food',
-  tier: 'paid',
   tags: ['cupcake', 'muffin', 'dessert', 'birthday', 'bake'],
   states: ['plain', 'frosted'],
   duration: 600,

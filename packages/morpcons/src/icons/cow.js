@@ -20,7 +20,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'cow',
   title: 'Cow',
   category: 'creatures',
-  tier: 'paid',
   tags: ['cow', 'farm', 'dairy', 'cattle', 'animal'],
   states: ['idle', 'mooing'],
   duration: 560,

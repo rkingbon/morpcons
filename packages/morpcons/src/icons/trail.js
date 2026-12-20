@@ -21,7 +21,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'trail',
   title: 'Trail',
   category: 'outdoors',
-  tier: 'paid',
   tags: ['trail', 'path', 'hike', 'track', 'route'],
   states: ['hidden', 'marked'],
   duration: 640,

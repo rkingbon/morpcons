@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'mailing-list',
   title: 'Mailing List',
   category: 'inbox',
-  tier: 'paid',
   tags: ['mailing list', 'subscribers', 'list', 'audience', 'email list', 'group'],
   states: ['idle', 'added'],
   duration: 600,

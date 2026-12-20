@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'stapler',
   title: 'Stapler',
   category: 'documents',
-  tier: 'paid',
   tags: ['stapler', 'staple', 'office', 'bind', 'fasten'],
   states: ['open', 'stapled'],
   duration: 460,

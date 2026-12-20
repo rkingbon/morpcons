@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'drop-off',
   title: 'Drop-off',
   category: 'shipping',
-  tier: 'paid',
   tags: ['drop off', 'dropbox', 'send', 'post', 'parcel'],
   states: ['idle', 'dropped'],
   duration: 620,

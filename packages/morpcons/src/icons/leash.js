@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'leash',
   title: 'Leash',
   category: 'creatures',
-  tier: 'paid',
   tags: ['leash', 'dog', 'walk', 'lead', 'collar', 'pet'],
   states: ['unclipped', 'clipped'],
   duration: 560,

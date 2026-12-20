@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'repo-fork',
   title: 'Fork',
   category: 'developer',
-  tier: 'paid',
   tags: ['fork', 'repository', 'copy', 'git', 'clone', 'branch'],
   states: ['idle', 'forked'],
   duration: 560,

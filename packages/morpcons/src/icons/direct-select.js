@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'direct-select',
   title: 'Direct Select',
   category: 'cursors',
-  tier: 'paid',
   tags: ['direct select', 'node', 'anchor', 'vector', 'path', 'point'],
   states: ['idle', 'node-selected'],
   duration: 480,

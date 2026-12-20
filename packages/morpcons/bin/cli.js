@@ -6,9 +6,6 @@
  *   morpcons search <words…>    find items by name, title or tag
  *   morpcons skill              install the agent skill (SKILL.md)
  *   morpcons mcp                run the MCP server on stdio
- *
- * Pro items read the license key from MORPCONS_LICENSE_KEY. The key is only ever sent in
- * an Authorization header to the registry, never printed, logged or written to disk.
  */
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { dirname, join, relative, resolve, sep } from 'node:path';
@@ -19,9 +16,9 @@ export const DEFAULT_REGISTRY = '';
 export const HELP = `MorpCons CLI
 
 Usage
-  npx morpcons add <name…>       Copy icons, unique icons, social icons (social-<name>), loaders (loader-<name>) or effects (effect-<name>)
+  npx morpcons add <name…>       Copy icons, social icons (social-<name>), loaders (loader-<name>) or effects (effect-<name>)
                                  into your project as source files
-  npx morpcons list [icons|unique|social|loaders|effects] [--free|--pro]
+  npx morpcons list [icons|social|loaders|effects]
   npx morpcons search <words…>   Find items by name, title or tag
   npx morpcons skill             Install the agent skill to .claude/skills/morpcons/SKILL.md
   npx morpcons mcp               Run the MCP server (stdio) for coding agents
@@ -31,8 +28,6 @@ Options
   --overwrite         Replace files that already exist
   --registry <url>    Registry site (default: MORPCONS_REGISTRY)
   -h, --help          Show this help
-
-Pro items need your license key in MORPCONS_LICENSE_KEY.
 `;
 
 /** Parse argv into { cmd, args, flags }. */
@@ -42,7 +37,7 @@ export function parseArgs(argv) {
   for (let i = 0; i < argv.length; i++) {
     const a = argv[i];
     if (a === '-h' || a === '--help') flags.help = true;
-    else if (a === '--overwrite' || a === '--free' || a === '--pro') flags[a.slice(2)] = true;
+    else if (a === '--overwrite') flags[a.slice(2)] = true;
     else if (a === '--dir' || a === '--registry') flags[a.slice(2)] = argv[++i];
     else if (a.startsWith('--dir=') || a.startsWith('--registry=')) { const [k, v] = a.slice(2).split(/=(.*)/s); flags[k] = v; }
     else if (a.startsWith('-')) throw new UsageError(`Unknown option ${a}`);
@@ -64,11 +59,10 @@ export function registryUrl(flags = {}, env = process.env) {
 }
 
 /** Small registry client shared by the CLI and the MCP server. */
-export function createClient({ registry, key = '', fetch: f = globalThis.fetch }) {
+export function createClient({ registry, fetch: f = globalThis.fetch }) {
   let index = null;
-  async function get(path, auth) {
+  async function get(path) {
     const headers = { Accept: 'application/json', 'User-Agent': 'morpcons-cli' };
-    if (auth && key) headers.Authorization = `Bearer ${key}`;
     let res;
     try {
       res = await f(`${registry}${path}`, { headers });
@@ -82,7 +76,7 @@ export function createClient({ registry, key = '', fetch: f = globalThis.fetch }
   return {
     async index() {
       if (index) return index;
-      const { status, body } = await get('/r/index.json', false);
+      const { status, body } = await get('/r/index.json');
       if (status !== 200 || !Array.isArray(body?.items)) throw new Error(`Couldn't load the registry index from ${registry} (HTTP ${status}).`);
       index = body.items.map((i) => ({ ...i.meta, name: i.name, title: i.title, description: i.description }));
       return index;
@@ -90,20 +84,18 @@ export function createClient({ registry, key = '', fetch: f = globalThis.fetch }
     /** Fetch one item. Returns { item } or { error, status, message }. */
     async item(name) {
       if (!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(name)) return { status: 400, error: 'bad_name', message: `"${name}" is not a valid item name.` };
-      const { status, body } = await get(`/r/${name}.json`, true);
+      const { status, body } = await get(`/r/${name}.json`);
       if (status === 200 && body?.files) return { item: body };
       return { status, error: body?.error || 'http_error', message: body?.message || `HTTP ${status}` };
     },
-    hasKey: Boolean(key),
   };
 }
 
 /** Find items whose name, title, category or tags match every word. */
-export function search(items, query, { kind, tier } = {}) {
+export function search(items, query, { kind } = {}) {
   const words = String(query || '').toLowerCase().split(/\s+/).filter(Boolean);
   return items.filter((i) => {
     if (kind && i.kind !== kind) return false;
-    if (tier && i.tier !== tier) return false;
     const hay = [i.name, i.title, i.category, i.description, ...(i.tags || [])].join(' ').toLowerCase();
     return words.every((w) => hay.includes(w));
   });
@@ -112,7 +104,7 @@ export function search(items, query, { kind, tier } = {}) {
 /** Resolve a registry file path inside `dir`, refusing anything that would escape it. */
 export function safeTarget(dir, filePath) {
   const rel = String(filePath).replace(/^lib\/morpcons\//, '');
-  if (!/^(icons|unique|social|loaders|effects)\/[a-z0-9-]+\.js$/.test(rel)) throw new Error(`Refusing unexpected file path "${filePath}".`);
+  if (!/^(icons|social|loaders|effects)\/[a-z0-9-]+\.js$/.test(rel)) throw new Error(`Refusing unexpected file path "${filePath}".`);
   const root = resolve(dir);
   const out = resolve(root, rel);
   if (!out.startsWith(root + sep)) throw new Error(`Refusing path outside ${dir}.`);
@@ -122,7 +114,7 @@ export function safeTarget(dir, filePath) {
 export const defaultDir = (cwd) => (existsSync(join(cwd, 'src')) ? 'src/lib/morpcons' : 'lib/morpcons');
 
 const line = (s = '') => process.stdout.write(s + '\n');
-const fmt = (i) => `${i.name.padEnd(26)} ${String(i.kind).padEnd(7)} ${i.tier === 'pro' ? 'Pro ' : 'Free'}  ${i.title}${i.states ? `  (${i.states.join(' / ')})` : ''}`;
+const fmt = (i) => `${i.name.padEnd(26)} ${String(i.kind).padEnd(7)} ${i.title}${i.states ? `  (${i.states.join(' / ')})` : ''}`;
 
 export async function main(argv = process.argv.slice(2), env = process.env, cwd = process.cwd()) {
   let parsed;
@@ -140,23 +132,23 @@ export async function main(argv = process.argv.slice(2), env = process.env, cwd 
   try {
     if (cmd === 'mcp') {
       const { serveStdio } = await import('./mcp.js');
-      await serveStdio({ registry: registryUrl(flags, env), key: env.MORPCONS_LICENSE_KEY || '', cwd });
+      await serveStdio({ registry: registryUrl(flags, env), cwd });
       return 0;
     }
     const registry = registryUrl(flags, env);
-    const client = createClient({ registry, key: (env.MORPCONS_LICENSE_KEY || '').trim() });
+    const client = createClient({ registry });
 
     if (cmd === 'list' || cmd === 'search') {
       const items = await client.index();
-      const kinds = { icons: 'icon', unique: 'unique', social: 'social', loaders: 'loader', effects: 'effect', icon: 'icon', loader: 'loader', effect: 'effect' };
+      const kinds = { icons: 'icon', social: 'social', loaders: 'loader', effects: 'effect', icon: 'icon', loader: 'loader', effect: 'effect' };
       let kind;
       let query = args.join(' ');
       if (cmd === 'list') {
-        if (args[0] && !kinds[args[0]]) throw new UsageError(`Unknown kind "${args[0]}". Use icons, unique, social, loaders or effects.`);
+        if (args[0] && !kinds[args[0]]) throw new UsageError(`Unknown kind "${args[0]}". Use icons, social, loaders or effects.`);
         kind = kinds[args[0]];
         query = '';
       } else if (!query) throw new UsageError('Usage: morpcons search <words…>');
-      const found = search(items, query, { kind, tier: flags.free ? 'free' : flags.pro ? 'pro' : undefined });
+      const found = search(items, query, { kind });
       found.forEach((i) => line(fmt(i)));
       line(`\n${found.length} item${found.length === 1 ? '' : 's'}. Add one with: npx morpcons add ${found[0]?.name ?? '<name>'}`);
       return 0;

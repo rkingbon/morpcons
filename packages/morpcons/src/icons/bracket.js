@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'bracket',
   title: 'Bracket',
   category: 'games',
-  tier: 'paid',
   tags: ['bracket', 'tournament', 'knockout', 'competition'],
   states: ['open', 'decided'],
   duration: 700,

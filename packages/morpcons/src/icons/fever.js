@@ -13,7 +13,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'fever',
   title: 'Fever',
   category: 'health',
-  tier: 'paid',
   tags: ['fever', 'temperature', 'sick', 'thermometer', 'flu'],
   states: ['normal', 'fever'],
   duration: 600,

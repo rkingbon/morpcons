@@ -12,7 +12,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'domain',
   title: 'Domain',
   category: 'networks',
-  tier: 'paid',
   tags: ['domain', 'url', 'website', 'address', 'www', 'register'],
   states: ['unclaimed', 'claimed'],
   duration: 600,

@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'money-request',
   title: 'Request Money',
   category: 'money',
-  tier: 'paid',
   tags: ['request', 'ask', 'collect', 'payment', 'receive'],
   states: ['idle', 'requested'],
   revert: { requested: 1800 },

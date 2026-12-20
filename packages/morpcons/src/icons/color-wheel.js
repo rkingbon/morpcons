@@ -15,7 +15,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'color-wheel',
   title: 'Color Wheel',
   category: 'creative',
-  tier: 'paid',
   tags: ['color', 'wheel', 'hue', 'picker'],
   states: ['idle', 'picking'],
   duration: 650,

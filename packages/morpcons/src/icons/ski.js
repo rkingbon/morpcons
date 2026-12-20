@@ -18,7 +18,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'ski',
   title: 'Skiing',
   category: 'fitness',
-  tier: 'paid',
   tags: ['ski', 'skiing', 'snow', 'slope', 'winter'],
   states: ['idle', 'skiing'],
   duration: 620,

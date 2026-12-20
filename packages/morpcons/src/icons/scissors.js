@@ -18,7 +18,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'scissors',
   title: 'Scissors',
   category: 'creative',
-  tier: 'free',
   tags: ['scissors', 'cut', 'trim', 'craft'],
   states: ['open', 'cut'],
   duration: 480,

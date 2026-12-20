@@ -17,7 +17,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'avocado',
   title: 'Avocado',
   category: 'food',
-  tier: 'paid',
   tags: ['avocado', 'fruit', 'healthy', 'guacamole', 'produce'],
   states: ['whole', 'halved'],
   duration: 600,

@@ -11,7 +11,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'seat-map',
   title: 'Seat Map',
   category: 'trips',
-  tier: 'paid',
   tags: ['seat', 'map', 'select', 'booking', 'cabin'],
   states: ['empty', 'selected'],
   duration: 520,

@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'fragile',
   title: 'Fragile',
   category: 'shipping',
-  tier: 'paid',
   tags: ['fragile', 'handle with care', 'glass', 'breakable', 'warning'],
   states: ['intact', 'cracked'],
   duration: 520,

@@ -15,7 +15,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'icicle',
   title: 'Icicle',
   category: 'sky',
-  tier: 'paid',
   tags: ['icicle', 'ice', 'thaw', 'winter', 'melt'],
   states: ['frozen', 'dripping'],
   duration: 650,

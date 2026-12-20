@@ -30,7 +30,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'door',
   title: 'Door',
   category: 'household',
-  tier: 'paid',
   tags: ['door', 'open', 'closed', 'exit', 'enter', 'room', 'entrance', 'leave'],
   states: ['closed', 'open'],
   duration: 560,

@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'clock-tower',
   title: 'Clock Tower',
   category: 'architecture',
-  tier: 'paid',
   tags: ['clock', 'tower', 'landmark', 'town', 'hall', 'hour'],
   states: ['idle', 'chiming'],
   duration: 650,

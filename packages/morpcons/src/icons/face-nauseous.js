@@ -16,7 +16,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'face-nauseous',
   title: 'Nauseous',
   category: 'faces',
-  tier: 'paid',
   tags: ['nauseous', 'sick', 'gross', 'queasy', 'disgust', 'emoji'],
   states: ['idle', 'nauseous'],
   duration: 600,

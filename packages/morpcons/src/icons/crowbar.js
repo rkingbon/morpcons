@@ -11,7 +11,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'crowbar',
   title: 'Crowbar',
   category: 'workshop',
-  tier: 'paid',
   tags: ['crowbar', 'pry', 'lever', 'bar'],
   states: ['idle', 'prying'],
   duration: 560,

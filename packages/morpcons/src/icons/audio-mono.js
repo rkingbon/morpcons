@@ -13,7 +13,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'audio-mono',
   title: 'Mono Audio',
   category: 'inclusive',
-  tier: 'paid',
   tags: ['mono audio', 'stereo', 'hearing', 'sound', 'channels', 'audio settings'],
   states: ['stereo', 'mono'],
   duration: 560,

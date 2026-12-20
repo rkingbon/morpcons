@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'cell-select',
   title: 'Cell Select',
   category: 'cursors',
-  tier: 'paid',
   tags: ['cell', 'spreadsheet', 'select', 'edit', 'grid', 'table'],
   states: ['idle', 'editing'],
   duration: 440,

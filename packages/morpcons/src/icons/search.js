@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'search',
   title: 'Search',
   category: 'layout',
-  tier: 'free',
   tags: ['search', 'find', 'magnifier', 'lookup', 'close', 'clear', 'query'],
   states: ['idle', 'active'],
   duration: 480,

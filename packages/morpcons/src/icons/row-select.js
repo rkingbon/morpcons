@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'row-select',
   title: 'Row Select',
   category: 'cursors',
-  tier: 'paid',
   tags: ['row select', 'table', 'select row', 'highlight', 'list', 'record'],
   states: ['idle', 'selected'],
   duration: 480,

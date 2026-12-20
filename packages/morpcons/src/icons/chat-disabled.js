@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'chat-disabled',
   title: 'Comments Off',
   category: 'messaging',
-  tier: 'paid',
   tags: ['comments off', 'disable chat', 'turn off', 'closed', 'locked', 'read only'],
   states: ['enabled', 'disabled'],
   duration: 520,

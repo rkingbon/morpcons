@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'ad-block',
   title: 'Ad Blocker',
   category: 'privacy',
-  tier: 'paid',
   tags: ['ad block', 'adblock', 'ads', 'blocker', 'content filter', 'browser'],
   states: ['allowed', 'blocked'],
   duration: 560,

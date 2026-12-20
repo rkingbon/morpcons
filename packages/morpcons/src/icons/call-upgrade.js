@@ -18,7 +18,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'call-upgrade',
   title: 'Switch to Video',
   category: 'messaging',
-  tier: 'paid',
   tags: ['switch to video', 'video call', 'upgrade call', 'camera', 'facetime', 'call'],
   states: ['voice', 'video'],
   duration: 620,

@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'transfer',
   title: 'Money Transfer',
   category: 'money',
-  tier: 'free',
   tags: ['transfer', 'send money', 'wire', 'payment', 'p2p'],
   states: ['idle', 'sent'],
   revert: { sent: 1800 },

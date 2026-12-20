@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'italic',
   title: 'Italic',
   category: 'text',
-  tier: 'free',
   tags: ['italic', 'emphasis', 'slant', 'format', 'text', 'i'],
   states: ['off', 'on'],
   duration: 480,

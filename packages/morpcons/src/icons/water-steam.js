@@ -21,8 +21,7 @@ const bubbles = [[6.8, 7, 1.2], [12, 4.6, 1.4], [17.2, 6.8, 1]];
 export default registerMorpCon(defineMorpCon({
   name: 'water-steam',
   title: 'Water to Steam',
-  category: 'weather',
-  tier: 'paid',
+  category: 'lab',
   tags: ['water', 'steam', 'boil', 'boiling', 'vapor', 'heat', 'hot', 'evaporate', 'temperature', 'cooking'],
   states: ['water', 'boiling', 'steam'],
   duration: 700,

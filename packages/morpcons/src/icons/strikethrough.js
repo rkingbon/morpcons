@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'strikethrough',
   title: 'Strikethrough',
   category: 'text',
-  tier: 'free',
   tags: ['strikethrough', 'strike', 'cross out', 'delete', 'format', 'text'],
   states: ['off', 'on'],
   duration: 520,

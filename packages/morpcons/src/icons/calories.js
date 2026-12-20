@@ -20,7 +20,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'calories',
   title: 'Calories',
   category: 'fitness',
-  tier: 'paid',
   tags: ['calories', 'burn', 'kcal', 'energy', 'fitness'],
   states: ['low', 'high'],
   duration: 560,

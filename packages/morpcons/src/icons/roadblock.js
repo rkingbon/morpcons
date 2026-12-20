@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'roadblock',
   title: 'Blocked',
   category: 'alerts',
-  tier: 'paid',
   tags: ['blocked', 'roadblock', 'blocker', 'impediment', 'stuck', 'dependency'],
   states: ['open', 'blocked'],
   duration: 680,

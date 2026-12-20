@@ -19,7 +19,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'face-masked',
   title: 'Medical Mask',
   category: 'faces',
-  tier: 'paid',
   tags: ['mask', 'medical mask', 'sick', 'covid', 'protection', 'emoji'],
   states: ['idle', 'masked'],
   duration: 600,

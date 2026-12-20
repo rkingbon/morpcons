@@ -17,7 +17,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'owl',
   title: 'Owl',
   category: 'creatures',
-  tier: 'free',
   tags: ['owl', 'night', 'bird', 'sleep', 'wisdom'],
   states: ['awake', 'asleep'],
   duration: 560,

@@ -14,7 +14,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'function-plot',
   title: 'Function Plot',
   category: 'math',
-  tier: 'paid',
   tags: ['function', 'plot', 'parabola', 'graph', 'y=f(x)'],
   states: ['flat', 'curved'],
   duration: 720,

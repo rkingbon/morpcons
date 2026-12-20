@@ -33,7 +33,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'marquee',
   title: 'Marquee Select',
   category: 'cursors',
-  tier: 'free',
   tags: ['marquee', 'select', 'rectangle', 'selection', 'box', 'drag'],
   states: ['idle', 'selecting'],
   duration: 600,

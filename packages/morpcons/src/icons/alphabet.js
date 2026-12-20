@@ -34,7 +34,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'alphabet',
   title: 'Alphabet',
   category: 'type',
-  tier: 'paid',
   tags: ['alphabet', 'abc', 'letters', 'order', 'learn', 'sort'],
   states: ['shuffled', 'sorted'],
   duration: 640,

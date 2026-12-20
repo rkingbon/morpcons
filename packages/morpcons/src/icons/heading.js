@@ -18,7 +18,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'heading',
   title: 'Heading',
   category: 'text',
-  tier: 'free',
   tags: ['heading', 'title', 'h1', 'h2', 'h3', 'header'],
   states: STATES,
   duration: 520,

@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'basemap',
   title: 'Basemap',
   category: 'maps',
-  tier: 'paid',
   tags: ['basemap', 'satellite', 'terrain', 'view', 'layer'],
   states: ['map', 'satellite', 'terrain'],
   duration: 560,

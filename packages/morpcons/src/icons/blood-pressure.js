@@ -13,7 +13,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'blood-pressure',
   title: 'Blood Pressure',
   category: 'health',
-  tier: 'paid',
   tags: ['blood', 'pressure', 'hypertension', 'cuff', 'monitor'],
   states: ['normal', 'high'],
   duration: 600,

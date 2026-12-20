@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'chart-range',
   title: 'Range Band',
   category: 'data-visuals',
-  tier: 'paid',
   tags: ['range', 'band', 'confidence', 'interval', 'min max'],
   states: ['narrow', 'wide'],
   duration: 600,

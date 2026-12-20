@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'birthday',
   title: 'Birthday',
   category: 'time',
-  tier: 'paid',
   tags: ['birthday', 'anniversary', 'date', 'celebrate', 'event'],
   states: ['idle', 'celebrating'],
   duration: 600,

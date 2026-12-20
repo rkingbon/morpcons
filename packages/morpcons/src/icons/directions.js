@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'directions',
   title: 'Directions',
   category: 'maps',
-  tier: 'free',
   tags: ['directions', 'signpost', 'way', 'turn', 'navigate'],
   states: ['left', 'right'],
   duration: 520,

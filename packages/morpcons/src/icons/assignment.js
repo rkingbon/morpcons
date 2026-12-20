@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'assignment',
   title: 'Assignment',
   category: 'learning',
-  tier: 'paid',
   tags: ['assignment', 'homework', 'submit', 'task', 'coursework'],
   states: ['assigned', 'submitted'],
   revert: { submitted: 1800 },

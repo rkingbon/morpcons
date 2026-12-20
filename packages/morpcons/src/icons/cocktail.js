@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'cocktail',
   title: 'Cocktail',
   category: 'food',
-  tier: 'paid',
   tags: ['cocktail', 'martini', 'bar', 'drink', 'happy-hour'],
   states: ['plain', 'garnished'],
   duration: 600,

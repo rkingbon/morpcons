@@ -13,7 +13,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'clover',
   title: 'Clover',
   category: 'outdoors',
-  tier: 'paid',
   tags: ['clover', 'luck', 'shamrock', 'lucky', 'irish'],
   states: ['three-leaf', 'four-leaf'],
   duration: 620,

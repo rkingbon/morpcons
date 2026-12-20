@@ -20,7 +20,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'slice',
   title: 'Slice',
   category: 'creative',
-  tier: 'paid',
   tags: ['slice', 'knife', 'cut', 'export'],
   states: ['whole', 'sliced'],
   duration: 560,

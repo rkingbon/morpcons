@@ -14,8 +14,7 @@ const balloon = align(
 export default registerMorpCon(defineMorpCon({
   name: 'balloon-pop',
   title: 'Balloon to Pop',
-  category: 'lifestyle',
-  tier: 'paid',
+  category: 'games',
   tags: ['balloon', 'pop', 'burst', 'party', 'birthday', 'celebration', 'surprise', 'bang'],
   states: ['balloon', 'popped'],
   duration: 600,

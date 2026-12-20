@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'power-up',
   title: 'Power Up',
   category: 'games',
-  tier: 'paid',
   tags: ['power', 'up', 'boost', 'buff', 'energy', 'bonus'],
   states: ['idle', 'charged'],
   duration: 560,

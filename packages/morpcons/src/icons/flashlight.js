@@ -36,7 +36,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'flashlight',
   title: 'Flashlight',
   category: 'workshop',
-  tier: 'paid',
   tags: ['flashlight', 'torch', 'light', 'lamp', 'beam', 'on', 'off'],
   states: ['off', 'on'],
   duration: 480,

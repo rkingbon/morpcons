@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'invoice',
   title: 'Invoice',
   category: 'money',
-  tier: 'free',
   tags: ['invoice', 'bill', 'billing', 'payment due', 'statement'],
   states: ['draft', 'sent', 'paid'],
   revert: { paid: 1800 },

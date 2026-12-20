@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'sticker',
   title: 'Sticker',
   category: 'community',
-  tier: 'paid',
   tags: ['sticker', 'decal', 'reaction', 'chat', 'emoji sticker', 'label'],
   states: ['idle', 'peeled'],
   duration: 640,

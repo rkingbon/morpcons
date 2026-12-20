@@ -65,7 +65,6 @@ export default registerLoader(defineLoader({
   name: 'satellite',
   title: 'Satellite',
   category: 'orbit',
-  tier: 'paid',
   tags: ['satellite', 'planet', 'saturn', 'moon', 'orbit', 'space'],
   duration: 2400,
   still: 0.16,

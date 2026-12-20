@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'smartphone',
   title: 'Smartphone',
   category: 'hardware',
-  tier: 'free',
   tags: ['smartphone', 'phone', 'mobile', 'device', 'iphone', 'android'],
   states: ['locked', 'unlocked'],
   duration: 520,

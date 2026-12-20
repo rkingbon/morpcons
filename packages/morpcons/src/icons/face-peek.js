@@ -17,7 +17,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'face-peek',
   title: 'Peeking',
   category: 'faces',
-  tier: 'paid',
   tags: ['peek', 'peeking', 'shy', 'hide', 'spoiler', 'emoji'],
   states: ['hidden', 'peeking'],
   duration: 560,

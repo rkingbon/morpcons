@@ -25,7 +25,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'wood-log',
   title: 'Wood Log',
   category: 'outdoors',
-  tier: 'paid',
   tags: ['log', 'wood', 'firewood', 'timber', 'forest'],
   states: ['whole', 'split'],
   duration: 640,

@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'kettle',
   title: 'Kettle',
   category: 'household',
-  tier: 'paid',
   tags: ['kettle', 'boil', 'tea', 'water', 'kitchen'],
   states: ['idle', 'boiling'],
   duration: 620,

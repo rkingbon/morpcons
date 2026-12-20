@@ -14,7 +14,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'windmill',
   title: 'Windmill',
   category: 'architecture',
-  tier: 'paid',
   tags: ['windmill', 'mill', 'farm', 'rural', 'sails'],
   states: ['still', 'turning'],
   duration: 650,

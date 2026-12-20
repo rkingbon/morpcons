@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'code-review',
   title: 'Code Review',
   category: 'developer',
-  tier: 'paid',
   tags: ['code review', 'review', 'approve', 'request changes', 'pr', 'feedback'],
   states: ['pending', 'approved', 'changes'],
   duration: 480,

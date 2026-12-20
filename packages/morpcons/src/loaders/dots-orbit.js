@@ -11,7 +11,6 @@ export default registerLoader(defineLoader({
   name: 'dots-orbit',
   title: 'Orbiting dots',
   category: 'dots',
-  tier: 'paid',
   tags: ['dots', 'orbit', 'spinner', 'circle', 'rotate', 'loading'],
   duration: 1600,
   still: 0.55,

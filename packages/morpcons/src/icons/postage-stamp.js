@@ -31,7 +31,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'postage-stamp',
   title: 'Postage Stamp',
   category: 'inbox',
-  tier: 'paid',
   tags: ['stamp', 'postage', 'post', 'letter', 'mail', 'postal'],
   states: ['idle', 'stamped'],
   duration: 720,

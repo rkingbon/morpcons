@@ -9,8 +9,7 @@ const plane = [[3, 9.5, 0], [21, 3, 0], [15, 21, 0], [11, 13, 0]];
 export default registerMorpCon(defineMorpCon({
   name: 'envelope-plane',
   title: 'Envelope to Paper Plane',
-  category: 'communication',
-  tier: 'free',
+  category: 'inbox',
   tags: ['envelope', 'paper plane', 'send', 'mail', 'email', 'message', 'sent', 'deliver', 'submit'],
   states: ['envelope', 'plane'],
   duration: 640,

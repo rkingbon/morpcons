@@ -11,7 +11,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'corner-radius',
   title: 'Corner Radius',
   category: 'creative',
-  tier: 'paid',
   tags: ['corner', 'radius', 'round', 'border'],
   states: ['sharp', 'rounded'],
   duration: 520,

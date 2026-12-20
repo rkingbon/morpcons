@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'pi',
   title: 'Pi',
   category: 'math',
-  tier: 'free',
   tags: ['pi', 'constant', 'circle', 'geometry', 'greek'],
   states: ['idle', 'circle'],
   duration: 720,

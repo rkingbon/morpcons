@@ -13,7 +13,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'blueprint',
   title: 'Blueprint',
   category: 'architecture',
-  tier: 'free',
   tags: ['blueprint', 'plan', 'architect', 'design', 'drawing'],
   states: ['rolled', 'unrolled'],
   duration: 650,

@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'detour',
   title: 'Detour',
   category: 'maps',
-  tier: 'paid',
   tags: ['detour', 'reroute', 'diversion', 'closure', 'route'],
   states: ['planned', 'rerouted'],
   duration: 600,

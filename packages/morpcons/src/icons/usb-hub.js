@@ -16,7 +16,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'usb-hub',
   title: 'USB Hub',
   category: 'hardware',
-  tier: 'paid',
   tags: ['usb hub', 'ports', 'adapter', 'dongle', 'expand', 'connect'],
   states: ['idle', 'connected'],
   duration: 600,

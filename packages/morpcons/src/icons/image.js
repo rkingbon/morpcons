@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'image',
   title: 'Image',
   category: 'camera',
-  tier: 'paid',
   tags: ['image', 'picture', 'photo', 'gallery', 'media', 'loaded', 'empty', 'placeholder'],
   states: ['empty', 'loaded'],
   duration: 560,

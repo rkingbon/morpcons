@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'tree-view',
   title: 'Tree View',
   category: 'layout',
-  tier: 'paid',
   tags: ['tree', 'nested', 'hierarchy', 'folders', 'outline', 'explorer'],
   states: ['collapsed', 'expanded'],
   duration: 620,

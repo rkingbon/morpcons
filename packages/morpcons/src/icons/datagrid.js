@@ -20,7 +20,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'datagrid',
   title: 'Data Table',
   category: 'data-visuals',
-  tier: 'free',
   tags: ['table', 'data grid', 'rows', 'records', 'spreadsheet'],
   states: ['loading', 'loaded'],
   duration: 600,

@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'triangle',
   title: 'Triangle',
   category: 'geometry',
-  tier: 'free',
   tags: ['triangle', 'shape', 'delta', 'tri', 'pyramid'],
   states: ['up', 'down'],
   duration: 560,

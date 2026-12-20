@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'mail-label',
   title: 'Label Email',
   category: 'inbox',
-  tier: 'paid',
   tags: ['label', 'tag', 'categorize', 'organize', 'gmail', 'email'],
   states: ['idle', 'labeled'],
   duration: 520,

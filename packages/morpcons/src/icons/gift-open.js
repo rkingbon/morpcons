@@ -15,8 +15,7 @@ const star = align(
 export default registerMorpCon(defineMorpCon({
   name: 'gift-open',
   title: 'Gift Open',
-  category: 'commerce',
-  tier: 'free',
+  category: 'retail',
   tags: ['gift', 'present', 'box', 'surprise', 'reward', 'bonus', 'birthday', 'unbox'],
   states: ['wrapped', 'opened'],
   duration: 700,

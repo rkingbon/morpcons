@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'login',
   title: 'Sign In / Out',
   category: 'identity',
-  tier: 'paid',
   tags: ['login', 'logout', 'sign in', 'sign out', 'enter', 'exit', 'door', 'account'],
   states: ['signed-out', 'signed-in'],
   duration: 560,

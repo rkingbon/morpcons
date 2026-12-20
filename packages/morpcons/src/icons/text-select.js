@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'text-select',
   title: 'Text Select',
   category: 'cursors',
-  tier: 'paid',
   tags: ['text select', 'highlight', 'select text', 'copy', 'drag', 'caret'],
   states: ['idle', 'selected'],
   duration: 600,

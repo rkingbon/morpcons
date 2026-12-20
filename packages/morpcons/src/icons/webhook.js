@@ -20,7 +20,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'webhook',
   title: 'Webhook',
   category: 'developer',
-  tier: 'paid',
   tags: ['webhook', 'callback', 'event', 'hook', 'trigger', 'http'],
   states: ['idle', 'fired'],
   revert: { fired: 1600 },

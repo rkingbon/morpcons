@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'right-click',
   title: 'Right Click',
   category: 'cursors',
-  tier: 'paid',
   tags: ['right click', 'context menu', 'secondary', 'options', 'mouse', 'menu'],
   states: ['idle', 'menu-open'],
   duration: 560,

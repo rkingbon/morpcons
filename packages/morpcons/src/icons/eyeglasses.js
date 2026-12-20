@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'eyeglasses',
   title: 'Glasses',
   category: 'health',
-  tier: 'paid',
   tags: ['glasses', 'eyewear', 'vision', 'optician', 'spectacles'],
   states: ['off', 'on'],
   duration: 600,

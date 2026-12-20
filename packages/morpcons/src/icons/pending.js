@@ -14,7 +14,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'pending',
   title: 'Pending',
   category: 'alerts',
-  tier: 'paid',
   tags: ['pending', 'waiting', 'in progress', 'status', 'queued', 'awaiting'],
   states: ['pending', 'done'],
   duration: 640,

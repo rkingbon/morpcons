@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'cane',
   title: 'White Cane',
   category: 'inclusive',
-  tier: 'paid',
   tags: ['cane', 'white cane', 'blind', 'low vision', 'mobility', 'walking'],
   states: ['idle', 'tapping'],
   duration: 560,

@@ -18,7 +18,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'donut',
   title: 'Donut',
   category: 'food',
-  tier: 'paid',
   tags: ['donut', 'doughnut', 'dessert', 'sweet', 'bakery'],
   states: ['whole', 'bitten'],
   duration: 520,

@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'trowel',
   title: 'Trowel',
   category: 'workshop',
-  tier: 'paid',
   tags: ['trowel', 'plaster', 'masonry', 'mortar'],
   states: ['idle', 'spreading'],
   duration: 620,

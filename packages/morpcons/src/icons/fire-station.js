@@ -19,7 +19,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'fire-station',
   title: 'Fire Station',
   category: 'architecture',
-  tier: 'paid',
   tags: ['fire', 'station', 'firehouse', 'emergency', 'department'],
   states: ['idle', 'alarm'],
   duration: 620,

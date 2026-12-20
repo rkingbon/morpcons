@@ -16,7 +16,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'count-overflow',
   title: 'Count Overflow',
   category: 'type',
-  tier: 'paid',
   tags: ['overflow', '99+', 'count', 'badge', 'max', 'limit'],
   states: ['normal', 'overflow'],
   duration: 520,

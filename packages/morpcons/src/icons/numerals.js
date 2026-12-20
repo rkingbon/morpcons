@@ -21,7 +21,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'numerals',
   title: 'Numerals',
   category: 'type',
-  tier: 'free',
   tags: ['numbers', 'numerals', '123', 'digits', 'numeric', 'count'],
   states: ['idle', 'counting'],
   duration: 500,

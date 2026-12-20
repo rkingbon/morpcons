@@ -11,7 +11,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'photo-tag',
   title: 'Photo Tag',
   category: 'camera',
-  tier: 'paid',
   tags: ['tag', 'people', 'photo', 'face'],
   states: ['idle', 'tagged'],
   duration: 560,

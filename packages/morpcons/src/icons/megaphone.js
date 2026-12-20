@@ -18,7 +18,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'megaphone',
   title: 'Megaphone',
   category: 'messaging',
-  tier: 'paid',
   tags: ['megaphone', 'announcement', 'announce', 'broadcast', 'marketing', 'promote', 'loudspeaker', 'news'],
   states: ['idle', 'announcing'],
   duration: 520,

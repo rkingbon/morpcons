@@ -26,7 +26,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'forest',
   title: 'Forest',
   category: 'ecology',
-  tier: 'paid',
   tags: ['forest', 'deforestation', 'trees', 'logging', 'woods'],
   states: ['standing', 'cleared'],
   duration: 800,

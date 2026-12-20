@@ -12,7 +12,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'sandcastle',
   title: 'Sandcastle',
   category: 'trips',
-  tier: 'paid',
   tags: ['sandcastle', 'beach', 'kids', 'sand'],
   states: ['building', 'built'],
   duration: 650,

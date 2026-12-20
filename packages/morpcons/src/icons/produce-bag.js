@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'produce-bag',
   title: 'Groceries',
   category: 'food',
-  tier: 'free',
   tags: ['groceries', 'bag', 'produce', 'supermarket', 'food'],
   states: ['empty', 'full'],
   duration: 560,

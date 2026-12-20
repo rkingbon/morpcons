@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'inbox-zero',
   title: 'Inbox Zero',
   category: 'inbox',
-  tier: 'paid',
   tags: ['inbox zero', 'all done', 'empty inbox', 'caught up', 'clean', 'done'],
   states: ['idle', 'cleared'],
   duration: 640,

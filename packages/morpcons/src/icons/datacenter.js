@@ -19,7 +19,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'datacenter',
   title: 'Data Center',
   category: 'networks',
-  tier: 'paid',
   tags: ['data center', 'servers', 'cloud', 'hosting', 'racks', 'infrastructure'],
   states: ['idle', 'active'],
   duration: 600,

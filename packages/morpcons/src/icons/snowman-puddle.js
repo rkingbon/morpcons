@@ -31,8 +31,7 @@ const lerp = (a, b, t) => [a[0] + (b[0] - a[0]) * t, a[1] + (b[1] - a[1]) * t];
 export default registerMorpCon(defineMorpCon({
   name: 'snowman-puddle',
   title: 'Snowman to Puddle',
-  category: 'weather',
-  tier: 'paid',
+  category: 'sky',
   tags: ['snowman', 'puddle', 'melt', 'winter', 'spring', 'thaw', 'snow', 'warm', 'temperature', 'christmas'],
   states: ['snowman', 'melting', 'puddle'],
   duration: 760,

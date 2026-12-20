@@ -12,7 +12,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'database',
   title: 'Database',
   category: 'developer',
-  tier: 'paid',
   tags: ['database', 'storage', 'server', 'data', 'sync', 'syncing', 'synced', 'backup'],
   states: ['idle', 'syncing', 'synced'],
   revert: { synced: 1800 },

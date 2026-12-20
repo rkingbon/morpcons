@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'calendar-sync',
   title: 'Calendar Sync',
   category: 'time',
-  tier: 'paid',
   tags: ['calendar sync', 'sync', 'connect calendar', 'integration', 'update'],
   states: ['idle', 'syncing'],
   duration: 640,

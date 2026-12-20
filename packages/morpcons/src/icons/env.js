@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'env',
   title: 'Environment',
   category: 'developer',
-  tier: 'paid',
   tags: ['environment', 'env', 'staging', 'production', 'development', 'config'],
   states: ['dev', 'staging', 'prod'],
   duration: 480,

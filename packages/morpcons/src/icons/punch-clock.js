@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'punch-clock',
   title: 'Time Clock',
   category: 'time',
-  tier: 'paid',
   tags: ['clock in', 'clock out', 'timesheet', 'attendance', 'shift'],
   states: ['clocked-out', 'clocked-in'],
   duration: 680,

@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'withdraw',
   title: 'Withdraw',
   category: 'money',
-  tier: 'paid',
   tags: ['withdraw', 'cash out', 'payout', 'take out', 'funds'],
   states: ['idle', 'withdrawn'],
   revert: { withdrawn: 1800 },

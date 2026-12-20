@@ -13,7 +13,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'team',
   title: 'Team',
   category: 'people',
-  tier: 'free',
   tags: ['team', 'group', 'users', 'members', 'people', 'staff'],
   states: ['idle', 'joined'],
   duration: 600,

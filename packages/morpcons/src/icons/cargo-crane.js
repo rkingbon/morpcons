@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'cargo-crane',
   title: 'Cargo Crane',
   category: 'shipping',
-  tier: 'paid',
   tags: ['crane', 'port crane', 'gantry', 'container', 'harbor'],
   states: ['idle', 'lifting'],
   duration: 640,

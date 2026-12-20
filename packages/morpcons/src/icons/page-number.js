@@ -12,7 +12,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'page-number',
   title: 'Page Number',
   category: 'type',
-  tier: 'paid',
   tags: ['page number', 'pagination', 'page', 'numbering', 'document', 'footer'],
   states: ['idle', 'next'],
   duration: 500,

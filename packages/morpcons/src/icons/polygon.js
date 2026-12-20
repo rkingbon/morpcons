@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'polygon',
   title: 'Polygon',
   category: 'geometry',
-  tier: 'free',
   tags: ['polygon', 'sides', 'vertices', 'shape', 'ngon'],
   states: ['fewer', 'more'],
   duration: 600,

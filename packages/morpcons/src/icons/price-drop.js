@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'price-drop',
   title: 'Price Drop',
   category: 'retail',
-  tier: 'paid',
   tags: ['price drop', 'cheaper', 'reduced', 'markdown', 'deal'],
   states: ['idle', 'dropped'],
   duration: 680,

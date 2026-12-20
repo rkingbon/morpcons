@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'drill-down',
   title: 'Drill Down',
   category: 'pointers',
-  tier: 'paid',
   tags: ['drill down', 'drill up', 'detail', 'nested', 'zoom in', 'data'],
   states: ['up', 'down'],
   duration: 500,

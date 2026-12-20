@@ -11,7 +11,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'shuttlecock',
   title: 'Badminton',
   category: 'fitness',
-  tier: 'paid',
   tags: ['badminton', 'shuttlecock', 'birdie', 'racket', 'sport'],
   states: ['idle', 'hit'],
   duration: 600,

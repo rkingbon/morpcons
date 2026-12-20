@@ -12,7 +12,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'milepost',
   title: 'Milepost',
   category: 'maps',
-  tier: 'paid',
   tags: ['milepost', 'marker', 'mile', 'kilometer', 'road'],
   states: ['idle', 'passed'],
   duration: 620,

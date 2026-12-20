@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'potted-plant',
   title: 'Houseplant',
   category: 'household',
-  tier: 'paid',
   tags: ['houseplant', 'plant', 'pot', 'indoor', 'water'],
   states: ['dry', 'watered'],
   duration: 760,

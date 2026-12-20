@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'speedtest',
   title: 'Speed Test',
   category: 'networks',
-  tier: 'paid',
   tags: ['speed test', 'bandwidth', 'mbps', 'internet speed', 'gauge', 'throughput'],
   states: ['slow', 'fast'],
   duration: 620,

@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'baggage-claim',
   title: 'Baggage Claim',
   category: 'trips',
-  tier: 'paid',
   tags: ['baggage', 'claim', 'carousel', 'arrival', 'bags'],
   states: ['waiting', 'arrived'],
   duration: 650,

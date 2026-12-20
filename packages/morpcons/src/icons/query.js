@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'query',
   title: 'Query',
   category: 'developer',
-  tier: 'paid',
   tags: ['query', 'sql', 'database', 'select', 'search', 'fetch'],
   states: ['idle', 'running', 'done'],
   revert: { done: 1800 },

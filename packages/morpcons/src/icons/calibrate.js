@@ -19,7 +19,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'calibrate',
   title: 'Calibrate',
   category: 'maps',
-  tier: 'paid',
   tags: ['calibrate', 'compass', 'sensor', 'accuracy', 'phone'],
   states: ['idle', 'calibrating'],
   duration: 600,

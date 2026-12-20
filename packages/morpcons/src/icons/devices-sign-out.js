@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'devices-sign-out',
   title: 'Sign Out Everywhere',
   category: 'identity',
-  tier: 'paid',
   tags: ['sign out all', 'devices', 'sessions', 'log out everywhere', 'security', 'revoke'],
   states: ['signed-in', 'signed-out'],
   duration: 620,

@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'sleep-timer',
   title: 'Sleep Timer',
   category: 'audio-video',
-  tier: 'paid',
   tags: ['sleep', 'timer', 'bedtime', 'stop'],
   states: ['off', 'on'],
   duration: 640,

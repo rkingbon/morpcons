@@ -24,7 +24,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'face-cold',
   title: 'Freezing',
   category: 'faces',
-  tier: 'paid',
   tags: ['cold', 'freezing', 'frozen', 'chilly', 'winter', 'emoji'],
   states: ['idle', 'freezing'],
   duration: 560,

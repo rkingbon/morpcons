@@ -16,7 +16,6 @@ export interface LoaderDefinitionInput {
   name: string;
   title?: string;
   category?: string;
-  tier?: 'free' | 'paid';
   tags?: string[];
   /** Length of one cycle in ms. */
   duration?: number;
@@ -27,7 +26,7 @@ export interface LoaderDefinitionInput {
   frame(p: number): Record<string, LoaderValues>;
 }
 
-export interface LoaderDefinition extends Readonly<Required<Pick<LoaderDefinitionInput, 'name' | 'title' | 'category' | 'tier' | 'tags' | 'duration' | 'still'>>> {
+export interface LoaderDefinition extends Readonly<Required<Pick<LoaderDefinitionInput, 'name' | 'title' | 'category' | 'tags' | 'duration' | 'still'>>> {
   readonly kind: 'loader';
 }
 

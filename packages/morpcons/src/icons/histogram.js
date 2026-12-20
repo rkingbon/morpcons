@@ -19,7 +19,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'histogram',
   title: 'Histogram',
   category: 'data-visuals',
-  tier: 'paid',
   tags: ['histogram', 'distribution', 'frequency', 'bins', 'statistics'],
   states: ['skewed', 'normal'],
   duration: 600,

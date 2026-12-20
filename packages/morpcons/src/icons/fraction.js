@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'fraction',
   title: 'Fraction',
   category: 'math',
-  tier: 'paid',
   tags: ['fraction', 'ratio', 'part', 'numerator', 'denominator'],
   states: ['whole', 'split'],
   duration: 640,

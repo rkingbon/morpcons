@@ -13,7 +13,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'zoom-lens',
   title: 'Zoom Lens',
   category: 'camera',
-  tier: 'paid',
   tags: ['zoom', 'lens', 'telephoto', 'focal'],
   states: ['wide', 'tele'],
   duration: 560,

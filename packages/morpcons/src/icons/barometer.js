@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'barometer',
   title: 'Barometer',
   category: 'sky',
-  tier: 'paid',
   tags: ['barometer', 'pressure', 'air', 'forecast', 'gauge'],
   states: ['low', 'high'],
   duration: 650,

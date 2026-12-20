@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'retry',
   title: 'Retry',
   category: 'alerts',
-  tier: 'paid',
   tags: ['retry', 'try again', 'reload', 'failed', 'error recovery', 'refresh'],
   states: ['failed', 'retrying'],
   duration: 640,

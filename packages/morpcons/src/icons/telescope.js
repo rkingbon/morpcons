@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'telescope',
   title: 'Telescope',
   category: 'lab',
-  tier: 'free',
   tags: ['telescope', 'astronomy', 'stars', 'space', 'observe'],
   states: ['idle', 'observing'],
   duration: 600,

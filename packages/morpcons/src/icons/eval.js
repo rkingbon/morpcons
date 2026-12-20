@@ -16,7 +16,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'eval',
   title: 'Evaluation',
   category: 'ai',
-  tier: 'paid',
   tags: ['eval', 'evaluation', 'benchmark', 'test', 'score', 'quality'],
   states: ['idle', 'running', 'passed'],
   duration: 620,

@@ -13,7 +13,7 @@ You set the state, the icon does the motion:
 <MorpCon name="copy" state={copied ? 'done' : 'idle'} />
 ```
 
-> **Preview release (0.3), on [npm](https://www.npmjs.com/package/morpcons).** All 200 icons, 88 [unique icons](/docs/unique), 60 [loaders](/docs/loaders) and 15 [text effects](/docs/effects) are done. Install with `npm install morpcons`, or use the [CLI](/docs/cli), [shadcn registry](/docs/shadcn), [MCP server](/docs/mcp) and [agent skill](/docs/skill).
+> **Open source (MIT), on [npm](https://www.npmjs.com/package/morpcons) and [GitHub](https://github.com/rkingbon/morpcons).** Icons, [loaders](/docs/loaders) and [text effects](/docs/effects), all free. Install with `npm install morpcons`, or use the [CLI](/docs/cli), [shadcn registry](/docs/shadcn), [MCP server](/docs/mcp) and [agent skill](/docs/skill).
 
 ## Packages
 
@@ -26,15 +26,14 @@ One package, `morpcons`, with an entry point for each way of using it. They all 
 | `morpcons` | The `<morp-con>` web component, for plain HTML, Astro, Svelte or any framework. [Web component](/docs/web-component) |
 | `morpcons/core` | `createMorpCon()` and `toSVG()` without the web component. [JavaScript](/docs/javascript) |
 | `morpcons/icons/<name>` | One icon. Import only the icons you use. [Icon list](/docs/icons) |
-| `morpcons/unique/<name>` | One unique icon. [Unique icons](/docs/unique) |
 | `morpcons/loaders/<name>` | One loader. [Loaders](/docs/loaders) |
 | `morpcons/effects/<name>` | One text effect. [Text effects](/docs/effects) |
 
 No other runtime dependencies. React and Vue are optional peer dependencies.
 
-## Free and Pro icons
+## Open source
 
-Some icons are free to use in any project, including commercial ones. The rest of the collection is a one-time purchase. Your license key then unlocks the Pro icons' install code and source downloads in the [Library](/library). See [License](/docs/license) for what each tier allows.
+MorpCons is free and open source under the [MIT license](/docs/license). Every icon, loader and text effect works in any project, including commercial ones. The code lives on [GitHub](https://github.com/rkingbon/morpcons), where contributions are welcome.
 
 ## What makes an icon a MorpCon
 

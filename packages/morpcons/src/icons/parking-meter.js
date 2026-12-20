@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'parking-meter',
   title: 'Parking Meter',
   category: 'vehicles',
-  tier: 'paid',
   tags: ['parking', 'meter', 'pay', 'time', 'coin'],
   states: ['expired', 'paid'],
   duration: 760,

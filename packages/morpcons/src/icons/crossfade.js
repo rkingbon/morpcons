@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'crossfade',
   title: 'Crossfade',
   category: 'audio-video',
-  tier: 'paid',
   tags: ['crossfade', 'blend', 'transition', 'mix'],
   states: ['off', 'on'],
   duration: 640,

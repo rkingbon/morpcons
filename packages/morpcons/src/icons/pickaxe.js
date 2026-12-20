@@ -33,7 +33,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'pickaxe',
   title: 'Pickaxe',
   category: 'workshop',
-  tier: 'paid',
   tags: ['pickaxe', 'mine', 'dig', 'rock'],
   states: ['idle', 'swinging'],
   duration: 480,

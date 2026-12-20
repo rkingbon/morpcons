@@ -18,7 +18,6 @@ export default registerLoader(defineLoader({
   name: 'bars-equalizer',
   title: 'Equalizer',
   category: 'bars',
-  tier: 'paid',
   tags: ['equalizer', 'audio', 'music', 'sound', 'playing', 'bars', 'spectrum'],
   duration: 2600,
   still: 0.15,

@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'lunchbox',
   title: 'Lunchbox',
   category: 'food',
-  tier: 'paid',
   tags: ['lunchbox', 'lunch', 'school', 'packed', 'bento'],
   states: ['closed', 'open'],
   duration: 560,

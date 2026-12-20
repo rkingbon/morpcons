@@ -12,7 +12,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'electric-circuit',
   title: 'Circuit',
   category: 'lab',
-  tier: 'paid',
   tags: ['circuit', 'electric', 'switch', 'physics', 'current'],
   states: ['open', 'closed'],
   duration: 520,

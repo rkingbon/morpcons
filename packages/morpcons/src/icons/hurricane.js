@@ -11,7 +11,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'hurricane',
   title: 'Hurricane',
   category: 'sky',
-  tier: 'paid',
   tags: ['hurricane', 'cyclone', 'typhoon', 'storm', 'spiral'],
   states: ['calm', 'spinning'],
   duration: 650,

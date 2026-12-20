@@ -21,7 +21,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'chat-encrypted',
   title: 'Encrypted Chat',
   category: 'messaging',
-  tier: 'paid',
   tags: ['encrypted chat', 'e2ee', 'secure messaging', 'private', 'lock', 'signal'],
   states: ['plain', 'encrypted'],
   duration: 600,

@@ -23,8 +23,7 @@ const suitcase = align(resample([[3.5, 8, 0.35], [20.5, 8, 0.35], [20.5, 20.5, 0
 export default registerMorpCon(defineMorpCon({
   name: 'suitcase-plane',
   title: 'Suitcase to Plane',
-  category: 'travel',
-  tier: 'paid',
+  category: 'trips',
   tags: ['suitcase', 'luggage', 'plane', 'airplane', 'flight', 'travel', 'trip', 'departure', 'vacation'],
   states: ['packed', 'flying'],
   duration: 680,

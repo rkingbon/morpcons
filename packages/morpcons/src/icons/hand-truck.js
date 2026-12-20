@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'hand-truck',
   title: 'Hand Truck',
   category: 'shipping',
-  tier: 'paid',
   tags: ['hand truck', 'dolly', 'moving', 'trolley', 'carry'],
   states: ['upright', 'tilted'],
   duration: 600,

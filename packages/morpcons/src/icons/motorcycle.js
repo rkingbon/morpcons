@@ -11,7 +11,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'motorcycle',
   title: 'Motorcycle',
   category: 'vehicles',
-  tier: 'paid',
   tags: ['motorcycle', 'motorbike', 'bike', 'rider'],
   states: ['idle', 'revving'],
   duration: 560,

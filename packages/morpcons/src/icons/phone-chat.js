@@ -20,8 +20,7 @@ const dots = { dotL: 8, dotR: 16 };
 export default registerMorpCon(defineMorpCon({
   name: 'phone-chat',
   title: 'Phone to Chat',
-  category: 'communication',
-  tier: 'paid',
+  category: 'messaging',
   tags: ['phone', 'mobile', 'chat', 'message', 'sms', 'text', 'conversation', 'contact', 'support'],
   states: ['phone', 'chat'],
   duration: 640,

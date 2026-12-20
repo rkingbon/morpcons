@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'carousel',
   title: 'Carousel',
   category: 'layout',
-  tier: 'free',
   tags: ['carousel', 'slider', 'gallery', 'swipe', 'cards', 'slideshow'],
   states: ['idle', 'next'],
   duration: 640,

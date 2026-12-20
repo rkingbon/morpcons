@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'gesture',
   title: 'Gesture',
   category: 'cursors',
-  tier: 'paid',
   tags: ['gesture', 'draw', 'shortcut', 'touch', 'recognize', 'path'],
   states: ['idle', 'recognized'],
   duration: 600,

@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'type-tool',
   title: 'Type Tool',
   category: 'type',
-  tier: 'free',
   tags: ['type tool', 'text tool', 't', 'add text', 'typography', 'insert'],
   states: ['idle', 'active'],
   duration: 480,

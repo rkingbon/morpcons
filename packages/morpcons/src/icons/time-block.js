@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'time-block',
   title: 'Time Block',
   category: 'time',
-  tier: 'paid',
   tags: ['time blocking', 'focus time', 'block calendar', 'plan day', 'reserve'],
   states: ['empty', 'blocked'],
   duration: 640,

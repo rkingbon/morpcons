@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'tv',
   title: 'TV',
   category: 'audio-video',
-  tier: 'free',
   tags: ['tv', 'television', 'watch', 'screen'],
   states: ['off', 'on'],
   duration: 520,

@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'html-tag',
   title: 'HTML Tag',
   category: 'developer',
-  tier: 'paid',
   tags: ['html', 'tag', 'markup', 'xml', 'element', 'web'],
   states: ['open', 'closed'],
   duration: 480,

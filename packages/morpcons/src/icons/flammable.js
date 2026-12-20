@@ -21,7 +21,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'flammable',
   title: 'Flammable',
   category: 'lab',
-  tier: 'paid',
   tags: ['flammable', 'fire', 'hazard', 'chemical', 'warning'],
   states: ['idle', 'warning'],
   duration: 560,

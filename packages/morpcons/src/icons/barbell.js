@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'barbell',
   title: 'Barbell',
   category: 'fitness',
-  tier: 'paid',
   tags: ['barbell', 'weightlifting', 'plates', 'gym', 'deadlift'],
   states: ['empty', 'loaded'],
   duration: 600,

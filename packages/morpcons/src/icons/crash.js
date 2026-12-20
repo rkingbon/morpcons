@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'crash',
   title: 'Crash',
   category: 'alerts',
-  tier: 'paid',
   tags: ['crash', 'app crash', 'error', 'broken', 'failure', 'bug'],
   states: ['running', 'crashed'],
   duration: 640,

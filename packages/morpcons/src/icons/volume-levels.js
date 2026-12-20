@@ -17,7 +17,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'volume-levels',
   title: 'Volume Levels',
   category: 'audio-video',
-  tier: 'paid',
   tags: ['volume', 'sound', 'speaker', 'level', 'mute', 'muted', 'low', 'high', 'audio'],
   states: ['muted', 'low', 'high'],
   duration: 480,

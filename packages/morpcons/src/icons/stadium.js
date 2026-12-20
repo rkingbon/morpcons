@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'stadium',
   title: 'Stadium',
   category: 'architecture',
-  tier: 'paid',
   tags: ['stadium', 'arena', 'sports', 'venue', 'event'],
   states: ['idle', 'live'],
   duration: 620,

@@ -11,7 +11,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'cast',
   title: 'Cast',
   category: 'networks',
-  tier: 'paid',
   tags: ['cast', 'chromecast', 'airplay', 'stream', 'tv', 'mirror', 'casting', 'screen'],
   states: ['idle', 'casting'],
   duration: 520,

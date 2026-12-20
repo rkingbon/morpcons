@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'data-packet',
   title: 'Data Packet',
   category: 'networks',
-  tier: 'paid',
   tags: ['packet', 'data', 'send', 'transmit', 'payload', 'network'],
   states: ['idle', 'sent'],
   duration: 620,

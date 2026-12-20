@@ -19,7 +19,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'invert-colors',
   title: 'Invert Colors',
   category: 'inclusive',
-  tier: 'paid',
   tags: ['invert colors', 'negative', 'display', 'contrast', 'vision', 'filter'],
   states: ['normal', 'inverted'],
   duration: 600,

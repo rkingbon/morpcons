@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'push-up',
   title: 'Push-Up',
   category: 'fitness',
-  tier: 'paid',
   tags: ['push-up', 'pushup', 'plank', 'bodyweight', 'exercise'],
   states: ['up', 'down'],
   duration: 560,

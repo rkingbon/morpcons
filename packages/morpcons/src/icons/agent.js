@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'agent',
   title: 'AI Agent',
   category: 'ai',
-  tier: 'free',
   tags: ['agent', 'ai', 'assistant', 'autonomous', 'bot', 'task'],
   states: ['idle', 'working', 'done'],
   revert: { done: 1800 },

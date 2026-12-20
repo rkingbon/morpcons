@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'contract',
   title: 'Contract',
   category: 'documents',
-  tier: 'paid',
   tags: ['contract', 'agreement', 'sign', 'legal', 'terms'],
   states: ['unsigned', 'signed'],
   duration: 640,

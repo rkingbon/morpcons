@@ -12,7 +12,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'agenda',
   title: 'Agenda',
   category: 'time',
-  tier: 'paid',
   tags: ['agenda', 'itinerary', 'plan', 'day plan', 'events'],
   states: ['idle', 'next'],
   duration: 600,

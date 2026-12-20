@@ -20,7 +20,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'typewriter',
   title: 'Typewriter',
   category: 'text',
-  tier: 'paid',
   tags: ['typewriter', 'typing', 'write', 'vintage', 'author', 'keys'],
   states: ['idle', 'typing'],
   duration: 600,

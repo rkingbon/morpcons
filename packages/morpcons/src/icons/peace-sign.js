@@ -17,7 +17,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'peace-sign',
   title: 'Peace Sign',
   category: 'community',
-  tier: 'paid',
   tags: ['peace', 'victory', 'v sign', 'gesture', 'chill', 'hand'],
   states: ['idle', 'peace'],
   duration: 680,

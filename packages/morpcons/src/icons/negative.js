@@ -14,7 +14,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'negative',
   title: 'Negative',
   category: 'camera',
-  tier: 'paid',
   tags: ['negative', 'film', 'invert', 'analog'],
   states: ['negative', 'positive'],
   duration: 700,

@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'guardrail',
   title: 'Guardrail',
   category: 'ai',
-  tier: 'paid',
   tags: ['guardrail', 'safety', 'policy', 'block', 'moderation', 'limit'],
   states: ['idle', 'blocked'],
   duration: 560,

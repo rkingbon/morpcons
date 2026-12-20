@@ -22,7 +22,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'gears',
   title: 'Gears',
   category: 'workshop',
-  tier: 'free',
   tags: ['gears', 'cogs', 'mechanism', 'engineering'],
   states: ['idle', 'meshing'],
   duration: 600,

@@ -13,7 +13,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'upscale',
   title: 'Upscale',
   category: 'ai',
-  tier: 'paid',
   tags: ['upscale', 'enhance', 'resolution', 'sharpen', 'enlarge', 'image'],
   states: ['low', 'high'],
   duration: 600,

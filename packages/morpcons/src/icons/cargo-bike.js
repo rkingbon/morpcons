@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'cargo-bike',
   title: 'Cargo Bike',
   category: 'shipping',
-  tier: 'paid',
   tags: ['cargo bike', 'courier', 'bike delivery', 'last mile', 'eco delivery'],
   states: ['idle', 'riding'],
   duration: 600,

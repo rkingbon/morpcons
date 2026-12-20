@@ -14,7 +14,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'steps',
   title: 'Steps',
   category: 'layout',
-  tier: 'paid',
   tags: ['steps', 'wizard', 'stepper', 'progress', 'onboarding', 'checkout'],
   states: ['step-1', 'step-2', 'step-3'],
   duration: 600,

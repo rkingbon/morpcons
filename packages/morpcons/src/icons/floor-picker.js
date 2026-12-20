@@ -11,7 +11,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'floor-picker',
   title: 'Floor Picker',
   category: 'maps',
-  tier: 'paid',
   tags: ['floor', 'level', 'indoor', 'map', 'building', 'storey'],
   states: ['ground', 'first', 'second'],
   duration: 480,

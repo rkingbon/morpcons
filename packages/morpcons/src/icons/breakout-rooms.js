@@ -24,7 +24,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'breakout-rooms',
   title: 'Breakout Rooms',
   category: 'people',
-  tier: 'paid',
   tags: ['breakout rooms', 'split groups', 'workshop', 'meeting', 'rooms', 'teams'],
   states: ['together', 'split'],
   duration: 720,

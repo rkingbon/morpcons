@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'shuffle',
   title: 'Shuffle',
   category: 'audio-video',
-  tier: 'paid',
   tags: ['shuffle', 'random', 'mix', 'playlist', 'order', 'music', 'on', 'off'],
   states: ['off', 'on'],
   duration: 520,

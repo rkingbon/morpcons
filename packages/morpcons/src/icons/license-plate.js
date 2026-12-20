@@ -13,7 +13,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'license-plate',
   title: 'License Plate',
   category: 'vehicles',
-  tier: 'paid',
   tags: ['license', 'plate', 'number', 'registration', 'anpr'],
   states: ['idle', 'scanned'],
   duration: 700,

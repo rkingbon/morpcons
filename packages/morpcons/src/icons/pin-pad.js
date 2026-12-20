@@ -28,7 +28,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'pin-pad',
   title: 'PIN Pad',
   category: 'identity',
-  tier: 'paid',
   tags: ['pin', 'keypad', 'passcode', 'unlock', 'code entry', 'numeric'],
   states: ['idle', 'entering', 'accepted'],
   revert: { accepted: 1700 },

@@ -7,7 +7,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'shapes',
   title: 'Shapes',
   category: 'geometry',
-  tier: 'free',
   tags: ['shapes', 'geometry', 'primitives', 'objects', 'elements'],
   states: ['scattered', 'sorted'],
   duration: 680,

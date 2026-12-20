@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'ring-light',
   title: 'Ring Light',
   category: 'camera',
-  tier: 'paid',
   tags: ['ring', 'light', 'selfie', 'lighting'],
   states: ['off', 'on'],
   duration: 640,

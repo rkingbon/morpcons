@@ -12,7 +12,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'report-post',
   title: 'Report Post',
   category: 'community',
-  tier: 'paid',
   tags: ['report', 'flag content', 'abuse', 'moderation', 'inappropriate', 'safety'],
   states: ['idle', 'reported'],
   duration: 640,

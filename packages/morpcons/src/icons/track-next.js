@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'track-next',
   title: 'Next Track',
   category: 'audio-video',
-  tier: 'free',
   tags: ['next', 'skip', 'forward', 'track'],
   states: ['idle', 'skipped'],
   duration: 560,

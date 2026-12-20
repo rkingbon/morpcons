@@ -16,7 +16,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'temple',
   title: 'Temple',
   category: 'architecture',
-  tier: 'paid',
   tags: ['temple', 'pagoda', 'shrine', 'worship', 'asia'],
   states: ['idle', 'lit'],
   duration: 640,

@@ -20,7 +20,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'heart',
   title: 'Like',
   category: 'community',
-  tier: 'free',
   tags: ['heart', 'like', 'love', 'favorite', 'wishlist', 'save'],
   states: ['idle', 'liked'],
   duration: 520,

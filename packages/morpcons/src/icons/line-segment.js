@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'line-segment',
   title: 'Line Segment',
   category: 'geometry',
-  tier: 'paid',
   tags: ['segment', 'line', 'endpoints', 'length', 'measure'],
   states: ['idle', 'measured'],
   duration: 600,

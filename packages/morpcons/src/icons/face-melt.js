@@ -17,7 +17,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'face-melt',
   title: 'Melting Face',
   category: 'faces',
-  tier: 'paid',
   tags: ['melting', 'embarrassed', 'hot', 'overwhelmed', 'dissolve', 'emoji'],
   states: ['solid', 'melting'],
   duration: 700,

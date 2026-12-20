@@ -17,7 +17,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'gradient-tool',
   title: 'Gradient Tool',
   category: 'creative',
-  tier: 'paid',
   tags: ['gradient', 'fill', 'color', 'blend', 'design'],
   states: ['linear', 'radial'],
   duration: 620,

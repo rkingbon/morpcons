@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'hotfix',
   title: 'Hotfix',
   category: 'developer',
-  tier: 'paid',
   tags: ['hotfix', 'patch', 'quick fix', 'repair', 'urgent', 'fix'],
   states: ['idle', 'patched'],
   duration: 560,

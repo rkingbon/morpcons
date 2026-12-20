@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'scholarship',
   title: 'Scholarship',
   category: 'learning',
-  tier: 'paid',
   tags: ['scholarship', 'grant', 'tuition', 'funding', 'award'],
   states: ['idle', 'awarded'],
   duration: 600,

@@ -13,7 +13,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'hamster',
   title: 'Hamster',
   category: 'creatures',
-  tier: 'paid',
   tags: ['hamster', 'rodent', 'pet', 'wheel', 'mouse'],
   states: ['idle', 'running'],
   duration: 600,

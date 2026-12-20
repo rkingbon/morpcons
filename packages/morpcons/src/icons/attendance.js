@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'attendance',
   title: 'Attendance',
   category: 'learning',
-  tier: 'paid',
   tags: ['attendance', 'roll call', 'present', 'register', 'check in'],
   states: ['absent', 'present'],
   duration: 500,

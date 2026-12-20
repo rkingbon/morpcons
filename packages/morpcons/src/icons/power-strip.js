@@ -15,7 +15,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'power-strip',
   title: 'Power Strip',
   category: 'hardware',
-  tier: 'paid',
   tags: ['power strip', 'extension', 'surge', 'outlet', 'sockets', 'electric'],
   states: ['off', 'on'],
   duration: 480,

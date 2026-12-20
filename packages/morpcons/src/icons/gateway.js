@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'gateway',
   title: 'Gateway',
   category: 'networks',
-  tier: 'paid',
   tags: ['gateway', 'api gateway', 'entry', 'ingress', 'access', 'portal'],
   states: ['closed', 'open'],
   duration: 560,

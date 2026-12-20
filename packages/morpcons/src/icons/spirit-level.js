@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'spirit-level',
   title: 'Spirit Level',
   category: 'workshop',
-  tier: 'paid',
   tags: ['level', 'bubble', 'straight', 'align'],
   states: ['tilted', 'level'],
   duration: 600,

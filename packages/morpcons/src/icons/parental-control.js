@@ -14,7 +14,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'parental-control',
   title: 'Parental Controls',
   category: 'privacy',
-  tier: 'paid',
   tags: ['parental controls', 'kids', 'family safety', 'screen time', 'child', 'restrictions'],
   states: ['off', 'on'],
   duration: 600,

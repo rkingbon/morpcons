@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'clear-format',
   title: 'Clear Formatting',
   category: 'text',
-  tier: 'paid',
   tags: ['clear formatting', 'remove format', 'plain text', 'reset', 'clean', 'text'],
   states: ['idle', 'cleared'],
   duration: 620,

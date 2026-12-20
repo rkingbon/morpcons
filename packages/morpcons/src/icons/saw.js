@@ -18,7 +18,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'saw',
   title: 'Saw',
   category: 'workshop',
-  tier: 'paid',
   tags: ['saw', 'cut', 'wood', 'blade'],
   states: ['idle', 'sawing'],
   duration: 520,

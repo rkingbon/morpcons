@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'engine',
   title: 'Engine',
   category: 'vehicles',
-  tier: 'paid',
   tags: ['engine', 'check', 'motor', 'warning', 'service'],
   states: ['ok', 'warning'],
   duration: 520,

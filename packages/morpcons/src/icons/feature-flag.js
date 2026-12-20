@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'feature-flag',
   title: 'Feature Flag',
   category: 'developer',
-  tier: 'paid',
   tags: ['feature flag', 'toggle', 'rollout', 'experiment', 'flag', 'release'],
   states: ['off', 'on'],
   duration: 540,

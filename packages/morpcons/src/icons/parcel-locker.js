@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'parcel-locker',
   title: 'Parcel Locker',
   category: 'shipping',
-  tier: 'paid',
   tags: ['locker', 'parcel locker', 'pickup', 'self service', 'secure'],
   states: ['closed', 'open'],
   duration: 600,

@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'deposit',
   title: 'Deposit',
   category: 'money',
-  tier: 'paid',
   tags: ['deposit', 'add funds', 'top up', 'pay in', 'save'],
   states: ['idle', 'deposited'],
   revert: { deposited: 1800 },

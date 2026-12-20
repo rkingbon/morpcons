@@ -10,9 +10,8 @@ interface Props {
   description: string;
   slug: string;
   headings?: Array<{ depth: number; slug: string; text: string }>;
-  license?: boolean;
 }
-const { title, description, slug, license = false } = Astro.props;
+const { title, description, slug } = Astro.props;
 const nav = await docsNav();
 const idx = nav.findIndex((n) => n.slug === slug);
 const prev = idx > 0 ? nav[idx - 1] : null;
@@ -20,7 +19,7 @@ const next = idx >= 0 && idx < nav.length - 1 ? nav[idx + 1] : null;
 const current = nav[idx];
 const shown = groups.filter((g) => nav.some((n) => n.group === g));
 ---
-<Layout title={title} description={description} active="docs" license={license}>
+<Layout title={title} description={description} active="docs">
   <div class="docs">
     <aside class="sidebar" aria-label="Documentation">
       <div class="search">

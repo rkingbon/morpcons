@@ -18,7 +18,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'weather-radar',
   title: 'Weather Radar',
   category: 'sky',
-  tier: 'paid',
   tags: ['radar', 'weather', 'precipitation', 'map', 'scan'],
   states: ['idle', 'scanning'],
   duration: 550,

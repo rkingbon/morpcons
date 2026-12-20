@@ -14,7 +14,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'hail',
   title: 'Hail',
   category: 'sky',
-  tier: 'paid',
   tags: ['hail', 'hailstones', 'ice', 'storm', 'weather'],
   states: ['idle', 'falling'],
   duration: 600,

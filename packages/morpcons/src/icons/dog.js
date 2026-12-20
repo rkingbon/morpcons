@@ -14,7 +14,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'dog',
   title: 'Dog',
   category: 'creatures',
-  tier: 'free',
   tags: ['dog', 'pet', 'puppy', 'animal', 'canine'],
   states: ['idle', 'wagging'],
   duration: 520,

@@ -15,7 +15,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'quick-share',
   title: 'Nearby Share',
   category: 'networks',
-  tier: 'paid',
   tags: ['nearby', 'share', 'airdrop', 'send', 'local', 'wireless'],
   states: ['idle', 'sharing'],
   duration: 540,

@@ -11,7 +11,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'bone',
   title: 'Bone',
   category: 'health',
-  tier: 'paid',
   tags: ['bone', 'fracture', 'orthopedic', 'break', 'skeleton'],
   states: ['intact', 'fractured'],
   duration: 560,

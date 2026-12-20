@@ -10,7 +10,6 @@ export default registerLoader(defineLoader({
   name: 'dots-fade',
   title: 'Fading dots',
   category: 'dots',
-  tier: 'free',
   tags: ['dots', 'fade', 'ellipsis', 'pulse', 'loading', 'wait', 'typing'],
   duration: 1200,
   still: 0.3,

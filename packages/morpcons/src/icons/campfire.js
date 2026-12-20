@@ -16,7 +16,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'campfire',
   title: 'Campfire',
   category: 'outdoors',
-  tier: 'free',
   tags: ['campfire', 'bonfire', 'camping', 'fire', 'warm'],
   states: ['unlit', 'lit'],
   duration: 600,

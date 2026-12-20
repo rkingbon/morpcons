@@ -11,7 +11,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'torus',
   title: 'Torus',
   category: 'geometry',
-  tier: 'paid',
   tags: ['torus', 'donut', 'ring', '3d', 'solid'],
   states: ['flat', 'tilted'],
   duration: 700,

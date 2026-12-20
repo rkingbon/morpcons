@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'elevator',
   title: 'Elevator',
   category: 'architecture',
-  tier: 'free',
   tags: ['elevator', 'lift', 'floors', 'building', 'doors'],
   states: ['closed', 'open'],
   duration: 560,

@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'library-card',
   title: 'Library Card',
   category: 'learning',
-  tier: 'paid',
   tags: ['library card', 'borrow', 'check out', 'membership', 'library'],
   states: ['idle', 'checked-out'],
   duration: 560,

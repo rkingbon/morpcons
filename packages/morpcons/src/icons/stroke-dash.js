@@ -30,7 +30,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'stroke-dash',
   title: 'Stroke Dash',
   category: 'creative',
-  tier: 'paid',
   tags: ['dash', 'dashed', 'stroke', 'style'],
   states: ['solid', 'dashed'],
   duration: 480,

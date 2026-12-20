@@ -20,7 +20,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'apartments',
   title: 'Apartments',
   category: 'architecture',
-  tier: 'free',
   tags: ['apartments', 'flats', 'housing', 'residential', 'condo', 'rent'],
   states: ['vacant', 'occupied'],
   duration: 650,

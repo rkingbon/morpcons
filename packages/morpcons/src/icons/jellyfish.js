@@ -13,7 +13,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'jellyfish',
   title: 'Jellyfish',
   category: 'creatures',
-  tier: 'paid',
   tags: ['jellyfish', 'sea', 'ocean', 'drift', 'marine'],
   states: ['contracted', 'drifting'],
   duration: 600,

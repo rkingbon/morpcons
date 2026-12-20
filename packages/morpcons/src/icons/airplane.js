@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'airplane',
   title: 'Airplane Mode',
   category: 'vehicles',
-  tier: 'paid',
   tags: ['airplane', 'airplane mode', 'flight', 'plane', 'offline', 'travel', 'on', 'off'],
   states: ['off', 'on'],
   duration: 560,

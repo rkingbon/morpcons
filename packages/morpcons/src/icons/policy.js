@@ -14,7 +14,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'policy',
   title: 'Privacy Policy',
   category: 'privacy',
-  tier: 'paid',
   tags: ['privacy policy', 'policy', 'terms', 'legal', 'data policy', 'document'],
   states: ['closed', 'open'],
   duration: 680,

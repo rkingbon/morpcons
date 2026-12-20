@@ -13,7 +13,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'lantern',
   title: 'Lantern',
   category: 'outdoors',
-  tier: 'free',
   tags: ['lantern', 'camping', 'light', 'lamp', 'night'],
   states: ['off', 'on'],
   duration: 560,

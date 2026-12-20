@@ -13,7 +13,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'perspective',
   title: 'Perspective Grid',
   category: 'geometry',
-  tier: 'paid',
   tags: ['perspective', 'vanishing point', 'grid', '3d', 'depth'],
   states: ['flat', 'perspective'],
   duration: 720,

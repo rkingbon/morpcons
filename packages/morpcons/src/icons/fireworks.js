@@ -16,7 +16,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'fireworks',
   title: 'Fireworks',
   category: 'trips',
-  tier: 'paid',
   tags: ['fireworks', 'celebration', 'festival', 'new', 'year'],
   states: ['idle', 'bursting'],
   duration: 700,

@@ -20,7 +20,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'face-sweat',
   title: 'Nervous Sweat',
   category: 'faces',
-  tier: 'paid',
   tags: ['sweat', 'nervous', 'phew', 'stress', 'anxious', 'emoji'],
   states: ['idle', 'sweating'],
   duration: 560,

@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'github',
   title: 'GitHub',
   category: 'social',
-  tier: 'free',
   tags: ['social media', 'brand', 'git', 'code', 'developer'],
   states: ['idle', 'active'],
   duration: 360,

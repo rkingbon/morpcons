@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'router',
   title: 'Router',
   category: 'networks',
-  tier: 'free',
   tags: ['router', 'wifi', 'modem', 'home network', 'access point', 'internet'],
   states: ['off', 'on'],
   duration: 520,

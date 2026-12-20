@@ -13,7 +13,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'caliper',
   title: 'Caliper',
   category: 'workshop',
-  tier: 'paid',
   tags: ['caliper', 'measure', 'precision', 'engineering'],
   states: ['closed', 'measuring'],
   duration: 560,

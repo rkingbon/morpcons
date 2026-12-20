@@ -11,7 +11,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'round',
   title: 'Round Number',
   category: 'math',
-  tier: 'paid',
   tags: ['round', 'rounding', 'nearest', 'estimate', 'precision'],
   states: ['exact', 'rounded'],
   duration: 760,

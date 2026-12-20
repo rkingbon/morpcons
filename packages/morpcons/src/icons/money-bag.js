@@ -14,7 +14,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'money-bag',
   title: 'Money Bag',
   category: 'money',
-  tier: 'free',
   tags: ['money bag', 'sack', 'funds', 'prize', 'wealth'],
   states: ['empty', 'full'],
   duration: 620,

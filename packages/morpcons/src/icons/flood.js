@@ -19,7 +19,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'flood',
   title: 'Flood',
   category: 'sky',
-  tier: 'paid',
   tags: ['flood', 'water', 'rising', 'disaster', 'warning'],
   states: ['normal', 'rising'],
   duration: 750,

@@ -19,7 +19,6 @@ export default registerLoader(defineLoader({
   name: 'dots-line',
   title: 'Dot conveyor',
   category: 'dots',
-  tier: 'paid',
   tags: ['dots', 'line', 'conveyor', 'queue', 'progress', 'stream', 'loading'],
   duration: 1800,
   still: 0.2,

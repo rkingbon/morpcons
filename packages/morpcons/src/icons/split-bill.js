@@ -12,7 +12,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'split-bill',
   title: 'Split Bill',
   category: 'money',
-  tier: 'paid',
   tags: ['split', 'bill', 'share cost', 'group', 'divide'],
   states: ['whole', 'split'],
   duration: 560,

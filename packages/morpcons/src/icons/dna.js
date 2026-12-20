@@ -23,7 +23,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'dna',
   title: 'DNA',
   category: 'health',
-  tier: 'free',
   tags: ['dna', 'gene', 'genetics', 'helix', 'biology'],
   states: ['idle', 'spinning'],
   duration: 620,

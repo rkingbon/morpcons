@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'mail-quota',
   title: 'Mailbox Storage',
   category: 'inbox',
-  tier: 'paid',
   tags: ['storage', 'quota', 'mailbox full', 'space', 'limit', 'email'],
   states: ['low', 'full'],
   duration: 640,

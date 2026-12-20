@@ -14,7 +14,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'huddle',
   title: 'Huddle',
   category: 'messaging',
-  tier: 'paid',
   tags: ['huddle', 'audio room', 'voice chat', 'quick call', 'slack', 'talk'],
   states: ['idle', 'joined'],
   duration: 520,

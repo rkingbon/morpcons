@@ -27,8 +27,7 @@ const craters = [[9.2, 9.4, 1.1], [13.6, 14.6, 0.9], [8.8, 15, 0.7]];
 export default registerMorpCon(defineMorpCon({
   name: 'moon-phases',
   title: 'New Moon to Full Moon',
-  category: 'weather',
-  tier: 'paid',
+  category: 'sky',
   tags: ['moon', 'phases', 'crescent', 'half moon', 'full moon', 'new moon', 'night', 'lunar', 'progress', 'cycle'],
   states: ['new', 'crescent', 'half', 'full'],
   duration: 680,

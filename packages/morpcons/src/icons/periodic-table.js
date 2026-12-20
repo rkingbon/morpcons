@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'periodic-table',
   title: 'Periodic Table',
   category: 'lab',
-  tier: 'paid',
   tags: ['periodic', 'table', 'elements', 'chemistry', 'grid'],
   states: ['idle', 'highlighted'],
   duration: 480,

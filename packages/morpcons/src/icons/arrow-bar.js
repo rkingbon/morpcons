@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'arrow-bar',
   title: 'Arrow to Bar',
   category: 'pointers',
-  tier: 'free',
   tags: ['arrow to line', 'first', 'last', 'skip', 'end', 'top'],
   states: ['left', 'up', 'right', 'down'],
   duration: 440,

@@ -15,7 +15,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'water-glass',
   title: 'Glass of Water',
   category: 'food',
-  tier: 'free',
   tags: ['water', 'glass', 'hydrate', 'drink', 'refill'],
   states: ['empty', 'full'],
   duration: 620,

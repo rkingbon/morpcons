@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'expand',
   title: 'Expand / Collapse',
   category: 'layout',
-  tier: 'free',
   tags: ['expand', 'collapse', 'maximize', 'minimize', 'resize', 'enlarge', 'shrink', 'arrows'],
   states: ['collapsed', 'expanded'],
   duration: 480,

@@ -18,8 +18,7 @@ const open = (pts) => blob(pts, { closed: false });
 export default registerMorpCon(defineMorpCon({
   name: 'database-cloud',
   title: 'Database to Cloud',
-  category: 'tech',
-  tier: 'paid',
+  category: 'developer',
   tags: ['database', 'cloud', 'storage', 'upload', 'sync', 'server', 'backup', 'migrate', 'data'],
   states: ['local', 'cloud'],
   duration: 680,

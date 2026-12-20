@@ -11,7 +11,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'user-access',
   title: 'User Access',
   category: 'people',
-  tier: 'paid',
   tags: ['user access', 'grant access', 'permissions', 'key', 'authorize', 'rights'],
   states: ['none', 'granted'],
   duration: 640,

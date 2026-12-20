@@ -12,7 +12,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'background-blur',
   title: 'Background Blur',
   category: 'messaging',
-  tier: 'paid',
   tags: ['background blur', 'virtual background', 'video call', 'blur', 'privacy', 'webcam'],
   states: ['off', 'on'],
   duration: 560,

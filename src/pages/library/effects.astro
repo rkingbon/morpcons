@@ -4,37 +4,23 @@
  * to try your own value and copy the install code.
  */
 import Layout from '../../layouts/Layout.astro';
-import BuyButton from '../../components/BuyButton.astro';
 import LibraryPacks from '../../components/LibraryPacks.astro';
-import LibraryUpsell from '../../components/LibraryUpsell.astro';
-import { canViewPro } from '../../lib/server/library';
 import { effects as allItems } from 'morpcons/effects';
 import { formatValue } from 'morpcons';
 import { icon as ui } from '../../lib/icons';
 import '../../styles/library.css';
 
-export const prerender = false;
-Astro.response.headers.set('Cache-Control', 'private, no-store');
-const unlocked = await canViewPro(Astro);
-const effects = unlocked ? allItems : allItems.filter((item) => item.tier === 'free');
+const effects = allItems;
 
 const catLabels: Record<string, string> = { numbers: 'Numbers', text: 'Text' };
 const sorted = [...effects].sort((a, b) => (a.category === b.category ? a.title.localeCompare(b.title) : a.category === 'numbers' ? -1 : 1));
 const cats = ['numbers', 'text'].map((c) => ({ id: c, label: catLabels[c], count: effects.filter((e) => e.category === c).length }));
-const free = effects.filter((e) => e.tier === 'free').length;
-const pro = allItems.filter((item) => item.tier === 'paid').length;
 ---
-<Layout title="Text effects" description={`${effects.length} text and number effects: odometers, counters, split-flap, scramble, typewriter and more. ${free} are free.`} active="library" license bodyClass="lib-page">
+<Layout title="Text effects" description={`${effects.length} text and number effects: odometers, counters, split-flap, scramble, typewriter and more.`} active="library" bodyClass="lib-page">
   <h1 class="sr-only">Text and number effects</h1>
-  <div class="lib" id="lib" data-license-catalog={unlocked ? 'unlocked' : 'locked'}>
+  <div class="lib" id="lib">
     <aside class="side" aria-label="Filters">
-      <LibraryPacks current="effects" {unlocked} />
-      {unlocked && <div class="f-group" role="group" aria-labelledby="f-tier">
-        <h2 id="f-tier">Tier</h2>
-        <button type="button" class="f" data-filter="tier" data-value="all" aria-pressed="true">All<span class="n">{effects.length}</span></button>
-        <button type="button" class="f" data-filter="tier" data-value="free" aria-pressed="false">Free<span class="n">{free}</span></button>
-        <button type="button" class="f" data-filter="tier" data-value="paid" aria-pressed="false">Pro<span class="n">{pro}</span></button>
-      </div>}
+      <LibraryPacks current="effects" />
       <div class="f-group" role="group" aria-labelledby="f-cat">
         <h2 id="f-cat">Category</h2>
         <button type="button" class="f" data-filter="cat" data-value="all" aria-pressed="true">All<span class="n">{effects.length}</span></button>
@@ -49,17 +35,14 @@ const pro = allItems.filter((item) => item.tier === 'paid').length;
           <label for="q" class="sr-only">Search effects</label>
           <input id="q" type="search" placeholder={`Search ${effects.length} effects`} autocomplete="off" spellcheck="false" />
         </div>
-        <button class="key-btn" type="button" data-open-license style="margin-left:auto">
-          <span class="when-locked">I have a key</span><span class="when-unlocked"><Fragment set:html={ui('unlock')} />Unlocked</span>
-        </button>
       </div>
 
       <ul class="fx-grid" id="grid" role="list">
         {sorted.map((e) => (
-          <li data-name={e.name} data-tier={e.tier} data-cat={e.category} data-q={[e.name, e.title, e.category, ...e.tags].join(' ').toLowerCase()}>
-            <button class="fx-card" type="button" aria-label={`${e.title}${e.tier === 'paid' ? ' (Pro)' : ''}: open details`}>
+          <li data-name={e.name} data-cat={e.category} data-q={[e.name, e.title, e.category, ...e.tags].join(' ').toLowerCase()}>
+            <button class="fx-card" type="button" aria-label={`${e.title}: open details`}>
               <span class="fx-demo"><span class="fx-text" data-fx>{formatValue(e.samples[0], { locale: 'en-US' })}</span></span>
-              <span class="fx-meta"><span>{e.title}</span>{e.tier === 'free' ? <span class="badge badge-free">Free</span> : <span class="pro-dot static" aria-hidden="true" title="Pro" />}</span>
+              <span class="fx-meta"><span>{e.title}</span></span>
             </button>
           </li>
         ))}
@@ -69,7 +52,6 @@ const pro = allItems.filter((item) => item.tier === 'paid').length;
         <p>No effects match <strong id="empty-q"></strong>.</p>
         <button class="btn btn-sm" type="button" id="clear">Clear search and filters</button>
       </div>
-      {!unlocked && <LibraryUpsell pack="effects" count={pro} title={`${pro} Pro text effects in the full set`} description="Unlock every pack with one purchase." />}
     </div>
   </div>
 
@@ -79,7 +61,7 @@ const pro = allItems.filter((item) => item.tier === 'paid').length;
     <div class="d-head">
       <div>
         <h2 id="d-title" tabindex="-1"></h2>
-        <p class="d-meta"><span id="d-cat"></span><span class="badge" id="d-tier"></span></p>
+        <p class="d-meta"><span id="d-cat"></span></p>
       </div>
       <button class="btn btn-icon btn-ghost" type="button" id="d-close" aria-label="Close details"><Fragment set:html={ui('x')} /></button>
     </div>
@@ -101,22 +83,9 @@ const pro = allItems.filter((item) => item.tier === 'paid').length;
         <button type="button" role="tab" data-lang="vue" aria-selected="false">Vue</button>
         <button type="button" role="tab" data-lang="html" aria-selected="false">HTML</button>
       </div>
-      <div class="unlocked-only">
-        <div class="code">
-          <div class="code-head"><span id="d-file">React</span><button class="copy-btn" type="button" data-copy="block" aria-label="Copy code"><Fragment set:html={ui('copy')} /><span>Copy</span></button></div>
-          <pre><code id="d-code"></code></pre>
-        </div>
-      </div>
-      <div class="locked">
-        <span class="lock-ic"><Fragment set:html={ui('lock')} /></span>
-        <div>
-          <strong>Pro effect</strong>
-          <p>Install code and source for Pro effects unlock with a license key from your purchase.</p>
-          <div class="locked-actions">
-            <BuyButton size="sm" variant="primary" />
-            <button class="btn btn-sm" type="button" data-open-license>I have a key</button>
-          </div>
-        </div>
+      <div class="code">
+        <div class="code-head"><span id="d-file">React</span><button class="copy-btn" type="button" data-copy="block" aria-label="Copy code"><Fragment set:html={ui('copy')} /><span>Copy</span></button></div>
+        <pre><code id="d-code"></code></pre>
       </div>
     </div>
 
@@ -126,16 +95,14 @@ const pro = allItems.filter((item) => item.tier === 'paid').length;
 </Layout>
 
 <script>
-  import { createTextEffect, getTextEffect, registerTextEffect } from 'morpcons';
-  import 'virtual:morpcons-free/effects';
-  import { loadProCatalog } from '../../scripts/library';
+  import { createTextEffect, getTextEffect } from 'morpcons';
+  import 'morpcons/effects';
   import { initCopyButtons } from '../../scripts/ui';
-  import { proSnippet } from '../../scripts/pro-snippet';
 
   type Ctrl = ReturnType<typeof createTextEffect>;
   type Def = NonNullable<ReturnType<typeof getTextEffect>>;
   const $ = <T extends HTMLElement = HTMLElement>(id: string) => document.getElementById(id) as T;
-  loadProCatalog($('lib'), 'effects', registerTextEffect).then(main);
+  main();
 
   function main() {
   const grid = $('grid');
@@ -171,7 +138,7 @@ const pro = allItems.filter((item) => item.tier === 'paid').length;
   }, 1400);
 
   /* ---------- filters + search ---------- */
-  const filters: Record<string, string> = { tier: 'all', cat: 'all' };
+  const filters: Record<string, string> = { cat: 'all' };
   document.querySelectorAll<HTMLButtonElement>('.f[data-filter]').forEach((b) => {
     b.addEventListener('click', () => {
       filters[b.dataset.filter!] = b.dataset.value!;
@@ -190,7 +157,7 @@ const pro = allItems.filter((item) => item.tier === 'paid').length;
     let shown = 0;
     for (const li of items) {
       const d = li.dataset;
-      const ok = (filters.tier === 'all' || d.tier === filters.tier) && (filters.cat === 'all' || d.cat === filters.cat) && terms.every((t) => d.q!.includes(t));
+      const ok = (filters.cat === 'all' || d.cat === filters.cat) && terms.every((t) => d.q!.includes(t));
       li.hidden = !ok;
       if (ok) shown++;
     }
@@ -216,12 +183,8 @@ const pro = allItems.filter((item) => item.tier === 'paid').length;
     cur = def;
     sample = 0;
     returnTo = grid.querySelector<HTMLElement>(`li[data-name="${name}"] .fx-card`);
-    drawer.dataset.tier = def.tier;
     $('d-title').textContent = def.title;
     $('d-cat').textContent = def.category === 'numbers' ? 'Numbers' : 'Text';
-    const tier = $('d-tier');
-    tier.textContent = def.tier === 'free' ? 'Free' : 'Pro';
-    tier.className = def.tier === 'free' ? 'badge badge-free' : 'badge';
     dctrl?.destroy();
     dctrl = createTextEffect($('d-fx'), { effect: def, value: def.samples[0], locale: 'en-US' });
     dInput.value = String(def.samples[1] ?? def.samples[0]);
@@ -277,7 +240,7 @@ const pro = allItems.filter((item) => item.tier === 'paid').length;
   function renderCode() {
     if (!cur) return;
     const code = snippet(cur);
-    $('d-code').textContent = cur.tier === 'free' ? code : proSnippet(code, { dir: 'effects', name: cur.name, registryName: `effect-${cur.name}`, lang: lang === 'react' ? 'react' : 'html' });
+    $('d-code').textContent = code;
     $('d-file').textContent = lang === 'react' ? 'React' : lang === 'vue' ? 'Vue' : 'HTML';
   }
   document.querySelectorAll<HTMLButtonElement>('.tabs [role=tab]').forEach((t) => {
@@ -298,8 +261,6 @@ const pro = allItems.filter((item) => item.tier === 'paid').length;
   });
   initCopyButtons(drawer);
   const params = new URLSearchParams(location.search);
-  const tierParam = params.get('tier');
-  if (tierParam) document.querySelector<HTMLButtonElement>(`.f[data-filter="tier"][data-value="${tierParam === 'free' ? 'free' : tierParam === 'pro' ? 'paid' : 'all'}"]`)?.click();
   const initial = params.get('effect');
   if (initial && getTextEffect(initial)) openDrawer(initial, { updateUrl: false });
   }
@@ -313,7 +274,6 @@ const pro = allItems.filter((item) => item.tier === 'paid').length;
   .fx-card[aria-current] { background: var(--panel); border-color: var(--ink); }
   .fx-demo { display: grid; place-items: center; overflow: hidden; font-size: 26px; font-weight: 600; letter-spacing: -0.02em; }
   .fx-meta { display: flex; align-items: center; justify-content: space-between; gap: 8px; font-size: 13px; color: var(--muted); }
-  .pro-dot.static { position: static; display: inline-block; width: 6px; height: 6px; border-radius: 50%; background: var(--signal); }
   .fx-stage { height: 150px; overflow: hidden; }
   .fx-big { font-size: 40px; font-weight: 600; letter-spacing: -0.03em; color: var(--ink); max-width: 100%; }
   .fx-try { display: flex; gap: 8px; }

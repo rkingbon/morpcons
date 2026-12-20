@@ -14,7 +14,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'jump',
   title: 'Jump',
   category: 'pointers',
-  tier: 'paid',
   tags: ['jump', 'skip', 'hop', 'go to', 'leap', 'arc'],
   states: ['idle', 'jumped'],
   revert: { jumped: 900 },

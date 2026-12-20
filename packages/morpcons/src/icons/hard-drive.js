@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'hard-drive',
   title: 'Hard Drive',
   category: 'hardware',
-  tier: 'free',
   tags: ['hard drive', 'hdd', 'disk', 'storage', 'drive', 'data'],
   states: ['idle', 'reading'],
   duration: 560,

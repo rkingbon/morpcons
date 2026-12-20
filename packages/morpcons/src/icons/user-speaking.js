@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'user-speaking',
   title: 'Active Speaker',
   category: 'people',
-  tier: 'paid',
   tags: ['speaking', 'active speaker', 'talking', 'voice', 'call', 'meeting'],
   states: ['idle', 'speaking'],
   duration: 560,

@@ -20,7 +20,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'face-grimace',
   title: 'Grimace',
   category: 'faces',
-  tier: 'paid',
   tags: ['grimace', 'awkward', 'yikes', 'cringe', 'oops', 'emoji'],
   states: ['idle', 'grimace'],
   duration: 480,

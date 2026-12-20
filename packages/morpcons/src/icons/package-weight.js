@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'package-weight',
   title: 'Package Weight',
   category: 'shipping',
-  tier: 'paid',
   tags: ['weight', 'scale', 'kg', 'heavy', 'postage cost'],
   states: ['light', 'heavy'],
   duration: 620,

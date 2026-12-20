@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'assign',
   title: 'Assign',
   category: 'people',
-  tier: 'paid',
   tags: ['assign', 'assignee', 'delegate', 'owner', 'task', 'responsible'],
   states: ['unassigned', 'assigned'],
   duration: 600,

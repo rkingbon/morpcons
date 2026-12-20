@@ -21,7 +21,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'orbit',
   title: 'Orbit',
   category: 'lab',
-  tier: 'free',
   tags: ['orbit', 'planet', 'space', 'gravity', 'astronomy'],
   states: ['idle', 'orbiting'],
   duration: 520,

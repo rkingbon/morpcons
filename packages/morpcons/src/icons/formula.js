@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'formula',
   title: 'Formula',
   category: 'math',
-  tier: 'free',
   tags: ['formula', 'fx', 'function', 'spreadsheet', 'expression'],
   states: ['idle', 'applied'],
   duration: 700,

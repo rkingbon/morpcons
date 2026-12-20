@@ -29,7 +29,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'volleyball',
   title: 'Volleyball',
   category: 'fitness',
-  tier: 'paid',
   tags: ['volleyball', 'ball', 'net', 'beach', 'spike'],
   states: ['idle', 'spiked'],
   duration: 620,

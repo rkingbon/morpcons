@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'turnstile',
   title: 'Turnstile',
   category: 'privacy',
-  tier: 'paid',
   tags: ['turnstile', 'gate', 'access control', 'entry', 'barrier', 'station'],
   states: ['locked', 'open'],
   duration: 750,

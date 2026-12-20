@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'square-root',
   title: 'Square Root',
   category: 'math',
-  tier: 'paid',
   tags: ['square root', 'radical', 'root', 'sqrt', 'math'],
   states: ['idle', 'solved'],
   duration: 680,

@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'color-swap',
   title: 'Color Swap',
   category: 'creative',
-  tier: 'paid',
   tags: ['swap', 'colors', 'foreground', 'background'],
   states: ['default', 'swapped'],
   duration: 640,

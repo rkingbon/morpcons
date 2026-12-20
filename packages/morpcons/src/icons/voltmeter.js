@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'voltmeter',
   title: 'Voltmeter',
   category: 'lab',
-  tier: 'paid',
   tags: ['voltmeter', 'voltage', 'meter', 'electric', 'measure'],
   states: ['low', 'high'],
   duration: 560,

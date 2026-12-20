@@ -15,7 +15,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'bolt',
   title: 'Bolt',
   category: 'ecology',
-  tier: 'paid',
   tags: ['bolt', 'lightning', 'zap', 'energy', 'power', 'flash', 'charged', 'boost'],
   states: ['idle', 'charged'],
   duration: 520,

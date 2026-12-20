@@ -17,7 +17,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'restore',
   title: 'Restore File',
   category: 'documents',
-  tier: 'paid',
   tags: ['restore', 'recover', 'undelete', 'trash', 'bring back'],
   states: ['deleted', 'restored'],
   duration: 720,

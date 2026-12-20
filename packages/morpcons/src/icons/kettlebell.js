@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'kettlebell',
   title: 'Kettlebell',
   category: 'fitness',
-  tier: 'paid',
   tags: ['kettlebell', 'swing', 'workout', 'gym', 'crossfit'],
   states: ['idle', 'swinging'],
   duration: 580,

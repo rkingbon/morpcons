@@ -21,7 +21,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'chart-population',
   title: 'Population Pyramid',
   category: 'data-visuals',
-  tier: 'paid',
   tags: ['population', 'pyramid', 'demographics', 'age', 'mirror'],
   states: ['narrow', 'wide'],
   duration: 600,

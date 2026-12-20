@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'tooth',
   title: 'Tooth',
   category: 'health',
-  tier: 'paid',
   tags: ['tooth', 'dental', 'dentist', 'teeth', 'clean'],
   states: ['idle', 'clean'],
   duration: 620,

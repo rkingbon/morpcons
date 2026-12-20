@@ -14,7 +14,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'chart-scatter',
   title: 'Scatter Plot',
   category: 'data-visuals',
-  tier: 'free',
   tags: ['scatter', 'plot', 'correlation', 'dots', 'regression'],
   states: ['scattered', 'trend'],
   duration: 620,

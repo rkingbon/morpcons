@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'school-desk',
   title: 'School Desk',
   category: 'learning',
-  tier: 'paid',
   tags: ['desk', 'classroom', 'seat', 'student', 'school'],
   states: ['empty', 'occupied'],
   duration: 560,

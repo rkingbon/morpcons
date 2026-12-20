@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'eye-tracking',
   title: 'Eye Tracking',
   category: 'inclusive',
-  tier: 'paid',
   tags: ['eye tracking', 'gaze', 'eye control', 'assistive', 'input', 'vision'],
   states: ['idle', 'tracking'],
   duration: 520,

@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'dataset',
   title: 'Dataset',
   category: 'ai',
-  tier: 'paid',
   tags: ['dataset', 'data', 'training data', 'table', 'rows', 'ai'],
   states: ['empty', 'loaded'],
   duration: 600,

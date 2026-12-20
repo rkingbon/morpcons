@@ -11,7 +11,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'cable-car',
   title: 'Cable Car',
   category: 'vehicles',
-  tier: 'paid',
   tags: ['cable', 'car', 'gondola', 'ropeway', 'lift'],
   states: ['idle', 'moving'],
   duration: 700,

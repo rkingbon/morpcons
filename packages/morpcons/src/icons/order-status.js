@@ -17,7 +17,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'order-status',
   title: 'Order Status',
   category: 'shipping',
-  tier: 'free',
   tags: ['order status', 'progress', 'steps', 'fulfillment', 'stepper'],
   states: S,
   duration: 520,

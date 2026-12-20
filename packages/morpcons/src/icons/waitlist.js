@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'waitlist',
   title: 'Waitlist',
   category: 'identity',
-  tier: 'paid',
   tags: ['waitlist', 'queue', 'early access', 'beta', 'approval', 'signup'],
   states: ['waiting', 'approved'],
   duration: 640,

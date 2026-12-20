@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'collab-cursor',
   title: 'Collaborator Cursor',
   category: 'cursors',
-  tier: 'paid',
   tags: ['collaboration', 'multiplayer', 'cursor', 'live', 'presence', 'coworker'],
   states: ['idle', 'following'],
   duration: 620,

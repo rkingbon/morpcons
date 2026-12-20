@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'exponent',
   title: 'Exponent',
   category: 'math',
-  tier: 'paid',
   tags: ['exponent', 'power', 'squared', 'superscript', 'index'],
   states: ['base', 'raised'],
   duration: 620,

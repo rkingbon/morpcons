@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'call-transfer',
   title: 'Call Transfer',
   category: 'messaging',
-  tier: 'paid',
   tags: ['transfer call', 'forward call', 'redirect', 'phone', 'switch', 'call'],
   states: ['idle', 'transferred'],
   revert: { transferred: 1600 },

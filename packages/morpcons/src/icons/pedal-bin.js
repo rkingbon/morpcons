@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'pedal-bin',
   title: 'Kitchen Bin',
   category: 'household',
-  tier: 'paid',
   tags: ['bin', 'garbage', 'trash-can', 'kitchen', 'waste'],
   states: ['closed', 'open'],
   duration: 560,

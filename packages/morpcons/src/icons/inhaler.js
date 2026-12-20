@@ -14,7 +14,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'inhaler',
   title: 'Inhaler',
   category: 'health',
-  tier: 'paid',
   tags: ['inhaler', 'asthma', 'breathe', 'respiratory', 'puffer'],
   states: ['idle', 'puffing'],
   duration: 560,

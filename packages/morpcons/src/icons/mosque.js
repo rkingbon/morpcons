@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'mosque',
   title: 'Mosque',
   category: 'architecture',
-  tier: 'paid',
   tags: ['mosque', 'worship', 'religion', 'dome', 'minaret'],
   states: ['idle', 'lit'],
   duration: 620,

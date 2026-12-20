@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'key-pair',
   title: 'Key Pair',
   category: 'privacy',
-  tier: 'paid',
   tags: ['key pair', 'public key', 'private key', 'ssh', 'pgp', 'crypto'],
   states: ['idle', 'matched'],
   duration: 560,

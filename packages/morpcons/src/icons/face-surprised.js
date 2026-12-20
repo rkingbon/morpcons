@@ -16,7 +16,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'face-surprised',
   title: 'Surprised',
   category: 'faces',
-  tier: 'free',
   tags: ['surprised', 'wow', 'shocked', 'amazed', 'omg', 'emoji'],
   states: ['idle', 'surprised'],
   duration: 440,

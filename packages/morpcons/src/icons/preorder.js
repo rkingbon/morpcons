@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'preorder',
   title: 'Pre-order',
   category: 'retail',
-  tier: 'paid',
   tags: ['preorder', 'reserve', 'coming soon', 'backorder', 'launch'],
   states: ['idle', 'reserved'],
   duration: 800,

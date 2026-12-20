@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'clapperboard',
   title: 'Clapperboard',
   category: 'audio-video',
-  tier: 'paid',
   tags: ['clapperboard', 'film', 'action', 'take'],
   states: ['open', 'clap'],
   duration: 520,

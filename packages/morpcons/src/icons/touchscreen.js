@@ -11,7 +11,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'touchscreen',
   title: 'Touchscreen',
   category: 'hardware',
-  tier: 'paid',
   tags: ['touchscreen', 'touch', 'tap', 'screen', 'kiosk', 'input'],
   states: ['idle', 'tapped'],
   duration: 520,

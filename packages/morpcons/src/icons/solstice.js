@@ -12,7 +12,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'solstice',
   title: 'Day Length',
   category: 'sky',
-  tier: 'paid',
   tags: ['solstice', 'daylight', 'sunrise', 'sunset', 'hours'],
   states: ['short', 'long'],
   duration: 700,

@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'safe',
   title: 'Safe',
   category: 'privacy',
-  tier: 'free',
   tags: ['safe', 'vault', 'strongbox', 'secure', 'storage', 'bank'],
   states: ['closed', 'open'],
   duration: 760,

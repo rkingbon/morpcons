@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'metro',
   title: 'Metro',
   category: 'vehicles',
-  tier: 'paid',
   tags: ['metro', 'subway', 'underground', 'tube', 'transit'],
   states: ['closed', 'open'],
   duration: 520,

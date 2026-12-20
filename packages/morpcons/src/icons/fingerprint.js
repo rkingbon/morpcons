@@ -12,7 +12,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'fingerprint',
   title: 'Fingerprint',
   category: 'identity',
-  tier: 'paid',
   tags: ['fingerprint', 'biometric', 'touch id', 'scan', 'identity', 'auth', 'verified', 'unlock'],
   states: ['idle', 'scanning', 'verified'],
   revert: { verified: 1700 },

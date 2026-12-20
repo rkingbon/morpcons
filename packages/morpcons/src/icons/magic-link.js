@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'magic-link',
   title: 'Magic Link',
   category: 'identity',
-  tier: 'paid',
   tags: ['magic link', 'passwordless', 'email login', 'link', 'sign in', 'sparkle'],
   states: ['idle', 'sent'],
   revert: { sent: 1700 },

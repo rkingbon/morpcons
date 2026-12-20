@@ -19,7 +19,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'frog',
   title: 'Frog',
   category: 'creatures',
-  tier: 'paid',
   tags: ['frog', 'toad', 'pond', 'jump', 'amphibian'],
   states: ['sitting', 'jumping'],
   duration: 620,

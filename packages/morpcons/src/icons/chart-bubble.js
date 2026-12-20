@@ -18,7 +18,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'chart-bubble',
   title: 'Bubble Chart',
   category: 'data-visuals',
-  tier: 'paid',
   tags: ['bubble', 'chart', 'size', 'weight', 'plot'],
   states: ['small', 'large'],
   duration: 600,

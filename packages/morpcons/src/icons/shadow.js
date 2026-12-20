@@ -12,7 +12,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'shadow',
   title: 'Shadow',
   category: 'creative',
-  tier: 'paid',
   tags: ['shadow', 'drop', 'effect', 'depth'],
   states: ['off', 'on'],
   duration: 520,

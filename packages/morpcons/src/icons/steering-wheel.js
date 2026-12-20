@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'steering-wheel',
   title: 'Steering Wheel',
   category: 'vehicles',
-  tier: 'paid',
   tags: ['steering', 'wheel', 'drive', 'turn', 'control'],
   states: ['straight', 'turning'],
   duration: 620,

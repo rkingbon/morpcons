@@ -21,7 +21,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'translate',
   title: 'Translate',
   category: 'text',
-  tier: 'paid',
   tags: ['translate', 'language', 'localize', 'i18n', 'translation', 'multilingual'],
   states: ['original', 'translated'],
   duration: 700,

@@ -26,7 +26,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'connection',
   title: 'Connection',
   category: 'networks',
-  tier: 'free',
   tags: ['connection', 'connect', 'disconnect', 'offline', 'online', 'link'],
   states: ['connected', 'disconnected'],
   duration: 480,

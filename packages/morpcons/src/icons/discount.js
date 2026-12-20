@@ -19,7 +19,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'discount',
   title: 'Discount',
   category: 'retail',
-  tier: 'free',
   tags: ['discount', 'percent off', 'sale', 'promo', 'deal'],
   states: ['idle', 'applied'],
   duration: 700,

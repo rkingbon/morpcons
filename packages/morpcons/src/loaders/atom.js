@@ -27,7 +27,6 @@ export default registerLoader(defineLoader({
   name: 'atom',
   title: 'Atom',
   category: 'orbit',
-  tier: 'paid',
   tags: ['atom', 'science', 'electron', 'orbit', 'physics', 'nucleus'],
   duration: 2400,
   still: 0.1,

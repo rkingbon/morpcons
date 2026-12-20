@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'vip',
   title: 'VIP',
   category: 'people',
-  tier: 'paid',
   tags: ['vip', 'premium member', 'special', 'priority', 'guest', 'star user'],
   states: ['regular', 'vip'],
   duration: 640,

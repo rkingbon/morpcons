@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'shield',
   title: 'Shield',
   category: 'privacy',
-  tier: 'paid',
   tags: ['shield', 'security', 'protection', 'protected', 'safe', 'antivirus', 'guard', 'on', 'off'],
   states: ['off', 'on'],
   duration: 520,

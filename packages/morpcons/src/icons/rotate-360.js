@@ -26,7 +26,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'rotate-360',
   title: '360 View',
   category: 'pointers',
-  tier: 'paid',
   tags: ['360', 'rotate', 'view', 'spin', '3d', 'product view'],
   states: ['idle', 'spinning'],
   duration: 560,

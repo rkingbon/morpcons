@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'scroll-to-top',
   title: 'Scroll to Top',
   category: 'pointers',
-  tier: 'free',
   tags: ['scroll', 'top', 'back to top', 'up', 'page'],
   states: ['idle', 'scrolling'],
   revert: { scrolling: 900 },

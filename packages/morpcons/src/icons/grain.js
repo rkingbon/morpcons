@@ -13,7 +13,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'grain',
   title: 'Grain',
   category: 'creative',
-  tier: 'paid',
   tags: ['grain', 'noise', 'texture', 'film'],
   states: ['off', 'on'],
   duration: 560,

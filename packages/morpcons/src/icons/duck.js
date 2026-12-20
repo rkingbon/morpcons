@@ -32,7 +32,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'duck',
   title: 'Duck',
   category: 'creatures',
-  tier: 'paid',
   tags: ['duck', 'pond', 'bird', 'water', 'quack'],
   states: ['floating', 'diving'],
   duration: 650,

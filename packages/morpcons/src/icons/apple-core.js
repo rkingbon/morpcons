@@ -13,8 +13,7 @@ const outline = (right, left) => [[12, 7.6, 0.3], ...right, [12, 20, 0.5], ...mi
 export default registerMorpCon(defineMorpCon({
   name: 'apple-core',
   title: 'Apple to Core',
-  category: 'nature',
-  tier: 'paid',
+  category: 'food',
   tags: ['apple', 'core', 'bite', 'eat', 'fruit', 'food', 'snack', 'healthy', 'consume', 'progress'],
   states: ['apple', 'bitten', 'core'],
   duration: 560,

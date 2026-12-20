@@ -18,7 +18,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'wifi',
   title: 'Wi-Fi',
   category: 'networks',
-  tier: 'free',
   tags: ['wifi', 'wireless', 'network', 'internet', 'connection', 'signal', 'offline', 'connecting'],
   states: ['off', 'connecting', 'on'],
   duration: 480,

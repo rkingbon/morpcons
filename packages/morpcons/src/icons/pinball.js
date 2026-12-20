@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'pinball',
   title: 'Pinball',
   category: 'games',
-  tier: 'paid',
   tags: ['pinball', 'arcade', 'flipper', 'ball', 'table'],
   states: ['idle', 'bumping'],
   duration: 620,

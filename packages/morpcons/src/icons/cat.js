@@ -18,7 +18,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'cat',
   title: 'Cat',
   category: 'creatures',
-  tier: 'free',
   tags: ['cat', 'pet', 'kitten', 'animal', 'feline'],
   states: ['sitting', 'stretching'],
   duration: 560,

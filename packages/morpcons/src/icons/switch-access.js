@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'switch-access',
   title: 'Switch Access',
   category: 'inclusive',
-  tier: 'paid',
   tags: ['switch access', 'switch control', 'motor', 'button', 'assistive', 'input'],
   states: ['idle', 'pressed'],
   duration: 520,

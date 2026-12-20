@@ -13,7 +13,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'hockey',
   title: 'Hockey',
   category: 'fitness',
-  tier: 'paid',
   tags: ['hockey', 'stick', 'puck', 'ice', 'nhl'],
   states: ['idle', 'shot'],
   duration: 560,

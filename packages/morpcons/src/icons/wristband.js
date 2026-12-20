@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'wristband',
   title: 'Wristband',
   category: 'trips',
-  tier: 'paid',
   tags: ['wristband', 'festival', 'resort', 'access', 'pass'],
   states: ['idle', 'tapped'],
   duration: 520,

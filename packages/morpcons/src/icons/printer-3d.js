@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'printer-3d',
   title: '3D Printer',
   category: 'hardware',
-  tier: 'paid',
   tags: ['3d printer', 'printing', 'maker', 'prototype', 'additive', 'model'],
   states: ['idle', 'printing'],
   duration: 600,

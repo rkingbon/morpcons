@@ -30,7 +30,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'voice-print',
   title: 'Voice ID',
   category: 'identity',
-  tier: 'paid',
   tags: ['voice id', 'voice print', 'speaker recognition', 'biometric', 'verify', 'voice'],
   states: ['idle', 'listening', 'verified'],
   revert: { verified: 1700 },

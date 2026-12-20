@@ -26,7 +26,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'numbered-list',
   title: 'Numbered List',
   category: 'text',
-  tier: 'paid',
   tags: ['numbered list', 'ordered list', 'numbers', 'list', 'steps', 'ol'],
   states: ['idle', 'numbered'],
   duration: 640,

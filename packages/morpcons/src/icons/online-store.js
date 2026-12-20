@@ -18,7 +18,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'online-store',
   title: 'Online Store',
   category: 'retail',
-  tier: 'paid',
   tags: ['online store', 'ecommerce', 'web shop', 'storefront', 'sell online'],
   states: ['closed', 'open'],
   duration: 680,

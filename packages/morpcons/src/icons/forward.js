@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'forward',
   title: 'Forward',
   category: 'inbox',
-  tier: 'paid',
   tags: ['forward', 'share', 'pass on', 'redirect', 'email', 'sent', 'done'],
   states: ['idle', 'sent'],
   revert: { sent: 1800 },

@@ -52,7 +52,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'cursor-lock',
   title: 'Pointer Lock',
   category: 'cursors',
-  tier: 'paid',
   tags: ['pointer lock', 'lock cursor', 'game', 'capture', 'mouse', 'lock'],
   states: ['free', 'locked'],
   duration: 480,

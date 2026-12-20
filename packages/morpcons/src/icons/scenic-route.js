@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'scenic-route',
   title: 'Scenic Route',
   category: 'maps',
-  tier: 'paid',
   tags: ['scenic', 'route', 'drive', 'view', 'road', 'trip'],
   states: ['idle', 'scenic'],
   duration: 620,

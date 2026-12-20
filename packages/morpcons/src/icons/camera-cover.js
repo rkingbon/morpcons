@@ -11,7 +11,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'camera-cover',
   title: 'Webcam Cover',
   category: 'privacy',
-  tier: 'paid',
   tags: ['webcam cover', 'camera privacy', 'shutter', 'laptop camera', 'cover', 'spy'],
   states: ['open', 'covered'],
   duration: 560,

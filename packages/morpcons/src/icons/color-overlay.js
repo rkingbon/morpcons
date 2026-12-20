@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'color-overlay',
   title: 'Color Overlay',
   category: 'inclusive',
-  tier: 'paid',
   tags: ['color overlay', 'reading overlay', 'dyslexia', 'tint', 'irlen', 'reading aid'],
   states: ['off', 'on'],
   duration: 600,

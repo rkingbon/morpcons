@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'vr-headset',
   title: 'VR Headset',
   category: 'games',
-  tier: 'paid',
   tags: ['vr', 'virtual', 'reality', 'headset', 'immersive'],
   states: ['off', 'on'],
   duration: 520,

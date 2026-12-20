@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'clipboard',
   title: 'Clipboard',
   category: 'documents',
-  tier: 'paid',
   tags: ['clipboard', 'copy', 'paste', 'copied', 'board', 'done', 'check'],
   states: ['idle', 'copied'],
   revert: { copied: 1600 },

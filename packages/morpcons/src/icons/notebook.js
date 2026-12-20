@@ -15,7 +15,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'notebook',
   title: 'Notebook',
   category: 'learning',
-  tier: 'free',
   tags: ['notebook', 'notes', 'journal', 'spiral', 'write'],
   states: ['blank', 'written'],
   duration: 620,

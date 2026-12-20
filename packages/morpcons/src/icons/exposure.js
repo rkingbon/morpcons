@@ -11,7 +11,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'exposure',
   title: 'Exposure',
   category: 'camera',
-  tier: 'paid',
   tags: ['exposure', 'brightness', 'ev', 'compensation'],
   states: ['low', 'high'],
   duration: 560,

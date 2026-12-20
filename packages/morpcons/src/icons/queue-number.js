@@ -14,7 +14,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'queue-number',
   title: 'Queue Ticket',
   category: 'type',
-  tier: 'paid',
   tags: ['queue', 'ticket number', 'waiting', 'turn', 'line', 'service'],
   states: ['waiting', 'called'],
   duration: 540,

@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'trapezoid',
   title: 'Trapezoid',
   category: 'geometry',
-  tier: 'paid',
   tags: ['trapezoid', 'trapezium', 'quad', 'shape', 'perspective'],
   states: ['rectangle', 'trapezoid'],
   duration: 560,

@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'compose',
   title: 'Compose',
   category: 'inbox',
-  tier: 'free',
   tags: ['compose', 'new email', 'write', 'draft', 'mail', 'new message'],
   states: ['idle', 'writing'],
   duration: 620,

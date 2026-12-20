@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'chat-unread',
   title: 'Unread Chat',
   category: 'messaging',
-  tier: 'paid',
   tags: ['unread', 'new message', 'chat', 'badge', 'notification', 'inbox'],
   states: ['read', 'unread'],
   duration: 480,

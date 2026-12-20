@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'sleeping-bag',
   title: 'Sleeping Bag',
   category: 'outdoors',
-  tier: 'paid',
   tags: ['sleeping', 'bag', 'camping', 'sleep', 'outdoor'],
   states: ['rolled', 'open'],
   duration: 640,

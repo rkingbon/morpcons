@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'snippet',
   title: 'Snippet',
   category: 'developer',
-  tier: 'paid',
   tags: ['snippet', 'code', 'clip', 'template', 'reuse', 'insert'],
   states: ['idle', 'inserted'],
   duration: 560,

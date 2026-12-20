@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'walk-signal',
   title: 'Walk Signal',
   category: 'vehicles',
-  tier: 'paid',
   tags: ['walk', 'signal', 'crosswalk', 'pedestrian', 'crossing'],
   states: ['wait', 'walk'],
   duration: 560,

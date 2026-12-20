@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'starburst',
   title: 'Starburst',
   category: 'geometry',
-  tier: 'paid',
   tags: ['starburst', 'star shape', 'burst', 'badge', 'points'],
   states: ['small', 'large'],
   duration: 640,

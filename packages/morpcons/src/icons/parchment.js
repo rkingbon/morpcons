@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'parchment',
   title: 'Parchment',
   category: 'documents',
-  tier: 'paid',
   tags: ['parchment', 'scroll', 'document', 'old', 'letter', 'charter'],
   states: ['rolled', 'unrolled'],
   duration: 680,

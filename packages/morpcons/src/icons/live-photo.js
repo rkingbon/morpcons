@@ -11,7 +11,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'live-photo',
   title: 'Live Photo',
   category: 'camera',
-  tier: 'paid',
   tags: ['live', 'photo', 'motion', 'moment'],
   states: ['off', 'on'],
   duration: 560,

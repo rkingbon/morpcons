@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'merge',
   title: 'Merge',
   category: 'pointers',
-  tier: 'free',
   tags: ['merge', 'combine', 'join', 'converge', 'unite', 'funnel'],
   states: ['split', 'merged'],
   duration: 560,

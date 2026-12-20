@@ -11,7 +11,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'u-turn',
   title: 'U-Turn',
   category: 'maps',
-  tier: 'paid',
   tags: ['u', 'turn', 'reverse', 'direction', 'navigate'],
   states: ['idle', 'turning'],
   duration: 600,

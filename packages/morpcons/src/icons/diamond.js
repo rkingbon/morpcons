@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'diamond',
   title: 'Rhombus',
   category: 'geometry',
-  tier: 'paid',
   tags: ['rhombus', 'diamond', 'lozenge', 'shape', 'kite'],
   states: ['tall', 'wide'],
   duration: 640,

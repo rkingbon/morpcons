@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'pressure-gauge',
   title: 'Pressure Gauge',
   category: 'workshop',
-  tier: 'paid',
   tags: ['pressure', 'gauge', 'psi', 'meter'],
   states: ['low', 'high'],
   duration: 560,

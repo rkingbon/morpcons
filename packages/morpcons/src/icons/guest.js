@@ -39,7 +39,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'guest',
   title: 'Guest',
   category: 'identity',
-  tier: 'paid',
   tags: ['guest', 'anonymous', 'visitor', 'member', 'checkout', 'login'],
   states: ['guest', 'member'],
   duration: 560,

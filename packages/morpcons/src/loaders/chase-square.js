@@ -10,7 +10,6 @@ export default registerLoader(defineLoader({
   name: 'chase-square',
   title: 'Chase square',
   category: 'spinners',
-  tier: 'paid',
   tags: ['spinner', 'square', 'chase', 'rounded', 'track', 'loading'],
   duration: 1600,
   still: 0.35,

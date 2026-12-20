@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'disc',
   title: 'Disc',
   category: 'hardware',
-  tier: 'paid',
   tags: ['disc', 'cd', 'dvd', 'optical', 'blu-ray', 'media'],
   states: ['idle', 'spinning'],
   duration: 600,

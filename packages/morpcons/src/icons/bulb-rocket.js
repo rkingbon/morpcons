@@ -16,8 +16,7 @@ const rocket = align([
 export default registerMorpCon(defineMorpCon({
   name: 'bulb-rocket',
   title: 'Bulb to Rocket',
-  category: 'work',
-  tier: 'free',
+  category: 'lab',
   tags: ['idea', 'lightbulb', 'rocket', 'launch', 'startup', 'ship', 'release', 'innovation', 'go live'],
   states: ['idea', 'launch'],
   duration: 680,

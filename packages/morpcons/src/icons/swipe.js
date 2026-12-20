@@ -16,7 +16,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'swipe',
   title: 'Swipe',
   category: 'cursors',
-  tier: 'free',
   tags: ['swipe', 'gesture', 'slide', 'touch', 'mobile', 'flick'],
   states: ['idle', 'swiping'],
   duration: 560,

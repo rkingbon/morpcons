@@ -12,7 +12,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'care-reaction',
   title: 'Care',
   category: 'community',
-  tier: 'paid',
   tags: ['care', 'hug', 'support', 'empathy', 'reaction', 'kind'],
   states: ['idle', 'caring'],
   duration: 640,

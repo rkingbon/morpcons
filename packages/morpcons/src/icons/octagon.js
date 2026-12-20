@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'octagon',
   title: 'Octagon',
   category: 'geometry',
-  tier: 'paid',
   tags: ['octagon', 'stop sign', 'eight sides', 'halt', 'shape'],
   states: ['idle', 'stop'],
   duration: 560,

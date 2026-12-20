@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'carry-on',
   title: 'Carry On',
   category: 'trips',
-  tier: 'paid',
   tags: ['carry', 'on', 'cabin', 'bag', 'size', 'luggage'],
   states: ['fits', 'too-big'],
   duration: 600,

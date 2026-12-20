@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'aac-board',
   title: 'AAC Board',
   category: 'inclusive',
-  tier: 'paid',
   tags: ['aac', 'communication board', 'nonverbal', 'symbols', 'autism', 'assistive'],
   states: ['idle', 'selected'],
   duration: 520,

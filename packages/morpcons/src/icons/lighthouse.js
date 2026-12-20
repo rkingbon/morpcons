@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'lighthouse',
   title: 'Lighthouse',
   category: 'architecture',
-  tier: 'free',
   tags: ['lighthouse', 'beacon', 'coast', 'harbor', 'navigation'],
   states: ['off', 'on'],
   duration: 600,

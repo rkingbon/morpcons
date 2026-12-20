@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'fishbowl',
   title: 'Fishbowl',
   category: 'creatures',
-  tier: 'paid',
   tags: ['fishbowl', 'aquarium', 'goldfish', 'pet', 'tank'],
   states: ['empty', 'occupied'],
   duration: 600,

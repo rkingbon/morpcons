@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'bank-link',
   title: 'Link Bank Account',
   category: 'money',
-  tier: 'paid',
   tags: ['link account', 'connect bank', 'open banking', 'sync', 'integration'],
   states: ['unlinked', 'linked'],
   duration: 560,

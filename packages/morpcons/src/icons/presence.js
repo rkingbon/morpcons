@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'presence',
   title: 'Presence',
   category: 'people',
-  tier: 'paid',
   tags: ['presence', 'status', 'online', 'away', 'busy', 'offline', 'availability', 'avatar', 'do not disturb'],
   states: ['online', 'away', 'busy', 'offline'],
   duration: 480,

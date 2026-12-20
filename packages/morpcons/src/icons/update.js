@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'update',
   title: 'Update Available',
   category: 'alerts',
-  tier: 'free',
   tags: ['update', 'software update', 'new version', 'upgrade', 'install', 'download'],
   states: ['idle', 'available', 'updating'],
   duration: 620,

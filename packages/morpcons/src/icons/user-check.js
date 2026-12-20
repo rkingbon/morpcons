@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'user-check',
   title: 'Approve User',
   category: 'people',
-  tier: 'free',
   tags: ['approve user', 'user check', 'accepted', 'confirmed', 'member', 'verified member'],
   states: ['idle', 'approved'],
   duration: 600,

@@ -8,7 +8,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'steak',
   title: 'Steak',
   category: 'food',
-  tier: 'paid',
   tags: ['steak', 'meat', 'beef', 'grill', 'dinner'],
   states: ['raw', 'cooked'],
   duration: 600,

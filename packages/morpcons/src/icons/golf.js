@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'golf',
   title: 'Golf',
   category: 'fitness',
-  tier: 'paid',
   tags: ['golf', 'putt', 'hole', 'flag', 'course'],
   states: ['idle', 'putted'],
   duration: 600,

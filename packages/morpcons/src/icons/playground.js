@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'playground',
   title: 'Playground',
   category: 'developer',
-  tier: 'paid',
   tags: ['playground', 'sandbox', 'repl', 'try', 'run', 'demo'],
   states: ['idle', 'running'],
   duration: 540,

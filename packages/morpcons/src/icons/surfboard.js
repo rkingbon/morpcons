@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'surfboard',
   title: 'Surfboard',
   category: 'trips',
-  tier: 'paid',
   tags: ['surf', 'surfboard', 'wave', 'beach'],
   states: ['idle', 'riding'],
   duration: 650,

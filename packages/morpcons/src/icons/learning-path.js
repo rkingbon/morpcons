@@ -11,7 +11,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'learning-path',
   title: 'Learning Path',
   category: 'learning',
-  tier: 'paid',
   tags: ['learning path', 'curriculum', 'journey', 'roadmap', 'progress'],
   states: ['start', 'progress', 'done'],
   duration: 560,

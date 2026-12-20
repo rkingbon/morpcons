@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'stove',
   title: 'Stove',
   category: 'household',
-  tier: 'paid',
   tags: ['stove', 'cooktop', 'hob', 'burner', 'kitchen'],
   states: ['off', 'on'],
   duration: 640,

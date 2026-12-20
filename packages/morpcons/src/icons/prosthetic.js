@@ -12,7 +12,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'prosthetic',
   title: 'Prosthetic Limb',
   category: 'inclusive',
-  tier: 'paid',
   tags: ['prosthetic', 'amputee', 'limb', 'mobility', 'disability', 'leg'],
   states: ['idle', 'moving'],
   duration: 600,

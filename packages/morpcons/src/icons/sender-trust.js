@@ -10,7 +10,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'sender-trust',
   title: 'Trusted Sender',
   category: 'inbox',
-  tier: 'paid',
   tags: ['trusted sender', 'safe sender', 'block sender', 'allow', 'whitelist', 'email'],
   states: ['trusted', 'blocked'],
   duration: 600,

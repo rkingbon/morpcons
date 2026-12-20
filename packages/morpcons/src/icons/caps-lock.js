@@ -6,7 +6,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'caps-lock',
   title: 'Caps Lock',
   category: 'type',
-  tier: 'free',
   tags: ['caps lock', 'uppercase', 'shift', 'keyboard', 'capitals', 'lock'],
   states: ['off', 'on'],
   duration: 460,

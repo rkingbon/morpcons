@@ -23,7 +23,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'outbox',
   title: 'Outbox',
   category: 'inbox',
-  tier: 'free',
   tags: ['outbox', 'sending', 'queue', 'outgoing', 'mail', 'tray'],
   states: ['empty', 'sending'],
   duration: 620,

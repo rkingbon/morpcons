@@ -9,7 +9,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'terms',
   title: 'Terms',
   category: 'identity',
-  tier: 'paid',
   tags: ['terms', 'agreement', 'tos', 'accept', 'legal', 'consent'],
   states: ['unread', 'accepted'],
   duration: 640,

@@ -17,7 +17,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'picker-wheel',
   title: 'Picker Wheel',
   category: 'layout',
-  tier: 'paid',
   tags: ['picker', 'wheel', 'spinner', 'select', 'date picker', 'ios'],
   states: ['idle', 'scrolled'],
   duration: 720,

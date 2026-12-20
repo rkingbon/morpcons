@@ -17,7 +17,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'infinity',
   title: 'Infinity',
   category: 'math',
-  tier: 'free',
   tags: ['infinity', 'unlimited', 'endless', 'loop', 'forever'],
   states: ['idle', 'looping'],
   duration: 480,

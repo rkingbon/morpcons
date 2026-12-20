@@ -16,7 +16,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'lightning',
   title: 'Lightning',
   category: 'sky',
-  tier: 'free',
   tags: ['lightning', 'thunder', 'storm', 'flash', 'bolt'],
   states: ['idle', 'strike'],
   duration: 480,

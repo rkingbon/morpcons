@@ -18,7 +18,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'night-mode',
   title: 'Night Mode',
   category: 'camera',
-  tier: 'paid',
   tags: ['night', 'mode', 'low', 'light', 'dark'],
   states: ['off', 'on'],
   duration: 700,

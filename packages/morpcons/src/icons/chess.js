@@ -12,7 +12,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'chess',
   title: 'Chess',
   category: 'games',
-  tier: 'free',
   tags: ['chess', 'knight', 'strategy', 'board', 'move'],
   states: ['idle', 'moved'],
   duration: 560,

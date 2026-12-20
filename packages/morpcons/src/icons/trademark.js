@@ -21,7 +21,6 @@ export default registerMorpCon(defineMorpCon({
   name: 'trademark',
   title: 'Trademark',
   category: 'type',
-  tier: 'paid',
   tags: ['trademark', 'registered', 'copyright', 'tm', 'legal', 'brand'],
   states: ['trademark', 'registered', 'copyright'],
   duration: 600,
