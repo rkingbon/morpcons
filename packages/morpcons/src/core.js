@@ -7,7 +7,7 @@
  * state interpolates numbers instead of swapping shapes.
  */
 
-export const VERSION = '0.4.0';
+export const VERSION = '0.5.0';
 
 const NS = 'http://www.w3.org/2000/svg';
 const NUM = /-?(?:\d+\.?\d*|\.\d+)(?:e[-+]?\d+)?/gi;

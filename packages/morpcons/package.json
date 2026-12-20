@@ -1,6 +1,6 @@
 {
   "name": "morpcons",
-  "version": "0.4.0",
+  "version": "0.5.0",
   "description": "Icons that morph between states.",
   "type": "module",
   "license": "MIT",

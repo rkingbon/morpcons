@@ -9,7 +9,7 @@ import { effects } from '../packages/morpcons/src/effects/index.js';
 import { social } from '../packages/morpcons/src/social/index.js';
 import { itemMeta, parseName, registryIndex, registryItem, rewriteImports, usage } from '../src/lib/registry-core.js';
 import { skillMarkdown } from '../src/lib/skill.js';
-import { createClient, parseArgs, registryUrl, safeTarget, search, UsageError } from '../packages/morpcons/bin/cli.js';
+import { createClient, DEFAULT_REGISTRY, parseArgs, registryUrl, safeTarget, search, UsageError } from '../packages/morpcons/bin/cli.js';
 import { createMcpHandler } from '../packages/morpcons/bin/mcp.js';
 
 const root = resolve(import.meta.dirname, '..');
@@ -106,7 +106,8 @@ test('cli: argument parsing and registry URL rules', () => {
   assert.equal(registryUrl({ registry: 'https://a.b/' }, {}), 'https://a.b');
   assert.equal(registryUrl({}, { MORPCONS_REGISTRY: 'http://localhost:4321' }), 'http://localhost:4321');
   assert.throws(() => registryUrl({ registry: 'http://evil.com' }, {}), /https/);
-  assert.throws(() => registryUrl({}, {}), /No registry/);
+  assert.equal(registryUrl({}, {}), DEFAULT_REGISTRY, 'falls back to the production site');
+  assert.match(DEFAULT_REGISTRY, /^https:\/\//);
 });
 
 test('cli: files from the registry cannot escape the target folder', () => {

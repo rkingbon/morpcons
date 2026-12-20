@@ -11,7 +11,7 @@ import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { dirname, join, relative, resolve, sep } from 'node:path';
 
 // The production site. Set this before publishing; MORPCONS_REGISTRY or --registry override it.
-export const DEFAULT_REGISTRY = '';
+export const DEFAULT_REGISTRY = 'https://morpcons.vercel.app';
 
 export const HELP = `MorpCons CLI
 
